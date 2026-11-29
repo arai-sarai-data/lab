@@ -1,0 +1,4 @@
+{
+ "at": "2026-11-29T08:13:01.595Z",
+ "error": "TypeError: Cannot convert undefined or null to object\n    at Function.keys (<anonymous>)\n    at Module.build (file:///home/runner/work/lab/lab/factory/sites/research-trend.mjs:81:34)\n    at doBuild (file:///home/runner/work/lab/lab/factory/run.mjs:124:19)\n    at file:///home/runner/work/lab/lab/factory/run.mjs:170:45"
+}
