@@ -2,7 +2,7 @@ name: サイト工場（収集・生成・自己点検・公開）
 
 on:
   schedule:
-    - cron: '23 18 * * 0'   # 毎週月曜 3:23（日本時間）に全サイトを集め直す
+    - cron: '23 0 * * 1'    # 毎週月曜 9:23（日本時間）に全サイトを集め直す（OpenAlex の無料枠は 0:00 UTC に戻る）
   workflow_dispatch:
     inputs:
       only:
