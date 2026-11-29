@@ -1,15 +1,134 @@
 {
   "scoring": "score = 新規性(1-5) × 意外性(1-5) × 取りやすさ(1-5) × 社会的意味(1-5)。成長担当が毎週見直す。",
   "ideas": [
-    { "id": "research-trend", "status": "live", "title": "いま伸びている研究、消えていく研究", "sources": ["OpenAlex"] },
-    { "id": "research-value", "status": "live", "title": "研究のコスパ 世界ランキング", "sources": ["OpenAlex", "World Bank"] },
-    { "id": "hidden-trials", "status": "todo", "score": 400, "title": "終わったのに結果を出さない臨床試験（スポンサー別・国別）", "sources": ["ClinicalTrials.gov API v2（キー不要）"], "angle": "完了から1年以上たっても結果を登録していない試験の割合を、製薬会社・大学・国ごとに順位づけ。" },
-    { "id": "retractions", "status": "todo", "score": 320, "title": "撤回論文の多い国・出版社・分野", "sources": ["Crossref（Retraction Watch データ, キー不要）", "OpenAlex"], "angle": "論文1万本あたりの撤回数。撤回までにかかった年数も。" },
-    { "id": "burden-vs-research", "status": "todo", "score": 300, "title": "病気の重さと研究の量のずれ", "sources": ["WHO GHO API（キー不要）", "OpenAlex"], "angle": "死亡・障害の多さに比べて研究されていない病気の順位。" },
-    { "id": "funder-open", "status": "todo", "score": 240, "title": "税金で行われた研究、無料で読める割合（資金提供機関別）", "sources": ["OpenAlex funders", "Crossref"], "angle": "公的資金の論文が有料の壁の向こうにある割合を、各国の資金提供機関ごとに。" },
-    { "id": "paper-patent-gap", "status": "needs_key", "score": 280, "title": "論文は強いのに特許にならない国・分野", "sources": ["OpenAlex", "PatentsView（無料キー）"], "angle": "論文数シェアと特許数シェアの差。キー（PATENTSVIEW_API_KEY）が登録されたら着手。" },
-    { "id": "ai-share", "status": "todo", "score": 220, "title": "AI論文の国別シェアの推移", "sources": ["arXiv API（キー不要）", "OpenAlex"], "angle": "毎週の新着AI論文の国別シェア。日本の順位の推移。" },
-    { "id": "species-attention", "status": "todo", "score": 180, "title": "絶滅危惧種と研究されている量", "sources": ["GBIF（キー不要）", "OpenAlex"], "angle": "目立つ動物ばかり研究されていないか。" },
-    { "id": "nobel-pipeline", "status": "todo", "score": 160, "title": "ノーベル賞受賞者が育った国と、いま働く国", "sources": ["Wikidata（キー不要）"], "angle": "頭脳流出の収支。10月の発表時期に合わせて出す。" }
+    {
+      "id": "research-trend",
+      "status": "live",
+      "title": "いま伸びている研究、消えていく研究",
+      "sources": [
+        "OpenAlex"
+      ]
+    },
+    {
+      "id": "research-value",
+      "status": "live",
+      "title": "研究のコスパ 世界ランキング",
+      "sources": [
+        "OpenAlex",
+        "World Bank"
+      ]
+    },
+    {
+      "id": "hidden-trials",
+      "status": "todo",
+      "score": 400,
+      "title": "終わったのに結果を出さない臨床試験（スポンサー別・国別）",
+      "sources": [
+        "ClinicalTrials.gov API v2（キー不要）"
+      ],
+      "angle": "完了から1年以上たっても結果を登録していない試験の割合を、製薬会社・大学・国ごとに順位づけ。"
+    },
+    {
+      "id": "retractions",
+      "status": "todo",
+      "score": 320,
+      "title": "撤回論文の多い国・出版社・分野",
+      "sources": [
+        "Crossref（Retraction Watch データ, キー不要）",
+        "OpenAlex"
+      ],
+      "angle": "論文1万本あたりの撤回数。撤回までにかかった年数も。"
+    },
+    {
+      "id": "burden-vs-research",
+      "status": "todo",
+      "score": 300,
+      "title": "病気の重さと研究の量のずれ",
+      "sources": [
+        "WHO GHO API（キー不要）",
+        "OpenAlex"
+      ],
+      "angle": "死亡・障害の多さに比べて研究されていない病気の順位。"
+    },
+    {
+      "id": "funder-open",
+      "status": "todo",
+      "score": 240,
+      "title": "税金で行われた研究、無料で読める割合（資金提供機関別）",
+      "sources": [
+        "OpenAlex funders",
+        "Crossref"
+      ],
+      "angle": "公的資金の論文が有料の壁の向こうにある割合を、各国の資金提供機関ごとに。"
+    },
+    {
+      "id": "paper-patent-gap",
+      "status": "needs_key",
+      "score": 280,
+      "title": "論文は強いのに特許にならない国・分野",
+      "sources": [
+        "OpenAlex",
+        "PatentsView（無料キー）"
+      ],
+      "angle": "論文数シェアと特許数シェアの差。キー（PATENTSVIEW_API_KEY）が登録されたら着手。"
+    },
+    {
+      "id": "ai-share",
+      "status": "todo",
+      "score": 220,
+      "title": "AI論文の国別シェアの推移",
+      "sources": [
+        "arXiv API（キー不要）",
+        "OpenAlex"
+      ],
+      "angle": "毎週の新着AI論文の国別シェア。日本の順位の推移。"
+    },
+    {
+      "id": "species-attention",
+      "status": "todo",
+      "score": 180,
+      "title": "絶滅危惧種と研究されている量",
+      "sources": [
+        "GBIF（キー不要）",
+        "OpenAlex"
+      ],
+      "angle": "目立つ動物ばかり研究されていないか。"
+    },
+    {
+      "id": "nobel-pipeline",
+      "status": "todo",
+      "score": 160,
+      "title": "ノーベル賞受賞者が育った国と、いま働く国",
+      "sources": [
+        "Wikidata（キー不要）"
+      ],
+      "angle": "頭脳流出の収支。10月の発表時期に合わせて出す。"
+    },
+    {
+      "id": "industry-papers",
+      "status": "todo",
+      "score": 300,
+      "title": "企業が書く論文の割合 国別ランキング（研究は大学か企業か）",
+      "sources": [
+        "OpenAlex（institutions.type:company）",
+        "World Bank"
+      ],
+      "angle": "各国の論文のうち企業の研究者が著者に入る割合。日本の企業研究の存在感と推移。"
+    },
+    {
+      "id": "pandemic-afterlife",
+      "status": "todo",
+      "score": 260,
+      "title": "パンデミック後に消えた研究・残った研究",
+      "sources": [
+        "OpenAlex"
+      ],
+      "angle": "2020〜2022年に急増したテーマのその後。一過性のブームと定着した分野を分ける。"
+    }
+  ],
+  "improvements": [
+    "伸びている研究：テーマ名（英語）を日本語・中国語・韓国語・スペイン語に訳して表示する（訳語表を data に持つ）",
+    "研究のコスパ：共著を分数で数える方式（fractional counting）の列を併記して、小国に有利なゆがみを示す",
+    "各ランキングのシェア画像（OGP）を自動生成する"
   ]
 }
