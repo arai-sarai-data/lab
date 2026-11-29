@@ -4,7 +4,7 @@ import { oaGroupAll, oaListAll, oaShort, ymd, monthsAgo, round, fieldI18n, log }
 export const meta = {
   id: 'research-trend',
   order: 10,
-  dataVersion: 3,
+  dataVersion: 4,
   title: {
     ja: 'いま伸びている研究、消えていく研究',
     en: 'Research on the Rise, Research Fading Away',
@@ -21,22 +21,23 @@ export const meta = {
   },
   sources: [{ name: 'OpenAlex (CC0)', url: 'https://openalex.org/' }],
   method: {
-    ja: '論文（OpenAlex の type:article）の主テーマ（OpenAlex primary_topic）ごとに、直近12か月（2か月前まで）と、その前の12か月の論文数を数えて比べた。登録の遅れを避けるため直近2か月は除く。前の期間が300本未満のテーマは伸び率の順位から外す。公開APIの取得件数の上限で数が取れなかったテーマは0ではなく「不明」として順位に入れない。日本の割合は、著者に日本の機関が含まれる論文の割合。',
-    en: 'For each article’s (OpenAlex type:article) primary topic (OpenAlex primary_topic) we count papers in the latest 12 months (ending 2 months ago) and in the 12 months before. The last 2 months are excluded to avoid indexing lag. Topics with fewer than 300 papers in the earlier window are excluded from growth rankings. Topics whose counts could not be retrieved within the public API limits are treated as unknown, not zero, and left out. Japan share = share of papers with at least one Japan-based author institution.',
-    zh: '按每篇论文（OpenAlex 的 type:article）的主主题（OpenAlex primary_topic），统计最近12个月（截至2个月前）及其前12个月的论文数并比较。为避免收录延迟，排除最近2个月。前一期间少于300篇的主题不参与增长率排名。因公开API取数上限而无法获取的主题视为“未知”而非0，不参与排名。日本占比＝含日本机构作者的论文比例。',
-    ko: '각 논문(OpenAlex type:article)의 주 주제(OpenAlex primary_topic)별로 최근 12개월(2개월 전까지)과 그 이전 12개월의 논문 수를 세어 비교했습니다. 등록 지연을 피하려고 최근 2개월은 제외합니다. 이전 기간 300편 미만 주제는 증가율 순위에서 제외합니다. 공개 API 조회 한도로 수를 얻지 못한 주제는 0이 아닌 ‘알 수 없음’으로 보고 순위에서 뺍니다. 일본 비율은 일본 기관 저자가 포함된 논문의 비율입니다.',
-    es: 'Para el tema principal de cada artículo (OpenAlex type:article) (OpenAlex primary_topic) contamos los artículos de los últimos 12 meses (hasta hace 2 meses) y de los 12 meses anteriores. Se excluyen los 2 últimos meses por el retraso de indexación. Los temas con menos de 300 artículos en el periodo anterior no entran en las clasificaciones de crecimiento. Los temas cuyo recuento no pudo obtenerse dentro de los límites de la API pública se tratan como desconocidos, no como cero, y se excluyen. Cuota de Japón = proporción de artículos con al menos una institución japonesa.',
+    ja: '主要な学術誌（OpenAlex の is_core）に載った論文（type:article）を、主テーマ（primary_topic）ごとに数え、直近の1年と前の年で比べた。地域の雑誌やデータベースの一括登録で数がゆがむのを避けるため、主要誌に絞っている。登録がほぼ終わった年どうしを比べ、毎週の更新で遅れて登録された論文も反映する。前の年が500本未満のテーマは伸び率の順位から外す。日本の割合は、著者に日本の機関が含まれる論文の割合。',
+    en: 'We count articles (OpenAlex type:article) in core journals (OpenAlex is_core) by primary topic and compare the latest full year with the year before. Restricting to core journals avoids distortions from bulk registration of regional journals and databases. Weekly updates pick up late-indexed papers. Topics with fewer than 500 papers in the earlier year are excluded from growth rankings. Japan share = share of papers with at least one Japan-based author institution.',
+    zh: '统计主要学术期刊（OpenAlex 的 is_core）上的论文（type:article），按主主题（primary_topic）比较最近一年与前一年。限定主要期刊，以避免地区期刊和数据库批量收录造成的失真。每周更新会反映延迟收录的论文。前一年少于500篇的主题不参与增长率排名。日本占比＝含日本机构作者的论文比例。',
+    ko: '주요 학술지(OpenAlex is_core)에 실린 논문(type:article)을 주 주제(primary_topic)별로 세어 최근 1년과 그 전 해를 비교했습니다. 지역 학술지·데이터베이스의 일괄 등록으로 수가 왜곡되지 않도록 주요 학술지로 한정합니다. 매주 업데이트로 늦게 등록된 논문도 반영합니다. 전년 500편 미만 주제는 증가율 순위에서 제외합니다. 일본 비율은 일본 기관 저자가 포함된 논문의 비율입니다.',
+    es: 'Contamos los artículos (OpenAlex type:article) de revistas principales (OpenAlex is_core) por tema principal y comparamos el último año completo con el anterior. Limitarnos a revistas principales evita distorsiones por la carga masiva de revistas regionales y bases de datos. Las actualizaciones semanales recogen artículos indexados con retraso. Los temas con menos de 500 artículos el año anterior no entran en las clasificaciones de crecimiento. Cuota de Japón = proporción de artículos con al menos una institución japonesa.',
   },
 };
 
 export async function collect() {
+  // 完全な年どうしを比べる（1〜3月は前年の登録がまだ途中なので、もう1年さかのぼる）
+  // 注意：OpenAlex は from_publication_date と is_core を組み合わせると絞り込みを黙って無視するため、年で絞る
   const now = new Date();
-  const w = { aFrom: ymd(monthsAgo(26, now)), aTo: ymd(monthsAgo(14, now)), bFrom: ymd(monthsAgo(14, now)), bTo: ymd(monthsAgo(2, now)) };
-  // 期間の境目の重複を避ける：A は bFrom の前日まで
-  const aToD = new Date(w.bFrom); aToD.setUTCDate(aToD.getUTCDate() - 1); w.aTo = ymd(aToD);
-  // type:article で論文だけに絞る（標本・データセット等の大量登録で数がゆがむのを防ぐ）
-  const fA = `from_publication_date:${w.aFrom},to_publication_date:${w.aTo},type:article`;
-  const fB = `from_publication_date:${w.bFrom},to_publication_date:${w.bTo},type:article`;
+  const YB = now.getUTCFullYear() - (now.getUTCMonth() < 3 ? 2 : 1), YA = YB - 1;
+  const w = { aFrom: `${YA}`, aTo: `${YA}`, bFrom: `${YB}`, bTo: `${YB}`, YA, YB };
+  const CORE = ',type:article,primary_location.source.is_core:true';  // 主要誌の論文だけ
+  const fA = `publication_year:${YA}${CORE}`;
+  const fB = `publication_year:${YB}${CORE}`;
   log('topics meta');
   const topics = await oaListAll('topics', { select: 'id,display_name,field' });
   const meta = {};
@@ -71,7 +72,7 @@ export async function collect() {
   return { windows: w, meta, A, B, JA, JB, FA, FB, FJA, FJB };
 }
 
-const MIN_BASE = 300;
+const MIN_BASE = 500;
 
 // 取れなかった（200件の打ち切りより下の）値は 0 ではなく「不明」として扱う
 function val(w, id, field) {
@@ -114,12 +115,12 @@ export function build(raw) {
     jpGrowth: raw.FJA[f] ? round(((raw.FJB[f] || 0) / raw.FJA[f] - 1) * 100, 1) : null,
   }));
   const w = raw.windows;
-  const period = { ja: `${w.bFrom}〜${w.bTo} と ${w.aFrom}〜${w.aTo} の比較`, en: `${w.bFrom}–${w.bTo} vs ${w.aFrom}–${w.aTo}`, zh: `${w.bFrom}至${w.bTo} 对比 ${w.aFrom}至${w.aTo}`, ko: `${w.bFrom}~${w.bTo} 대 ${w.aFrom}~${w.aTo}`, es: `${w.bFrom}–${w.bTo} frente a ${w.aFrom}–${w.aTo}` };
+  const period = { ja: `${w.YB}年と${w.YA}年の比較（主要誌の論文）`, en: `${w.YB} vs ${w.YA} (core-journal articles)`, zh: `${w.YB}年对比${w.YA}年（主要期刊论文）`, ko: `${w.YB}년 대 ${w.YA}년(주요 학술지 논문)`, es: `${w.YB} frente a ${w.YA} (artículos en revistas principales)` };
   const L = (ja, en, zh, ko, es) => ({ ja, en, zh, ko, es });
   const cTopic = { key: 'name', type: 'text', link: 'url', label: L('研究テーマ', 'Topic', '研究主题', '연구 주제', 'Tema') };
   const cField = { key: 'field', type: 'i18n', label: L('分野', 'Field', '领域', '분야', 'Campo') };
-  const cA = { key: 'a', type: 'num', noOutlier: true, label: L('前の12か月', 'Prior 12 mo', '前12个月', '이전 12개월', '12 meses previos') };
-  const cB = { key: 'b', type: 'num', noOutlier: true, label: L('直近12か月', 'Latest 12 mo', '最近12个月', '최근 12개월', 'Últimos 12 meses') };
+  const cA = { key: 'a', type: 'num', noOutlier: true, label: L(`${w.YA}年`, `${w.YA}`, `${w.YA}年`, `${w.YA}년`, `${w.YA}`) };
+  const cB = { key: 'b', type: 'num', noOutlier: true, label: L(`${w.YB}年`, `${w.YB}`, `${w.YB}年`, `${w.YB}년`, `${w.YB}`) };
   const cG = { key: 'growth', type: 'pct', signed: true, bar: true, label: L('伸び率', 'Growth', '增长率', '증가율', 'Crecimiento') };
   const cJ = { key: 'jpShare', type: 'pct', digits: 2, bar: true, label: L('日本の割合', 'Japan share', '日本占比', '일본 비율', 'Cuota de Japón') };
   const cJG = { key: 'jpGrowth', type: 'pct', signed: true, label: L('日本の伸び率', 'Japan growth', '日本增长率', '일본 증가율', 'Crecimiento de Japón') };
@@ -137,7 +138,7 @@ export function build(raw) {
         desc: L(`伸び率上位300テーマのうち、日本の割合が平均（${jpAvgShare}%）の半分に届かないもの。`, `Among the 300 fastest-growing topics, those where Japan’s share is below half its average (${jpAvgShare}%).`, `在增长最快的300个主题中，日本占比不到其平均值（${jpAvgShare}%）一半的主题。`, `증가율 상위 300개 주제 중 일본 비율이 평균(${jpAvgShare}%)의 절반에 못 미치는 주제.`, `Entre los 300 temas de mayor crecimiento, aquellos donde la cuota de Japón no llega a la mitad de su media (${jpAvgShare}%).`),
         columns: [cTopic, cField, cB, cG, cJ], rows: missed, minRows: 3, sort: { key: 'jpShare', dir: 1 } },
       { id: 'japan-strong', title: L('日本の割合が高い研究', 'Where Japan punches above its weight', '日本占比高的研究', '일본 비율이 높은 연구', 'Donde Japón destaca'),
-        desc: L(`直近12か月で500本以上あるテーマのうち、日本の割合が高い順。平均は ${jpAvgShare}%。`, `Topics with 500+ papers in the latest 12 months, by Japan share (average ${jpAvgShare}%).`, `最近12个月论文500篇以上的主题，按日本占比排序（平均 ${jpAvgShare}%）。`, `최근 12개월 500편 이상인 주제를 일본 비율 순으로(평균 ${jpAvgShare}%).`, `Temas con más de 500 artículos en los últimos 12 meses, por cuota de Japón (media ${jpAvgShare}%).`),
+        desc: L(`直近の年に500本以上あるテーマのうち、日本の割合が高い順。平均は ${jpAvgShare}%。`, `Topics with 500+ papers in the latest year, by Japan share (average ${jpAvgShare}%).`, `最近一年论文500篇以上的主题，按日本占比排序（平均 ${jpAvgShare}%）。`, `최근 1년 500편 이상인 주제를 일본 비율 순으로(평균 ${jpAvgShare}%).`, `Temas con más de 500 artículos en el último año, por cuota de Japón (media ${jpAvgShare}%).`),
         columns: [cTopic, cField, cB, cG, cJ, cJG], rows: jpStrong, sort: { key: 'jpShare', dir: -1 } },
       { id: 'fields', title: L('26分野の伸び率', 'Growth of the 26 fields', '26个领域的增长率', '26개 분야의 증가율', 'Crecimiento de los 26 campos'),
         desc: L('分野ごとの論文数の伸びと、日本の伸び。', 'Paper growth by field, worldwide and for Japan.', '各领域论文增长率，全球与日本。', '분야별 논문 증가율(전 세계·일본).', 'Crecimiento por campo, mundial y de Japón.'),
