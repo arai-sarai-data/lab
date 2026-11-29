@@ -21,6 +21,8 @@ export async function getJSON(url, { tries = 4 } = {}) {
       if (r.status === 429 || r.status >= 500) throw new Error(`HTTP ${r.status}`);
       if (!r.ok) { const t = await r.text(); throw Object.assign(new Error(`HTTP ${r.status}: ${t.slice(0, 200)}`), { fatal: true }); }
       const j = await r.json();
+      // OpenAlex は誤った・相性の悪い絞り込みを黙って無視して全件（約3億件）を返すことがある。1億件を超えたら止める
+      if (/openalex/.test(url) && /filter=/.test(url) && j?.meta?.count > 1e8) throw Object.assign(new Error(`絞り込みが無視された疑い（${j.meta.count}件）`), { fatal: true });
       const c = j?.meta?.cost_usd ?? j?.meta?.x_query?.cost_usd; if (c) stats.costUsd += c;
       return j;
     } catch (e) {
