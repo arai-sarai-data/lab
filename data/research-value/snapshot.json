@@ -1,6 +1,6 @@
 {
  "collectedAt": "2026-11-29T08:21:39.655Z",
- "builtAt": "2026-11-29T08:21:41.398Z",
+ "builtAt": "2026-11-29T08:30:44.219Z",
  "period": {
   "ja": "論文は2024年、被引用は2023年の論文",
   "en": "Papers from 2024; citations for 2023 papers",
@@ -160,74 +160,6 @@
    ],
    "rows": [
     {
-     "key": "IQ",
-     "country": "IQ",
-     "papers": 50164,
-     "perMillion": 1067,
-     "perBillionRD": 484548,
-     "per100Researchers": 649.4,
-     "rdPct": 0.04,
-     "top10": 7.8,
-     "oaRate": 78.3,
-     "years": {
-      "rd": 2021,
-      "res": 2021
-     },
-     "_rank": 33,
-     "_prev": 33
-    },
-    {
-     "key": "UZ",
-     "country": "UZ",
-     "papers": 42521,
-     "perMillion": 1148,
-     "perBillionRD": 277634,
-     "per100Researchers": 179.4,
-     "rdPct": 0.1,
-     "top10": 7,
-     "oaRate": 91.2,
-     "years": {
-      "rd": 2024,
-      "res": 2024
-     },
-     "_rank": 38,
-     "_prev": 38
-    },
-    {
-     "key": "KG",
-     "country": "KG",
-     "papers": 3226,
-     "perMillion": 439,
-     "perBillionRD": 270627,
-     "per100Researchers": null,
-     "rdPct": 0.05,
-     "top10": 8.5,
-     "oaRate": 84.9,
-     "years": {
-      "rd": 2024,
-      "res": null
-     },
-     "_rank": 99,
-     "_prev": 99
-    },
-    {
-     "key": "SY",
-     "country": "SY",
-     "papers": 2504,
-     "perMillion": 98,
-     "perBillionRD": 250146,
-     "per100Researchers": 69.8,
-     "rdPct": 0.04,
-     "top10": 12.5,
-     "oaRate": 84.5,
-     "years": {
-      "rd": 2022,
-      "res": 2022
-     },
-     "_rank": 111,
-     "_prev": 111
-    },
-    {
      "key": "ID",
      "country": "ID",
      "papers": 655528,
@@ -241,433 +173,8 @@
       "rd": 2020,
       "res": 2020
      },
-     "_rank": 3,
+     "_rank": 1,
      "_prev": 3
-    },
-    {
-     "key": "UA",
-     "country": "UA",
-     "papers": 105743,
-     "perMillion": 2713,
-     "perBillionRD": 133445,
-     "per100Researchers": 462.9,
-     "rdPct": 0.37,
-     "top10": 7.2,
-     "oaRate": 92.1,
-     "years": {
-      "rd": 2024,
-      "res": 2022
-     },
-     "_rank": 17,
-     "_prev": 17
-    },
-    {
-     "key": "PK",
-     "country": "PK",
-     "papers": 74539,
-     "perMillion": 292,
-     "perBillionRD": 111595,
-     "per100Researchers": 61.7,
-     "rdPct": 0.16,
-     "top10": 16.4,
-     "oaRate": 73.7,
-     "years": {
-      "rd": 2023,
-      "res": 2023
-     },
-     "_rank": 25,
-     "_prev": 25
-    },
-    {
-     "key": "BF",
-     "country": "BF",
-     "papers": 2269,
-     "perMillion": 94,
-     "perBillionRD": 78390,
-     "per100Researchers": 202.3,
-     "rdPct": 0.1,
-     "top10": 10.2,
-     "oaRate": 86.6,
-     "years": {
-      "rd": 2024,
-      "res": 2010
-     },
-     "_rank": 114,
-     "_prev": 114
-    },
-    {
-     "key": "NP",
-     "country": "NP",
-     "papers": 10650,
-     "perMillion": 360,
-     "perBillionRD": 77469,
-     "per100Researchers": 602.7,
-     "rdPct": 0.3,
-     "top10": 9.2,
-     "oaRate": 88.9,
-     "years": {
-      "rd": 2010,
-      "res": 2002
-     },
-     "_rank": 71,
-     "_prev": 71
-    },
-    {
-     "key": "NG",
-     "country": "NG",
-     "papers": 60739,
-     "perMillion": 256,
-     "perBillionRD": 73433,
-     "per100Researchers": 1156,
-     "rdPct": 0.28,
-     "top10": 10.3,
-     "oaRate": 85.4,
-     "years": {
-      "rd": 2019,
-      "res": 2019
-     },
-     "_rank": 29,
-     "_prev": 29
-    },
-    {
-     "key": "LK",
-     "country": "LK",
-     "papers": 7357,
-     "perMillion": 338,
-     "perBillionRD": 64348,
-     "per100Researchers": 357.9,
-     "rdPct": 0.11,
-     "top10": 12.5,
-     "oaRate": 70.2,
-     "years": {
-      "rd": 2022,
-      "res": 2022
-     },
-     "_rank": 80,
-     "_prev": 80
-    },
-    {
-     "key": "BO",
-     "country": "BO",
-     "papers": 2511,
-     "perMillion": 200,
-     "perBillionRD": 61459,
-     "per100Researchers": 316.5,
-     "rdPct": 0.06,
-     "top10": 8.2,
-     "oaRate": 92.2,
-     "years": {
-      "rd": 2021,
-      "res": 2021
-     },
-     "_rank": 109,
-     "_prev": 109
-    },
-    {
-     "key": "MO",
-     "country": "MO",
-     "papers": 9506,
-     "perMillion": 13859,
-     "perBillionRD": 58717,
-     "per100Researchers": 299.1,
-     "rdPct": 0.31,
-     "top10": 26.6,
-     "oaRate": 52.1,
-     "years": {
-      "rd": 2024,
-      "res": 2024
-     },
-     "_rank": 73,
-     "_prev": 73
-    },
-    {
-     "key": "BA",
-     "country": "BA",
-     "papers": 4028,
-     "perMillion": 1283,
-     "perBillionRD": 57638,
-     "per100Researchers": 181.9,
-     "rdPct": 0.21,
-     "top10": 9.2,
-     "oaRate": 80.4,
-     "years": {
-      "rd": 2024,
-      "res": 2024
-     },
-     "_rank": 95,
-     "_prev": 95
-    },
-    {
-     "key": "AZ",
-     "country": "AZ",
-     "papers": 9065,
-     "perMillion": 885,
-     "perBillionRD": 57452,
-     "per100Researchers": 53.2,
-     "rdPct": 0.21,
-     "top10": 8,
-     "oaRate": 73.9,
-     "years": {
-      "rd": 2024,
-      "res": 2024
-     },
-     "_rank": 74,
-     "_prev": 74
-    },
-    {
-     "key": "GE",
-     "country": "GE",
-     "papers": 5690,
-     "perMillion": 1446,
-     "perBillionRD": 56430,
-     "per100Researchers": 76.3,
-     "rdPct": 0.26,
-     "top10": 10.7,
-     "oaRate": 68.2,
-     "years": {
-      "rd": 2024,
-      "res": 2024
-     },
-     "_rank": 85,
-     "_prev": 85
-    },
-    {
-     "key": "PE",
-     "country": "PE",
-     "papers": 31096,
-     "perMillion": 899,
-     "perBillionRD": 52731,
-     "per100Researchers": null,
-     "rdPct": 0.18,
-     "top10": 12.2,
-     "oaRate": 90.7,
-     "years": {
-      "rd": 2023,
-      "res": null
-     },
-     "_rank": 47,
-     "_prev": 47
-    },
-    {
-     "key": "ET",
-     "country": "ET",
-     "papers": 17638,
-     "perMillion": 130,
-     "perBillionRD": 50875,
-     "per100Researchers": 146.2,
-     "rdPct": 0.27,
-     "top10": 21.3,
-     "oaRate": 85.4,
-     "years": {
-      "rd": 2017,
-      "res": 2017
-     },
-     "_rank": 62,
-     "_prev": 62
-    },
-    {
-     "key": "AM",
-     "country": "AM",
-     "papers": 4189,
-     "perMillion": 1357,
-     "perBillionRD": 50068,
-     "per100Researchers": 144,
-     "rdPct": 0.29,
-     "top10": 6.6,
-     "oaRate": 69.8,
-     "years": {
-      "rd": 2024,
-      "res": 2024
-     },
-     "_rank": 93,
-     "_prev": 93
-    },
-    {
-     "key": "MD",
-     "country": "MD",
-     "papers": 2179,
-     "perMillion": 923,
-     "perBillionRD": 49593,
-     "per100Researchers": 142,
-     "rdPct": 0.22,
-     "top10": 4.2,
-     "oaRate": 94.2,
-     "years": {
-      "rd": 2024,
-      "res": 2024
-     },
-     "_rank": 117,
-     "_prev": 117
-    },
-    {
-     "key": "EC",
-     "country": "EC",
-     "papers": 27126,
-     "perMillion": 1483,
-     "perBillionRD": 47480,
-     "per100Researchers": 370.5,
-     "rdPct": 0.44,
-     "top10": 11.5,
-     "oaRate": 90.7,
-     "years": {
-      "rd": 2014,
-      "res": 2014
-     },
-     "_rank": 52,
-     "_prev": 52
-    },
-    {
-     "key": "AL",
-     "country": "AL",
-     "papers": 2623,
-     "perMillion": 1116,
-     "perBillionRD": 42950,
-     "per100Researchers": 260.4,
-     "rdPct": 0.2,
-     "top10": 11.1,
-     "oaRate": 85.5,
-     "years": {
-      "rd": 2022,
-      "res": 2022
-     },
-     "_rank": 106,
-     "_prev": 106
-    },
-    {
-     "key": "PS",
-     "country": "PS",
-     "papers": 3322,
-     "perMillion": 614,
-     "perBillionRD": 42591,
-     "per100Researchers": 105,
-     "rdPct": 0.45,
-     "top10": 19.2,
-     "oaRate": 72.7,
-     "years": {
-      "rd": 2013,
-      "res": 2013
-     },
-     "_rank": 98,
-     "_prev": 98
-    },
-    {
-     "key": "KW",
-     "country": "KW",
-     "papers": 5842,
-     "perMillion": 1201,
-     "perBillionRD": 41502,
-     "per100Researchers": 829.5,
-     "rdPct": 0.09,
-     "top10": 17.7,
-     "oaRate": 64.1,
-     "years": {
-      "rd": 2024,
-      "res": 2024
-     },
-     "_rank": 83,
-     "_prev": 83
-    },
-    {
-     "key": "JO",
-     "country": "JO",
-     "papers": 17224,
-     "perMillion": 1495,
-     "perBillionRD": 40198,
-     "per100Researchers": 259.6,
-     "rdPct": 0.7,
-     "top10": 22.2,
-     "oaRate": 68.3,
-     "years": {
-      "rd": 2016,
-      "res": 2017
-     },
-     "_rank": 63,
-     "_prev": 63
-    },
-    {
-     "key": "PY",
-     "country": "PY",
-     "papers": 2725,
-     "perMillion": 389,
-     "perBillionRD": 39171,
-     "per100Researchers": 280,
-     "rdPct": 0.14,
-     "top10": 6.6,
-     "oaRate": 93.9,
-     "years": {
-      "rd": 2023,
-      "res": 2023
-     },
-     "_rank": 102,
-     "_prev": 102
-    },
-    {
-     "key": "CI",
-     "country": "CI",
-     "papers": 2635,
-     "perMillion": 81,
-     "perBillionRD": 37864,
-     "per100Researchers": 125.9,
-     "rdPct": 0.07,
-     "top10": 7.1,
-     "oaRate": 88.6,
-     "years": {
-      "rd": 2016,
-      "res": 2005
-     },
-     "_rank": 105,
-     "_prev": 105
-    },
-    {
-     "key": "MK",
-     "country": "MK",
-     "papers": 2675,
-     "perMillion": 1469,
-     "perBillionRD": 37482,
-     "per100Researchers": 165.4,
-     "rdPct": 0.37,
-     "top10": 11.2,
-     "oaRate": 81.6,
-     "years": {
-      "rd": 2024,
-      "res": 2024
-     },
-     "_rank": 104,
-     "_prev": 104
-    },
-    {
-     "key": "KZ",
-     "country": "KZ",
-     "papers": 18153,
-     "perMillion": 871,
-     "perBillionRD": 36496,
-     "per100Researchers": 114.9,
-     "rdPct": 0.16,
-     "top10": 7.7,
-     "oaRate": 85.5,
-     "years": {
-      "rd": 2024,
-      "res": 2024
-     },
-     "_rank": 60,
-     "_prev": 60
-    },
-    {
-     "key": "TN",
-     "country": "TN",
-     "papers": 15509,
-     "perMillion": 1256,
-     "perBillionRD": 36126,
-     "per100Researchers": 75.3,
-     "rdPct": 0.75,
-     "top10": 12.6,
-     "oaRate": 53.2,
-     "years": {
-      "rd": 2019,
-      "res": 2024
-     },
-     "_rank": 64,
-     "_prev": 64
     },
     {
      "key": "IR",
@@ -683,25 +190,8 @@
       "rd": 2021,
       "res": 2021
      },
-     "_rank": 20,
+     "_rank": 2,
      "_prev": 20
-    },
-    {
-     "key": "BH",
-     "country": "BH",
-     "papers": 2998,
-     "perMillion": 1873,
-     "perBillionRD": 31679,
-     "per100Researchers": 220.7,
-     "rdPct": 0.19,
-     "top10": 22.3,
-     "oaRate": 50,
-     "years": {
-      "rd": 2024,
-      "res": 2024
-     },
-     "_rank": 100,
-     "_prev": 100
     },
     {
      "key": "CO",
@@ -717,93 +207,8 @@
       "rd": 2020,
       "res": 2017
      },
-     "_rank": 40,
+     "_rank": 3,
      "_prev": 40
-    },
-    {
-     "key": "CY",
-     "country": "CY",
-     "papers": 8382,
-     "perMillion": 6115,
-     "perBillionRD": 29836,
-     "per100Researchers": 362.6,
-     "rdPct": 0.68,
-     "top10": 26,
-     "oaRate": 72.5,
-     "years": {
-      "rd": 2023,
-      "res": 2023
-     },
-     "_rank": 77,
-     "_prev": 77
-    },
-    {
-     "key": "UG",
-     "country": "UG",
-     "papers": 7748,
-     "perMillion": 151,
-     "perBillionRD": 28518,
-     "per100Researchers": 185.5,
-     "rdPct": 0.44,
-     "top10": 18.6,
-     "oaRate": 89.2,
-     "years": {
-      "rd": 2023,
-      "res": 2023
-     },
-     "_rank": 78,
-     "_prev": 78
-    },
-    {
-     "key": "ZM",
-     "country": "ZM",
-     "papers": 2243,
-     "perMillion": 102,
-     "perBillionRD": 27919,
-     "per100Researchers": 244.3,
-     "rdPct": 0.28,
-     "top10": 11,
-     "oaRate": 83.4,
-     "years": {
-      "rd": 2008,
-      "res": 2008
-     },
-     "_rank": 115,
-     "_prev": 115
-    },
-    {
-     "key": "GH",
-     "country": "GH",
-     "papers": 11444,
-     "perMillion": 326,
-     "perBillionRD": 26610,
-     "per100Researchers": 373.1,
-     "rdPct": 0.38,
-     "top10": 22.8,
-     "oaRate": 76.9,
-     "years": {
-      "rd": 2010,
-      "res": 2015
-     },
-     "_rank": 70,
-     "_prev": 70
-    },
-    {
-     "key": "SD",
-     "country": "SD",
-     "papers": 3364,
-     "perMillion": 65,
-     "perBillionRD": 24851,
-     "per100Researchers": null,
-     "rdPct": 0.23,
-     "top10": 11.8,
-     "oaRate": 83.4,
-     "years": {
-      "rd": 2005,
-      "res": null
-     },
-     "_rank": 97,
-     "_prev": 97
     },
     {
      "key": "EG",
@@ -819,7 +224,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 23,
+     "_rank": 4,
      "_prev": 23
     },
     {
@@ -836,42 +241,8 @@
       "rd": 2022,
       "res": 2022
      },
-     "_rank": 51,
+     "_rank": 5,
      "_prev": 51
-    },
-    {
-     "key": "MA",
-     "country": "MA",
-     "papers": 24390,
-     "perMillion": 635,
-     "perBillionRD": 20252,
-     "per100Researchers": 58.6,
-     "rdPct": 0.66,
-     "top10": 13.2,
-     "oaRate": 59.5,
-     "years": {
-      "rd": 2010,
-      "res": 2016
-     },
-     "_rank": 56,
-     "_prev": 56
-    },
-    {
-     "key": "RS",
-     "country": "RS",
-     "papers": 17937,
-     "perMillion": 2739,
-     "perBillionRD": 19095,
-     "per100Researchers": 101.9,
-     "rdPct": 0.94,
-     "top10": 13.1,
-     "oaRate": 81.1,
-     "years": {
-      "rd": 2024,
-      "res": 2024
-     },
-     "_rank": 61,
-     "_prev": 61
     },
     {
      "key": "IN",
@@ -887,7 +258,7 @@
       "rd": 2020,
       "res": 2020
      },
-     "_rank": 4,
+     "_rank": 6,
      "_prev": 4
     },
     {
@@ -904,25 +275,8 @@
       "rd": 2022,
       "res": 2022
      },
-     "_rank": 36,
+     "_rank": 7,
      "_prev": 36
-    },
-    {
-     "key": "RW",
-     "country": "RW",
-     "papers": 2304,
-     "perMillion": 158,
-     "perBillionRD": 18008,
-     "per100Researchers": 118.8,
-     "rdPct": 0.78,
-     "top10": 17.8,
-     "oaRate": 87.3,
-     "years": {
-      "rd": 2023,
-      "res": 2023
-     },
-     "_rank": 113,
-     "_prev": 113
     },
     {
      "key": "VN",
@@ -938,25 +292,8 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 42,
+     "_rank": 8,
      "_prev": 42
-    },
-    {
-     "key": "OM",
-     "country": "OM",
-     "papers": 7476,
-     "perMillion": 1361,
-     "perBillionRD": 17499,
-     "per100Researchers": 184,
-     "rdPct": 0.39,
-     "top10": 20.9,
-     "oaRate": 58.6,
-     "years": {
-      "rd": 2024,
-      "res": 2024
-     },
-     "_rank": 79,
-     "_prev": 79
     },
     {
      "key": "PH",
@@ -972,7 +309,7 @@
       "rd": 2020,
       "res": 2020
      },
-     "_rank": 57,
+     "_rank": 9,
      "_prev": 57
     },
     {
@@ -989,42 +326,8 @@
       "rd": 2022,
       "res": 2022
      },
-     "_rank": 22,
+     "_rank": 10,
      "_prev": 22
-    },
-    {
-     "key": "TZ",
-     "country": "TZ",
-     "papers": 7050,
-     "perMillion": 100,
-     "perBillionRD": 15199,
-     "per100Researchers": 517.3,
-     "rdPct": 0.51,
-     "top10": 17.3,
-     "oaRate": 84.5,
-     "years": {
-      "rd": 2013,
-      "res": 2013
-     },
-     "_rank": 81,
-     "_prev": 81
-    },
-    {
-     "key": "PA",
-     "country": "PA",
-     "papers": 2706,
-     "perMillion": 592,
-     "perBillionRD": 15178,
-     "per100Researchers": 236.3,
-     "rdPct": 0.2,
-     "top10": 13.5,
-     "oaRate": 88.5,
-     "years": {
-      "rd": 2024,
-      "res": 2024
-     },
-     "_rank": 103,
-     "_prev": 103
     },
     {
      "key": "DZ",
@@ -1040,25 +343,8 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 59,
+     "_rank": 11,
      "_prev": 59
-    },
-    {
-     "key": "VE",
-     "country": "VE",
-     "papers": 4859,
-     "perMillion": 170,
-     "perBillionRD": 14462,
-     "per100Researchers": 94.7,
-     "rdPct": 0.34,
-     "top10": 7.8,
-     "oaRate": 93.1,
-     "years": {
-      "rd": 2014,
-      "res": 2023
-     },
-     "_rank": 89,
-     "_prev": 89
     },
     {
      "key": "MX",
@@ -1074,7 +360,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 26,
+     "_rank": 12,
      "_prev": 26
     },
     {
@@ -1091,7 +377,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 50,
+     "_rank": 13,
      "_prev": 50
     },
     {
@@ -1108,25 +394,8 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 65,
+     "_rank": 14,
      "_prev": 65
-    },
-    {
-     "key": "CR",
-     "country": "CR",
-     "papers": 4244,
-     "perMillion": 824,
-     "perBillionRD": 12224,
-     "per100Researchers": 162.2,
-     "rdPct": 0.34,
-     "top10": 10.6,
-     "oaRate": 86.9,
-     "years": {
-      "rd": 2023,
-      "res": 2023
-     },
-     "_rank": 92,
-     "_prev": 92
     },
     {
      "key": "BG",
@@ -1142,25 +411,8 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 67,
+     "_rank": 15,
      "_prev": 67
-    },
-    {
-     "key": "SN",
-     "country": "SN",
-     "papers": 2506,
-     "perMillion": 132,
-     "perBillionRD": 11732,
-     "per100Researchers": 23.1,
-     "rdPct": 0.58,
-     "top10": 8.6,
-     "oaRate": 79.1,
-     "years": {
-      "rd": 2015,
-      "res": 2015
-     },
-     "_rank": 110,
-     "_prev": 110
     },
     {
      "key": "TH",
@@ -1176,7 +428,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 27,
+     "_rank": 16,
      "_prev": 27
     },
     {
@@ -1193,7 +445,7 @@
       "rd": 2023,
       "res": 2014
      },
-     "_rank": 6,
+     "_rank": 17,
      "_prev": 6
     },
     {
@@ -1210,25 +462,8 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 19,
+     "_rank": 18,
      "_prev": 19
-    },
-    {
-     "key": "LV",
-     "country": "LV",
-     "papers": 4360,
-     "perMillion": 2360,
-     "perBillionRD": 10888,
-     "per100Researchers": 107.7,
-     "rdPct": 0.82,
-     "top10": 15.1,
-     "oaRate": 80.7,
-     "years": {
-      "rd": 2023,
-      "res": 2023
-     },
-     "_rank": 90,
-     "_prev": 90
     },
     {
      "key": "HK",
@@ -1244,42 +479,8 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 35,
+     "_rank": 19,
      "_prev": 35
-    },
-    {
-     "key": "BY",
-     "country": "BY",
-     "papers": 5435,
-     "perMillion": 598,
-     "perBillionRD": 9910,
-     "per100Researchers": 38.2,
-     "rdPct": 0.59,
-     "top10": 3.3,
-     "oaRate": 79.8,
-     "years": {
-      "rd": 2024,
-      "res": 2024
-     },
-     "_rank": 86,
-     "_prev": 86
-    },
-    {
-     "key": "CU",
-     "country": "CU",
-     "papers": 4341,
-     "perMillion": 397,
-     "perBillionRD": 9224,
-     "per100Researchers": 18.3,
-     "rdPct": 0.44,
-     "top10": 5,
-     "oaRate": 92.7,
-     "years": {
-      "rd": 2024,
-      "res": 2024
-     },
-     "_rank": 91,
-     "_prev": 91
     },
     {
      "key": "HR",
@@ -1295,7 +496,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 66,
+     "_rank": 20,
      "_prev": 66
     },
     {
@@ -1312,25 +513,8 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 31,
+     "_rank": 21,
      "_prev": 31
-    },
-    {
-     "key": "LT",
-     "country": "LT",
-     "papers": 8387,
-     "perMillion": 2903,
-     "perBillionRD": 8391,
-     "per100Researchers": 78.4,
-     "rdPct": 1.05,
-     "top10": 16.7,
-     "oaRate": 82,
-     "years": {
-      "rd": 2023,
-      "res": 2023
-     },
-     "_rank": 76,
-     "_prev": 76
     },
     {
      "key": "GR",
@@ -1346,7 +530,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 45,
+     "_rank": 22,
      "_prev": 45
     },
     {
@@ -1363,7 +547,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 46,
+     "_rank": 23,
      "_prev": 46
     },
     {
@@ -1380,7 +564,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 11,
+     "_rank": 24,
      "_prev": 11
     },
     {
@@ -1397,7 +581,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 54,
+     "_rank": 25,
      "_prev": 54
     },
     {
@@ -1414,7 +598,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 69,
+     "_rank": 26,
      "_prev": 69
     },
     {
@@ -1431,25 +615,8 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 68,
+     "_rank": 27,
      "_prev": 68
-    },
-    {
-     "key": "UY",
-     "country": "UY",
-     "papers": 4080,
-     "perMillion": 1205,
-     "perBillionRD": 6810,
-     "per100Researchers": 128.6,
-     "rdPct": 0.7,
-     "top10": 12,
-     "oaRate": 76,
-     "years": {
-      "rd": 2023,
-      "res": 2024
-     },
-     "_rank": 94,
-     "_prev": 94
     },
     {
      "key": "TR",
@@ -1465,7 +632,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 14,
+     "_rank": 28,
      "_prev": 14
     },
     {
@@ -1482,7 +649,7 @@
       "rd": 2021,
       "res": 2021
      },
-     "_rank": 72,
+     "_rank": 29,
      "_prev": 72
     },
     {
@@ -1499,7 +666,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 37,
+     "_rank": 30,
      "_prev": 37
     },
     {
@@ -1516,42 +683,8 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 12,
+     "_rank": 31,
      "_prev": 12
-    },
-    {
-     "key": "CD",
-     "country": "CD",
-     "papers": 2215,
-     "perMillion": 20,
-     "perBillionRD": 5988,
-     "per100Researchers": 194.3,
-     "rdPct": 0.41,
-     "top10": 10.7,
-     "oaRate": 89.7,
-     "years": {
-      "rd": 2015,
-      "res": 2015
-     },
-     "_rank": 116,
-     "_prev": 116
-    },
-    {
-     "key": "EE",
-     "country": "EE",
-     "papers": 5164,
-     "perMillion": 3779,
-     "perBillionRD": 5971,
-     "per100Researchers": 78.7,
-     "rdPct": 1.84,
-     "top10": 26.9,
-     "oaRate": 74.7,
-     "years": {
-      "rd": 2023,
-      "res": 2023
-     },
-     "_rank": 87,
-     "_prev": 87
     },
     {
      "key": "PL",
@@ -1567,7 +700,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 21,
+     "_rank": 32,
      "_prev": 21
     },
     {
@@ -1584,7 +717,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 10,
+     "_rank": 33,
      "_prev": 10
     },
     {
@@ -1601,25 +734,8 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 58,
+     "_rank": 34,
      "_prev": 58
-    },
-    {
-     "key": "PR",
-     "country": "PR",
-     "papers": 2620,
-     "perMillion": 823,
-     "perBillionRD": 4723,
-     "per100Researchers": 247.5,
-     "rdPct": 0.43,
-     "top10": 15.1,
-     "oaRate": 75.6,
-     "years": {
-      "rd": 2015,
-      "res": 2015
-     },
-     "_rank": 107,
-     "_prev": 107
     },
     {
      "key": "LU",
@@ -1635,7 +751,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 88,
+     "_rank": 35,
      "_prev": 88
     },
     {
@@ -1652,7 +768,7 @@
       "rd": 2021,
       "res": 2010
      },
-     "_rank": 15,
+     "_rank": 36,
      "_prev": 15
     },
     {
@@ -1669,7 +785,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 41,
+     "_rank": 37,
      "_prev": 41
     },
     {
@@ -1686,7 +802,7 @@
       "rd": 2024,
       "res": 2022
      },
-     "_rank": 13,
+     "_rank": 38,
      "_prev": 13
     },
     {
@@ -1703,7 +819,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 43,
+     "_rank": 39,
      "_prev": 43
     },
     {
@@ -1720,7 +836,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 34,
+     "_rank": 40,
      "_prev": 34
     },
     {
@@ -1737,7 +853,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 8,
+     "_rank": 41,
      "_prev": 8
     },
     {
@@ -1754,7 +870,7 @@
       "rd": 2022,
       "res": 2022
      },
-     "_rank": 44,
+     "_rank": 42,
      "_prev": 44
     },
     {
@@ -1771,7 +887,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 18,
+     "_rank": 43,
      "_prev": 18
     },
     {
@@ -1788,7 +904,7 @@
       "rd": 2021,
       "res": 2021
      },
-     "_rank": 55,
+     "_rank": 44,
      "_prev": 55
     },
     {
@@ -1805,7 +921,7 @@
       "rd": 2023,
       "res": 2017
      },
-     "_rank": 5,
+     "_rank": 45,
      "_prev": 5
     },
     {
@@ -1822,7 +938,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 108,
+     "_rank": 46,
      "_prev": 108
     },
     {
@@ -1839,7 +955,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 28,
+     "_rank": 47,
      "_prev": 28
     },
     {
@@ -1856,7 +972,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 2,
+     "_rank": 48,
      "_prev": 2
     },
     {
@@ -1873,7 +989,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 53,
+     "_rank": 49,
      "_prev": 53
     },
     {
@@ -1890,7 +1006,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 30,
+     "_rank": 50,
      "_prev": 30
     },
     {
@@ -1907,7 +1023,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 24,
+     "_rank": 51,
      "_prev": 24
     },
     {
@@ -1924,7 +1040,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 39,
+     "_rank": 52,
      "_prev": 39
     },
     {
@@ -1941,7 +1057,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 7,
+     "_rank": 53,
      "_prev": 7
     },
     {
@@ -1958,7 +1074,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 16,
+     "_rank": 54,
      "_prev": 16
     },
     {
@@ -1975,7 +1091,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 9,
+     "_rank": 55,
      "_prev": 9
     },
     {
@@ -1992,7 +1108,7 @@
       "rd": 2023,
       "res": 2022
      },
-     "_rank": 1,
+     "_rank": 56,
      "_prev": 1
     },
     {
@@ -2009,7 +1125,7 @@
       "rd": 2023,
       "res": null
      },
-     "_rank": 48,
+     "_rank": 57,
      "_prev": 48
     }
    ],
@@ -2149,42 +1265,8 @@
       "rd": 2019,
       "res": 2019
      },
-     "_rank": 29,
+     "_rank": 1,
      "_prev": 29
-    },
-    {
-     "key": "CO",
-     "country": "CO",
-     "papers": 40975,
-     "perMillion": 767,
-     "perBillionRD": 30954,
-     "per100Researchers": 849.8,
-     "rdPct": 0.29,
-     "top10": 10.6,
-     "oaRate": 88.4,
-     "years": {
-      "rd": 2020,
-      "res": 2017
-     },
-     "_rank": 40,
-     "_prev": 40
-    },
-    {
-     "key": "KW",
-     "country": "KW",
-     "papers": 5842,
-     "perMillion": 1201,
-     "perBillionRD": 41502,
-     "per100Researchers": 829.5,
-     "rdPct": 0.09,
-     "top10": 17.7,
-     "oaRate": 64.1,
-     "years": {
-      "rd": 2024,
-      "res": 2024
-     },
-     "_rank": 83,
-     "_prev": 83
     },
     {
      "key": "IQ",
@@ -2200,25 +1282,8 @@
       "rd": 2021,
       "res": 2021
      },
-     "_rank": 33,
+     "_rank": 2,
      "_prev": 33
-    },
-    {
-     "key": "NP",
-     "country": "NP",
-     "papers": 10650,
-     "perMillion": 360,
-     "perBillionRD": 77469,
-     "per100Researchers": 602.7,
-     "rdPct": 0.3,
-     "top10": 9.2,
-     "oaRate": 88.9,
-     "years": {
-      "rd": 2010,
-      "res": 2002
-     },
-     "_rank": 71,
-     "_prev": 71
     },
     {
      "key": "ID",
@@ -2238,23 +1303,6 @@
      "_prev": 3
     },
     {
-     "key": "TZ",
-     "country": "TZ",
-     "papers": 7050,
-     "perMillion": 100,
-     "perBillionRD": 15199,
-     "per100Researchers": 517.3,
-     "rdPct": 0.51,
-     "top10": 17.3,
-     "oaRate": 84.5,
-     "years": {
-      "rd": 2013,
-      "res": 2013
-     },
-     "_rank": 81,
-     "_prev": 81
-    },
-    {
      "key": "UA",
      "country": "UA",
      "papers": 105743,
@@ -2268,246 +1316,8 @@
       "rd": 2024,
       "res": 2022
      },
-     "_rank": 17,
+     "_rank": 4,
      "_prev": 17
-    },
-    {
-     "key": "GH",
-     "country": "GH",
-     "papers": 11444,
-     "perMillion": 326,
-     "perBillionRD": 26610,
-     "per100Researchers": 373.1,
-     "rdPct": 0.38,
-     "top10": 22.8,
-     "oaRate": 76.9,
-     "years": {
-      "rd": 2010,
-      "res": 2015
-     },
-     "_rank": 70,
-     "_prev": 70
-    },
-    {
-     "key": "EC",
-     "country": "EC",
-     "papers": 27126,
-     "perMillion": 1483,
-     "perBillionRD": 47480,
-     "per100Researchers": 370.5,
-     "rdPct": 0.44,
-     "top10": 11.5,
-     "oaRate": 90.7,
-     "years": {
-      "rd": 2014,
-      "res": 2014
-     },
-     "_rank": 52,
-     "_prev": 52
-    },
-    {
-     "key": "CY",
-     "country": "CY",
-     "papers": 8382,
-     "perMillion": 6115,
-     "perBillionRD": 29836,
-     "per100Researchers": 362.6,
-     "rdPct": 0.68,
-     "top10": 26,
-     "oaRate": 72.5,
-     "years": {
-      "rd": 2023,
-      "res": 2023
-     },
-     "_rank": 77,
-     "_prev": 77
-    },
-    {
-     "key": "LK",
-     "country": "LK",
-     "papers": 7357,
-     "perMillion": 338,
-     "perBillionRD": 64348,
-     "per100Researchers": 357.9,
-     "rdPct": 0.11,
-     "top10": 12.5,
-     "oaRate": 70.2,
-     "years": {
-      "rd": 2022,
-      "res": 2022
-     },
-     "_rank": 80,
-     "_prev": 80
-    },
-    {
-     "key": "QA",
-     "country": "QA",
-     "papers": 9514,
-     "perMillion": 3201,
-     "perBillionRD": 6485,
-     "per100Researchers": 337.7,
-     "rdPct": 0.68,
-     "top10": 22.3,
-     "oaRate": 72.6,
-     "years": {
-      "rd": 2021,
-      "res": 2021
-     },
-     "_rank": 72,
-     "_prev": 72
-    },
-    {
-     "key": "BO",
-     "country": "BO",
-     "papers": 2511,
-     "perMillion": 200,
-     "perBillionRD": 61459,
-     "per100Researchers": 316.5,
-     "rdPct": 0.06,
-     "top10": 8.2,
-     "oaRate": 92.2,
-     "years": {
-      "rd": 2021,
-      "res": 2021
-     },
-     "_rank": 109,
-     "_prev": 109
-    },
-    {
-     "key": "MO",
-     "country": "MO",
-     "papers": 9506,
-     "perMillion": 13859,
-     "perBillionRD": 58717,
-     "per100Researchers": 299.1,
-     "rdPct": 0.31,
-     "top10": 26.6,
-     "oaRate": 52.1,
-     "years": {
-      "rd": 2024,
-      "res": 2024
-     },
-     "_rank": 73,
-     "_prev": 73
-    },
-    {
-     "key": "PY",
-     "country": "PY",
-     "papers": 2725,
-     "perMillion": 389,
-     "perBillionRD": 39171,
-     "per100Researchers": 280,
-     "rdPct": 0.14,
-     "top10": 6.6,
-     "oaRate": 93.9,
-     "years": {
-      "rd": 2023,
-      "res": 2023
-     },
-     "_rank": 102,
-     "_prev": 102
-    },
-    {
-     "key": "AL",
-     "country": "AL",
-     "papers": 2623,
-     "perMillion": 1116,
-     "perBillionRD": 42950,
-     "per100Researchers": 260.4,
-     "rdPct": 0.2,
-     "top10": 11.1,
-     "oaRate": 85.5,
-     "years": {
-      "rd": 2022,
-      "res": 2022
-     },
-     "_rank": 106,
-     "_prev": 106
-    },
-    {
-     "key": "JO",
-     "country": "JO",
-     "papers": 17224,
-     "perMillion": 1495,
-     "perBillionRD": 40198,
-     "per100Researchers": 259.6,
-     "rdPct": 0.7,
-     "top10": 22.2,
-     "oaRate": 68.3,
-     "years": {
-      "rd": 2016,
-      "res": 2017
-     },
-     "_rank": 63,
-     "_prev": 63
-    },
-    {
-     "key": "PR",
-     "country": "PR",
-     "papers": 2620,
-     "perMillion": 823,
-     "perBillionRD": 4723,
-     "per100Researchers": 247.5,
-     "rdPct": 0.43,
-     "top10": 15.1,
-     "oaRate": 75.6,
-     "years": {
-      "rd": 2015,
-      "res": 2015
-     },
-     "_rank": 107,
-     "_prev": 107
-    },
-    {
-     "key": "ZM",
-     "country": "ZM",
-     "papers": 2243,
-     "perMillion": 102,
-     "perBillionRD": 27919,
-     "per100Researchers": 244.3,
-     "rdPct": 0.28,
-     "top10": 11,
-     "oaRate": 83.4,
-     "years": {
-      "rd": 2008,
-      "res": 2008
-     },
-     "_rank": 115,
-     "_prev": 115
-    },
-    {
-     "key": "PA",
-     "country": "PA",
-     "papers": 2706,
-     "perMillion": 592,
-     "perBillionRD": 15178,
-     "per100Researchers": 236.3,
-     "rdPct": 0.2,
-     "top10": 13.5,
-     "oaRate": 88.5,
-     "years": {
-      "rd": 2024,
-      "res": 2024
-     },
-     "_rank": 103,
-     "_prev": 103
-    },
-    {
-     "key": "BH",
-     "country": "BH",
-     "papers": 2998,
-     "perMillion": 1873,
-     "perBillionRD": 31679,
-     "per100Researchers": 220.7,
-     "rdPct": 0.19,
-     "top10": 22.3,
-     "oaRate": 50,
-     "years": {
-      "rd": 2024,
-      "res": 2024
-     },
-     "_rank": 100,
-     "_prev": 100
     },
     {
      "key": "CL",
@@ -2523,25 +1333,8 @@
       "rd": 2022,
       "res": 2022
      },
-     "_rank": 51,
+     "_rank": 5,
      "_prev": 51
-    },
-    {
-     "key": "BF",
-     "country": "BF",
-     "papers": 2269,
-     "perMillion": 94,
-     "perBillionRD": 78390,
-     "per100Researchers": 202.3,
-     "rdPct": 0.1,
-     "top10": 10.2,
-     "oaRate": 86.6,
-     "years": {
-      "rd": 2024,
-      "res": 2010
-     },
-     "_rank": 114,
-     "_prev": 114
     },
     {
      "key": "SA",
@@ -2557,59 +1350,8 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 19,
+     "_rank": 6,
      "_prev": 19
-    },
-    {
-     "key": "CD",
-     "country": "CD",
-     "papers": 2215,
-     "perMillion": 20,
-     "perBillionRD": 5988,
-     "per100Researchers": 194.3,
-     "rdPct": 0.41,
-     "top10": 10.7,
-     "oaRate": 89.7,
-     "years": {
-      "rd": 2015,
-      "res": 2015
-     },
-     "_rank": 116,
-     "_prev": 116
-    },
-    {
-     "key": "UG",
-     "country": "UG",
-     "papers": 7748,
-     "perMillion": 151,
-     "perBillionRD": 28518,
-     "per100Researchers": 185.5,
-     "rdPct": 0.44,
-     "top10": 18.6,
-     "oaRate": 89.2,
-     "years": {
-      "rd": 2023,
-      "res": 2023
-     },
-     "_rank": 78,
-     "_prev": 78
-    },
-    {
-     "key": "OM",
-     "country": "OM",
-     "papers": 7476,
-     "perMillion": 1361,
-     "perBillionRD": 17499,
-     "per100Researchers": 184,
-     "rdPct": 0.39,
-     "top10": 20.9,
-     "oaRate": 58.6,
-     "years": {
-      "rd": 2024,
-      "res": 2024
-     },
-     "_rank": 79,
-     "_prev": 79
     },
     {
      "key": "MY",
@@ -2625,25 +1367,8 @@
       "rd": 2022,
       "res": 2022
      },
-     "_rank": 22,
+     "_rank": 7,
      "_prev": 22
-    },
-    {
-     "key": "BA",
-     "country": "BA",
-     "papers": 4028,
-     "perMillion": 1283,
-     "perBillionRD": 57638,
-     "per100Researchers": 181.9,
-     "rdPct": 0.21,
-     "top10": 9.2,
-     "oaRate": 80.4,
-     "years": {
-      "rd": 2024,
-      "res": 2024
-     },
-     "_rank": 95,
-     "_prev": 95
     },
     {
      "key": "UZ",
@@ -2659,25 +1384,8 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 38,
+     "_rank": 8,
      "_prev": 38
-    },
-    {
-     "key": "ZW",
-     "country": "ZW",
-     "papers": 2745,
-     "perMillion": 162,
-     "perBillionRD": null,
-     "per100Researchers": 170.2,
-     "rdPct": null,
-     "top10": 18.9,
-     "oaRate": 70.9,
-     "years": {
-      "rd": null,
-      "res": 2012
-     },
-     "_rank": 101,
-     "_prev": 101
     },
     {
      "key": "ZA",
@@ -2693,59 +1401,8 @@
       "rd": 2022,
       "res": 2022
      },
-     "_rank": 36,
+     "_rank": 9,
      "_prev": 36
-    },
-    {
-     "key": "MK",
-     "country": "MK",
-     "papers": 2675,
-     "perMillion": 1469,
-     "perBillionRD": 37482,
-     "per100Researchers": 165.4,
-     "rdPct": 0.37,
-     "top10": 11.2,
-     "oaRate": 81.6,
-     "years": {
-      "rd": 2024,
-      "res": 2024
-     },
-     "_rank": 104,
-     "_prev": 104
-    },
-    {
-     "key": "CR",
-     "country": "CR",
-     "papers": 4244,
-     "perMillion": 824,
-     "perBillionRD": 12224,
-     "per100Researchers": 162.2,
-     "rdPct": 0.34,
-     "top10": 10.6,
-     "oaRate": 86.9,
-     "years": {
-      "rd": 2023,
-      "res": 2023
-     },
-     "_rank": 92,
-     "_prev": 92
-    },
-    {
-     "key": "BR",
-     "country": "BR",
-     "papers": 310872,
-     "perMillion": 1461,
-     "perBillionRD": 11422,
-     "per100Researchers": 161.7,
-     "rdPct": 1.19,
-     "top10": 7.1,
-     "oaRate": 87.6,
-     "years": {
-      "rd": 2023,
-      "res": 2014
-     },
-     "_rank": 6,
-     "_prev": 6
     },
     {
      "key": "RO",
@@ -2761,59 +1418,8 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 50,
+     "_rank": 10,
      "_prev": 50
-    },
-    {
-     "key": "ET",
-     "country": "ET",
-     "papers": 17638,
-     "perMillion": 130,
-     "perBillionRD": 50875,
-     "per100Researchers": 146.2,
-     "rdPct": 0.27,
-     "top10": 21.3,
-     "oaRate": 85.4,
-     "years": {
-      "rd": 2017,
-      "res": 2017
-     },
-     "_rank": 62,
-     "_prev": 62
-    },
-    {
-     "key": "AM",
-     "country": "AM",
-     "papers": 4189,
-     "perMillion": 1357,
-     "perBillionRD": 50068,
-     "per100Researchers": 144,
-     "rdPct": 0.29,
-     "top10": 6.6,
-     "oaRate": 69.8,
-     "years": {
-      "rd": 2024,
-      "res": 2024
-     },
-     "_rank": 93,
-     "_prev": 93
-    },
-    {
-     "key": "MD",
-     "country": "MD",
-     "papers": 2179,
-     "perMillion": 923,
-     "perBillionRD": 49593,
-     "per100Researchers": 142,
-     "rdPct": 0.22,
-     "top10": 4.2,
-     "oaRate": 94.2,
-     "years": {
-      "rd": 2024,
-      "res": 2024
-     },
-     "_rank": 117,
-     "_prev": 117
     },
     {
      "key": "HR",
@@ -2829,7 +1435,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 66,
+     "_rank": 11,
      "_prev": 66
     },
     {
@@ -2846,59 +1452,8 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 24,
+     "_rank": 12,
      "_prev": 24
-    },
-    {
-     "key": "LU",
-     "country": "LU",
-     "papers": 4886,
-     "perMillion": 7112,
-     "perBillionRD": 4512,
-     "per100Researchers": 132.7,
-     "rdPct": 1.07,
-     "top10": 22.7,
-     "oaRate": 71.6,
-     "years": {
-      "rd": 2023,
-      "res": 2023
-     },
-     "_rank": 88,
-     "_prev": 88
-    },
-    {
-     "key": "UY",
-     "country": "UY",
-     "papers": 4080,
-     "perMillion": 1205,
-     "perBillionRD": 6810,
-     "per100Researchers": 128.6,
-     "rdPct": 0.7,
-     "top10": 12,
-     "oaRate": 76,
-     "years": {
-      "rd": 2023,
-      "res": 2024
-     },
-     "_rank": 94,
-     "_prev": 94
-    },
-    {
-     "key": "CI",
-     "country": "CI",
-     "papers": 2635,
-     "perMillion": 81,
-     "perBillionRD": 37864,
-     "per100Researchers": 125.9,
-     "rdPct": 0.07,
-     "top10": 7.1,
-     "oaRate": 88.6,
-     "years": {
-      "rd": 2016,
-      "res": 2005
-     },
-     "_rank": 105,
-     "_prev": 105
     },
     {
      "key": "IN",
@@ -2914,42 +1469,8 @@
       "rd": 2020,
       "res": 2020
      },
-     "_rank": 4,
+     "_rank": 13,
      "_prev": 4
-    },
-    {
-     "key": "RW",
-     "country": "RW",
-     "papers": 2304,
-     "perMillion": 158,
-     "perBillionRD": 18008,
-     "per100Researchers": 118.8,
-     "rdPct": 0.78,
-     "top10": 17.8,
-     "oaRate": 87.3,
-     "years": {
-      "rd": 2023,
-      "res": 2023
-     },
-     "_rank": 113,
-     "_prev": 113
-    },
-    {
-     "key": "AU",
-     "country": "AU",
-     "papers": 148346,
-     "perMillion": 5372,
-     "perBillionRD": 4440,
-     "per100Researchers": 117.6,
-     "rdPct": 1.86,
-     "top10": 25.1,
-     "oaRate": 71.1,
-     "years": {
-      "rd": 2021,
-      "res": 2010
-     },
-     "_rank": 15,
-     "_prev": 15
     },
     {
      "key": "KZ",
@@ -2965,7 +1486,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 60,
+     "_rank": 14,
      "_prev": 60
     },
     {
@@ -2982,25 +1503,8 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 10,
+     "_rank": 15,
      "_prev": 10
-    },
-    {
-     "key": "IS",
-     "country": "IS",
-     "papers": 2616,
-     "perMillion": 6667,
-     "perBillionRD": 2568,
-     "per100Researchers": 112,
-     "rdPct": 2.64,
-     "top10": 23.4,
-     "oaRate": 75.3,
-     "years": {
-      "rd": 2023,
-      "res": 2023
-     },
-     "_rank": 108,
-     "_prev": 108
     },
     {
      "key": "MX",
@@ -3016,7 +1520,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 26,
+     "_rank": 16,
      "_prev": 26
     },
     {
@@ -3033,59 +1537,8 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 35,
+     "_rank": 17,
      "_prev": 35
-    },
-    {
-     "key": "LV",
-     "country": "LV",
-     "papers": 4360,
-     "perMillion": 2360,
-     "perBillionRD": 10888,
-     "per100Researchers": 107.7,
-     "rdPct": 0.82,
-     "top10": 15.1,
-     "oaRate": 80.7,
-     "years": {
-      "rd": 2023,
-      "res": 2023
-     },
-     "_rank": 90,
-     "_prev": 90
-    },
-    {
-     "key": "PS",
-     "country": "PS",
-     "papers": 3322,
-     "perMillion": 614,
-     "perBillionRD": 42591,
-     "per100Researchers": 105,
-     "rdPct": 0.45,
-     "top10": 19.2,
-     "oaRate": 72.7,
-     "years": {
-      "rd": 2013,
-      "res": 2013
-     },
-     "_rank": 98,
-     "_prev": 98
-    },
-    {
-     "key": "GB",
-     "country": "GB",
-     "papers": 320137,
-     "perMillion": 4607,
-     "perBillionRD": 2989,
-     "per100Researchers": 103,
-     "rdPct": 2.68,
-     "top10": 23.9,
-     "oaRate": 75.3,
-     "years": {
-      "rd": 2023,
-      "res": 2017
-     },
-     "_rank": 5,
-     "_prev": 5
     },
     {
      "key": "RS",
@@ -3101,7 +1554,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 61,
+     "_rank": 18,
      "_prev": 61
     },
     {
@@ -3118,7 +1571,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 68,
+     "_rank": 19,
      "_prev": 68
     },
     {
@@ -3135,7 +1588,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 12,
+     "_rank": 20,
      "_prev": 12
     },
     {
@@ -3152,7 +1605,7 @@
       "rd": 2014,
       "res": 2023
      },
-     "_rank": 89,
+     "_rank": 21,
      "_prev": 89
     },
     {
@@ -3169,7 +1622,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 34,
+     "_rank": 22,
      "_prev": 34
     },
     {
@@ -3186,7 +1639,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 37,
+     "_rank": 23,
      "_prev": 37
     },
     {
@@ -3203,7 +1656,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 43,
+     "_rank": 24,
      "_prev": 43
     },
     {
@@ -3220,7 +1673,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 53,
+     "_rank": 25,
      "_prev": 53
     },
     {
@@ -3237,7 +1690,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 41,
+     "_rank": 26,
      "_prev": 41
     },
     {
@@ -3254,7 +1707,7 @@
       "rd": 2021,
       "res": 2021
      },
-     "_rank": 55,
+     "_rank": 27,
      "_prev": 55
     },
     {
@@ -3271,7 +1724,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 67,
+     "_rank": 28,
      "_prev": 67
     },
     {
@@ -3288,7 +1741,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 31,
+     "_rank": 29,
      "_prev": 31
     },
     {
@@ -3305,7 +1758,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 18,
+     "_rank": 30,
      "_prev": 18
     },
     {
@@ -3322,7 +1775,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 87,
+     "_rank": 31,
      "_prev": 87
     },
     {
@@ -3339,7 +1792,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 76,
+     "_rank": 32,
      "_prev": 76
     },
     {
@@ -3356,7 +1809,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 30,
+     "_rank": 33,
      "_prev": 30
     },
     {
@@ -3373,7 +1826,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 85,
+     "_rank": 34,
      "_prev": 85
     },
     {
@@ -3390,7 +1843,7 @@
       "rd": 2023,
       "res": 2022
      },
-     "_rank": 1,
+     "_rank": 35,
      "_prev": 1
     },
     {
@@ -3407,7 +1860,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 58,
+     "_rank": 36,
      "_prev": 58
     },
     {
@@ -3424,7 +1877,7 @@
       "rd": 2019,
       "res": 2024
      },
-     "_rank": 64,
+     "_rank": 37,
      "_prev": 64
     },
     {
@@ -3441,25 +1894,8 @@
       "rd": 2024,
       "res": 2022
      },
-     "_rank": 13,
+     "_rank": 38,
      "_prev": 13
-    },
-    {
-     "key": "SY",
-     "country": "SY",
-     "papers": 2504,
-     "perMillion": 98,
-     "perBillionRD": 250146,
-     "per100Researchers": 69.8,
-     "rdPct": 0.04,
-     "top10": 12.5,
-     "oaRate": 84.5,
-     "years": {
-      "rd": 2022,
-      "res": 2022
-     },
-     "_rank": 111,
-     "_prev": 111
     },
     {
      "key": "AT",
@@ -3492,7 +1928,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 8,
+     "_rank": 40,
      "_prev": 8
     },
     {
@@ -3509,7 +1945,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 14,
+     "_rank": 41,
      "_prev": 14
     },
     {
@@ -3526,7 +1962,7 @@
       "rd": 2022,
       "res": 2022
      },
-     "_rank": 44,
+     "_rank": 42,
      "_prev": 44
     },
     {
@@ -3543,7 +1979,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 21,
+     "_rank": 43,
      "_prev": 21
     },
     {
@@ -3560,7 +1996,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 28,
+     "_rank": 44,
      "_prev": 28
     },
     {
@@ -3577,7 +2013,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 65,
+     "_rank": 45,
      "_prev": 65
     },
     {
@@ -3594,7 +2030,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 45,
+     "_rank": 46,
      "_prev": 45
     },
     {
@@ -3611,7 +2047,7 @@
       "rd": 2020,
       "res": 2020
      },
-     "_rank": 57,
+     "_rank": 47,
      "_prev": 57
     },
     {
@@ -3628,7 +2064,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 25,
+     "_rank": 48,
      "_prev": 25
     },
     {
@@ -3645,7 +2081,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 69,
+     "_rank": 49,
      "_prev": 69
     },
     {
@@ -3662,7 +2098,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 23,
+     "_rank": 50,
      "_prev": 23
     },
     {
@@ -3679,25 +2115,8 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 54,
+     "_rank": 51,
      "_prev": 54
-    },
-    {
-     "key": "MA",
-     "country": "MA",
-     "papers": 24390,
-     "perMillion": 635,
-     "perBillionRD": 20252,
-     "per100Researchers": 58.6,
-     "rdPct": 0.66,
-     "top10": 13.2,
-     "oaRate": 59.5,
-     "years": {
-      "rd": 2010,
-      "res": 2016
-     },
-     "_rank": 56,
-     "_prev": 56
     },
     {
      "key": "AR",
@@ -3713,7 +2132,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 46,
+     "_rank": 52,
      "_prev": 46
     },
     {
@@ -3730,7 +2149,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 27,
+     "_rank": 53,
      "_prev": 27
     },
     {
@@ -3747,7 +2166,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 7,
+     "_rank": 54,
      "_prev": 7
     },
     {
@@ -3764,7 +2183,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 74,
+     "_rank": 55,
      "_prev": 74
     },
     {
@@ -3781,7 +2200,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 11,
+     "_rank": 56,
      "_prev": 11
     },
     {
@@ -3798,7 +2217,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 42,
+     "_rank": 57,
      "_prev": 42
     },
     {
@@ -3815,7 +2234,7 @@
       "rd": 2021,
       "res": 2021
      },
-     "_rank": 20,
+     "_rank": 58,
      "_prev": 20
     },
     {
@@ -3832,7 +2251,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 2,
+     "_rank": 59,
      "_prev": 2
     },
     {
@@ -3849,7 +2268,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 86,
+     "_rank": 60,
      "_prev": 86
     },
     {
@@ -3866,7 +2285,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 16,
+     "_rank": 61,
      "_prev": 16
     },
     {
@@ -3883,25 +2302,8 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 9,
+     "_rank": 62,
      "_prev": 9
-    },
-    {
-     "key": "SN",
-     "country": "SN",
-     "papers": 2506,
-     "perMillion": 132,
-     "perBillionRD": 11732,
-     "per100Researchers": 23.1,
-     "rdPct": 0.58,
-     "top10": 8.6,
-     "oaRate": 79.1,
-     "years": {
-      "rd": 2015,
-      "res": 2015
-     },
-     "_rank": 110,
-     "_prev": 110
     },
     {
      "key": "DZ",
@@ -3917,7 +2319,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 59,
+     "_rank": 63,
      "_prev": 59
     },
     {
@@ -3934,7 +2336,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 91,
+     "_rank": 64,
      "_prev": 91
     }
    ],
@@ -4074,7 +2476,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 35,
+     "_rank": 1,
      "_prev": 35
     },
     {
@@ -4091,7 +2493,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 41,
+     "_rank": 2,
      "_prev": 41
     },
     {
@@ -4108,7 +2510,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 43,
+     "_rank": 3,
      "_prev": 43
     },
     {
@@ -4125,7 +2527,7 @@
       "rd": 2022,
       "res": 2022
      },
-     "_rank": 44,
+     "_rank": 4,
      "_prev": 44
     },
     {
@@ -4142,7 +2544,7 @@
       "rd": 2021,
       "res": 2021
      },
-     "_rank": 55,
+     "_rank": 5,
      "_prev": 55
     },
     {
@@ -4159,7 +2561,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 87,
+     "_rank": 6,
      "_prev": 87
     },
     {
@@ -4176,7 +2578,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 28,
+     "_rank": 7,
      "_prev": 28
     },
     {
@@ -4193,7 +2595,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 73,
+     "_rank": 8,
      "_prev": 73
     },
     {
@@ -4210,7 +2612,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 18,
+     "_rank": 9,
      "_prev": 18
     },
     {
@@ -4227,7 +2629,7 @@
       "rd": null,
       "res": null
      },
-     "_rank": 75,
+     "_rank": 10,
      "_prev": 75
     },
     {
@@ -4244,7 +2646,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 77,
+     "_rank": 11,
      "_prev": 77
     },
     {
@@ -4261,7 +2663,7 @@
       "rd": 2021,
       "res": 2010
      },
-     "_rank": 15,
+     "_rank": 12,
      "_prev": 15
     },
     {
@@ -4278,7 +2680,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 24,
+     "_rank": 13,
      "_prev": 24
     },
     {
@@ -4295,7 +2697,7 @@
       "rd": 2023,
       "res": 2017
      },
-     "_rank": 5,
+     "_rank": 14,
      "_prev": 5
     },
     {
@@ -4312,7 +2714,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 108,
+     "_rank": 15,
      "_prev": 108
     },
     {
@@ -4329,7 +2731,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 34,
+     "_rank": 16,
      "_prev": 34
     },
     {
@@ -4346,7 +2748,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 53,
+     "_rank": 17,
      "_prev": 53
     },
     {
@@ -4363,7 +2765,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 58,
+     "_rank": 18,
      "_prev": 58
     },
     {
@@ -4380,7 +2782,7 @@
       "rd": 2010,
       "res": 2015
      },
-     "_rank": 70,
+     "_rank": 19,
      "_prev": 70
     },
     {
@@ -4397,7 +2799,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 88,
+     "_rank": 20,
      "_prev": 88
     },
     {
@@ -4414,7 +2816,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 100,
+     "_rank": 21,
      "_prev": 100
     },
     {
@@ -4431,7 +2833,7 @@
       "rd": 2021,
       "res": 2021
      },
-     "_rank": 72,
+     "_rank": 22,
      "_prev": 72
     },
     {
@@ -4448,7 +2850,7 @@
       "rd": 2016,
       "res": 2017
      },
-     "_rank": 63,
+     "_rank": 23,
      "_prev": 63
     },
     {
@@ -4465,7 +2867,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 30,
+     "_rank": 24,
      "_prev": 30
     },
     {
@@ -4482,7 +2884,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 39,
+     "_rank": 25,
      "_prev": 39
     },
     {
@@ -4499,7 +2901,7 @@
       "rd": 2022,
       "res": 2022
      },
-     "_rank": 36,
+     "_rank": 26,
      "_prev": 36
     },
     {
@@ -4516,7 +2918,7 @@
       "rd": 2017,
       "res": 2017
      },
-     "_rank": 62,
+     "_rank": 27,
      "_prev": 62
     },
     {
@@ -4533,7 +2935,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 19,
+     "_rank": 28,
      "_prev": 19
     },
     {
@@ -4550,7 +2952,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 79,
+     "_rank": 29,
      "_prev": 79
     },
     {
@@ -4567,7 +2969,7 @@
       "rd": 2024,
       "res": 2022
      },
-     "_rank": 13,
+     "_rank": 30,
      "_prev": 13
     },
     {
@@ -4584,7 +2986,7 @@
       "rd": 2023,
       "res": null
      },
-     "_rank": 48,
+     "_rank": 31,
      "_prev": 48
     },
     {
@@ -4601,7 +3003,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 10,
+     "_rank": 32,
      "_prev": 10
     },
     {
@@ -4618,7 +3020,7 @@
       "rd": null,
       "res": null
      },
-     "_rank": 49,
+     "_rank": 33,
      "_prev": 49
     },
     {
@@ -4635,7 +3037,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 7,
+     "_rank": 34,
      "_prev": 7
     },
     {
@@ -4652,7 +3054,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 45,
+     "_rank": 35,
      "_prev": 45
     },
     {
@@ -4669,7 +3071,7 @@
       "rd": 2013,
       "res": 2013
      },
-     "_rank": 98,
+     "_rank": 36,
      "_prev": 98
     },
     {
@@ -4686,7 +3088,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 12,
+     "_rank": 37,
      "_prev": 12
     },
     {
@@ -4703,7 +3105,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 68,
+     "_rank": 38,
      "_prev": 68
     },
     {
@@ -4720,7 +3122,7 @@
       "rd": null,
       "res": 2012
      },
-     "_rank": 101,
+     "_rank": 39,
      "_prev": 101
     },
     {
@@ -4737,7 +3139,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 78,
+     "_rank": 40,
      "_prev": 78
     },
     {
@@ -4754,7 +3156,7 @@
       "rd": 2023,
       "res": 2022
      },
-     "_rank": 1,
+     "_rank": 41,
      "_prev": 1
     },
     {
@@ -4771,7 +3173,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 31,
+     "_rank": 42,
      "_prev": 31
     },
     {
@@ -4788,7 +3190,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 113,
+     "_rank": 43,
      "_prev": 113
     },
     {
@@ -4805,7 +3207,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 83,
+     "_rank": 44,
      "_prev": 83
     },
     {
@@ -4822,7 +3224,7 @@
       "rd": 2013,
       "res": 2013
      },
-     "_rank": 81,
+     "_rank": 45,
      "_prev": 81
     },
     {
@@ -4839,7 +3241,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 2,
+     "_rank": 46,
      "_prev": 2
     },
     {
@@ -4856,7 +3258,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 76,
+     "_rank": 47,
      "_prev": 76
     },
     {
@@ -4873,7 +3275,7 @@
       "rd": 2022,
       "res": 2022
      },
-     "_rank": 22,
+     "_rank": 48,
      "_prev": 22
     },
     {
@@ -4890,7 +3292,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 37,
+     "_rank": 49,
      "_prev": 37
     },
     {
@@ -4907,7 +3309,7 @@
       "rd": null,
       "res": null
      },
-     "_rank": 32,
+     "_rank": 50,
      "_prev": 32
     },
     {
@@ -4924,7 +3326,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 25,
+     "_rank": 51,
      "_prev": 25
     },
     {
@@ -4941,7 +3343,7 @@
       "rd": null,
       "res": null
      },
-     "_rank": 96,
+     "_rank": 52,
      "_prev": 96
     },
     {
@@ -4958,7 +3360,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 90,
+     "_rank": 53,
      "_prev": 90
     },
     {
@@ -4975,7 +3377,7 @@
       "rd": 2015,
       "res": 2015
      },
-     "_rank": 107,
+     "_rank": 54,
      "_prev": 107
     },
     {
@@ -4992,7 +3394,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 54,
+     "_rank": 55,
      "_prev": 54
     },
     {
@@ -5009,7 +3411,7 @@
       "rd": 2022,
       "res": 2022
      },
-     "_rank": 51,
+     "_rank": 56,
      "_prev": 51
     },
     {
@@ -5026,7 +3428,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 65,
+     "_rank": 57,
      "_prev": 65
     },
     {
@@ -5043,7 +3445,7 @@
       "rd": null,
       "res": null
      },
-     "_rank": 112,
+     "_rank": 58,
      "_prev": 112
     },
     {
@@ -5060,7 +3462,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 66,
+     "_rank": 59,
      "_prev": 66
     },
     {
@@ -5077,7 +3479,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 16,
+     "_rank": 60,
      "_prev": 16
     },
     {
@@ -5094,7 +3496,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 103,
+     "_rank": 61,
      "_prev": 103
     },
     {
@@ -5111,7 +3513,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 50,
+     "_rank": 62,
      "_prev": 50
     },
     {
@@ -5128,7 +3530,7 @@
       "rd": 2010,
       "res": 2016
      },
-     "_rank": 56,
+     "_rank": 63,
      "_prev": 56
     },
     {
@@ -5145,7 +3547,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 8,
+     "_rank": 64,
      "_prev": 8
     },
     {
@@ -5162,7 +3564,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 61,
+     "_rank": 65,
      "_prev": 61
     },
     {
@@ -5179,7 +3581,7 @@
       "rd": 2021,
       "res": 2021
      },
-     "_rank": 20,
+     "_rank": 66,
      "_prev": 20
     },
     {
@@ -5196,7 +3598,7 @@
       "rd": 2019,
       "res": 2024
      },
-     "_rank": 64,
+     "_rank": 67,
      "_prev": 64
     },
     {
@@ -5213,7 +3615,7 @@
       "rd": 2022,
       "res": 2022
      },
-     "_rank": 80,
+     "_rank": 68,
      "_prev": 80
     },
     {
@@ -5247,7 +3649,7 @@
       "rd": 2022,
       "res": 2022
      },
-     "_rank": 111,
+     "_rank": 70,
      "_prev": 111
     },
     {
@@ -5264,7 +3666,7 @@
       "rd": 2023,
       "res": null
      },
-     "_rank": 47,
+     "_rank": 71,
      "_prev": 47
     },
     {
@@ -5281,7 +3683,7 @@
       "rd": 2020,
       "res": 2020
      },
-     "_rank": 57,
+     "_rank": 72,
      "_prev": 57
     },
     {
@@ -5298,7 +3700,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 21,
+     "_rank": 73,
      "_prev": 21
     },
     {
@@ -5315,7 +3717,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 23,
+     "_rank": 74,
      "_prev": 23
     },
     {
@@ -5332,7 +3734,7 @@
       "rd": 2023,
       "res": 2024
      },
-     "_rank": 94,
+     "_rank": 75,
      "_prev": 94
     },
     {
@@ -5349,7 +3751,7 @@
       "rd": 2005,
       "res": null
      },
-     "_rank": 97,
+     "_rank": 76,
      "_prev": 97
     },
     {
@@ -5366,7 +3768,7 @@
       "rd": 2020,
       "res": 2020
      },
-     "_rank": 4,
+     "_rank": 77,
      "_prev": 4
     },
     {
@@ -5383,7 +3785,7 @@
       "rd": 2014,
       "res": 2014
      },
-     "_rank": 52,
+     "_rank": 78,
      "_prev": 52
     },
     {
@@ -5400,7 +3802,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 104,
+     "_rank": 79,
      "_prev": 104
     },
     {
@@ -5417,7 +3819,7 @@
       "rd": 2022,
       "res": 2022
      },
-     "_rank": 106,
+     "_rank": 80,
      "_prev": 106
     },
     {
@@ -5434,7 +3836,7 @@
       "rd": 2008,
       "res": 2008
      },
-     "_rank": 115,
+     "_rank": 81,
      "_prev": 115
     },
     {
@@ -5451,7 +3853,7 @@
       "rd": 2020,
       "res": 2020
      },
-     "_rank": 3,
+     "_rank": 82,
      "_prev": 3
     },
     {
@@ -5468,7 +3870,7 @@
       "rd": 2015,
       "res": 2015
      },
-     "_rank": 116,
+     "_rank": 83,
      "_prev": 116
     },
     {
@@ -5485,7 +3887,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 85,
+     "_rank": 84,
      "_prev": 85
     },
     {
@@ -5502,7 +3904,7 @@
       "rd": 2020,
       "res": 2017
      },
-     "_rank": 40,
+     "_rank": 85,
      "_prev": 40
     },
     {
@@ -5519,7 +3921,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 92,
+     "_rank": 86,
      "_prev": 92
     },
     {
@@ -5536,7 +3938,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 42,
+     "_rank": 87,
      "_prev": 42
     },
     {
@@ -5553,7 +3955,7 @@
       "rd": null,
       "res": null
      },
-     "_rank": 82,
+     "_rank": 88,
      "_prev": 82
     },
     {
@@ -5570,7 +3972,7 @@
       "rd": 2019,
       "res": 2019
      },
-     "_rank": 29,
+     "_rank": 89,
      "_prev": 29
     },
     {
@@ -5587,7 +3989,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 14,
+     "_rank": 90,
      "_prev": 14
     },
     {
@@ -5604,7 +4006,7 @@
       "rd": 2024,
       "res": 2010
      },
-     "_rank": 114,
+     "_rank": 91,
      "_prev": 114
     },
     {
@@ -5621,7 +4023,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 9,
+     "_rank": 92,
      "_prev": 9
     },
     {
@@ -5638,7 +4040,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 46,
+     "_rank": 93,
      "_prev": 46
     },
     {
@@ -5655,7 +4057,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 67,
+     "_rank": 94,
      "_prev": 67
     },
     {
@@ -5689,7 +4091,7 @@
       "rd": 2010,
       "res": 2002
      },
-     "_rank": 71,
+     "_rank": 96,
      "_prev": 71
     },
     {
@@ -5706,7 +4108,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 27,
+     "_rank": 97,
      "_prev": 27
     },
     {
@@ -5723,7 +4125,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 59,
+     "_rank": 98,
      "_prev": 59
     },
     {
@@ -5740,7 +4142,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 26,
+     "_rank": 99,
      "_prev": 26
     },
     {
@@ -5757,7 +4159,7 @@
       "rd": 2015,
       "res": 2015
      },
-     "_rank": 110,
+     "_rank": 100,
      "_prev": 110
     },
     {
@@ -5774,7 +4176,7 @@
       "rd": 2024,
       "res": null
      },
-     "_rank": 99,
+     "_rank": 101,
      "_prev": 99
     },
     {
@@ -5791,7 +4193,7 @@
       "rd": 2021,
       "res": 2021
      },
-     "_rank": 109,
+     "_rank": 102,
      "_prev": 109
     },
     {
@@ -5808,7 +4210,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 74,
+     "_rank": 103,
      "_prev": 74
     },
     {
@@ -5825,7 +4227,7 @@
       "rd": 2021,
       "res": 2021
      },
-     "_rank": 33,
+     "_rank": 104,
      "_prev": 33
     },
     {
@@ -5842,7 +4244,7 @@
       "rd": 2014,
       "res": 2023
      },
-     "_rank": 89,
+     "_rank": 105,
      "_prev": 89
     },
     {
@@ -5859,7 +4261,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 60,
+     "_rank": 106,
      "_prev": 60
     },
     {
@@ -5876,7 +4278,7 @@
       "rd": 2024,
       "res": 2022
      },
-     "_rank": 17,
+     "_rank": 107,
      "_prev": 17
     },
     {
@@ -5893,7 +4295,7 @@
       "rd": 2023,
       "res": 2014
      },
-     "_rank": 6,
+     "_rank": 108,
      "_prev": 6
     },
     {
@@ -5910,7 +4312,7 @@
       "rd": 2016,
       "res": 2005
      },
-     "_rank": 105,
+     "_rank": 109,
      "_prev": 105
     },
     {
@@ -5927,7 +4329,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 38,
+     "_rank": 110,
      "_prev": 38
     },
     {
@@ -5944,7 +4346,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 93,
+     "_rank": 111,
      "_prev": 93
     },
     {
@@ -5961,7 +4363,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 102,
+     "_rank": 112,
      "_prev": 102
     },
     {
@@ -5978,7 +4380,7 @@
       "rd": null,
       "res": null
      },
-     "_rank": 84,
+     "_rank": 113,
      "_prev": 84
     },
     {
@@ -5995,7 +4397,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 91,
+     "_rank": 114,
      "_prev": 91
     },
     {
@@ -6012,7 +4414,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 11,
+     "_rank": 115,
      "_prev": 11
     },
     {
@@ -6029,7 +4431,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 117,
+     "_rank": 116,
      "_prev": 117
     },
     {
@@ -6046,7 +4448,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 86,
+     "_rank": 117,
      "_prev": 86
     }
    ],
@@ -6186,7 +4588,7 @@
       "rd": 2020,
       "res": 2020
      },
-     "_rank": 3,
+     "_rank": 1,
      "_prev": 3
     },
     {
@@ -6203,7 +4605,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 117,
+     "_rank": 2,
      "_prev": 117
     },
     {
@@ -6220,7 +4622,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 102,
+     "_rank": 3,
      "_prev": 102
     },
     {
@@ -6237,7 +4639,7 @@
       "rd": 2014,
       "res": 2023
      },
-     "_rank": 89,
+     "_rank": 4,
      "_prev": 89
     },
     {
@@ -6254,7 +4656,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 91,
+     "_rank": 5,
      "_prev": 91
     },
     {
@@ -6271,7 +4673,7 @@
       "rd": null,
       "res": null
      },
-     "_rank": 112,
+     "_rank": 6,
      "_prev": 112
     },
     {
@@ -6288,7 +4690,7 @@
       "rd": 2021,
       "res": 2021
      },
-     "_rank": 109,
+     "_rank": 7,
      "_prev": 109
     },
     {
@@ -6305,7 +4707,7 @@
       "rd": 2024,
       "res": 2022
      },
-     "_rank": 17,
+     "_rank": 8,
      "_prev": 17
     },
     {
@@ -6322,7 +4724,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 38,
+     "_rank": 9,
      "_prev": 38
     },
     {
@@ -6339,7 +4741,7 @@
       "rd": 2014,
       "res": 2014
      },
-     "_rank": 52,
+     "_rank": 10,
      "_prev": 52
     },
     {
@@ -6356,7 +4758,7 @@
       "rd": 2023,
       "res": null
      },
-     "_rank": 47,
+     "_rank": 11,
      "_prev": 47
     },
     {
@@ -6373,7 +4775,7 @@
       "rd": null,
       "res": null
      },
-     "_rank": 84,
+     "_rank": 12,
      "_prev": 84
     },
     {
@@ -6390,7 +4792,7 @@
       "rd": 2015,
       "res": 2015
      },
-     "_rank": 116,
+     "_rank": 13,
      "_prev": 116
     },
     {
@@ -6407,7 +4809,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 78,
+     "_rank": 14,
      "_prev": 78
     },
     {
@@ -6424,7 +4826,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 65,
+     "_rank": 15,
      "_prev": 65
     },
     {
@@ -6441,7 +4843,7 @@
       "rd": 2010,
       "res": 2002
      },
-     "_rank": 71,
+     "_rank": 16,
      "_prev": 71
     },
     {
@@ -6458,7 +4860,7 @@
       "rd": 2016,
       "res": 2005
      },
-     "_rank": 105,
+     "_rank": 17,
      "_prev": 105
     },
     {
@@ -6475,7 +4877,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 103,
+     "_rank": 18,
      "_prev": 103
     },
     {
@@ -6492,7 +4894,7 @@
       "rd": 2020,
       "res": 2017
      },
-     "_rank": 40,
+     "_rank": 19,
      "_prev": 40
     },
     {
@@ -6509,7 +4911,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 41,
+     "_rank": 20,
      "_prev": 41
     },
     {
@@ -6526,7 +4928,7 @@
       "rd": 2023,
       "res": 2014
      },
-     "_rank": 6,
+     "_rank": 21,
      "_prev": 6
     },
     {
@@ -6543,7 +4945,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 113,
+     "_rank": 22,
      "_prev": 113
     },
     {
@@ -6560,7 +4962,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 92,
+     "_rank": 23,
      "_prev": 92
     },
     {
@@ -6577,7 +4979,7 @@
       "rd": 2024,
       "res": 2010
      },
-     "_rank": 114,
+     "_rank": 24,
      "_prev": 114
     },
     {
@@ -6594,7 +4996,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 18,
+     "_rank": 25,
      "_prev": 18
     },
     {
@@ -6611,7 +5013,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 68,
+     "_rank": 26,
      "_prev": 68
     },
     {
@@ -6628,7 +5030,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 46,
+     "_rank": 27,
      "_prev": 46
     },
     {
@@ -6645,7 +5047,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 54,
+     "_rank": 28,
      "_prev": 54
     },
     {
@@ -6662,7 +5064,7 @@
       "rd": 2022,
       "res": 2022
      },
-     "_rank": 106,
+     "_rank": 29,
      "_prev": 106
     },
     {
@@ -6679,7 +5081,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 60,
+     "_rank": 30,
      "_prev": 60
     },
     {
@@ -6696,7 +5098,7 @@
       "rd": 2017,
       "res": 2017
      },
-     "_rank": 62,
+     "_rank": 31,
      "_prev": 62
     },
     {
@@ -6713,7 +5115,7 @@
       "rd": 2019,
       "res": 2019
      },
-     "_rank": 29,
+     "_rank": 32,
      "_prev": 29
     },
     {
@@ -6730,7 +5132,7 @@
       "rd": 2024,
       "res": null
      },
-     "_rank": 99,
+     "_rank": 33,
      "_prev": 99
     },
     {
@@ -6747,7 +5149,7 @@
       "rd": 2022,
       "res": 2022
      },
-     "_rank": 111,
+     "_rank": 34,
      "_prev": 111
     },
     {
@@ -6764,7 +5166,7 @@
       "rd": 2013,
       "res": 2013
      },
-     "_rank": 81,
+     "_rank": 35,
      "_prev": 81
     },
     {
@@ -6781,7 +5183,7 @@
       "rd": 2005,
       "res": null
      },
-     "_rank": 97,
+     "_rank": 36,
      "_prev": 97
     },
     {
@@ -6798,7 +5200,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 27,
+     "_rank": 37,
      "_prev": 27
     },
     {
@@ -6815,7 +5217,7 @@
       "rd": 2008,
       "res": 2008
      },
-     "_rank": 115,
+     "_rank": 38,
      "_prev": 115
     },
     {
@@ -6832,7 +5234,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 21,
+     "_rank": 39,
      "_prev": 21
     },
     {
@@ -6849,7 +5251,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 28,
+     "_rank": 40,
      "_prev": 28
     },
     {
@@ -6866,7 +5268,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 66,
+     "_rank": 41,
      "_prev": 66
     },
     {
@@ -6883,7 +5285,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 76,
+     "_rank": 42,
      "_prev": 76
     },
     {
@@ -6917,7 +5319,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 104,
+     "_rank": 44,
      "_prev": 104
     },
     {
@@ -6934,7 +5336,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 12,
+     "_rank": 45,
      "_prev": 12
     },
     {
@@ -6951,7 +5353,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 61,
+     "_rank": 46,
      "_prev": 61
     },
     {
@@ -6968,7 +5370,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 24,
+     "_rank": 47,
      "_prev": 24
     },
     {
@@ -6985,7 +5387,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 26,
+     "_rank": 48,
      "_prev": 26
     },
     {
@@ -7002,7 +5404,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 90,
+     "_rank": 49,
      "_prev": 90
     },
     {
@@ -7036,7 +5438,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 95,
+     "_rank": 51,
      "_prev": 95
     },
     {
@@ -7053,7 +5455,7 @@
       "rd": 2022,
       "res": 2022
      },
-     "_rank": 51,
+     "_rank": 52,
      "_prev": 51
     },
     {
@@ -7070,7 +5472,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 67,
+     "_rank": 53,
      "_prev": 67
     },
     {
@@ -7087,7 +5489,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 86,
+     "_rank": 54,
      "_prev": 86
     },
     {
@@ -7104,7 +5506,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 31,
+     "_rank": 55,
      "_prev": 31
     },
     {
@@ -7121,7 +5523,7 @@
       "rd": 2020,
       "res": 2020
      },
-     "_rank": 57,
+     "_rank": 56,
      "_prev": 57
     },
     {
@@ -7138,7 +5540,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 30,
+     "_rank": 57,
      "_prev": 30
     },
     {
@@ -7155,7 +5557,7 @@
       "rd": 2015,
       "res": 2015
      },
-     "_rank": 110,
+     "_rank": 58,
      "_prev": 110
     },
     {
@@ -7172,7 +5574,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 14,
+     "_rank": 59,
      "_prev": 14
     },
     {
@@ -7189,7 +5591,7 @@
       "rd": null,
       "res": null
      },
-     "_rank": 82,
+     "_rank": 60,
      "_prev": 82
     },
     {
@@ -7206,7 +5608,7 @@
       "rd": 2021,
       "res": 2021
      },
-     "_rank": 33,
+     "_rank": 61,
      "_prev": 33
     },
     {
@@ -7223,7 +5625,7 @@
       "rd": 2022,
       "res": 2022
      },
-     "_rank": 36,
+     "_rank": 62,
      "_prev": 36
     },
     {
@@ -7240,7 +5642,7 @@
       "rd": 2010,
       "res": 2015
      },
-     "_rank": 70,
+     "_rank": 63,
      "_prev": 70
     },
     {
@@ -7257,7 +5659,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 69,
+     "_rank": 64,
      "_prev": 69
     },
     {
@@ -7274,7 +5676,7 @@
       "rd": null,
       "res": null
      },
-     "_rank": 96,
+     "_rank": 65,
      "_prev": 96
     },
     {
@@ -7291,7 +5693,7 @@
       "rd": 2023,
       "res": 2024
      },
-     "_rank": 94,
+     "_rank": 66,
      "_prev": 94
     },
     {
@@ -7308,7 +5710,7 @@
       "rd": 2015,
       "res": 2015
      },
-     "_rank": 107,
+     "_rank": 67,
      "_prev": 107
     },
     {
@@ -7325,7 +5727,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 34,
+     "_rank": 68,
      "_prev": 34
     },
     {
@@ -7342,7 +5744,7 @@
       "rd": 2023,
       "res": 2017
      },
-     "_rank": 5,
+     "_rank": 69,
      "_prev": 5
     },
     {
@@ -7359,7 +5761,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 108,
+     "_rank": 70,
      "_prev": 108
     },
     {
@@ -7376,7 +5778,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 10,
+     "_rank": 71,
      "_prev": 10
     },
     {
@@ -7393,7 +5795,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 39,
+     "_rank": 72,
      "_prev": 39
     },
     {
@@ -7410,7 +5812,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 87,
+     "_rank": 73,
      "_prev": 87
     },
     {
@@ -7427,7 +5829,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 53,
+     "_rank": 74,
      "_prev": 53
     },
     {
@@ -7444,7 +5846,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 74,
+     "_rank": 75,
      "_prev": 74
     },
     {
@@ -7461,7 +5863,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 25,
+     "_rank": 76,
      "_prev": 25
     },
     {
@@ -7478,7 +5880,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 45,
+     "_rank": 77,
      "_prev": 45
     },
     {
@@ -7495,7 +5897,7 @@
       "rd": 2022,
       "res": 2022
      },
-     "_rank": 22,
+     "_rank": 78,
      "_prev": 22
     },
     {
@@ -7512,7 +5914,7 @@
       "rd": 2013,
       "res": 2013
      },
-     "_rank": 98,
+     "_rank": 79,
      "_prev": 98
     },
     {
@@ -7529,7 +5931,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 58,
+     "_rank": 80,
      "_prev": 58
     },
     {
@@ -7546,7 +5948,7 @@
       "rd": 2021,
       "res": 2021
      },
-     "_rank": 72,
+     "_rank": 81,
      "_prev": 72
     },
     {
@@ -7563,7 +5965,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 77,
+     "_rank": 82,
      "_prev": 77
     },
     {
@@ -7580,7 +5982,7 @@
       "rd": 2023,
       "res": 2022
      },
-     "_rank": 1,
+     "_rank": 83,
      "_prev": 1
     },
     {
@@ -7597,7 +5999,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 9,
+     "_rank": 84,
      "_prev": 9
     },
     {
@@ -7614,7 +6016,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 42,
+     "_rank": 85,
      "_prev": 42
     },
     {
@@ -7631,7 +6033,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 23,
+     "_rank": 86,
      "_prev": 23
     },
     {
@@ -7648,7 +6050,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 88,
+     "_rank": 87,
      "_prev": 88
     },
     {
@@ -7665,7 +6067,7 @@
       "rd": 2021,
       "res": 2010
      },
-     "_rank": 15,
+     "_rank": 88,
      "_prev": 15
     },
     {
@@ -7682,7 +6084,7 @@
       "rd": null,
       "res": 2012
      },
-     "_rank": 101,
+     "_rank": 89,
      "_prev": 101
     },
     {
@@ -7699,7 +6101,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 7,
+     "_rank": 90,
      "_prev": 7
     },
     {
@@ -7716,7 +6118,7 @@
       "rd": 2022,
       "res": 2022
      },
-     "_rank": 80,
+     "_rank": 91,
      "_prev": 80
     },
     {
@@ -7733,7 +6135,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 93,
+     "_rank": 92,
      "_prev": 93
     },
     {
@@ -7750,7 +6152,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 11,
+     "_rank": 93,
      "_prev": 11
     },
     {
@@ -7767,7 +6169,7 @@
       "rd": null,
       "res": null
      },
-     "_rank": 49,
+     "_rank": 94,
      "_prev": 49
     },
     {
@@ -7784,7 +6186,7 @@
       "rd": 2023,
       "res": null
      },
-     "_rank": 48,
+     "_rank": 95,
      "_prev": 48
     },
     {
@@ -7801,7 +6203,7 @@
       "rd": 2024,
       "res": 2022
      },
-     "_rank": 13,
+     "_rank": 96,
      "_prev": 13
     },
     {
@@ -7818,7 +6220,7 @@
       "rd": 2016,
       "res": 2017
      },
-     "_rank": 63,
+     "_rank": 97,
      "_prev": 63
     },
     {
@@ -7835,7 +6237,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 85,
+     "_rank": 98,
      "_prev": 85
     },
     {
@@ -7852,7 +6254,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 19,
+     "_rank": 99,
      "_prev": 19
     },
     {
@@ -7869,7 +6271,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 8,
+     "_rank": 100,
      "_prev": 8
     },
     {
@@ -7886,7 +6288,7 @@
       "rd": null,
       "res": null
      },
-     "_rank": 75,
+     "_rank": 101,
      "_prev": 75
     },
     {
@@ -7903,7 +6305,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 83,
+     "_rank": 102,
      "_prev": 83
     },
     {
@@ -7920,7 +6322,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 59,
+     "_rank": 103,
      "_prev": 59
     },
     {
@@ -7937,7 +6339,7 @@
       "rd": 2021,
       "res": 2021
      },
-     "_rank": 20,
+     "_rank": 104,
      "_prev": 20
     },
     {
@@ -7954,7 +6356,7 @@
       "rd": 2022,
       "res": 2022
      },
-     "_rank": 44,
+     "_rank": 105,
      "_prev": 44
     },
     {
@@ -7971,7 +6373,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 35,
+     "_rank": 106,
      "_prev": 35
     },
     {
@@ -7988,7 +6390,7 @@
       "rd": 2021,
       "res": 2021
      },
-     "_rank": 55,
+     "_rank": 107,
      "_prev": 55
     },
     {
@@ -8005,7 +6407,7 @@
       "rd": 2010,
       "res": 2016
      },
-     "_rank": 56,
+     "_rank": 108,
      "_prev": 56
     },
     {
@@ -8022,7 +6424,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 37,
+     "_rank": 109,
      "_prev": 37
     },
     {
@@ -8039,7 +6441,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 79,
+     "_rank": 110,
      "_prev": 79
     },
     {
@@ -8056,7 +6458,7 @@
       "rd": null,
       "res": null
      },
-     "_rank": 32,
+     "_rank": 111,
      "_prev": 32
     },
     {
@@ -8073,7 +6475,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 16,
+     "_rank": 112,
      "_prev": 16
     },
     {
@@ -8090,7 +6492,7 @@
       "rd": 2019,
       "res": 2024
      },
-     "_rank": 64,
+     "_rank": 113,
      "_prev": 64
     },
     {
@@ -8107,7 +6509,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 73,
+     "_rank": 114,
      "_prev": 73
     },
     {
@@ -8124,7 +6526,7 @@
       "rd": 2020,
       "res": 2020
      },
-     "_rank": 4,
+     "_rank": 115,
      "_prev": 4
     },
     {
@@ -8141,7 +6543,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 2,
+     "_rank": 116,
      "_prev": 2
     },
     {
@@ -8158,7 +6560,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 100,
+     "_rank": 117,
      "_prev": 100
     }
    ],
@@ -8298,7 +6700,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 73,
+     "_rank": 1,
      "_prev": 73
     },
     {
@@ -8315,7 +6717,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 24,
+     "_rank": 2,
      "_prev": 24
     },
     {
@@ -8332,7 +6734,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 34,
+     "_rank": 3,
      "_prev": 34
     },
     {
@@ -8349,7 +6751,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 88,
+     "_rank": 4,
      "_prev": 88
     },
     {
@@ -8366,7 +6768,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 41,
+     "_rank": 5,
      "_prev": 41
     },
     {
@@ -8383,7 +6785,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 108,
+     "_rank": 6,
      "_prev": 108
     },
     {
@@ -8400,7 +6802,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 43,
+     "_rank": 7,
      "_prev": 43
     },
     {
@@ -8417,7 +6819,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 35,
+     "_rank": 8,
      "_prev": 35
     },
     {
@@ -8434,7 +6836,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 77,
+     "_rank": 9,
      "_prev": 77
     },
     {
@@ -8451,7 +6853,7 @@
       "rd": 2022,
       "res": 2022
      },
-     "_rank": 44,
+     "_rank": 10,
      "_prev": 44
     },
     {
@@ -8468,7 +6870,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 28,
+     "_rank": 11,
      "_prev": 28
     },
     {
@@ -8485,7 +6887,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 68,
+     "_rank": 12,
      "_prev": 68
     },
     {
@@ -8502,7 +6904,7 @@
       "rd": 2021,
       "res": 2010
      },
-     "_rank": 15,
+     "_rank": 13,
      "_prev": 15
     },
     {
@@ -8519,7 +6921,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 18,
+     "_rank": 14,
      "_prev": 18
     },
     {
@@ -8536,7 +6938,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 53,
+     "_rank": 15,
      "_prev": 53
     },
     {
@@ -8553,7 +6955,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 31,
+     "_rank": 16,
      "_prev": 31
     },
     {
@@ -8570,7 +6972,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 39,
+     "_rank": 17,
      "_prev": 39
     },
     {
@@ -8587,7 +6989,7 @@
       "rd": 2023,
       "res": 2017
      },
-     "_rank": 5,
+     "_rank": 18,
      "_prev": 5
     },
     {
@@ -8604,7 +7006,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 30,
+     "_rank": 19,
      "_prev": 30
     },
     {
@@ -8621,7 +7023,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 37,
+     "_rank": 20,
      "_prev": 37
     },
     {
@@ -8638,7 +7040,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 58,
+     "_rank": 21,
      "_prev": 58
     },
     {
@@ -8655,7 +7057,7 @@
       "rd": 2024,
       "res": 2022
      },
-     "_rank": 13,
+     "_rank": 22,
      "_prev": 13
     },
     {
@@ -8672,7 +7074,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 87,
+     "_rank": 23,
      "_prev": 87
     },
     {
@@ -8689,7 +7091,7 @@
       "rd": 2023,
       "res": 2022
      },
-     "_rank": 1,
+     "_rank": 24,
      "_prev": 1
     },
     {
@@ -8706,7 +7108,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 8,
+     "_rank": 25,
      "_prev": 8
     },
     {
@@ -8723,7 +7125,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 12,
+     "_rank": 26,
      "_prev": 12
     },
     {
@@ -8740,7 +7142,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 66,
+     "_rank": 27,
      "_prev": 66
     },
     {
@@ -8757,7 +7159,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 45,
+     "_rank": 28,
      "_prev": 45
     },
     {
@@ -8774,7 +7176,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 10,
+     "_rank": 29,
      "_prev": 10
     },
     {
@@ -8791,7 +7193,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 7,
+     "_rank": 30,
      "_prev": 7
     },
     {
@@ -8808,7 +7210,7 @@
       "rd": 2021,
       "res": 2021
      },
-     "_rank": 72,
+     "_rank": 31,
      "_prev": 72
     },
     {
@@ -8825,7 +7227,7 @@
       "rd": 2023,
       "res": null
      },
-     "_rank": 48,
+     "_rank": 32,
      "_prev": 48
     },
     {
@@ -8842,7 +7244,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 76,
+     "_rank": 33,
      "_prev": 76
     },
     {
@@ -8859,7 +7261,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 16,
+     "_rank": 34,
      "_prev": 16
     },
     {
@@ -8876,7 +7278,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 61,
+     "_rank": 35,
      "_prev": 61
     },
     {
@@ -8893,7 +7295,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 54,
+     "_rank": 36,
      "_prev": 54
     },
     {
@@ -8910,7 +7312,7 @@
       "rd": 2024,
       "res": 2022
      },
-     "_rank": 17,
+     "_rank": 37,
      "_prev": 17
     },
     {
@@ -8927,7 +7329,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 19,
+     "_rank": 38,
      "_prev": 19
     },
     {
@@ -8944,7 +7346,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 21,
+     "_rank": 39,
      "_prev": 21
     },
     {
@@ -8961,7 +7363,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 90,
+     "_rank": 40,
      "_prev": 90
     },
     {
@@ -8978,7 +7380,7 @@
       "rd": 2020,
       "res": 2020
      },
-     "_rank": 3,
+     "_rank": 41,
      "_prev": 3
     },
     {
@@ -8995,7 +7397,7 @@
       "rd": 2022,
       "res": 2022
      },
-     "_rank": 22,
+     "_rank": 42,
      "_prev": 22
     },
     {
@@ -9012,7 +7414,7 @@
       "rd": 2021,
       "res": 2021
      },
-     "_rank": 55,
+     "_rank": 43,
      "_prev": 55
     },
     {
@@ -9029,7 +7431,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 69,
+     "_rank": 44,
      "_prev": 69
     },
     {
@@ -9046,7 +7448,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 67,
+     "_rank": 45,
      "_prev": 67
     },
     {
@@ -9063,7 +7465,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 100,
+     "_rank": 46,
      "_prev": 100
     },
     {
@@ -9080,7 +7482,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 14,
+     "_rank": 47,
      "_prev": 14
     },
     {
@@ -9097,7 +7499,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 9,
+     "_rank": 48,
      "_prev": 9
     },
     {
@@ -9114,7 +7516,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 50,
+     "_rank": 49,
      "_prev": 50
     },
     {
@@ -9131,7 +7533,7 @@
       "rd": null,
       "res": null
      },
-     "_rank": 75,
+     "_rank": 50,
      "_prev": 75
     },
     {
@@ -9148,7 +7550,7 @@
       "rd": 2016,
       "res": 2017
      },
-     "_rank": 63,
+     "_rank": 51,
      "_prev": 63
     },
     {
@@ -9165,7 +7567,7 @@
       "rd": 2022,
       "res": 2022
      },
-     "_rank": 51,
+     "_rank": 52,
      "_prev": 51
     },
     {
@@ -9182,7 +7584,7 @@
       "rd": 2014,
       "res": 2014
      },
-     "_rank": 52,
+     "_rank": 53,
      "_prev": 52
     },
     {
@@ -9199,7 +7601,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 104,
+     "_rank": 54,
      "_prev": 104
     },
     {
@@ -9216,7 +7618,7 @@
       "rd": 2023,
       "res": 2014
      },
-     "_rank": 6,
+     "_rank": 55,
      "_prev": 6
     },
     {
@@ -9233,7 +7635,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 85,
+     "_rank": 56,
      "_prev": 85
     },
     {
@@ -9250,7 +7652,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 79,
+     "_rank": 57,
      "_prev": 79
     },
     {
@@ -9267,7 +7669,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 93,
+     "_rank": 58,
      "_prev": 93
     },
     {
@@ -9284,7 +7686,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 11,
+     "_rank": 59,
      "_prev": 11
     },
     {
@@ -9301,7 +7703,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 95,
+     "_rank": 60,
      "_prev": 95
     },
     {
@@ -9318,7 +7720,7 @@
       "rd": 2019,
       "res": 2024
      },
-     "_rank": 64,
+     "_rank": 61,
      "_prev": 64
     },
     {
@@ -9335,7 +7737,7 @@
       "rd": 2023,
       "res": 2024
      },
-     "_rank": 94,
+     "_rank": 62,
      "_prev": 94
     },
     {
@@ -9352,7 +7754,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 83,
+     "_rank": 63,
      "_prev": 83
     },
     {
@@ -9369,7 +7771,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 38,
+     "_rank": 64,
      "_prev": 38
     },
     {
@@ -9386,7 +7788,7 @@
       "rd": 2022,
       "res": 2022
      },
-     "_rank": 106,
+     "_rank": 65,
      "_prev": 106
     },
     {
@@ -9403,7 +7805,7 @@
       "rd": 2021,
       "res": 2021
      },
-     "_rank": 33,
+     "_rank": 66,
      "_prev": 33
     },
     {
@@ -9420,7 +7822,7 @@
       "rd": 2021,
       "res": 2021
      },
-     "_rank": 20,
+     "_rank": 67,
      "_prev": 20
     },
     {
@@ -9437,7 +7839,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 117,
+     "_rank": 68,
      "_prev": 117
     },
     {
@@ -9454,7 +7856,7 @@
       "rd": 2023,
       "res": null
      },
-     "_rank": 47,
+     "_rank": 69,
      "_prev": 47
     },
     {
@@ -9471,7 +7873,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 2,
+     "_rank": 70,
      "_prev": 2
     },
     {
@@ -9488,7 +7890,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 74,
+     "_rank": 71,
      "_prev": 74
     },
     {
@@ -9505,7 +7907,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 60,
+     "_rank": 72,
      "_prev": 60
     },
     {
@@ -9522,7 +7924,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 27,
+     "_rank": 73,
      "_prev": 27
     },
     {
@@ -9539,7 +7941,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 92,
+     "_rank": 74,
      "_prev": 92
     },
     {
@@ -9556,7 +7958,7 @@
       "rd": 2015,
       "res": 2015
      },
-     "_rank": 107,
+     "_rank": 75,
      "_prev": 107
     },
     {
@@ -9573,7 +7975,7 @@
       "rd": null,
       "res": null
      },
-     "_rank": 84,
+     "_rank": 76,
      "_prev": 84
     },
     {
@@ -9590,7 +7992,7 @@
       "rd": 2020,
       "res": 2017
      },
-     "_rank": 40,
+     "_rank": 77,
      "_prev": 40
     },
     {
@@ -9607,7 +8009,7 @@
       "rd": 2022,
       "res": 2022
      },
-     "_rank": 36,
+     "_rank": 78,
      "_prev": 36
     },
     {
@@ -9624,7 +8026,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 46,
+     "_rank": 79,
      "_prev": 46
     },
     {
@@ -9641,7 +8043,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 23,
+     "_rank": 80,
      "_prev": 23
     },
     {
@@ -9658,7 +8060,7 @@
       "rd": 2010,
       "res": 2016
      },
-     "_rank": 56,
+     "_rank": 81,
      "_prev": 56
     },
     {
@@ -9675,7 +8077,7 @@
       "rd": 2013,
       "res": 2013
      },
-     "_rank": 98,
+     "_rank": 82,
      "_prev": 98
     },
     {
@@ -9692,7 +8094,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 86,
+     "_rank": 83,
      "_prev": 86
     },
     {
@@ -9709,7 +8111,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 103,
+     "_rank": 84,
      "_prev": 103
     },
     {
@@ -9726,7 +8128,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 26,
+     "_rank": 85,
      "_prev": 26
     },
     {
@@ -9743,7 +8145,7 @@
       "rd": 2024,
       "res": null
      },
-     "_rank": 99,
+     "_rank": 86,
      "_prev": 99
     },
     {
@@ -9760,7 +8162,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 59,
+     "_rank": 87,
      "_prev": 59
     },
     {
@@ -9777,7 +8179,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 91,
+     "_rank": 88,
      "_prev": 91
     },
     {
@@ -9794,7 +8196,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 102,
+     "_rank": 89,
      "_prev": 102
     },
     {
@@ -9811,7 +8213,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 42,
+     "_rank": 90,
      "_prev": 42
     },
     {
@@ -9828,7 +8230,7 @@
       "rd": 2010,
       "res": 2002
      },
-     "_rank": 71,
+     "_rank": 91,
      "_prev": 71
     },
     {
@@ -9845,7 +8247,7 @@
       "rd": 2022,
       "res": 2022
      },
-     "_rank": 80,
+     "_rank": 92,
      "_prev": 80
     },
     {
@@ -9862,7 +8264,7 @@
       "rd": 2010,
       "res": 2015
      },
-     "_rank": 70,
+     "_rank": 93,
      "_prev": 70
     },
     {
@@ -9879,7 +8281,7 @@
       "rd": 2020,
       "res": 2020
      },
-     "_rank": 4,
+     "_rank": 94,
      "_prev": 4
     },
     {
@@ -9896,7 +8298,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 25,
+     "_rank": 95,
      "_prev": 25
     },
     {
@@ -9913,7 +8315,7 @@
       "rd": 2019,
       "res": 2019
      },
-     "_rank": 29,
+     "_rank": 96,
      "_prev": 29
     },
     {
@@ -9930,7 +8332,7 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 65,
+     "_rank": 97,
      "_prev": 65
     },
     {
@@ -9947,7 +8349,7 @@
       "rd": null,
       "res": null
      },
-     "_rank": 82,
+     "_rank": 98,
      "_prev": 82
     },
     {
@@ -9964,7 +8366,7 @@
       "rd": 2021,
       "res": 2021
      },
-     "_rank": 109,
+     "_rank": 99,
      "_prev": 109
     },
     {
@@ -9981,7 +8383,7 @@
       "rd": 2020,
       "res": 2020
      },
-     "_rank": 57,
+     "_rank": 100,
      "_prev": 57
     },
     {
@@ -9998,7 +8400,7 @@
       "rd": null,
       "res": null
      },
-     "_rank": 49,
+     "_rank": 101,
      "_prev": 49
     },
     {
@@ -10015,7 +8417,7 @@
       "rd": 2014,
       "res": 2023
      },
-     "_rank": 89,
+     "_rank": 102,
      "_prev": 89
     },
     {
@@ -10032,7 +8434,7 @@
       "rd": null,
       "res": 2012
      },
-     "_rank": 101,
+     "_rank": 103,
      "_prev": 101
     },
     {
@@ -10049,7 +8451,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 113,
+     "_rank": 104,
      "_prev": 113
     },
     {
@@ -10066,7 +8468,7 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 78,
+     "_rank": 105,
      "_prev": 78
     },
     {
@@ -10083,7 +8485,7 @@
       "rd": 2015,
       "res": 2015
      },
-     "_rank": 110,
+     "_rank": 106,
      "_prev": 110
     },
     {
@@ -10100,7 +8502,7 @@
       "rd": 2017,
       "res": 2017
      },
-     "_rank": 62,
+     "_rank": 107,
      "_prev": 62
     },
     {
@@ -10117,7 +8519,7 @@
       "rd": 2008,
       "res": 2008
      },
-     "_rank": 115,
+     "_rank": 108,
      "_prev": 115
     },
     {
@@ -10134,7 +8536,7 @@
       "rd": 2013,
       "res": 2013
      },
-     "_rank": 81,
+     "_rank": 109,
      "_prev": 81
     },
     {
@@ -10151,7 +8553,7 @@
       "rd": 2022,
       "res": 2022
      },
-     "_rank": 111,
+     "_rank": 110,
      "_prev": 111
     },
     {
@@ -10168,7 +8570,7 @@
       "rd": 2024,
       "res": 2010
      },
-     "_rank": 114,
+     "_rank": 111,
      "_prev": 114
     },
     {
@@ -10185,7 +8587,7 @@
       "rd": null,
       "res": null
      },
-     "_rank": 96,
+     "_rank": 112,
      "_prev": 96
     },
     {
@@ -10202,7 +8604,7 @@
       "rd": 2016,
       "res": 2005
      },
-     "_rank": 105,
+     "_rank": 113,
      "_prev": 105
     },
     {
@@ -10219,7 +8621,7 @@
       "rd": 2005,
       "res": null
      },
-     "_rank": 97,
+     "_rank": 114,
      "_prev": 97
     },
     {
@@ -10236,7 +8638,7 @@
       "rd": null,
       "res": null
      },
-     "_rank": 112,
+     "_rank": 115,
      "_prev": 112
     },
     {
