@@ -84,6 +84,7 @@
     {
      "key": "a",
      "type": "num",
+     "noOutlier": true,
      "label": {
       "ja": "前の12か月",
       "en": "Prior 12 mo",
@@ -95,6 +96,7 @@
     {
      "key": "b",
      "type": "num",
+     "noOutlier": true,
      "label": {
       "ja": "直近12か月",
       "en": "Latest 12 mo",
@@ -2181,6 +2183,7 @@
     {
      "key": "a",
      "type": "num",
+     "noOutlier": true,
      "label": {
       "ja": "前の12か月",
       "en": "Prior 12 mo",
@@ -2192,6 +2195,7 @@
     {
      "key": "b",
      "type": "num",
+     "noOutlier": true,
      "label": {
       "ja": "直近12か月",
       "en": "Latest 12 mo",
@@ -4278,6 +4282,7 @@
     {
      "key": "b",
      "type": "num",
+     "noOutlier": true,
      "label": {
       "ja": "直近12か月",
       "en": "Latest 12 mo",
@@ -5565,6 +5570,7 @@
     {
      "key": "b",
      "type": "num",
+     "noOutlier": true,
      "label": {
       "ja": "直近12か月",
       "en": "Latest 12 mo",
@@ -6851,6 +6857,7 @@
     {
      "key": "a",
      "type": "num",
+     "noOutlier": true,
      "label": {
       "ja": "前の12か月",
       "en": "Prior 12 mo",
@@ -6862,6 +6869,7 @@
     {
      "key": "b",
      "type": "num",
+     "noOutlier": true,
      "label": {
       "ja": "直近12か月",
       "en": "Latest 12 mo",
