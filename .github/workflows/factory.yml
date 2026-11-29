@@ -1,0 +1,71 @@
+name: サイト工場（収集・生成・自己点検・公開）
+
+on:
+  schedule:
+    - cron: '23 18 * * 0'   # 毎週月曜 3:23（日本時間）に全サイトを集め直す
+  workflow_dispatch:
+    inputs:
+      only:
+        description: '1サイトだけ集め直すときのID（空なら全部）'
+        required: false
+        default: ''
+      collect:
+        description: '集め直すか（no なら作り直しだけ）'
+        required: false
+        default: 'yes'
+  push:
+    branches: [main]
+    paths: ['factory/**', '.github/workflows/factory.yml']
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: factory
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: 公開データを集める（定期・手動）
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.collect != 'no')
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          ONLY: ${{ inputs.only }}
+        run: node factory/run.mjs collect ${ONLY:+--only=$ONLY}
+      - name: 新しく増えたサイトのデータを集める
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: node factory/run.mjs collect --missing
+      - name: ページを作り、自己点検する
+        run: node factory/run.mjs build
+      - name: 自己点検の結果を表示
+        run: node -e "const q=require('./data/critic.json');for(const[k,v]of Object.entries(q.sites)){console.log(k,v.ok?'OK':'NG',v.score);v.findings.forEach(f=>console.log('  ['+f.level+'] '+f.msg))}"
+      - name: データを保存（履歴は git に残る）
+        run: |
+          git config user.name "arai-sarai-bot"
+          git config user.email "arai-sarai-data@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "データ更新 $(date -u +%Y-%m-%d)"
+          git pull --rebase -X ours origin main || true
+          git push || echo "push skipped"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4
