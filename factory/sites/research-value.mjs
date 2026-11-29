@@ -68,6 +68,9 @@ export function build(raw) {
       years: { rd: raw.rd[c]?.year ?? null, res: raw.res[c]?.year ?? null },
     });
   }
+  // 主要誌の論文全体（全世界）のうち、よく引用される上位10%に入る割合。比べるときの基準にする
+  const sumB = Object.values(raw.citedBase).reduce((a, b) => a + b, 0), sumT = Object.values(raw.top10).reduce((a, b) => a + b, 0);
+  const avgTop = round(sumT / (sumB || 1) * 100, 1);
   const cC = { key: 'country', type: 'country', label: L('国・地域', 'Country', '国家/地区', '국가·지역', 'País') };
   const cP = { key: 'papers', type: 'num', noOutlier: true, label: L(`論文数（${raw.Y}年）`, `Papers (${raw.Y})`, `论文数（${raw.Y}年）`, `논문 수(${raw.Y}년)`, `Artículos (${raw.Y})`) };
   const cPM = { key: 'perMillion', type: 'num', bar: true, label: L('人口100万人あたり', 'Per million people', '每百万人', '인구 100만 명당', 'Por millón de hab.') };
@@ -80,11 +83,11 @@ export function build(raw) {
   const mk = (id, key, title, desc, dir = -1) => ({ id, title, desc, columns: all, rows: rows.filter(r => r[key] != null).map(r => ({ ...r })), sort: { key, dir }, highlight: 'JP' });
   return {
     period: L(`論文は${raw.Y}年、被引用は${raw.YC}年の論文`, `Papers from ${raw.Y}; citations for ${raw.YC} papers`, `论文为${raw.Y}年，被引为${raw.YC}年论文`, `논문은 ${raw.Y}년, 인용은 ${raw.YC}년 논문`, `Artículos de ${raw.Y}; citas de artículos de ${raw.YC}`),
-    stats: { countries: rows.length },
+    stats: { countries: rows.length, avgTop },
     views: [
       mk('per-rd', 'perBillionRD', L('研究費あたりの論文数', 'Papers per research dollar', '每单位研发经费的论文数', '연구비당 논문 수', 'Artículos por dólar de I+D'), L('研究費10億ドルで何本の論文が出ているか。', 'How many papers each US$1bn of R&D spending produces.', '每10亿美元研发经费产出多少篇论文。', '연구비 10억 달러로 논문이 몇 편 나오는가.', 'Cuántos artículos produce cada 1.000 M US$ de gasto en I+D.')),
       mk('per-researcher', 'per100Researchers', L('研究者1人あたりの論文数', 'Papers per researcher', '人均研究人员论文数', '연구자 1인당 논문 수', 'Artículos por investigador'), L('研究者100人あたりで1年に何本の論文が出ているか。', 'Papers per 100 researchers per year.', '每100名研究人员每年发表的论文数。', '연구자 100명당 1년 논문 수.', 'Artículos al año por cada 100 investigadores.')),
-      mk('top10', 'top10', L('よく引用される論文の割合', 'Share of highly cited papers', '高被引论文比例', '고인용 논문 비율', 'Proporción de artículos muy citados'), L('分野と年をそろえて、引用数が世界の上位10%に入る論文の割合。10%が世界平均。', 'Share of papers in the world’s top 10% by normalised citations. 10% is the world average.', '标准化被引次数位于全球前10%的论文比例。10%为世界平均。', '분야·연도를 맞춘 피인용 수가 세계 상위 10%에 드는 논문 비율. 10%가 세계 평균.', 'Proporción de artículos en el 10% más citado del mundo. El 10% es la media mundial.')),
+      mk('top10', 'top10', L('よく引用される論文の割合', 'Share of highly cited papers', '高被引论文比例', '고인용 논문 비율', 'Proporción de artículos muy citados'), L(`分野と年をそろえて、引用数が全論文の上位10%に入る論文の割合。主要誌の論文全体では ${avgTop}%。`, `Share of papers in the top 10% of all papers by normalised citations. Across all core-journal papers it is ${avgTop}%.`, `按领域和年份标准化后，被引次数位于全部论文前10%的论文比例。主要期刊论文整体为 ${avgTop}%。`, `분야·연도를 맞춘 피인용 수가 전체 논문 상위 10%에 드는 논문 비율. 주요 학술지 논문 전체로는 ${avgTop}%.`, `Proporción de artículos en el 10% más citado de todos los artículos. En el conjunto de revistas principales es del ${avgTop}%.`)),
       mk('open', 'oaRate', L('無料で読める論文の割合', 'Share of papers free to read', '可免费阅读的论文比例', '무료로 읽을 수 있는 논문 비율', 'Proporción de artículos de libre acceso'), L('誰でも無料で読める形で公開されている論文の割合。', 'Share of papers anyone can read for free.', '任何人都能免费阅读的论文比例。', '누구나 무료로 읽을 수 있는 논문 비율.', 'Proporción de artículos que cualquiera puede leer gratis.')),
       mk('per-capita', 'perMillion', L('人口あたりの論文数', 'Papers per person', '人均论文数', '인구당 논문 수', 'Artículos por habitante'), L('人口100万人あたりの論文数。', 'Papers per million people.', '每百万人的论文数。', '인구 100만 명당 논문 수.', 'Artículos por millón de habitantes.')),
       mk('volume', 'papers', L('論文の数', 'Total papers', '论文总数', '논문 수', 'Total de artículos'), L('著者の所属国ごとの論文数。', 'Papers by author country.', '按作者所属国家统计的论文数。', '저자 소속 국가별 논문 수.', 'Artículos por país del autor.')),
@@ -94,9 +97,9 @@ export function build(raw) {
 
 // サイト固有の点検：世界全体のよく引用される割合は定義上ほぼ10%。大きく外れたら絞り込みの不具合を疑う
 export function selfCheck(out, add) {
-  const rows = out.views.find(x => x.id === 'top10').rows;
-  const tot = rows.reduce((s, r) => s + r.papers, 0), w = rows.reduce((s, r) => s + r.papers * r.top10, 0) / (tot || 1);
-  if (!(w > 5 && w < 20)) add('error', `よく引用される割合の加重平均が ${w.toFixed(1)}%（10%前後のはず）`);
+  // 主要誌に絞ると全論文基準の上位10%に入る割合は10%より高くなる（実測で約2割）。ありえない値だけ止める
+  const w = out.stats.avgTop;
+  if (!(w > 8 && w < 40)) add('error', `主要誌の論文がよく引用される上位10%に入る割合が ${w}%。集計の誤りを疑う`);
   const jp = out.views.find(x => x.id === 'volume').rows.find(r => r.country === 'JP');
   if (!jp || jp.papers < 30000 || jp.papers > 400000) add('error', `日本の論文数 ${jp?.papers} は桁がおかしい`);
 }
