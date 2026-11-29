@@ -1,6 +1,6 @@
 {
- "collectedAt": "2026-11-29T08:17:45.151Z",
- "builtAt": "2026-11-29T08:21:41.358Z",
+ "collectedAt": "2026-11-29T08:26:42.856Z",
+ "builtAt": "2026-11-29T14:29:57.367Z",
  "period": {
   "ja": "2025-09-29〜2026-09-29 と 2024-09-29〜2025-09-28 の比較",
   "en": "2025-09-29–2026-09-29 vs 2024-09-29–2025-09-28",
@@ -151,7 +151,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11528",
      "_rank": 9,
-     "_prev": null
+     "_prev": 9
     },
     {
      "key": "T13015",
@@ -171,7 +171,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13015",
      "_rank": 5,
-     "_prev": null
+     "_prev": 5
     },
     {
      "key": "T11974",
@@ -191,7 +191,7 @@
      "jpGrowth": 0,
      "url": "https://openalex.org/topics/T11974",
      "_rank": 10,
-     "_prev": 46
+     "_prev": 10
     },
     {
      "key": "T11836",
@@ -211,7 +211,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11836",
      "_rank": 13,
-     "_prev": null
+     "_prev": 13
     },
     {
      "key": "T14049",
@@ -231,7 +231,7 @@
      "jpGrowth": -17.9,
      "url": "https://openalex.org/topics/T14049",
      "_rank": 16,
-     "_prev": 56
+     "_prev": 16
     },
     {
      "key": "T12516",
@@ -251,7 +251,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12516",
      "_rank": 27,
-     "_prev": null
+     "_prev": 27
     },
     {
      "key": "T12568",
@@ -271,7 +271,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12568",
      "_rank": 11,
-     "_prev": null
+     "_prev": 11
     },
     {
      "key": "T13153",
@@ -291,7 +291,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13153",
      "_rank": 18,
-     "_prev": null
+     "_prev": 18
     },
     {
      "key": "T12828",
@@ -311,7 +311,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12828",
      "_rank": 38,
-     "_prev": null
+     "_prev": 38
     },
     {
      "key": "T10464",
@@ -331,7 +331,7 @@
      "jpGrowth": 16.7,
      "url": "https://openalex.org/topics/T10464",
      "_rank": 37,
-     "_prev": null
+     "_prev": 37
     },
     {
      "key": "T12668",
@@ -351,7 +351,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12668",
      "_rank": 11,
-     "_prev": null
+     "_prev": 11
     },
     {
      "key": "T12455",
@@ -371,7 +371,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12455",
      "_rank": 2,
-     "_prev": null
+     "_prev": 2
     },
     {
      "key": "T12618",
@@ -391,7 +391,7 @@
      "jpGrowth": 34.9,
      "url": "https://openalex.org/topics/T12618",
      "_rank": 3,
-     "_prev": 55
+     "_prev": 3
     },
     {
      "key": "T12359",
@@ -411,7 +411,7 @@
      "jpGrowth": -43.3,
      "url": "https://openalex.org/topics/T12359",
      "_rank": 14,
-     "_prev": null
+     "_prev": 14
     },
     {
      "key": "T13168",
@@ -431,7 +431,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13168",
      "_rank": 6,
-     "_prev": null
+     "_prev": 6
     },
     {
      "key": "T10643",
@@ -451,7 +451,7 @@
      "jpGrowth": -3.4,
      "url": "https://openalex.org/topics/T10643",
      "_rank": 16,
-     "_prev": null
+     "_prev": 16
     },
     {
      "key": "T14299",
@@ -471,7 +471,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14299",
      "_rank": 17,
-     "_prev": null
+     "_prev": 17
     },
     {
      "key": "T11960",
@@ -491,7 +491,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11960",
      "_rank": 48,
-     "_prev": null
+     "_prev": 48
     },
     {
      "key": "T10385",
@@ -511,7 +511,7 @@
      "jpGrowth": -6.6,
      "url": "https://openalex.org/topics/T10385",
      "_rank": 42,
-     "_prev": null
+     "_prev": 42
     },
     {
      "key": "T12713",
@@ -531,7 +531,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12713",
      "_rank": 20,
-     "_prev": null
+     "_prev": 20
     },
     {
      "key": "T10089",
@@ -551,7 +551,7 @@
      "jpGrowth": 7.8,
      "url": "https://openalex.org/topics/T10089",
      "_rank": 32,
-     "_prev": 11
+     "_prev": 32
     },
     {
      "key": "T12347",
@@ -571,7 +571,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12347",
      "_rank": 57,
-     "_prev": null
+     "_prev": 57
     },
     {
      "key": "T10644",
@@ -591,7 +591,7 @@
      "jpGrowth": 54.8,
      "url": "https://openalex.org/topics/T10644",
      "_rank": 23,
-     "_prev": null
+     "_prev": 23
     },
     {
      "key": "T10451",
@@ -611,7 +611,7 @@
      "jpGrowth": 25,
      "url": "https://openalex.org/topics/T10451",
      "_rank": 24,
-     "_prev": null
+     "_prev": 24
     },
     {
      "key": "T13484",
@@ -631,7 +631,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13484",
      "_rank": 20,
-     "_prev": null
+     "_prev": 20
     },
     {
      "key": "T11166",
@@ -651,7 +651,7 @@
      "jpGrowth": 33.3,
      "url": "https://openalex.org/topics/T11166",
      "_rank": 26,
-     "_prev": null
+     "_prev": 26
     },
     {
      "key": "T14381",
@@ -671,7 +671,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14381",
      "_rank": 27,
-     "_prev": null
+     "_prev": 27
     },
     {
      "key": "T14455",
@@ -691,7 +691,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14455",
      "_rank": 28,
-     "_prev": null
+     "_prev": 28
     },
     {
      "key": "T10095",
@@ -711,7 +711,7 @@
      "jpGrowth": 54.6,
      "url": "https://openalex.org/topics/T10095",
      "_rank": 29,
-     "_prev": null
+     "_prev": 29
     },
     {
      "key": "T11415",
@@ -731,7 +731,7 @@
      "jpGrowth": 25.5,
      "url": "https://openalex.org/topics/T11415",
      "_rank": 30,
-     "_prev": null
+     "_prev": 30
     },
     {
      "key": "T12115",
@@ -751,7 +751,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12115",
      "_rank": 17,
-     "_prev": null
+     "_prev": 17
     },
     {
      "key": "T10895",
@@ -771,7 +771,7 @@
      "jpGrowth": 42.1,
      "url": "https://openalex.org/topics/T10895",
      "_rank": 12,
-     "_prev": 50
+     "_prev": 12
     },
     {
      "key": "T12605",
@@ -791,7 +791,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12605",
      "_rank": 33,
-     "_prev": null
+     "_prev": 33
     },
     {
      "key": "T11986",
@@ -811,7 +811,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11986",
      "_rank": 34,
-     "_prev": null
+     "_prev": 34
     },
     {
      "key": "T13670",
@@ -831,7 +831,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13670",
      "_rank": 46,
-     "_prev": null
+     "_prev": 46
     },
     {
      "key": "T12475",
@@ -851,7 +851,7 @@
      "jpGrowth": -40,
      "url": "https://openalex.org/topics/T12475",
      "_rank": 36,
-     "_prev": null
+     "_prev": 36
     },
     {
      "key": "T13008",
@@ -871,7 +871,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13008",
      "_rank": 23,
-     "_prev": null
+     "_prev": 23
     },
     {
      "key": "T11705",
@@ -891,7 +891,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11705",
      "_rank": 38,
-     "_prev": null
+     "_prev": 38
     },
     {
      "key": "T13628",
@@ -911,7 +911,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13628",
      "_rank": 54,
-     "_prev": null
+     "_prev": 54
     },
     {
      "key": "T13062",
@@ -931,7 +931,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13062",
      "_rank": 40,
-     "_prev": null
+     "_prev": 40
     },
     {
      "key": "T10622",
@@ -951,7 +951,7 @@
      "jpGrowth": 93.9,
      "url": "https://openalex.org/topics/T10622",
      "_rank": 41,
-     "_prev": null
+     "_prev": 41
     },
     {
      "key": "T11973",
@@ -971,7 +971,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11973",
      "_rank": 42,
-     "_prev": null
+     "_prev": 42
     },
     {
      "key": "T13322",
@@ -991,7 +991,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13322",
      "_rank": 7,
-     "_prev": null
+     "_prev": 7
     },
     {
      "key": "T13034",
@@ -1011,7 +1011,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13034",
      "_rank": 25,
-     "_prev": null
+     "_prev": 25
     },
     {
      "key": "T14047",
@@ -1031,7 +1031,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14047",
      "_rank": 47,
-     "_prev": null
+     "_prev": 47
     },
     {
      "key": "T10258",
@@ -1051,7 +1051,7 @@
      "jpGrowth": 87.2,
      "url": "https://openalex.org/topics/T10258",
      "_rank": 46,
-     "_prev": null
+     "_prev": 46
     },
     {
      "key": "T13422",
@@ -1071,7 +1071,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13422",
      "_rank": 34,
-     "_prev": null
+     "_prev": 34
     },
     {
      "key": "T13044",
@@ -1091,7 +1091,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13044",
      "_rank": 48,
-     "_prev": null
+     "_prev": 48
     },
     {
      "key": "T14500",
@@ -1111,7 +1111,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14500",
      "_rank": 53,
-     "_prev": null
+     "_prev": 53
     },
     {
      "key": "T12630",
@@ -1131,7 +1131,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12630",
      "_rank": 45,
-     "_prev": null
+     "_prev": 45
     },
     {
      "key": "T12002",
@@ -1151,7 +1151,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12002",
      "_rank": 51,
-     "_prev": null
+     "_prev": 51
     },
     {
      "key": "T12087",
@@ -1171,7 +1171,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12087",
      "_rank": 52,
-     "_prev": null
+     "_prev": 52
     },
     {
      "key": "T10927",
@@ -1191,7 +1191,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10927",
      "_rank": 53,
-     "_prev": null
+     "_prev": 53
     },
     {
      "key": "T11979",
@@ -1211,7 +1211,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11979",
      "_rank": 54,
-     "_prev": null
+     "_prev": 54
     },
     {
      "key": "T12162",
@@ -1231,7 +1231,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12162",
      "_rank": 55,
-     "_prev": null
+     "_prev": 55
     },
     {
      "key": "T10005",
@@ -1251,7 +1251,7 @@
      "jpGrowth": 36.4,
      "url": "https://openalex.org/topics/T10005",
      "_rank": 56,
-     "_prev": 2
+     "_prev": 56
     },
     {
      "key": "T10906",
@@ -1271,7 +1271,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10906",
      "_rank": 57,
-     "_prev": null
+     "_prev": 57
     },
     {
      "key": "T11289",
@@ -1291,7 +1291,7 @@
      "jpGrowth": 92.4,
      "url": "https://openalex.org/topics/T11289",
      "_rank": 58,
-     "_prev": null
+     "_prev": 58
     },
     {
      "key": "T11683",
@@ -1311,7 +1311,7 @@
      "jpGrowth": -18.2,
      "url": "https://openalex.org/topics/T11683",
      "_rank": 59,
-     "_prev": null
+     "_prev": 59
     },
     {
      "key": "T12364",
@@ -1331,7 +1331,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12364",
      "_rank": 60,
-     "_prev": null
+     "_prev": 60
     },
     {
      "key": "T12220",
@@ -1351,7 +1351,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12220",
      "_rank": 61,
-     "_prev": null
+     "_prev": 61
     },
     {
      "key": "T13377",
@@ -1371,7 +1371,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13377",
      "_rank": 62,
-     "_prev": null
+     "_prev": 62
     },
     {
      "key": "T12234",
@@ -1391,7 +1391,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12234",
      "_rank": 22,
-     "_prev": 47
+     "_prev": 22
     },
     {
      "key": "T14345",
@@ -1411,7 +1411,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14345",
      "_rank": 64,
-     "_prev": null
+     "_prev": 64
     },
     {
      "key": "T12497",
@@ -1431,7 +1431,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12497",
      "_rank": 65,
-     "_prev": null
+     "_prev": 65
     },
     {
      "key": "T12837",
@@ -1451,7 +1451,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12837",
      "_rank": 4,
-     "_prev": null
+     "_prev": 4
     },
     {
      "key": "T10325",
@@ -1471,7 +1471,7 @@
      "jpGrowth": -0.9,
      "url": "https://openalex.org/topics/T10325",
      "_rank": 67,
-     "_prev": null
+     "_prev": 67
     },
     {
      "key": "T10456",
@@ -1491,7 +1491,7 @@
      "jpGrowth": 89.3,
      "url": "https://openalex.org/topics/T10456",
      "_rank": 68,
-     "_prev": null
+     "_prev": 68
     },
     {
      "key": "T13976",
@@ -1511,7 +1511,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13976",
      "_rank": 69,
-     "_prev": null
+     "_prev": 69
     },
     {
      "key": "T11937",
@@ -1531,7 +1531,7 @@
      "jpGrowth": -1,
      "url": "https://openalex.org/topics/T11937",
      "_rank": 70,
-     "_prev": null
+     "_prev": 70
     },
     {
      "key": "T14400",
@@ -1551,7 +1551,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14400",
      "_rank": 71,
-     "_prev": null
+     "_prev": 71
     },
     {
      "key": "T12788",
@@ -1571,7 +1571,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12788",
      "_rank": 72,
-     "_prev": null
+     "_prev": 72
     },
     {
      "key": "T10332",
@@ -1591,7 +1591,7 @@
      "jpGrowth": 0,
      "url": "https://openalex.org/topics/T10332",
      "_rank": 56,
-     "_prev": 25
+     "_prev": 56
     },
     {
      "key": "T12536",
@@ -1611,7 +1611,7 @@
      "jpGrowth": 83.3,
      "url": "https://openalex.org/topics/T12536",
      "_rank": 74,
-     "_prev": null
+     "_prev": 74
     },
     {
      "key": "T12319",
@@ -1631,7 +1631,7 @@
      "jpGrowth": -11.1,
      "url": "https://openalex.org/topics/T12319",
      "_rank": 75,
-     "_prev": 48
+     "_prev": 75
     },
     {
      "key": "T13268",
@@ -1651,7 +1651,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13268",
      "_rank": 40,
-     "_prev": null
+     "_prev": 40
     },
     {
      "key": "T10286",
@@ -1671,7 +1671,7 @@
      "jpGrowth": 47.1,
      "url": "https://openalex.org/topics/T10286",
      "_rank": 77,
-     "_prev": null
+     "_prev": 77
     },
     {
      "key": "T14506",
@@ -1691,7 +1691,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14506",
      "_rank": 78,
-     "_prev": null
+     "_prev": 78
     },
     {
      "key": "T10048",
@@ -1711,7 +1711,7 @@
      "jpGrowth": 9.8,
      "url": "https://openalex.org/topics/T10048",
      "_rank": 79,
-     "_prev": null
+     "_prev": 79
     },
     {
      "key": "T10883",
@@ -1731,7 +1731,7 @@
      "jpGrowth": 85.1,
      "url": "https://openalex.org/topics/T10883",
      "_rank": 80,
-     "_prev": 42
+     "_prev": 80
     },
     {
      "key": "T13650",
@@ -1751,7 +1751,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13650",
      "_rank": 81,
-     "_prev": null
+     "_prev": 81
     },
     {
      "key": "T13214",
@@ -1771,7 +1771,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13214",
      "_rank": 82,
-     "_prev": null
+     "_prev": 82
     },
     {
      "key": "T12037",
@@ -1791,7 +1791,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12037",
      "_rank": 83,
-     "_prev": null
+     "_prev": 83
     },
     {
      "key": "T11211",
@@ -1811,7 +1811,7 @@
      "jpGrowth": 35.1,
      "url": "https://openalex.org/topics/T11211",
      "_rank": 84,
-     "_prev": null
+     "_prev": 84
     },
     {
      "key": "T10825",
@@ -1831,7 +1831,7 @@
      "jpGrowth": 19.5,
      "url": "https://openalex.org/topics/T10825",
      "_rank": 85,
-     "_prev": null
+     "_prev": 85
     },
     {
      "key": "T12097",
@@ -1851,7 +1851,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12097",
      "_rank": 86,
-     "_prev": null
+     "_prev": 86
     },
     {
      "key": "T12005",
@@ -1871,7 +1871,7 @@
      "jpGrowth": 41.9,
      "url": "https://openalex.org/topics/T12005",
      "_rank": 87,
-     "_prev": null
+     "_prev": 87
     },
     {
      "key": "T11520",
@@ -1891,7 +1891,7 @@
      "jpGrowth": 79.4,
      "url": "https://openalex.org/topics/T11520",
      "_rank": 88,
-     "_prev": null
+     "_prev": 88
     },
     {
      "key": "T12917",
@@ -1911,7 +1911,7 @@
      "jpGrowth": 107.9,
      "url": "https://openalex.org/topics/T12917",
      "_rank": 89,
-     "_prev": null
+     "_prev": 89
     },
     {
      "key": "T11883",
@@ -1931,7 +1931,7 @@
      "jpGrowth": 175.8,
      "url": "https://openalex.org/topics/T11883",
      "_rank": 90,
-     "_prev": null
+     "_prev": 90
     },
     {
      "key": "T10765",
@@ -1951,7 +1951,7 @@
      "jpGrowth": -16.2,
      "url": "https://openalex.org/topics/T10765",
      "_rank": 91,
-     "_prev": 44
+     "_prev": 91
     },
     {
      "key": "T10028",
@@ -1971,7 +1971,7 @@
      "jpGrowth": 58.8,
      "url": "https://openalex.org/topics/T10028",
      "_rank": 92,
-     "_prev": 33
+     "_prev": 92
     },
     {
      "key": "T11596",
@@ -1991,7 +1991,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11596",
      "_rank": 93,
-     "_prev": null
+     "_prev": 93
     },
     {
      "key": "T12377",
@@ -2011,7 +2011,7 @@
      "jpGrowth": 60,
      "url": "https://openalex.org/topics/T12377",
      "_rank": 94,
-     "_prev": null
+     "_prev": 94
     },
     {
      "key": "T13386",
@@ -2031,7 +2031,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13386",
      "_rank": 19,
-     "_prev": null
+     "_prev": 19
     },
     {
      "key": "T10025",
@@ -2051,7 +2051,7 @@
      "jpGrowth": 63.4,
      "url": "https://openalex.org/topics/T10025",
      "_rank": 96,
-     "_prev": null
+     "_prev": 96
     },
     {
      "key": "T10260",
@@ -2071,7 +2071,7 @@
      "jpGrowth": 80.8,
      "url": "https://openalex.org/topics/T10260",
      "_rank": 97,
-     "_prev": null
+     "_prev": 97
     },
     {
      "key": "T10224",
@@ -2091,7 +2091,7 @@
      "jpGrowth": 98.6,
      "url": "https://openalex.org/topics/T10224",
      "_rank": 98,
-     "_prev": null
+     "_prev": 98
     },
     {
      "key": "T13308",
@@ -2111,7 +2111,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13308",
      "_rank": 99,
-     "_prev": null
+     "_prev": 99
     },
     {
      "key": "T11228",
@@ -2131,7 +2131,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11228",
      "_rank": 100,
-     "_prev": null
+     "_prev": 100
     }
    ],
    "sort": {
@@ -2250,7 +2250,7 @@
      "jpGrowth": 20,
      "url": "https://openalex.org/topics/T12142",
      "_rank": 1,
-     "_prev": null
+     "_prev": 1
     },
     {
      "key": "T11354",
@@ -2270,7 +2270,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11354",
      "_rank": 2,
-     "_prev": 28
+     "_prev": 2
     },
     {
      "key": "T10109",
@@ -2290,7 +2290,7 @@
      "jpGrowth": 20,
      "url": "https://openalex.org/topics/T10109",
      "_rank": 3,
-     "_prev": 9
+     "_prev": 3
     },
     {
      "key": "T13578",
@@ -2310,7 +2310,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13578",
      "_rank": 4,
-     "_prev": null
+     "_prev": 4
     },
     {
      "key": "T14321",
@@ -2330,7 +2330,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14321",
      "_rank": 5,
-     "_prev": null
+     "_prev": 5
     },
     {
      "key": "T14195",
@@ -2350,7 +2350,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14195",
      "_rank": 6,
-     "_prev": null
+     "_prev": 6
     },
     {
      "key": "T11893",
@@ -2370,7 +2370,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11893",
      "_rank": 7,
-     "_prev": 29
+     "_prev": 7
     },
     {
      "key": "T12841",
@@ -2390,7 +2390,7 @@
      "jpGrowth": -20.8,
      "url": "https://openalex.org/topics/T12841",
      "_rank": 8,
-     "_prev": null
+     "_prev": 8
     },
     {
      "key": "T11101",
@@ -2410,7 +2410,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11101",
      "_rank": 9,
-     "_prev": null
+     "_prev": 9
     },
     {
      "key": "T11340",
@@ -2430,7 +2430,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11340",
      "_rank": 10,
-     "_prev": null
+     "_prev": 10
     },
     {
      "key": "T14399",
@@ -2450,7 +2450,7 @@
      "jpGrowth": -12.2,
      "url": "https://openalex.org/topics/T14399",
      "_rank": 11,
-     "_prev": null
+     "_prev": 11
     },
     {
      "key": "T11879",
@@ -2470,7 +2470,7 @@
      "jpGrowth": 7.4,
      "url": "https://openalex.org/topics/T11879",
      "_rank": 12,
-     "_prev": null
+     "_prev": 12
     },
     {
      "key": "T14489",
@@ -2490,7 +2490,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14489",
      "_rank": 13,
-     "_prev": null
+     "_prev": 13
     },
     {
      "key": "T13845",
@@ -2510,7 +2510,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13845",
      "_rank": 14,
-     "_prev": null
+     "_prev": 14
     },
     {
      "key": "T13178",
@@ -2530,7 +2530,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13178",
      "_rank": 15,
-     "_prev": null
+     "_prev": 15
     },
     {
      "key": "T12001",
@@ -2550,7 +2550,7 @@
      "jpGrowth": -36.8,
      "url": "https://openalex.org/topics/T12001",
      "_rank": 16,
-     "_prev": null
+     "_prev": 16
     },
     {
      "key": "T10872",
@@ -2570,7 +2570,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10872",
      "_rank": 17,
-     "_prev": null
+     "_prev": 17
     },
     {
      "key": "T11711",
@@ -2590,7 +2590,7 @@
      "jpGrowth": -40,
      "url": "https://openalex.org/topics/T11711",
      "_rank": 18,
-     "_prev": null
+     "_prev": 18
     },
     {
      "key": "T11831",
@@ -2610,7 +2610,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11831",
      "_rank": 19,
-     "_prev": null
+     "_prev": 19
     },
     {
      "key": "T13823",
@@ -2630,7 +2630,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13823",
      "_rank": 20,
-     "_prev": null
+     "_prev": 20
     },
     {
      "key": "T13032",
@@ -2650,7 +2650,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13032",
      "_rank": 21,
-     "_prev": null
+     "_prev": 21
     },
     {
      "key": "T10168",
@@ -2670,7 +2670,7 @@
      "jpGrowth": -43.5,
      "url": "https://openalex.org/topics/T10168",
      "_rank": 22,
-     "_prev": null
+     "_prev": 22
     },
     {
      "key": "T11943",
@@ -2690,7 +2690,7 @@
      "jpGrowth": -2,
      "url": "https://openalex.org/topics/T11943",
      "_rank": 23,
-     "_prev": 31
+     "_prev": 23
     },
     {
      "key": "T13084",
@@ -2710,7 +2710,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13084",
      "_rank": 24,
-     "_prev": null
+     "_prev": 24
     },
     {
      "key": "T10378",
@@ -2730,7 +2730,7 @@
      "jpGrowth": 28,
      "url": "https://openalex.org/topics/T10378",
      "_rank": 25,
-     "_prev": 21
+     "_prev": 25
     },
     {
      "key": "T12933",
@@ -2750,7 +2750,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12933",
      "_rank": 26,
-     "_prev": null
+     "_prev": 26
     },
     {
      "key": "T12353",
@@ -2770,7 +2770,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12353",
      "_rank": 27,
-     "_prev": 34
+     "_prev": 27
     },
     {
      "key": "T13950",
@@ -2790,7 +2790,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13950",
      "_rank": 28,
-     "_prev": null
+     "_prev": 28
     },
     {
      "key": "T10041",
@@ -2810,7 +2810,7 @@
      "jpGrowth": -43.4,
      "url": "https://openalex.org/topics/T10041",
      "_rank": 29,
-     "_prev": null
+     "_prev": 29
     },
     {
      "key": "T11926",
@@ -2830,7 +2830,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11926",
      "_rank": 30,
-     "_prev": null
+     "_prev": 30
     },
     {
      "key": "T13343",
@@ -2850,7 +2850,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13343",
      "_rank": 31,
-     "_prev": null
+     "_prev": 31
     },
     {
      "key": "T14131",
@@ -2870,7 +2870,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14131",
      "_rank": 32,
-     "_prev": null
+     "_prev": 32
     },
     {
      "key": "T14446",
@@ -2890,7 +2890,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14446",
      "_rank": 33,
-     "_prev": null
+     "_prev": 33
     },
     {
      "key": "T11913",
@@ -2910,7 +2910,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11913",
      "_rank": 34,
-     "_prev": 30
+     "_prev": 34
     },
     {
      "key": "T13739",
@@ -2930,7 +2930,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13739",
      "_rank": 35,
-     "_prev": null
+     "_prev": 35
     },
     {
      "key": "T12368",
@@ -2950,7 +2950,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12368",
      "_rank": 36,
-     "_prev": null
+     "_prev": 36
     },
     {
      "key": "T13320",
@@ -2970,7 +2970,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13320",
      "_rank": 37,
-     "_prev": null
+     "_prev": 37
     },
     {
      "key": "T14248",
@@ -2990,7 +2990,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14248",
      "_rank": 38,
-     "_prev": null
+     "_prev": 38
     },
     {
      "key": "T13781",
@@ -3010,7 +3010,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13781",
      "_rank": 39,
-     "_prev": null
+     "_prev": 39
     },
     {
      "key": "T11987",
@@ -3030,7 +3030,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11987",
      "_rank": 40,
-     "_prev": null
+     "_prev": 40
     },
     {
      "key": "T11296",
@@ -3050,7 +3050,7 @@
      "jpGrowth": -23.2,
      "url": "https://openalex.org/topics/T11296",
      "_rank": 41,
-     "_prev": null
+     "_prev": 41
     },
     {
      "key": "T14134",
@@ -3070,7 +3070,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14134",
      "_rank": 42,
-     "_prev": null
+     "_prev": 42
     },
     {
      "key": "T11555",
@@ -3090,7 +3090,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11555",
      "_rank": 43,
-     "_prev": null
+     "_prev": 43
     },
     {
      "key": "T10296",
@@ -3110,7 +3110,7 @@
      "jpGrowth": -12.6,
      "url": "https://openalex.org/topics/T10296",
      "_rank": 44,
-     "_prev": null
+     "_prev": 44
     },
     {
      "key": "T14332",
@@ -3130,7 +3130,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14332",
      "_rank": 45,
-     "_prev": null
+     "_prev": 45
     },
     {
      "key": "T13955",
@@ -3150,7 +3150,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13955",
      "_rank": 46,
-     "_prev": null
+     "_prev": 46
     },
     {
      "key": "T13372",
@@ -3170,7 +3170,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13372",
      "_rank": 47,
-     "_prev": null
+     "_prev": 47
     },
     {
      "key": "T14499",
@@ -3190,7 +3190,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14499",
      "_rank": 48,
-     "_prev": null
+     "_prev": 48
     },
     {
      "key": "T14159",
@@ -3210,7 +3210,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14159",
      "_rank": 49,
-     "_prev": null
+     "_prev": 49
     },
     {
      "key": "T13979",
@@ -3230,7 +3230,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13979",
      "_rank": 50,
-     "_prev": null
+     "_prev": 50
     },
     {
      "key": "T13064",
@@ -3250,7 +3250,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13064",
      "_rank": 51,
-     "_prev": null
+     "_prev": 51
     },
     {
      "key": "T14020",
@@ -3270,7 +3270,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14020",
      "_rank": 52,
-     "_prev": null
+     "_prev": 52
     },
     {
      "key": "T13476",
@@ -3290,7 +3290,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13476",
      "_rank": 53,
-     "_prev": null
+     "_prev": 53
     },
     {
      "key": "T14430",
@@ -3310,7 +3310,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14430",
      "_rank": 54,
-     "_prev": null
+     "_prev": 54
     },
     {
      "key": "T11070",
@@ -3330,7 +3330,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11070",
      "_rank": 55,
-     "_prev": 47
+     "_prev": 55
     },
     {
      "key": "T12439",
@@ -3350,7 +3350,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12439",
      "_rank": 56,
-     "_prev": null
+     "_prev": 56
     },
     {
      "key": "T13554",
@@ -3370,7 +3370,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13554",
      "_rank": 57,
-     "_prev": null
+     "_prev": 57
     },
     {
      "key": "T10259",
@@ -3390,7 +3390,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10259",
      "_rank": 58,
-     "_prev": null
+     "_prev": 58
     },
     {
      "key": "T14487",
@@ -3410,7 +3410,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14487",
      "_rank": 59,
-     "_prev": null
+     "_prev": 59
     },
     {
      "key": "T13158",
@@ -3430,7 +3430,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13158",
      "_rank": 60,
-     "_prev": null
+     "_prev": 60
     },
     {
      "key": "T12916",
@@ -3450,7 +3450,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12916",
      "_rank": 61,
-     "_prev": null
+     "_prev": 61
     },
     {
      "key": "T12730",
@@ -3470,7 +3470,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12730",
      "_rank": 62,
-     "_prev": null
+     "_prev": 62
     },
     {
      "key": "T12796",
@@ -3490,7 +3490,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12796",
      "_rank": 63,
-     "_prev": null
+     "_prev": 63
     },
     {
      "key": "T14294",
@@ -3510,7 +3510,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14294",
      "_rank": 64,
-     "_prev": null
+     "_prev": 64
     },
     {
      "key": "T12667",
@@ -3530,7 +3530,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12667",
      "_rank": 65,
-     "_prev": null
+     "_prev": 65
     },
     {
      "key": "T13875",
@@ -3550,7 +3550,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13875",
      "_rank": 66,
-     "_prev": null
+     "_prev": 66
     },
     {
      "key": "T14368",
@@ -3570,7 +3570,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14368",
      "_rank": 67,
-     "_prev": null
+     "_prev": 67
     },
     {
      "key": "T12560",
@@ -3590,7 +3590,7 @@
      "jpGrowth": -24.7,
      "url": "https://openalex.org/topics/T12560",
      "_rank": 68,
-     "_prev": null
+     "_prev": 68
     },
     {
      "key": "T13517",
@@ -3610,7 +3610,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13517",
      "_rank": 69,
-     "_prev": null
+     "_prev": 69
     },
     {
      "key": "T13945",
@@ -3630,7 +3630,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13945",
      "_rank": 70,
-     "_prev": null
+     "_prev": 70
     },
     {
      "key": "T14438",
@@ -3650,7 +3650,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14438",
      "_rank": 71,
-     "_prev": null
+     "_prev": 71
     },
     {
      "key": "T13089",
@@ -3670,7 +3670,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13089",
      "_rank": 72,
-     "_prev": null
+     "_prev": 72
     },
     {
      "key": "T11304",
@@ -3690,7 +3690,7 @@
      "jpGrowth": 40.5,
      "url": "https://openalex.org/topics/T11304",
      "_rank": 73,
-     "_prev": null
+     "_prev": 73
     },
     {
      "key": "T13501",
@@ -3710,7 +3710,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13501",
      "_rank": 74,
-     "_prev": null
+     "_prev": 74
     },
     {
      "key": "T12764",
@@ -3730,7 +3730,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12764",
      "_rank": 75,
-     "_prev": null
+     "_prev": 75
     },
     {
      "key": "T14355",
@@ -3750,7 +3750,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14355",
      "_rank": 76,
-     "_prev": null
+     "_prev": 76
     },
     {
      "key": "T12753",
@@ -3770,7 +3770,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12753",
      "_rank": 77,
-     "_prev": null
+     "_prev": 77
     },
     {
      "key": "T11272",
@@ -3790,7 +3790,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11272",
      "_rank": 78,
-     "_prev": null
+     "_prev": 78
     },
     {
      "key": "T13712",
@@ -3810,7 +3810,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13712",
      "_rank": 79,
-     "_prev": null
+     "_prev": 79
     },
     {
      "key": "T13918",
@@ -3830,7 +3830,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13918",
      "_rank": 80,
-     "_prev": null
+     "_prev": 80
     },
     {
      "key": "T11686",
@@ -3850,7 +3850,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11686",
      "_rank": 81,
-     "_prev": null
+     "_prev": 81
     },
     {
      "key": "T13642",
@@ -3870,7 +3870,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13642",
      "_rank": 82,
-     "_prev": null
+     "_prev": 82
     },
     {
      "key": "T13190",
@@ -3890,7 +3890,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13190",
      "_rank": 83,
-     "_prev": null
+     "_prev": 83
     },
     {
      "key": "T12318",
@@ -3910,7 +3910,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12318",
      "_rank": 84,
-     "_prev": null
+     "_prev": 84
     },
     {
      "key": "T11971",
@@ -3930,7 +3930,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11971",
      "_rank": 85,
-     "_prev": 32
+     "_prev": 85
     },
     {
      "key": "T12596",
@@ -3950,7 +3950,7 @@
      "jpGrowth": 32.6,
      "url": "https://openalex.org/topics/T12596",
      "_rank": 86,
-     "_prev": null
+     "_prev": 86
     },
     {
      "key": "T12739",
@@ -3970,7 +3970,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12739",
      "_rank": 87,
-     "_prev": null
+     "_prev": 87
     },
     {
      "key": "T13290",
@@ -3990,7 +3990,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13290",
      "_rank": 88,
-     "_prev": null
+     "_prev": 88
     },
     {
      "key": "T12437",
@@ -4010,7 +4010,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12437",
      "_rank": 89,
-     "_prev": null
+     "_prev": 89
     },
     {
      "key": "T10118",
@@ -4030,7 +4030,7 @@
      "jpGrowth": -29.3,
      "url": "https://openalex.org/topics/T10118",
      "_rank": 90,
-     "_prev": null
+     "_prev": 90
     },
     {
      "key": "T12641",
@@ -4050,7 +4050,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12641",
      "_rank": 91,
-     "_prev": null
+     "_prev": 91
     },
     {
      "key": "T11767",
@@ -4070,7 +4070,7 @@
      "jpGrowth": 11.1,
      "url": "https://openalex.org/topics/T11767",
      "_rank": 92,
-     "_prev": null
+     "_prev": 92
     },
     {
      "key": "T12382",
@@ -4090,7 +4090,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12382",
      "_rank": 93,
-     "_prev": null
+     "_prev": 93
     },
     {
      "key": "T12329",
@@ -4110,7 +4110,7 @@
      "jpGrowth": 78.5,
      "url": "https://openalex.org/topics/T12329",
      "_rank": 94,
-     "_prev": null
+     "_prev": 94
     },
     {
      "key": "T13747",
@@ -4130,7 +4130,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13747",
      "_rank": 95,
-     "_prev": null
+     "_prev": 95
     },
     {
      "key": "T13003",
@@ -4150,7 +4150,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13003",
      "_rank": 96,
-     "_prev": null
+     "_prev": 96
     },
     {
      "key": "T13225",
@@ -4170,7 +4170,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13225",
      "_rank": 97,
-     "_prev": null
+     "_prev": 97
     },
     {
      "key": "T13212",
@@ -4190,7 +4190,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13212",
      "_rank": 98,
-     "_prev": null
+     "_prev": 98
     },
     {
      "key": "T12012",
@@ -4210,7 +4210,7 @@
      "jpGrowth": -63.3,
      "url": "https://openalex.org/topics/T12012",
      "_rank": 99,
-     "_prev": null
+     "_prev": 99
     },
     {
      "key": "T13179",
@@ -4230,7 +4230,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13179",
      "_rank": 100,
-     "_prev": null
+     "_prev": 100
     }
    ],
    "sort": {
@@ -4337,7 +4337,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11695",
      "_rank": 1,
-     "_prev": null
+     "_prev": 1
     },
     {
      "key": "T12455",
@@ -4357,7 +4357,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12455",
      "_rank": 2,
-     "_prev": null
+     "_prev": 2
     },
     {
      "key": "T12618",
@@ -4377,7 +4377,7 @@
      "jpGrowth": 34.9,
      "url": "https://openalex.org/topics/T12618",
      "_rank": 3,
-     "_prev": 55
+     "_prev": 3
     },
     {
      "key": "T12837",
@@ -4397,7 +4397,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12837",
      "_rank": 4,
-     "_prev": null
+     "_prev": 4
     },
     {
      "key": "T13015",
@@ -4417,7 +4417,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13015",
      "_rank": 5,
-     "_prev": null
+     "_prev": 5
     },
     {
      "key": "T13168",
@@ -4437,7 +4437,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13168",
      "_rank": 6,
-     "_prev": null
+     "_prev": 6
     },
     {
      "key": "T13322",
@@ -4457,7 +4457,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13322",
      "_rank": 7,
-     "_prev": null
+     "_prev": 7
     },
     {
      "key": "T14473",
@@ -4477,7 +4477,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14473",
      "_rank": 8,
-     "_prev": null
+     "_prev": 8
     },
     {
      "key": "T11528",
@@ -4497,7 +4497,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11528",
      "_rank": 9,
-     "_prev": null
+     "_prev": 9
     },
     {
      "key": "T11974",
@@ -4517,7 +4517,7 @@
      "jpGrowth": 0,
      "url": "https://openalex.org/topics/T11974",
      "_rank": 10,
-     "_prev": 46
+     "_prev": 10
     },
     {
      "key": "T12568",
@@ -4537,7 +4537,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12568",
      "_rank": 11,
-     "_prev": null
+     "_prev": 11
     },
     {
      "key": "T10895",
@@ -4557,7 +4557,7 @@
      "jpGrowth": 42.1,
      "url": "https://openalex.org/topics/T10895",
      "_rank": 12,
-     "_prev": 50
+     "_prev": 12
     },
     {
      "key": "T11836",
@@ -4577,7 +4577,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11836",
      "_rank": 13,
-     "_prev": null
+     "_prev": 13
     },
     {
      "key": "T12359",
@@ -4597,7 +4597,7 @@
      "jpGrowth": -43.3,
      "url": "https://openalex.org/topics/T12359",
      "_rank": 14,
-     "_prev": null
+     "_prev": 14
     },
     {
      "key": "T13433",
@@ -4617,7 +4617,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13433",
      "_rank": 15,
-     "_prev": null
+     "_prev": 15
     },
     {
      "key": "T14049",
@@ -4637,7 +4637,7 @@
      "jpGrowth": -17.9,
      "url": "https://openalex.org/topics/T14049",
      "_rank": 16,
-     "_prev": 56
+     "_prev": 16
     },
     {
      "key": "T12115",
@@ -4657,7 +4657,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12115",
      "_rank": 17,
-     "_prev": null
+     "_prev": 17
     },
     {
      "key": "T13153",
@@ -4677,7 +4677,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13153",
      "_rank": 18,
-     "_prev": null
+     "_prev": 18
     },
     {
      "key": "T13386",
@@ -4697,7 +4697,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13386",
      "_rank": 19,
-     "_prev": null
+     "_prev": 19
     },
     {
      "key": "T13484",
@@ -4717,7 +4717,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13484",
      "_rank": 20,
-     "_prev": null
+     "_prev": 20
     },
     {
      "key": "T13958",
@@ -4737,7 +4737,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13958",
      "_rank": 21,
-     "_prev": null
+     "_prev": 21
     },
     {
      "key": "T12234",
@@ -4757,7 +4757,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12234",
      "_rank": 22,
-     "_prev": 47
+     "_prev": 22
     },
     {
      "key": "T13008",
@@ -4777,7 +4777,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13008",
      "_rank": 23,
-     "_prev": null
+     "_prev": 23
     },
     {
      "key": "T13215",
@@ -4797,7 +4797,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13215",
      "_rank": 24,
-     "_prev": null
+     "_prev": 24
     },
     {
      "key": "T13034",
@@ -4817,7 +4817,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13034",
      "_rank": 25,
-     "_prev": null
+     "_prev": 25
     },
     {
      "key": "T12014",
@@ -4837,7 +4837,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12014",
      "_rank": 26,
-     "_prev": null
+     "_prev": 26
     },
     {
      "key": "T12516",
@@ -4857,7 +4857,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12516",
      "_rank": 27,
-     "_prev": null
+     "_prev": 27
     },
     {
      "key": "T13705",
@@ -4877,7 +4877,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13705",
      "_rank": 28,
-     "_prev": null
+     "_prev": 28
     },
     {
      "key": "T14301",
@@ -4897,7 +4897,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14301",
      "_rank": 29,
-     "_prev": null
+     "_prev": 29
     },
     {
      "key": "T14441",
@@ -4917,7 +4917,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14441",
      "_rank": 30,
-     "_prev": null
+     "_prev": 30
     },
     {
      "key": "T13474",
@@ -4937,7 +4937,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13474",
      "_rank": 31,
-     "_prev": null
+     "_prev": 31
     },
     {
      "key": "T10089",
@@ -4957,7 +4957,7 @@
      "jpGrowth": 7.8,
      "url": "https://openalex.org/topics/T10089",
      "_rank": 32,
-     "_prev": 11
+     "_prev": 32
     },
     {
      "key": "T13125",
@@ -4977,7 +4977,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13125",
      "_rank": 33,
-     "_prev": null
+     "_prev": 33
     },
     {
      "key": "T13422",
@@ -4997,7 +4997,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13422",
      "_rank": 34,
-     "_prev": null
+     "_prev": 34
     },
     {
      "key": "T13894",
@@ -5017,7 +5017,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13894",
      "_rank": 35,
-     "_prev": null
+     "_prev": 35
     },
     {
      "key": "T14111",
@@ -5037,7 +5037,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14111",
      "_rank": 36,
-     "_prev": null
+     "_prev": 36
     },
     {
      "key": "T10464",
@@ -5057,7 +5057,7 @@
      "jpGrowth": 16.7,
      "url": "https://openalex.org/topics/T10464",
      "_rank": 37,
-     "_prev": null
+     "_prev": 37
     },
     {
      "key": "T12828",
@@ -5077,7 +5077,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12828",
      "_rank": 38,
-     "_prev": null
+     "_prev": 38
     },
     {
      "key": "T12949",
@@ -5097,7 +5097,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12949",
      "_rank": 39,
-     "_prev": null
+     "_prev": 39
     },
     {
      "key": "T13268",
@@ -5117,7 +5117,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13268",
      "_rank": 40,
-     "_prev": null
+     "_prev": 40
     },
     {
      "key": "T13621",
@@ -5137,7 +5137,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13621",
      "_rank": 41,
-     "_prev": null
+     "_prev": 41
     },
     {
      "key": "T10385",
@@ -5157,7 +5157,7 @@
      "jpGrowth": -6.6,
      "url": "https://openalex.org/topics/T10385",
      "_rank": 42,
-     "_prev": null
+     "_prev": 42
     },
     {
      "key": "T12448",
@@ -5177,7 +5177,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12448",
      "_rank": 43,
-     "_prev": null
+     "_prev": 43
     },
     {
      "key": "T12607",
@@ -5197,7 +5197,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12607",
      "_rank": 44,
-     "_prev": null
+     "_prev": 44
     },
     {
      "key": "T12630",
@@ -5217,7 +5217,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12630",
      "_rank": 45,
-     "_prev": null
+     "_prev": 45
     },
     {
      "key": "T13670",
@@ -5237,7 +5237,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13670",
      "_rank": 46,
-     "_prev": null
+     "_prev": 46
     },
     {
      "key": "T14047",
@@ -5257,7 +5257,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14047",
      "_rank": 47,
-     "_prev": null
+     "_prev": 47
     },
     {
      "key": "T11960",
@@ -5277,7 +5277,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11960",
      "_rank": 48,
-     "_prev": null
+     "_prev": 48
     },
     {
      "key": "T13766",
@@ -5297,7 +5297,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13766",
      "_rank": 49,
-     "_prev": null
+     "_prev": 49
     },
     {
      "key": "T13922",
@@ -5317,7 +5317,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13922",
      "_rank": 50,
-     "_prev": null
+     "_prev": 50
     },
     {
      "key": "T14228",
@@ -5337,7 +5337,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14228",
      "_rank": 51,
-     "_prev": null
+     "_prev": 51
     },
     {
      "key": "T14160",
@@ -5357,7 +5357,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14160",
      "_rank": 52,
-     "_prev": null
+     "_prev": 52
     },
     {
      "key": "T14500",
@@ -5377,7 +5377,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14500",
      "_rank": 53,
-     "_prev": null
+     "_prev": 53
     },
     {
      "key": "T13628",
@@ -5397,7 +5397,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13628",
      "_rank": 54,
-     "_prev": null
+     "_prev": 54
     },
     {
      "key": "T14521",
@@ -5417,7 +5417,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14521",
      "_rank": 55,
-     "_prev": 60
+     "_prev": 55
     },
     {
      "key": "T10332",
@@ -5437,7 +5437,7 @@
      "jpGrowth": 0,
      "url": "https://openalex.org/topics/T10332",
      "_rank": 56,
-     "_prev": 25
+     "_prev": 56
     },
     {
      "key": "T12347",
@@ -5457,7 +5457,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12347",
      "_rank": 57,
-     "_prev": null
+     "_prev": 57
     },
     {
      "key": "T13145",
@@ -5477,7 +5477,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13145",
      "_rank": 58,
-     "_prev": null
+     "_prev": 58
     },
     {
      "key": "T13260",
@@ -5497,7 +5497,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13260",
      "_rank": 59,
-     "_prev": null
+     "_prev": 59
     },
     {
      "key": "T12364",
@@ -5517,7 +5517,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12364",
      "_rank": 60,
-     "_prev": null
+     "_prev": 60
     }
    ],
    "minRows": 3,
@@ -5637,7 +5637,7 @@
      "jpGrowth": -14.6,
      "url": "https://openalex.org/topics/T12159",
      "_rank": 1,
-     "_prev": null
+     "_prev": 1
     },
     {
      "key": "T10681",
@@ -5657,7 +5657,7 @@
      "jpGrowth": 39.5,
      "url": "https://openalex.org/topics/T10681",
      "_rank": 2,
-     "_prev": null
+     "_prev": 2
     },
     {
      "key": "T11089",
@@ -5677,7 +5677,7 @@
      "jpGrowth": 9.7,
      "url": "https://openalex.org/topics/T11089",
      "_rank": 3,
-     "_prev": null
+     "_prev": 3
     },
     {
      "key": "T14146",
@@ -5697,7 +5697,7 @@
      "jpGrowth": -11.5,
      "url": "https://openalex.org/topics/T14146",
      "_rank": 4,
-     "_prev": null
+     "_prev": 4
     },
     {
      "key": "T10696",
@@ -5717,7 +5717,7 @@
      "jpGrowth": 13.5,
      "url": "https://openalex.org/topics/T10696",
      "_rank": 5,
-     "_prev": null
+     "_prev": 5
     },
     {
      "key": "T12236",
@@ -5737,7 +5737,7 @@
      "jpGrowth": 30.4,
      "url": "https://openalex.org/topics/T12236",
      "_rank": 6,
-     "_prev": null
+     "_prev": 6
     },
     {
      "key": "T12039",
@@ -5757,7 +5757,7 @@
      "jpGrowth": 22.6,
      "url": "https://openalex.org/topics/T12039",
      "_rank": 7,
-     "_prev": null
+     "_prev": 7
     },
     {
      "key": "T10619",
@@ -5777,7 +5777,7 @@
      "jpGrowth": 1.1,
      "url": "https://openalex.org/topics/T10619",
      "_rank": 8,
-     "_prev": null
+     "_prev": 8
     },
     {
      "key": "T12055",
@@ -5797,7 +5797,7 @@
      "jpGrowth": -21.4,
      "url": "https://openalex.org/topics/T12055",
      "_rank": 9,
-     "_prev": null
+     "_prev": 9
     },
     {
      "key": "T11682",
@@ -5817,7 +5817,7 @@
      "jpGrowth": 38.1,
      "url": "https://openalex.org/topics/T11682",
      "_rank": 10,
-     "_prev": null
+     "_prev": 10
     },
     {
      "key": "T13889",
@@ -5837,7 +5837,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13889",
      "_rank": 11,
-     "_prev": null
+     "_prev": 11
     },
     {
      "key": "T12747",
@@ -5857,7 +5857,7 @@
      "jpGrowth": -27.4,
      "url": "https://openalex.org/topics/T12747",
      "_rank": 12,
-     "_prev": null
+     "_prev": 12
     },
     {
      "key": "T11298",
@@ -5877,7 +5877,7 @@
      "jpGrowth": -11.5,
      "url": "https://openalex.org/topics/T11298",
      "_rank": 13,
-     "_prev": null
+     "_prev": 13
     },
     {
      "key": "T12453",
@@ -5897,7 +5897,7 @@
      "jpGrowth": 15.4,
      "url": "https://openalex.org/topics/T12453",
      "_rank": 14,
-     "_prev": null
+     "_prev": 14
     },
     {
      "key": "T11576",
@@ -5917,7 +5917,7 @@
      "jpGrowth": 3.4,
      "url": "https://openalex.org/topics/T11576",
      "_rank": 15,
-     "_prev": null
+     "_prev": 15
     },
     {
      "key": "T11364",
@@ -5937,7 +5937,7 @@
      "jpGrowth": 3.5,
      "url": "https://openalex.org/topics/T11364",
      "_rank": 16,
-     "_prev": null
+     "_prev": 16
     },
     {
      "key": "T11323",
@@ -5957,7 +5957,7 @@
      "jpGrowth": 30.7,
      "url": "https://openalex.org/topics/T11323",
      "_rank": 17,
-     "_prev": null
+     "_prev": 17
     },
     {
      "key": "T12212",
@@ -5977,7 +5977,7 @@
      "jpGrowth": 14.3,
      "url": "https://openalex.org/topics/T12212",
      "_rank": 18,
-     "_prev": null
+     "_prev": 18
     },
     {
      "key": "T10477",
@@ -5997,7 +5997,7 @@
      "jpGrowth": 20.9,
      "url": "https://openalex.org/topics/T10477",
      "_rank": 19,
-     "_prev": null
+     "_prev": 19
     },
     {
      "key": "T10417",
@@ -6017,7 +6017,7 @@
      "jpGrowth": 5.9,
      "url": "https://openalex.org/topics/T10417",
      "_rank": 20,
-     "_prev": null
+     "_prev": 20
     },
     {
      "key": "T10602",
@@ -6037,7 +6037,7 @@
      "jpGrowth": 47.3,
      "url": "https://openalex.org/topics/T10602",
      "_rank": 21,
-     "_prev": null
+     "_prev": 21
     },
     {
      "key": "T11338",
@@ -6057,7 +6057,7 @@
      "jpGrowth": 11.7,
      "url": "https://openalex.org/topics/T11338",
      "_rank": 22,
-     "_prev": null
+     "_prev": 22
     },
     {
      "key": "T11402",
@@ -6077,7 +6077,7 @@
      "jpGrowth": 5.8,
      "url": "https://openalex.org/topics/T11402",
      "_rank": 23,
-     "_prev": null
+     "_prev": 23
     },
     {
      "key": "T11527",
@@ -6097,7 +6097,7 @@
      "jpGrowth": 28.5,
      "url": "https://openalex.org/topics/T11527",
      "_rank": 24,
-     "_prev": null
+     "_prev": 24
     },
     {
      "key": "T10914",
@@ -6117,7 +6117,7 @@
      "jpGrowth": -19.6,
      "url": "https://openalex.org/topics/T10914",
      "_rank": 25,
-     "_prev": null
+     "_prev": 25
     },
     {
      "key": "T10903",
@@ -6137,7 +6137,7 @@
      "jpGrowth": -9.2,
      "url": "https://openalex.org/topics/T10903",
      "_rank": 26,
-     "_prev": null
+     "_prev": 26
     },
     {
      "key": "T11198",
@@ -6157,7 +6157,7 @@
      "jpGrowth": 15.2,
      "url": "https://openalex.org/topics/T11198",
      "_rank": 27,
-     "_prev": null
+     "_prev": 27
     },
     {
      "key": "T11131",
@@ -6177,7 +6177,7 @@
      "jpGrowth": 28.6,
      "url": "https://openalex.org/topics/T11131",
      "_rank": 28,
-     "_prev": null
+     "_prev": 28
     },
     {
      "key": "T10420",
@@ -6197,7 +6197,7 @@
      "jpGrowth": 3.8,
      "url": "https://openalex.org/topics/T10420",
      "_rank": 29,
-     "_prev": null
+     "_prev": 29
     },
     {
      "key": "T10049",
@@ -6217,7 +6217,7 @@
      "jpGrowth": 24.4,
      "url": "https://openalex.org/topics/T10049",
      "_rank": 30,
-     "_prev": null
+     "_prev": 30
     },
     {
      "key": "T10789",
@@ -6237,7 +6237,7 @@
      "jpGrowth": 2.6,
      "url": "https://openalex.org/topics/T10789",
      "_rank": 31,
-     "_prev": null
+     "_prev": 31
     },
     {
      "key": "T11408",
@@ -6257,7 +6257,7 @@
      "jpGrowth": 3.3,
      "url": "https://openalex.org/topics/T11408",
      "_rank": 32,
-     "_prev": null
+     "_prev": 32
     },
     {
      "key": "T11358",
@@ -6277,7 +6277,7 @@
      "jpGrowth": 13.3,
      "url": "https://openalex.org/topics/T11358",
      "_rank": 33,
-     "_prev": null
+     "_prev": 33
     },
     {
      "key": "T11687",
@@ -6297,7 +6297,7 @@
      "jpGrowth": -18.2,
      "url": "https://openalex.org/topics/T11687",
      "_rank": 34,
-     "_prev": null
+     "_prev": 34
     },
     {
      "key": "T11067",
@@ -6317,7 +6317,7 @@
      "jpGrowth": 12.2,
      "url": "https://openalex.org/topics/T11067",
      "_rank": 35,
-     "_prev": null
+     "_prev": 35
     },
     {
      "key": "T11029",
@@ -6337,7 +6337,7 @@
      "jpGrowth": 86.7,
      "url": "https://openalex.org/topics/T11029",
      "_rank": 36,
-     "_prev": null
+     "_prev": 36
     },
     {
      "key": "T11316",
@@ -6357,7 +6357,7 @@
      "jpGrowth": 28.1,
      "url": "https://openalex.org/topics/T11316",
      "_rank": 37,
-     "_prev": null
+     "_prev": 37
     },
     {
      "key": "T10478",
@@ -6377,7 +6377,7 @@
      "jpGrowth": 66.9,
      "url": "https://openalex.org/topics/T10478",
      "_rank": 38,
-     "_prev": null
+     "_prev": 38
     },
     {
      "key": "T13800",
@@ -6397,7 +6397,7 @@
      "jpGrowth": -12.2,
      "url": "https://openalex.org/topics/T13800",
      "_rank": 39,
-     "_prev": null
+     "_prev": 39
     },
     {
      "key": "T10413",
@@ -6417,7 +6417,7 @@
      "jpGrowth": 36.8,
      "url": "https://openalex.org/topics/T10413",
      "_rank": 40,
-     "_prev": null
+     "_prev": 40
     },
     {
      "key": "T10847",
@@ -6437,7 +6437,7 @@
      "jpGrowth": 39.1,
      "url": "https://openalex.org/topics/T10847",
      "_rank": 41,
-     "_prev": null
+     "_prev": 41
     },
     {
      "key": "T11803",
@@ -6457,7 +6457,7 @@
      "jpGrowth": 58,
      "url": "https://openalex.org/topics/T11803",
      "_rank": 42,
-     "_prev": null
+     "_prev": 42
     },
     {
      "key": "T10232",
@@ -6477,7 +6477,7 @@
      "jpGrowth": -3.9,
      "url": "https://openalex.org/topics/T10232",
      "_rank": 43,
-     "_prev": null
+     "_prev": 43
     },
     {
      "key": "T12748",
@@ -6497,7 +6497,7 @@
      "jpGrowth": 33.3,
      "url": "https://openalex.org/topics/T12748",
      "_rank": 44,
-     "_prev": null
+     "_prev": 44
     },
     {
      "key": "T10231",
@@ -6517,7 +6517,7 @@
      "jpGrowth": 22,
      "url": "https://openalex.org/topics/T10231",
      "_rank": 45,
-     "_prev": null
+     "_prev": 45
     },
     {
      "key": "T13878",
@@ -6537,7 +6537,7 @@
      "jpGrowth": 28.6,
      "url": "https://openalex.org/topics/T13878",
      "_rank": 46,
-     "_prev": null
+     "_prev": 46
     },
     {
      "key": "T10923",
@@ -6557,7 +6557,7 @@
      "jpGrowth": 31.1,
      "url": "https://openalex.org/topics/T10923",
      "_rank": 47,
-     "_prev": null
+     "_prev": 47
     },
     {
      "key": "T11271",
@@ -6577,7 +6577,7 @@
      "jpGrowth": 24,
      "url": "https://openalex.org/topics/T11271",
      "_rank": 48,
-     "_prev": null
+     "_prev": 48
     },
     {
      "key": "T10472",
@@ -6597,7 +6597,7 @@
      "jpGrowth": 44.2,
      "url": "https://openalex.org/topics/T10472",
      "_rank": 49,
-     "_prev": null
+     "_prev": 49
     },
     {
      "key": "T11892",
@@ -6617,7 +6617,7 @@
      "jpGrowth": 7.5,
      "url": "https://openalex.org/topics/T11892",
      "_rank": 50,
-     "_prev": null
+     "_prev": 50
     },
     {
      "key": "T11217",
@@ -6637,7 +6637,7 @@
      "jpGrowth": 12.5,
      "url": "https://openalex.org/topics/T11217",
      "_rank": 51,
-     "_prev": null
+     "_prev": 51
     },
     {
      "key": "T12166",
@@ -6657,7 +6657,7 @@
      "jpGrowth": 32.3,
      "url": "https://openalex.org/topics/T12166",
      "_rank": 52,
-     "_prev": null
+     "_prev": 52
     },
     {
      "key": "T11808",
@@ -6677,7 +6677,7 @@
      "jpGrowth": 6.3,
      "url": "https://openalex.org/topics/T11808",
      "_rank": 53,
-     "_prev": null
+     "_prev": 53
     },
     {
      "key": "T10618",
@@ -6697,7 +6697,7 @@
      "jpGrowth": 14.6,
      "url": "https://openalex.org/topics/T10618",
      "_rank": 54,
-     "_prev": null
+     "_prev": 54
     },
     {
      "key": "T10736",
@@ -6717,7 +6717,7 @@
      "jpGrowth": 26.9,
      "url": "https://openalex.org/topics/T10736",
      "_rank": 55,
-     "_prev": null
+     "_prev": 55
     },
     {
      "key": "T10093",
@@ -6737,7 +6737,7 @@
      "jpGrowth": 25.5,
      "url": "https://openalex.org/topics/T10093",
      "_rank": 56,
-     "_prev": null
+     "_prev": 56
     },
     {
      "key": "T12992",
@@ -6757,7 +6757,7 @@
      "jpGrowth": -0.9,
      "url": "https://openalex.org/topics/T12992",
      "_rank": 57,
-     "_prev": null
+     "_prev": 57
     },
     {
      "key": "T11985",
@@ -6777,7 +6777,7 @@
      "jpGrowth": 60,
      "url": "https://openalex.org/topics/T11985",
      "_rank": 58,
-     "_prev": null
+     "_prev": 58
     },
     {
      "key": "T10335",
@@ -6797,7 +6797,7 @@
      "jpGrowth": 4,
      "url": "https://openalex.org/topics/T10335",
      "_rank": 59,
-     "_prev": null
+     "_prev": 59
     },
     {
      "key": "T11518",
@@ -6817,7 +6817,7 @@
      "jpGrowth": 43.2,
      "url": "https://openalex.org/topics/T11518",
      "_rank": 60,
-     "_prev": null
+     "_prev": 60
     }
    ],
    "sort": {
