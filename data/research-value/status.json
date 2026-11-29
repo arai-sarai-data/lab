@@ -1,0 +1,11 @@
+{
+ "id": "research-value",
+ "ok": false,
+ "at": "2026-11-29T05:06:43.576Z",
+ "error": "HTTP 401: {\"error\":\"API key required for cursor paging\",\"message\":\"Paging past the first page with cursor= needs a free API key. An AI agent can get one for its user in one call: POST https://api.openalex.org/a",
+ "calls": 2,
+ "costUsd": 0.0001,
+ "errors": [
+  "https://api.openalex.org/works?filter=publication_year%3A2024&group_by=authorships.countries&per_page=100&cursor=IkpNIg%3D%3D&mailto=arai-sarai-data%40proton.me → HTTP 401: {\"error\":\"API key required for cursor paging\",\"message\":\"Paging past the first page with cursor= needs a free API key. An AI agent can get one for its user in one call: POST https://api.openalex.org/a"
+ ]
+}
