@@ -53,13 +53,14 @@ export async function loadSites() {
 
 async function doCollect(sites) {
   for (const s of sites) {
-    if (MISSING && fs.existsSync(path.join(DATA, s.meta.id, 'raw.json'))) continue;
+    // --missing：データが無いか、データの形（meta.dataVersion）が変わったサイトだけ集める
+    if (MISSING && (readJSON(path.join(DATA, s.meta.id, 'raw.json'))?.dataVersion ?? 0) === (s.meta.dataVersion ?? 1)) continue;
     const id = s.meta.id, st = { id, ok: false, at: new Date().toISOString() };
     const before = { calls: stats.calls, cost: stats.costUsd, errs: stats.errors.length };
     try {
       log('collect', id);
       const raw = MOCK && s.mock ? await s.mock() : await s.collect();
-      writeJSON(path.join(DATA, id, 'raw.json'), { collectedAt: st.at, raw });
+      writeJSON(path.join(DATA, id, 'raw.json'), { collectedAt: st.at, dataVersion: s.meta.dataVersion ?? 1, raw });
       st.ok = true;
     } catch (e) {
       st.error = String(e.message || e).slice(0, 500);
@@ -121,7 +122,13 @@ async function doBuild(sites) {
     const rawFile = readJSON(path.join(DATA, id, 'raw.json'));
     if (!rawFile) { log('build skip（データなし）', id); continue; }
     let out;
-    try { out = s.build(rawFile.raw); } catch (e) { log('build FAILED', id, e.message); writeJSON(path.join(DATA, id, 'build-error.json'), { at: new Date().toISOString(), error: String(e.stack || e) }); continue; }
+    try { out = s.build(rawFile.raw); } catch (e) {
+      log('build FAILED', id, e.message);
+      writeJSON(path.join(DATA, id, 'build-error.json'), { at: new Date().toISOString(), error: String(e.stack || e) });
+      qual.sites[id] = { ok: false, score: 0, errors: 1, warns: 0, findings: [{ level: 'error', msg: `ページを作れなかった: ${e.message}` }], collectedAt: rawFile.collectedAt };
+      continue;
+    }
+    fs.rmSync(path.join(DATA, id, 'build-error.json'), { force: true });
     const prevSnap = readJSON(path.join(DATA, id, 'snapshot.json'));
     const samePrev = prevSnap && prevSnap.collectedAt !== rawFile.collectedAt ? prevSnap : readJSON(path.join(DATA, id, 'snapshot-prev.json'));
     for (const v of out.views) rankRows(v, samePrev?.views?.find(p => p.id === v.id));

@@ -27,11 +27,11 @@ export function checkSite({ site, rawFile, out, prev, status, LANGS }) {
     for (const c of v.columns.filter(c => c.type === 'num' || c.type === 'pct')) {
       const vals = v.rows.map(r => r[c.key]);
       const nulls = vals.filter(x => x == null || !isFinite(x)).length;
-      if (n && nulls / n > 0.3) add('warn', `「${v.title.ja}」の「${c.label.ja}」が ${Math.round(nulls / n * 100)}% 空欄`);
+      if (n && c.key === v.sort.key && nulls / n > 0.3) add('warn', `「${v.title.ja}」の「${c.label.ja}」が ${Math.round(nulls / n * 100)}% 空欄`);
       const ok = vals.filter(x => x != null && isFinite(x));
       if (c.type === 'pct' && !c.signed && ok.some(x => x < 0 || x > 100)) add('error', `「${c.label.ja}」に0〜100%の範囲外の値`);
       // 極端な値（上位が中央値の何十倍か）→ 小さな分母によるゆがみを疑う
-      if (ok.length >= 10 && c.key === v.sort.key) {
+      if (ok.length >= 10 && c.key === v.sort.key && !c.noOutlier) {  // noOutlier：もともと偏りが大きい総数の列
         const md = med(ok.map(Math.abs)), q3 = q(ok, 0.75), q1 = q(ok, 0.25), iqr = q3 - q1;
         const extreme = ok.filter(x => iqr > 0 && (x > q3 + 8 * iqr || x < q1 - 8 * iqr));
         if (extreme.length) add('warn', `「${v.title.ja}」の並べ替え列に極端な値が ${extreme.length} 件（中央値 ${md}、最大 ${Math.max(...ok)}）。分母が小さすぎないか確認`);
