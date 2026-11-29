@@ -6,6 +6,7 @@ const L = (ja, en, zh, ko, es) => ({ ja, en, zh, ko, es });
 export const meta = {
   id: 'research-value',
   order: 20,
+  dataVersion: 2,
   title: L('研究のコスパ 世界ランキング', 'Research Bang for the Buck: World Ranking', '科研性价比 世界排名', '연구 가성비 세계 순위', 'Rendimiento de la investigación: ranking mundial'),
   tagline: L(
     '研究費1ドルあたり、研究者1人あたり、人口あたりで、どの国がいちばん論文を出し、よく引用され、無料で公開しているか。',
@@ -18,21 +19,22 @@ export const meta = {
     { name: 'World Bank Open Data (CC BY 4.0)', url: 'https://data.worldbank.org/' },
   ],
   method: L(
-    '論文数は OpenAlex で著者の所属国ごとに数えた（共著は各国に1本ずつ数える方式）。研究費は世界銀行の「研究開発費の対GDP比」×「GDP（米ドル）」、研究者数は「人口100万人あたり研究者数」×人口で、各国で最新の年の値を使う。よく引用される論文の割合は、論文の分野と年をそろえた被引用数で上位10%に入る論文の割合（引用が集まるまで時間がかかるため3年前の論文で数える）。論文2,000本未満の国は除く。比率がゆがまないよう、研究費あたりは研究費が年10億ドル以上、研究者あたりは研究者が5,000人以上で、どちらも統計が5年以内の国だけを順位に入れる。',
-    'Papers are counted by author country in OpenAlex (full counting: a co-authored paper counts once for each country). R&D spending = World Bank “R&D expenditure (% of GDP)” × GDP (current US$); researchers = “researchers per million people” × population, latest available year per country. Highly cited share = share of papers in the top 10% by field- and year-normalised citations, measured on papers from three years earlier so citations can accumulate. Countries with fewer than 2,000 papers are excluded. To avoid distorted ratios, per-dollar rankings include only countries spending at least US$1bn a year on R&D, and per-researcher rankings only those with at least 5,000 researchers, in both cases with statistics no older than five years.',
-    '论文数按 OpenAlex 中作者所属国家统计（合著论文对每个国家各计1篇）。研发经费＝世界银行“研发支出占GDP比例”×GDP（现价美元）；研究人员＝“每百万人研究人员数”×人口，取各国最新年份。高被引比例＝按领域和年份标准化的被引次数位于前10%的论文比例（为积累引用，使用三年前的论文）。论文少于2,000篇的国家不计入。为避免比例失真，按经费排名仅含年研发经费10亿美元以上的国家，按研究人员排名仅含研究人员5,000人以上的国家，且统计均在5年以内。',
-    '논문 수는 OpenAlex에서 저자 소속 국가별로 셌습니다(공저 논문은 각 나라에 1편씩). 연구비 = 세계은행 “연구개발비 GDP 대비 비율” × GDP(미 달러), 연구자 수 = “인구 100만 명당 연구자 수” × 인구, 나라별 최신 연도 값. 고인용 비율은 분야·연도를 맞춘 피인용 상위 10% 논문의 비율(인용이 쌓이도록 3년 전 논문 기준). 논문 2,000편 미만 국가는 제외. 비율 왜곡을 막기 위해 연구비당 순위는 연구비 연 10억 달러 이상, 연구자당 순위는 연구자 5,000명 이상이며 통계가 5년 이내인 나라만 넣습니다.',
-    'Los artículos se cuentan por país del autor en OpenAlex (recuento completo: un artículo en coautoría cuenta una vez por país). Gasto en I+D = «Gasto en I+D (% del PIB)» del Banco Mundial × PIB (US$ corrientes); investigadores = «investigadores por millón de habitantes» × población, último año disponible. Cuota muy citada = proporción de artículos en el 10% superior por citas normalizadas por campo y año, medida en artículos de hace tres años. Se excluyen los países con menos de 2.000 artículos. Para evitar ratios distorsionados, la clasificación por dólar solo incluye países que gastan al menos 1.000 M US$ al año en I+D, y la de investigadores solo los que tienen al menos 5.000, en ambos casos con estadísticas de hace cinco años como máximo.'),
+    '論文数は OpenAlex の論文（type:article）を著者の所属国ごとに数えた（共著は各国に1本ずつ数える方式）。研究費は世界銀行の「研究開発費の対GDP比」×「GDP（米ドル）」、研究者数は「人口100万人あたり研究者数」×人口で、各国で最新の年の値を使う。よく引用される論文の割合は、論文の分野と年をそろえた被引用数で上位10%に入る論文の割合（引用が集まるまで時間がかかるため3年前の論文で数える）。論文2,000本未満の国は除く。比率がゆがまないよう、研究費あたりは研究費が年10億ドル以上、研究者あたりは研究者が5,000人以上で、どちらも統計が5年以内の国だけを順位に入れる。',
+    'Articles (OpenAlex type:article) are counted by author country (full counting: a co-authored paper counts once for each country). R&D spending = World Bank “R&D expenditure (% of GDP)” × GDP (current US$); researchers = “researchers per million people” × population, latest available year per country. Highly cited share = share of papers in the top 10% by field- and year-normalised citations, measured on papers from three years earlier so citations can accumulate. Countries with fewer than 2,000 papers are excluded. To avoid distorted ratios, per-dollar rankings include only countries spending at least US$1bn a year on R&D, and per-researcher rankings only those with at least 5,000 researchers, in both cases with statistics no older than five years.',
+    '论文数按 OpenAlex 中的论文（type:article）以作者所属国家统计（合著论文对每个国家各计1篇）。研发经费＝世界银行“研发支出占GDP比例”×GDP（现价美元）；研究人员＝“每百万人研究人员数”×人口，取各国最新年份。高被引比例＝按领域和年份标准化的被引次数位于前10%的论文比例（为积累引用，使用三年前的论文）。论文少于2,000篇的国家不计入。为避免比例失真，按经费排名仅含年研发经费10亿美元以上的国家，按研究人员排名仅含研究人员5,000人以上的国家，且统计均在5年以内。',
+    '논문 수는 OpenAlex의 논문(type:article)을 저자 소속 국가별로 셌습니다(공저 논문은 각 나라에 1편씩). 연구비 = 세계은행 “연구개발비 GDP 대비 비율” × GDP(미 달러), 연구자 수 = “인구 100만 명당 연구자 수” × 인구, 나라별 최신 연도 값. 고인용 비율은 분야·연도를 맞춘 피인용 상위 10% 논문의 비율(인용이 쌓이도록 3년 전 논문 기준). 논문 2,000편 미만 국가는 제외. 비율 왜곡을 막기 위해 연구비당 순위는 연구비 연 10억 달러 이상, 연구자당 순위는 연구자 5,000명 이상이며 통계가 5년 이내인 나라만 넣습니다.',
+    'Los artículos (OpenAlex type:article) se cuentan por país del autor (recuento completo: un artículo en coautoría cuenta una vez por país). Gasto en I+D = «Gasto en I+D (% del PIB)» del Banco Mundial × PIB (US$ corrientes); investigadores = «investigadores por millón de habitantes» × población, último año disponible. Cuota muy citada = proporción de artículos en el 10% superior por citas normalizadas por campo y año, medida en artículos de hace tres años. Se excluyen los países con menos de 2.000 artículos. Para evitar ratios distorsionados, la clasificación por dólar solo incluye países que gastan al menos 1.000 M US$ al año en I+D, y la de investigadores solo los que tienen al menos 5.000, en ambos casos con estadísticas de hace cinco años como máximo.'),
 };
 
 export async function collect() {
   const Y = new Date().getUTCFullYear() - 2;  // 論文数は登録がほぼ終わった年
   const YC = Y - 1;                           // 被引用は少し古い年（3年前）
   const g = async f => Object.fromEntries((await oaGroupAll(f, 'authorships.countries')).map(x => [x.key.split('/').pop(), x.count]));
-  log('papers'); const papers = await g(`publication_year:${Y}`);
-  log('oa'); const oa = await g(`publication_year:${Y},open_access.is_oa:true`);
-  log('cited total'); const citedBase = await g(`publication_year:${YC},citation_normalized_percentile.value:>-1`);
-  log('top10'); const top10 = await g(`publication_year:${YC},citation_normalized_percentile.value:>0.9`);
+  const T = ',type:article';  // 論文だけに絞る
+  log('papers'); const papers = await g(`publication_year:${Y}${T}`);
+  log('oa'); const oa = await g(`publication_year:${Y}${T},open_access.is_oa:true`);
+  log('cited total'); const citedBase = await g(`publication_year:${YC}${T},citation_normalized_percentile.value:>-1`);
+  log('top10'); const top10 = await g(`publication_year:${YC}${T},citation_normalized_percentile.value:>0.9`);
   log('world bank');
   const pop = await worldBank('SP.POP.TOTL');
   const gdp = await worldBank('NY.GDP.MKTP.CD');
@@ -88,6 +90,15 @@ export function build(raw) {
       mk('volume', 'papers', L('論文の数', 'Total papers', '论文总数', '논문 수', 'Total de artículos'), L('著者の所属国ごとの論文数。', 'Papers by author country.', '按作者所属国家统计的论文数。', '저자 소속 국가별 논문 수.', 'Artículos por país del autor.')),
     ],
   };
+}
+
+// サイト固有の点検：世界全体のよく引用される割合は定義上ほぼ10%。大きく外れたら絞り込みの不具合を疑う
+export function selfCheck(out, add) {
+  const rows = out.views.find(x => x.id === 'top10').rows;
+  const tot = rows.reduce((s, r) => s + r.papers, 0), w = rows.reduce((s, r) => s + r.papers * r.top10, 0) / (tot || 1);
+  if (!(w > 5 && w < 20)) add('error', `よく引用される割合の加重平均が ${w.toFixed(1)}%（10%前後のはず）`);
+  const jp = out.views.find(x => x.id === 'volume').rows.find(r => r.country === 'JP');
+  if (!jp || jp.papers < 50000 || jp.papers > 400000) add('error', `日本の論文数 ${jp?.papers} は桁がおかしい`);
 }
 
 export function headlines(out, names) {

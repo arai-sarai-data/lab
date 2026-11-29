@@ -4,7 +4,7 @@ import { oaGroupAll, oaListAll, oaShort, ymd, monthsAgo, round, fieldI18n, log }
 export const meta = {
   id: 'research-trend',
   order: 10,
-  dataVersion: 2,
+  dataVersion: 3,
   title: {
     ja: 'いま伸びている研究、消えていく研究',
     en: 'Research on the Rise, Research Fading Away',
@@ -21,11 +21,11 @@ export const meta = {
   },
   sources: [{ name: 'OpenAlex (CC0)', url: 'https://openalex.org/' }],
   method: {
-    ja: '各論文の主テーマ（OpenAlex primary_topic）ごとに、直近12か月（2か月前まで）と、その前の12か月の論文数を数えて比べた。登録の遅れを避けるため直近2か月は除く。前の期間が300本未満のテーマは伸び率の順位から外す。公開APIの取得件数の上限で数が取れなかったテーマは0ではなく「不明」として順位に入れない。日本の割合は、著者に日本の機関が含まれる論文の割合。',
-    en: 'For each paper’s primary topic (OpenAlex primary_topic) we count papers in the latest 12 months (ending 2 months ago) and in the 12 months before. The last 2 months are excluded to avoid indexing lag. Topics with fewer than 300 papers in the earlier window are excluded from growth rankings. Topics whose counts could not be retrieved within the public API limits are treated as unknown, not zero, and left out. Japan share = share of papers with at least one Japan-based author institution.',
-    zh: '按每篇论文的主主题（OpenAlex primary_topic），统计最近12个月（截至2个月前）及其前12个月的论文数并比较。为避免收录延迟，排除最近2个月。前一期间少于300篇的主题不参与增长率排名。因公开API取数上限而无法获取的主题视为“未知”而非0，不参与排名。日本占比＝含日本机构作者的论文比例。',
-    ko: '각 논문의 주 주제(OpenAlex primary_topic)별로 최근 12개월(2개월 전까지)과 그 이전 12개월의 논문 수를 세어 비교했습니다. 등록 지연을 피하려고 최근 2개월은 제외합니다. 이전 기간 300편 미만 주제는 증가율 순위에서 제외합니다. 공개 API 조회 한도로 수를 얻지 못한 주제는 0이 아닌 ‘알 수 없음’으로 보고 순위에서 뺍니다. 일본 비율은 일본 기관 저자가 포함된 논문의 비율입니다.',
-    es: 'Para el tema principal de cada artículo (OpenAlex primary_topic) contamos los artículos de los últimos 12 meses (hasta hace 2 meses) y de los 12 meses anteriores. Se excluyen los 2 últimos meses por el retraso de indexación. Los temas con menos de 300 artículos en el periodo anterior no entran en las clasificaciones de crecimiento. Los temas cuyo recuento no pudo obtenerse dentro de los límites de la API pública se tratan como desconocidos, no como cero, y se excluyen. Cuota de Japón = proporción de artículos con al menos una institución japonesa.',
+    ja: '論文（OpenAlex の type:article）の主テーマ（OpenAlex primary_topic）ごとに、直近12か月（2か月前まで）と、その前の12か月の論文数を数えて比べた。登録の遅れを避けるため直近2か月は除く。前の期間が300本未満のテーマは伸び率の順位から外す。公開APIの取得件数の上限で数が取れなかったテーマは0ではなく「不明」として順位に入れない。日本の割合は、著者に日本の機関が含まれる論文の割合。',
+    en: 'For each article’s (OpenAlex type:article) primary topic (OpenAlex primary_topic) we count papers in the latest 12 months (ending 2 months ago) and in the 12 months before. The last 2 months are excluded to avoid indexing lag. Topics with fewer than 300 papers in the earlier window are excluded from growth rankings. Topics whose counts could not be retrieved within the public API limits are treated as unknown, not zero, and left out. Japan share = share of papers with at least one Japan-based author institution.',
+    zh: '按每篇论文（OpenAlex 的 type:article）的主主题（OpenAlex primary_topic），统计最近12个月（截至2个月前）及其前12个月的论文数并比较。为避免收录延迟，排除最近2个月。前一期间少于300篇的主题不参与增长率排名。因公开API取数上限而无法获取的主题视为“未知”而非0，不参与排名。日本占比＝含日本机构作者的论文比例。',
+    ko: '각 논문(OpenAlex type:article)의 주 주제(OpenAlex primary_topic)별로 최근 12개월(2개월 전까지)과 그 이전 12개월의 논문 수를 세어 비교했습니다. 등록 지연을 피하려고 최근 2개월은 제외합니다. 이전 기간 300편 미만 주제는 증가율 순위에서 제외합니다. 공개 API 조회 한도로 수를 얻지 못한 주제는 0이 아닌 ‘알 수 없음’으로 보고 순위에서 뺍니다. 일본 비율은 일본 기관 저자가 포함된 논문의 비율입니다.',
+    es: 'Para el tema principal de cada artículo (OpenAlex type:article) (OpenAlex primary_topic) contamos los artículos de los últimos 12 meses (hasta hace 2 meses) y de los 12 meses anteriores. Se excluyen los 2 últimos meses por el retraso de indexación. Los temas con menos de 300 artículos en el periodo anterior no entran en las clasificaciones de crecimiento. Los temas cuyo recuento no pudo obtenerse dentro de los límites de la API pública se tratan como desconocidos, no como cero, y se excluyen. Cuota de Japón = proporción de artículos con al menos una institución japonesa.',
   },
 };
 
@@ -34,8 +34,9 @@ export async function collect() {
   const w = { aFrom: ymd(monthsAgo(26, now)), aTo: ymd(monthsAgo(14, now)), bFrom: ymd(monthsAgo(14, now)), bTo: ymd(monthsAgo(2, now)) };
   // 期間の境目の重複を避ける：A は bFrom の前日まで
   const aToD = new Date(w.bFrom); aToD.setUTCDate(aToD.getUTCDate() - 1); w.aTo = ymd(aToD);
-  const fA = `from_publication_date:${w.aFrom},to_publication_date:${w.aTo}`;
-  const fB = `from_publication_date:${w.bFrom},to_publication_date:${w.bTo}`;
+  // type:article で論文だけに絞る（標本・データセット等の大量登録で数がゆがむのを防ぐ）
+  const fA = `from_publication_date:${w.aFrom},to_publication_date:${w.aTo},type:article`;
+  const fB = `from_publication_date:${w.bFrom},to_publication_date:${w.bTo},type:article`;
   log('topics meta');
   const topics = await oaListAll('topics', { select: 'id,display_name,field' });
   const meta = {};
@@ -143,6 +144,13 @@ export function build(raw) {
         columns: [cField, cA, cB, cG, cJ, cJG], rows: fields, minRows: 5, sort: { key: 'growth', dir: -1 } },
     ],
   };
+}
+
+// サイト固有の点検：OpenAlex は誤った絞り込みを黙って無視し全件を返すことがあるので、全体の伸びがありえない値なら止める
+export function selfCheck(out, add) {
+  const g = out.stats.worldGrowth;
+  if (g == null || g > 40 || g < -20) add('error', `論文全体の1年の伸びが ${g}%。絞り込みが効いていないか、登録の急増を疑う`);
+  if (!(out.stats.jpAvgShare > 1.5 && out.stats.jpAvgShare < 10)) add('error', `日本の平均割合が ${out.stats.jpAvgShare}%。集計の誤りを疑う`);
 }
 
 // 見出し（各言語で事実だけを短く）。プロモ文句は書かない
