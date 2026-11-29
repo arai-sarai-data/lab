@@ -20,11 +20,11 @@ export const meta = {
   },
   sources: [{ name: 'OpenAlex (CC0)', url: 'https://openalex.org/' }],
   method: {
-    ja: '各論文の主テーマ（OpenAlex primary_topic）ごとに、直近12か月（2か月前まで）と、その前の12か月の論文数を数えて比べた。登録の遅れを避けるため直近2か月は除く。前の期間が300本未満のテーマは伸び率の順位から外す。日本の割合は、著者に日本の機関が含まれる論文の割合。',
-    en: 'For each paper’s primary topic (OpenAlex primary_topic) we count papers in the latest 12 months (ending 2 months ago) and in the 12 months before. The last 2 months are excluded to avoid indexing lag. Topics with fewer than 300 papers in the earlier window are excluded from growth rankings. Japan share = share of papers with at least one Japan-based author institution.',
-    zh: '按每篇论文的主主题（OpenAlex primary_topic），统计最近12个月（截至2个月前）及其前12个月的论文数并比较。为避免收录延迟，排除最近2个月。前一期间少于300篇的主题不参与增长率排名。日本占比＝含日本机构作者的论文比例。',
-    ko: '각 논문의 주 주제(OpenAlex primary_topic)별로 최근 12개월(2개월 전까지)과 그 이전 12개월의 논문 수를 세어 비교했습니다. 등록 지연을 피하려고 최근 2개월은 제외합니다. 이전 기간 300편 미만 주제는 증가율 순위에서 제외합니다. 일본 비율은 일본 기관 저자가 포함된 논문의 비율입니다.',
-    es: 'Para el tema principal de cada artículo (OpenAlex primary_topic) contamos los artículos de los últimos 12 meses (hasta hace 2 meses) y de los 12 meses anteriores. Se excluyen los 2 últimos meses por el retraso de indexación. Los temas con menos de 300 artículos en el periodo anterior no entran en las clasificaciones de crecimiento. Cuota de Japón = proporción de artículos con al menos una institución japonesa.',
+    ja: '各論文の主テーマ（OpenAlex primary_topic）ごとに、直近12か月（2か月前まで）と、その前の12か月の論文数を数えて比べた。登録の遅れを避けるため直近2か月は除く。前の期間が300本未満のテーマは伸び率の順位から外す。公開APIの取得件数の上限で数が取れなかったテーマは0ではなく「不明」として順位に入れない。日本の割合は、著者に日本の機関が含まれる論文の割合。',
+    en: 'For each paper’s primary topic (OpenAlex primary_topic) we count papers in the latest 12 months (ending 2 months ago) and in the 12 months before. The last 2 months are excluded to avoid indexing lag. Topics with fewer than 300 papers in the earlier window are excluded from growth rankings. Topics whose counts could not be retrieved within the public API limits are treated as unknown, not zero, and left out. Japan share = share of papers with at least one Japan-based author institution.',
+    zh: '按每篇论文的主主题（OpenAlex primary_topic），统计最近12个月（截至2个月前）及其前12个月的论文数并比较。为避免收录延迟，排除最近2个月。前一期间少于300篇的主题不参与增长率排名。因公开API取数上限而无法获取的主题视为“未知”而非0，不参与排名。日本占比＝含日本机构作者的论文比例。',
+    ko: '각 논문의 주 주제(OpenAlex primary_topic)별로 최근 12개월(2개월 전까지)과 그 이전 12개월의 논문 수를 세어 비교했습니다. 등록 지연을 피하려고 최근 2개월은 제외합니다. 이전 기간 300편 미만 주제는 증가율 순위에서 제외합니다. 공개 API 조회 한도로 수를 얻지 못한 주제는 0이 아닌 ‘알 수 없음’으로 보고 순위에서 뺍니다. 일본 비율은 일본 기관 저자가 포함된 논문의 비율입니다.',
+    es: 'Para el tema principal de cada artículo (OpenAlex primary_topic) contamos los artículos de los últimos 12 meses (hasta hace 2 meses) y de los 12 meses anteriores. Se excluyen los 2 últimos meses por el retraso de indexación. Los temas con menos de 300 artículos en el periodo anterior no entran en las clasificaciones de crecimiento. Los temas cuyo recuento no pudo obtenerse dentro de los límites de la API pública se tratan como desconocidos, no como cero, y se excluyen. Cuota de Japón = proporción de artículos con al menos una institución japonesa.',
   },
 };
 
@@ -39,35 +39,63 @@ export async function collect() {
   const topics = await oaListAll('topics', { select: 'id,display_name,field' });
   const meta = {};
   for (const t of topics) meta[oaShort(t.id)] = { name: t.display_name, field: t.field?.display_name || '' };
-  const grp = async (f) => Object.fromEntries((await oaGroupAll(f, 'primary_topic.id')).map(g => [oaShort(g.key), g.count]));
+  const fgrpRaw = async (f) => oaGroupAll(f, 'primary_topic.field.id');
+  const fieldsB = await fgrpRaw(fB);
+  const fieldIds = fieldsB.map(g => oaShort(g.key));
+  const fname = Object.fromEntries(fieldsB.map(g => [oaShort(g.key), g.key_display_name]));
+  // テーマ別の件数。キーなしでは1回200件までなので分野ごとに分けて取り、200件で切れた分野は capped に記録する
+  const grp = async (f) => {
+    const map = {}, capped = {};
+    for (const fid of fieldIds) {
+      const g = await oaGroupAll(`${f},primary_topic.field.id:${fid}`, 'primary_topic.id');
+      if (!g.capped) { for (const x of g) map[oaShort(x.key)] = x.count; continue; }
+      // 200件で切れた分野（医学など）は、さらに小分野ごとに分けて取り直す
+      const subs = await oaGroupAll(`${f},primary_topic.field.id:${fid}`, 'primary_topic.subfield.id');
+      for (const sf of subs) {
+        const h = await oaGroupAll(`${f},primary_topic.subfield.id:${oaShort(sf.key)}`, 'primary_topic.id');
+        for (const x of h) map[oaShort(x.key)] = x.count;
+        if (h.capped) capped[fname[fid]] = Math.max(capped[fname[fid]] || 0, h.minCount);
+      }
+      if (subs.capped) capped[fname[fid]] = Math.max(capped[fname[fid]] || 0, 1);
+    }
+    return { map, capped };
+  };
   log('window A'); const A = await grp(fA);
   log('window B'); const B = await grp(fB);
   log('Japan A'); const JA = await grp(fA + ',authorships.countries:JP');
   log('Japan B'); const JB = await grp(fB + ',authorships.countries:JP');
-  const fgrp = async (f) => Object.fromEntries((await oaGroupAll(f, 'primary_topic.field.id')).map(g => [g.key_display_name, g.count]));
-  const FA = await fgrp(fA), FB = await fgrp(fB), FJA = await fgrp(fA + ',authorships.countries:JP'), FJB = await fgrp(fB + ',authorships.countries:JP');
+  const fgrp = async (f) => Object.fromEntries((await fgrpRaw(f)).map(g => [g.key_display_name, g.count]));
+  const FA = await fgrp(fA), FB = Object.fromEntries(fieldsB.map(g => [g.key_display_name, g.count])), FJA = await fgrp(fA + ',authorships.countries:JP'), FJB = await fgrp(fB + ',authorships.countries:JP');
   return { windows: w, meta, A, B, JA, JB, FA, FB, FJA, FJB };
 }
 
 const MIN_BASE = 300;
 
+// 取れなかった（200件の打ち切りより下の）値は 0 ではなく「不明」として扱う
+function val(w, id, field) {
+  if (w.map[id] != null) return w.map[id];
+  return w.capped[field] != null ? null : 0;
+}
+
 export function build(raw) {
-  const ids = new Set([...Object.keys(raw.A), ...Object.keys(raw.B)]);
+  const ids = new Set([...Object.keys(raw.A.map), ...Object.keys(raw.B.map)]);
   const rows = [];
   for (const id of ids) {
     const m = raw.meta[id]; if (!m) continue;
-    const a = raw.A[id] || 0, b = raw.B[id] || 0, ja = raw.JA[id] || 0, jb = raw.JB[id] || 0;
+    const a = val(raw.A, id, m.field), b = val(raw.B, id, m.field), ja = val(raw.JA, id, m.field), jb = val(raw.JB, id, m.field);
+    if (b == null) continue;
     rows.push({
       key: id, name: m.name, field: fieldI18n(m.field), a, b,
-      growth: a >= MIN_BASE ? round((b / a - 1) * 100, 1) : null,
-      diff: b - a,
-      jpShare: b ? round(jb / b * 100, 2) : null,
-      jpGrowth: ja >= 30 ? round((jb / ja - 1) * 100, 1) : null,
+      growth: a != null && a >= MIN_BASE ? round((b / a - 1) * 100, 1) : null,
+      diff: a != null ? b - a : null,
+      jpShare: b && jb != null ? round(jb / b * 100, 2) : null,
+      jpGrowth: ja != null && jb != null && ja >= 30 ? round((jb / ja - 1) * 100, 1) : null,
       url: `https://openalex.org/topics/${id}`,
     });
   }
-  const totA = Object.values(raw.A).reduce((s, x) => s + x, 0), totB = Object.values(raw.B).reduce((s, x) => s + x, 0);
-  const jpTotB = Object.values(raw.JB).reduce((s, x) => s + x, 0);
+  // 全体の伸びと日本の平均割合は分野別の合計（打ち切りの影響を受けない）から計算する
+  const sum = o => Object.values(o).reduce((s, x) => s + x, 0);
+  const totA = sum(raw.FA), totB = sum(raw.FB), jpTotB = sum(raw.FJB);
   const worldGrowth = round((totB / totA - 1) * 100, 1);
   const jpAvgShare = round(jpTotB / totB * 100, 2);
   const eligible = rows.filter(r => r.growth != null);
@@ -105,7 +133,7 @@ export function build(raw) {
         columns: [cTopic, cField, cA, cB, cG, cJ], rows: falling, sort: { key: 'growth', dir: 1 } },
       { id: 'japan-missed', title: L('日本が乗り遅れている急成長テーマ', 'Booming topics where Japan is missing', '日本落后的快速增长主题', '일본이 뒤처진 급성장 주제', 'Temas en auge donde Japón está ausente'),
         desc: L(`伸び率上位300テーマのうち、日本の割合が平均（${jpAvgShare}%）の半分に届かないもの。`, `Among the 300 fastest-growing topics, those where Japan’s share is below half its average (${jpAvgShare}%).`, `在增长最快的300个主题中，日本占比不到其平均值（${jpAvgShare}%）一半的主题。`, `증가율 상위 300개 주제 중 일본 비율이 평균(${jpAvgShare}%)의 절반에 못 미치는 주제.`, `Entre los 300 temas de mayor crecimiento, aquellos donde la cuota de Japón no llega a la mitad de su media (${jpAvgShare}%).`),
-        columns: [cTopic, cField, cB, cG, cJ], rows: missed, sort: { key: 'jpShare', dir: 1 } },
+        columns: [cTopic, cField, cB, cG, cJ], rows: missed, minRows: 3, sort: { key: 'jpShare', dir: 1 } },
       { id: 'japan-strong', title: L('日本の割合が高い研究', 'Where Japan punches above its weight', '日本占比高的研究', '일본 비율이 높은 연구', 'Donde Japón destaca'),
         desc: L(`直近12か月で500本以上あるテーマのうち、日本の割合が高い順。平均は ${jpAvgShare}%。`, `Topics with 500+ papers in the latest 12 months, by Japan share (average ${jpAvgShare}%).`, `最近12个月论文500篇以上的主题，按日本占比排序（平均 ${jpAvgShare}%）。`, `최근 12개월 500편 이상인 주제를 일본 비율 순으로(평균 ${jpAvgShare}%).`, `Temas con más de 500 artículos en los últimos 12 meses, por cuota de Japón (media ${jpAvgShare}%).`),
         columns: [cTopic, cField, cB, cG, cJ, cJG], rows: jpStrong, sort: { key: 'jpShare', dir: -1 } },
