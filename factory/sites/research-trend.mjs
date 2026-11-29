@@ -4,6 +4,7 @@ import { oaGroupAll, oaListAll, oaShort, ymd, monthsAgo, round, fieldI18n, log }
 export const meta = {
   id: 'research-trend',
   order: 10,
+  dataVersion: 2,
   title: {
     ja: 'いま伸びている研究、消えていく研究',
     en: 'Research on the Rise, Research Fading Away',
@@ -116,8 +117,8 @@ export function build(raw) {
   const L = (ja, en, zh, ko, es) => ({ ja, en, zh, ko, es });
   const cTopic = { key: 'name', type: 'text', link: 'url', label: L('研究テーマ', 'Topic', '研究主题', '연구 주제', 'Tema') };
   const cField = { key: 'field', type: 'i18n', label: L('分野', 'Field', '领域', '분야', 'Campo') };
-  const cA = { key: 'a', type: 'num', label: L('前の12か月', 'Prior 12 mo', '前12个月', '이전 12개월', '12 meses previos') };
-  const cB = { key: 'b', type: 'num', label: L('直近12か月', 'Latest 12 mo', '最近12个月', '최근 12개월', 'Últimos 12 meses') };
+  const cA = { key: 'a', type: 'num', noOutlier: true, label: L('前の12か月', 'Prior 12 mo', '前12个月', '이전 12개월', '12 meses previos') };
+  const cB = { key: 'b', type: 'num', noOutlier: true, label: L('直近12か月', 'Latest 12 mo', '最近12个月', '최근 12개월', 'Últimos 12 meses') };
   const cG = { key: 'growth', type: 'pct', signed: true, bar: true, label: L('伸び率', 'Growth', '增长率', '증가율', 'Crecimiento') };
   const cJ = { key: 'jpShare', type: 'pct', digits: 2, bar: true, label: L('日本の割合', 'Japan share', '日本占比', '일본 비율', 'Cuota de Japón') };
   const cJG = { key: 'jpGrowth', type: 'pct', signed: true, label: L('日本の伸び率', 'Japan growth', '日本增长率', '일본 증가율', 'Crecimiento de Japón') };
