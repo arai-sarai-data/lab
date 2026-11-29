@@ -37,9 +37,20 @@ function oaUrl(p, params) {
   if (process.env.OPENALEX_API_KEY) q.set('api_key', process.env.OPENALEX_API_KEY);
   return `${OA}${p}?${q}`;
 }
-// group_by を全件（カーソルで最後まで）取る
+// group_by を取る。キーあり：カーソルで全件。キーなし：1回で最大200件（OpenAlex の仕様でページ送り不可）。
+// 戻り値の配列には capped（200件で打ち切られたか）と minCount（打ち切り時の最小件数）が付く。
+export const HAS_KEY = !!process.env.OPENALEX_API_KEY;
 export async function oaGroupAll(filter, groupBy, { max = 20000 } = {}) {
-  const out = []; let cursor = '*';
+  const out = [];
+  if (!HAS_KEY) {
+    const j = await getJSON(oaUrl('/works', { filter, group_by: groupBy, per_page: 200 }));
+    out.push(...(j.group_by || []).filter(x => x.key && x.key !== 'unknown'));
+    out.capped = (j.group_by || []).length >= 200;
+    out.minCount = out.length ? Math.min(...out.map(x => x.count)) : 0;
+    await sleep(120);
+    return out;
+  }
+  let cursor = '*';
   while (cursor && out.length < max) {
     const j = await getJSON(oaUrl('/works', { filter, group_by: groupBy, per_page: 100, cursor }));
     const g = (j.group_by || []).filter(x => x.key && x.key !== 'unknown');
@@ -48,6 +59,7 @@ export async function oaGroupAll(filter, groupBy, { max = 20000 } = {}) {
     if (!(j.group_by || []).length) break;
     await sleep(120);
   }
+  out.capped = false; out.minCount = 0;
   return out;
 }
 export async function oaCount(filter) {
@@ -55,7 +67,17 @@ export async function oaCount(filter) {
   return j.meta.count;
 }
 export async function oaListAll(entity, params, { max = 10000 } = {}) {
-  const out = []; let cursor = '*';
+  const out = [];
+  if (!HAS_KEY) {  // キーなし：page 番号で送る（1万件まで）
+    for (let page = 1; out.length < max && page <= 50; page++) {
+      const j = await getJSON(oaUrl(`/${entity}`, { ...params, per_page: 200, page }));
+      out.push(...(j.results || []));
+      if ((j.results || []).length < 200) break;
+      await sleep(120);
+    }
+    return out;
+  }
+  let cursor = '*';
   while (cursor && out.length < max) {
     const j = await getJSON(oaUrl(`/${entity}`, { ...params, per_page: 100, cursor }));
     out.push(...(j.results || []));
