@@ -133,14 +133,16 @@ async function doBuild(sites) {
     const samePrev = prevSnap && prevSnap.collectedAt !== rawFile.collectedAt ? prevSnap : readJSON(path.join(DATA, id, 'snapshot-prev.json'));
     for (const v of out.views) rankRows(v, samePrev?.views?.find(p => p.id === v.id));
     const heads = s.headlines ? s.headlines(out, countryName) : Object.fromEntries(LANGS.map(l => [l, []]));
+    const status = readJSON(path.join(DATA, id, 'status.json'), {});
+    const quality = checkSite({ site: s, rawFile, out, prev: samePrev, status, LANGS });
+    qual.sites[id] = quality;
+    // 自己点検で「誤り」が出たサイトは公開しない（怪しい数字を出さない）。自己点検ページにだけ理由を載せる
+    if (!quality.ok) { log('NOT PUBLISHED（自己点検で誤り）', id); continue; }
     const snap = { collectedAt: rawFile.collectedAt, builtAt: new Date().toISOString(), period: out.period, stats: out.stats, headlines: heads, views: out.views };
     if (prevSnap && prevSnap.collectedAt !== rawFile.collectedAt) writeJSON(path.join(DATA, id, 'snapshot-prev.json'), prevSnap);
     writeJSON(path.join(DATA, id, 'snapshot.json'), snap);
     const pub = { id, title: s.meta.title, collectedAt: rawFile.collectedAt, period: out.period, stats: out.stats, sources: s.meta.sources, views: out.views };
     writeJSON(path.join(DIST, id, 'data.json'), pub);
-    const status = readJSON(path.join(DATA, id, 'status.json'), {});
-    const quality = checkSite({ site: s, rawFile, out, prev: samePrev, status, LANGS });
-    qual.sites[id] = quality;
     for (const lang of LANGS) {
       const html = pageHTML(tpl, { lang, site: s, out, heads, siteList, collectedAt: rawFile.collectedAt, quality });
       const p = path.join(DIST, id, lang === 'ja' ? '' : lang, 'index.html');
