@@ -99,7 +99,9 @@ export async function worldBank(indicator) {
   const m = {};
   for (const r of rows) {
     if (r.value == null || !r.country?.id || !/^[A-Z]{2}$/.test(r.country.id)) continue;
-    m[r.country.id] = { value: r.value, year: Number(r.date) };
+    // 注意：country/all では mrnev=1 が効かず全年が新しい順に返ることがある。上書きせず最新の年だけを残す
+    const y = Number(r.date);
+    if (!m[r.country.id] || y > m[r.country.id].year) m[r.country.id] = { value: r.value, year: y };
   }
   return m;
 }
