@@ -6,7 +6,7 @@ const L = (ja, en, zh, ko, es) => ({ ja, en, zh, ko, es });
 export const meta = {
   id: 'research-value',
   order: 20,
-  dataVersion: 3,
+  dataVersion: 4,
   title: L('研究のコスパ 世界ランキング', 'Research Bang for the Buck: World Ranking', '科研性价比 世界排名', '연구 가성비 세계 순위', 'Rendimiento de la investigación: ranking mundial'),
   tagline: L(
     '研究費1ドルあたり、研究者1人あたり、人口あたりで、どの国がいちばん論文を出し、よく引用され、無料で公開しているか。',
@@ -83,7 +83,7 @@ export function build(raw) {
   const mk = (id, key, title, desc, dir = -1) => ({ id, title, desc, columns: all, rows: rows.filter(r => r[key] != null).map(r => ({ ...r })), sort: { key, dir }, highlight: 'JP' });
   return {
     period: L(`論文は${raw.Y}年、被引用は${raw.YC}年の論文`, `Papers from ${raw.Y}; citations for ${raw.YC} papers`, `论文为${raw.Y}年，被引为${raw.YC}年论文`, `논문은 ${raw.Y}년, 인용은 ${raw.YC}년 논문`, `Artículos de ${raw.Y}; citas de artículos de ${raw.YC}`),
-    stats: { countries: rows.length, avgTop },
+    stats: { countries: rows.length, avgTop, Y: raw.Y, years: { pop: raw.pop.JP?.year ?? null, gdp: raw.gdp.JP?.year ?? null } },
     views: [
       mk('per-rd', 'perBillionRD', L('研究費あたりの論文数', 'Papers per research dollar', '每单位研发经费的论文数', '연구비당 논문 수', 'Artículos por dólar de I+D'), L('研究費10億ドルで何本の論文が出ているか。', 'How many papers each US$1bn of R&D spending produces.', '每10亿美元研发经费产出多少篇论文。', '연구비 10억 달러로 논문이 몇 편 나오는가.', 'Cuántos artículos produce cada 1.000 M US$ de gasto en I+D.')),
       mk('per-researcher', 'per100Researchers', L('研究者1人あたりの論文数', 'Papers per researcher', '人均研究人员论文数', '연구자 1인당 논문 수', 'Artículos por investigador'), L('研究者100人あたりで1年に何本の論文が出ているか。', 'Papers per 100 researchers per year.', '每100名研究人员每年发表的论文数。', '연구자 100명당 1년 논문 수.', 'Artículos al año por cada 100 investigadores.')),
@@ -97,6 +97,9 @@ export function build(raw) {
 
 // サイト固有の点検：世界全体のよく引用される割合は定義上ほぼ10%。大きく外れたら絞り込みの不具合を疑う
 export function selfCheck(out, add) {
+  // 人口・GDP は毎年更新される統計。最新の年が古ければ取得の不具合（2026-11 に全か国が2014年の値になる不具合があった）
+  const yrs = out.stats.years || {};
+  for (const k of ['pop', 'gdp']) if (!(yrs[k] >= out.stats.Y - 2)) add('error', `${k} の最新年が ${yrs[k]}。世界銀行の取得で古い年を使っている疑い`);
   // 主要誌に絞ると全論文基準の上位10%に入る割合は10%より高くなる（実測で約2割）。ありえない値だけ止める
   const w = out.stats.avgTop;
   if (!(w > 8 && w < 40)) add('error', `主要誌の論文がよく引用される上位10%に入る割合が ${w}%。集計の誤りを疑う`);
