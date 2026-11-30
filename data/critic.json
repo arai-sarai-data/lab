@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T05:30:37.385Z",
+ "at": "2026-11-30T05:39:09.380Z",
  "sites": {
   "research-trend": {
    "ok": true,
@@ -11,11 +11,29 @@
   },
   "research-value": {
    "ok": true,
-   "score": 100,
+   "score": 95,
    "errors": 0,
-   "warns": 0,
-   "findings": [],
-   "collectedAt": "2026-11-30T01:51:56.953Z"
+   "warns": 1,
+   "findings": [
+    {
+     "level": "warn",
+     "msg": "「研究者1人あたりの論文数」の並べ替え列に極端な値が 1 件（中央値 40.3、最大 342.9）。分母が小さすぎないか確認"
+    }
+   ],
+   "collectedAt": "2026-11-30T05:38:55.286Z"
+  },
+  "hidden-trials": {
+   "ok": true,
+   "score": 95,
+   "errors": 0,
+   "warns": 1,
+   "findings": [
+    {
+     "level": "warn",
+     "msg": "「企業：結果が未登録の割合」の並べ替え列に極端な値が 1 件（中央値 0、最大 41.2）。分母が小さすぎないか確認"
+    }
+   ],
+   "collectedAt": "2026-11-30T05:39:00.445Z"
   }
  }
 }
