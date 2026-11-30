@@ -1,39 +1,21 @@
 {
- "at": "2026-11-29T17:29:26.379Z",
+ "at": "2026-11-30T01:52:01.540Z",
  "sites": {
   "research-trend": {
    "ok": true,
-   "score": 85,
+   "score": 100,
    "errors": 0,
-   "warns": 3,
-   "findings": [
-    {
-     "level": "warn",
-     "msg": "「急上昇の研究 TOP100」の上位10件が前回とほぼ総入れ替え（共通 0 件）"
-    },
-    {
-     "level": "warn",
-     "msg": "「消えていく研究 TOP100」の上位10件が前回とほぼ総入れ替え（共通 1 件）"
-    },
-    {
-     "level": "warn",
-     "msg": "「日本が乗り遅れている急成長テーマ」の上位10件が前回とほぼ総入れ替え（共通 0 件）"
-    }
-   ],
-   "collectedAt": "2026-11-29T17:25:56.967Z"
+   "warns": 0,
+   "findings": [],
+   "collectedAt": "2026-11-30T01:50:31.240Z"
   },
   "research-value": {
    "ok": true,
-   "score": 95,
+   "score": 100,
    "errors": 0,
-   "warns": 1,
-   "findings": [
-    {
-     "level": "warn",
-     "msg": "「無料で読める論文の割合」の上位10件が前回とほぼ総入れ替え（共通 0 件）"
-    }
-   ],
-   "collectedAt": "2026-11-29T17:27:26.279Z"
+   "warns": 0,
+   "findings": [],
+   "collectedAt": "2026-11-30T01:51:56.953Z"
   }
  }
 }
