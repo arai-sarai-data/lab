@@ -20,13 +20,14 @@
     },
     {
       "id": "hidden-trials",
-      "status": "todo",
+      "status": "live",
       "score": 400,
       "title": "終わったのに結果を出さない臨床試験（スポンサー別・国別）",
       "sources": [
         "ClinicalTrials.gov API v2（キー不要）"
       ],
-      "angle": "完了から1年以上たっても結果を登録していない試験の割合を、製薬会社・大学・国ごとに順位づけ。"
+      "angle": "完了から1年以上たっても結果を登録していない試験の割合を、製薬会社・大学・国ごとに順位づけ。",
+      "note": "2026-11-30 公開。米国内に施設がある第2〜4相の完了試験に限定（FDAAA の対象に近い条件で公平に比べる）。"
     },
     {
       "id": "retractions",
@@ -124,6 +125,39 @@
         "OpenAlex"
       ],
       "angle": "2020〜2022年に急増したテーマのその後。一過性のブームと定着した分野を分ける。"
+    },
+    {
+      "id": "trial-results-vs-papers",
+      "status": "todo",
+      "score": 320,
+      "title": "試験は終わった、結果はどこへ？（登録簿と論文の照合）",
+      "sources": [
+        "ClinicalTrials.gov API v2（キー不要）",
+        "OpenAlex（NCT番号の全文検索）"
+      ],
+      "angle": "完了した試験のうち、登録簿にも論文にも結果が無い割合。登録簿だけ・論文だけの割合も実施者別に。"
+    },
+    {
+      "id": "trial-geography",
+      "status": "todo",
+      "score": 240,
+      "title": "新薬の治験はどの国で行われているか（人口あたり）",
+      "sources": [
+        "ClinicalTrials.gov API v2（キー不要）",
+        "World Bank"
+      ],
+      "angle": "第3相試験の実施施設がある国を人口100万人あたりで順位づけ。日本は治験の空白地帯か（ドラッグ・ロス）。"
+    },
+    {
+      "id": "fda-warning-vs-trials",
+      "status": "todo",
+      "score": 200,
+      "title": "FDAに警告された会社と試験の結果登録",
+      "sources": [
+        "openFDA（キー不要）",
+        "ClinicalTrials.gov API v2"
+      ],
+      "angle": "openFDA の回収・警告の件数と、結果登録の遅れの関係を企業ごとに並べる。"
     }
   ],
   "improvements": [
