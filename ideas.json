@@ -31,7 +31,7 @@
     },
     {
       "id": "retractions",
-      "status": "todo",
+      "status": "live",
       "score": 320,
       "title": "撤回論文の多い国・出版社・分野",
       "sources": [
@@ -158,6 +158,26 @@
         "ClinicalTrials.gov API v2"
       ],
       "angle": "openFDA の回収・警告の件数と、結果登録の遅れの関係を企業ごとに並べる。"
+    },
+    {
+      "id": "retraction-speed",
+      "status": "todo",
+      "score": 280,
+      "title": "撤回までにかかった年数 出版社・国ごと",
+      "sources": [
+        "Crossref（Retraction Watch データ, キー不要）"
+      ],
+      "angle": "問題が見つかってから撤回されるまでの遅さ。遅い出版社ほど誤った論文が引用され続ける。"
+    },
+    {
+      "id": "citing-retracted",
+      "status": "todo",
+      "score": 260,
+      "title": "撤回後も引用され続ける論文",
+      "sources": [
+        "OpenAlex（cites: と is_retracted）"
+      ],
+      "angle": "撤回された論文を撤回後に引用した論文の数を分野・国ごとに。"
     }
   ],
   "improvements": [
