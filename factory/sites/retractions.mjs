@@ -9,7 +9,7 @@ const MIN_PAPERS = 20000;   // 順位に入れる最低の論文数（少ない�
 export const meta = {
   id: 'retractions',
   order: 40,
-  dataVersion: 1,
+  dataVersion: 2,
   title: L('撤回された論文の多い国・出版社・分野', 'Where Retracted Papers Come From', '被撤回论文多的国家、出版商与领域', '철회된 논문이 많은 나라·출판사·분야', 'De dónde salen los artículos retractados'),
   tagline: L(
     '主要な学術誌に載ったのに、あとから撤回された論文。1万本あたり何本かを、国・出版社・分野・年ごとに並べる。',
@@ -35,7 +35,8 @@ export async function collect() {
   const RET = BASE + ',is_retracted:true';
   const grp = async (f, by, max) => (await oaGroupAll(f, by, max ? { max } : {})).map(g => ({ key: oaShort(g.key), name: g.key_display_name, count: g.count }));
   log('countries'); const cAll = await grp(BASE, 'authorships.countries'), cRet = await grp(RET, 'authorships.countries');
-  log('publishers'); const pAll = await grp(BASE, 'primary_location.source.host_organization', 400), pRet = await grp(RET, 'primary_location.source.host_organization', 400);
+  // 注意：ページ送りの group_by は件数順ではなくキー順に返るので、上限を付けずに全部取る
+  log('publishers'); const pAll = await grp(BASE, 'primary_location.source.host_organization'), pRet = await grp(RET, 'primary_location.source.host_organization');
   log('fields'); const fAll = await grp(BASE, 'primary_topic.field.id'), fRet = await grp(RET, 'primary_topic.field.id');
   log('years'); const yAll = await grp(BASE, 'publication_year'), yRet = await grp(RET, 'publication_year');
   return { Y1, Y2, cAll, cRet, pAll, pRet, fAll, fRet, yAll, yRet };
