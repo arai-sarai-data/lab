@@ -1,0 +1,6334 @@
+{
+ "collectedAt": "2026-12-01T16:07:30.304Z",
+ "dataVersion": 1,
+ "raw": {
+  "Y1": 2015,
+  "Y2": 2022,
+  "cAll": [
+   {
+    "key": "AD",
+    "name": "Andorra",
+    "count": 61
+   },
+   {
+    "key": "AE",
+    "name": "United Arab Emirates",
+    "count": 48755
+   },
+   {
+    "key": "AF",
+    "name": "Afghanistan",
+    "count": 1777
+   },
+   {
+    "key": "AG",
+    "name": "Antigua and Barbuda",
+    "count": 306
+   },
+   {
+    "key": "AL",
+    "name": "Albania",
+    "count": 3796
+   },
+   {
+    "key": "AM",
+    "name": "Armenia",
+    "count": 6492
+   },
+   {
+    "key": "AO",
+    "name": "Angola",
+    "count": 733
+   },
+   {
+    "key": "AR",
+    "name": "Argentina",
+    "count": 88326
+   },
+   {
+    "key": "AS",
+    "name": "American Samoa",
+    "count": 76
+   },
+   {
+    "key": "AT",
+    "name": "Austria",
+    "count": 161411
+   },
+   {
+    "key": "AU",
+    "name": "Australia",
+    "count": 663158
+   },
+   {
+    "key": "AW",
+    "name": "Aruba",
+    "count": 31
+   },
+   {
+    "key": "AX",
+    "name": "Åland Islands",
+    "count": 24
+   },
+   {
+    "key": "AZ",
+    "name": "Azerbaijan",
+    "count": 6763
+   },
+   {
+    "key": "BA",
+    "name": "Bosnia & Herzegovina",
+    "count": 7726
+   },
+   {
+    "key": "BB",
+    "name": "Barbados",
+    "count": 1424
+   },
+   {
+    "key": "BD",
+    "name": "Bangladesh",
+    "count": 54383
+   },
+   {
+    "key": "BE",
+    "name": "Belgium",
+    "count": 217037
+   },
+   {
+    "key": "BF",
+    "name": "Burkina Faso",
+    "count": 5887
+   },
+   {
+    "key": "BG",
+    "name": "Bulgaria",
+    "count": 23425
+   },
+   {
+    "key": "BH",
+    "name": "Bahrain",
+    "count": 5131
+   },
+   {
+    "key": "BI",
+    "name": "Burundi",
+    "count": 821
+   },
+   {
+    "key": "BJ",
+    "name": "Benin",
+    "count": 5921
+   },
+   {
+    "key": "BM",
+    "name": "Bermuda",
+    "count": 217
+   },
+   {
+    "key": "BN",
+    "name": "Brunei",
+    "count": 3514
+   },
+   {
+    "key": "BO",
+    "name": "Bolivia",
+    "count": 2191
+   },
+   {
+    "key": "BQ",
+    "name": "Caribbean Netherlands",
+    "count": 139
+   },
+   {
+    "key": "BR",
+    "name": "Brazil",
+    "count": 558529
+   },
+   {
+    "key": "BS",
+    "name": "Bahamas",
+    "count": 693
+   },
+   {
+    "key": "BT",
+    "name": "Bhutan",
+    "count": 833
+   },
+   {
+    "key": "BW",
+    "name": "Botswana",
+    "count": 4790
+   },
+   {
+    "key": "BY",
+    "name": "Belarus",
+    "count": 9976
+   },
+   {
+    "key": "BZ",
+    "name": "Belize",
+    "count": 125
+   },
+   {
+    "key": "CA",
+    "name": "Canada",
+    "count": 701227
+   },
+   {
+    "key": "CD",
+    "name": "DR Congo",
+    "count": 4652
+   },
+   {
+    "key": "CF",
+    "name": "Central African Republic",
+    "count": 408
+   },
+   {
+    "key": "CG",
+    "name": "Congo",
+    "count": 2369
+   },
+   {
+    "key": "CH",
+    "name": "Switzerland",
+    "count": 300989
+   },
+   {
+    "key": "CI",
+    "name": "Ivory Coast",
+    "count": 7344
+   },
+   {
+    "key": "CK",
+    "name": "Cook Islands",
+    "count": 12
+   },
+   {
+    "key": "CL",
+    "name": "Chile",
+    "count": 91927
+   },
+   {
+    "key": "CM",
+    "name": "Cameroon",
+    "count": 17271
+   },
+   {
+    "key": "CN",
+    "name": "China",
+    "count": 3766730
+   },
+   {
+    "key": "CO",
+    "name": "Colombia",
+    "count": 67935
+   },
+   {
+    "key": "CR",
+    "name": "Costa Rica",
+    "count": 7938
+   },
+   {
+    "key": "CU",
+    "name": "Cuba",
+    "count": 7796
+   },
+   {
+    "key": "CV",
+    "name": "Cabo Verde",
+    "count": 298
+   },
+   {
+    "key": "CW",
+    "name": "Curaçao",
+    "count": 455
+   },
+   {
+    "key": "CY",
+    "name": "Cyprus",
+    "count": 24198
+   },
+   {
+    "key": "CZ",
+    "name": "Czechia",
+    "count": 130814
+   },
+   {
+    "key": "DE",
+    "name": "Germany",
+    "count": 1046478
+   },
+   {
+    "key": "DJ",
+    "name": "Djibouti",
+    "count": 148
+   },
+   {
+    "key": "DK",
+    "name": "Denmark",
+    "count": 187816
+   },
+   {
+    "key": "DM",
+    "name": "Dominica",
+    "count": 98
+   },
+   {
+    "key": "DO",
+    "name": "Dominican Rep.",
+    "count": 1272
+   },
+   {
+    "key": "DZ",
+    "name": "Algeria",
+    "count": 46678
+   },
+   {
+    "key": "EC",
+    "name": "Ecuador",
+    "count": 19147
+   },
+   {
+    "key": "EE",
+    "name": "Estonia",
+    "count": 19859
+   },
+   {
+    "key": "EG",
+    "name": "Egypt",
+    "count": 189715
+   },
+   {
+    "key": "ER",
+    "name": "Eritrea",
+    "count": 213
+   },
+   {
+    "key": "ES",
+    "name": "Spain",
+    "count": 616130
+   },
+   {
+    "key": "ET",
+    "name": "Ethiopia",
+    "count": 41929
+   },
+   {
+    "key": "FI",
+    "name": "Finland",
+    "count": 134294
+   },
+   {
+    "key": "FJ",
+    "name": "Fiji",
+    "count": 2393
+   },
+   {
+    "key": "FK",
+    "name": "Falkland Islands",
+    "count": 161
+   },
+   {
+    "key": "FM",
+    "name": "Micronesia",
+    "count": 63
+   },
+   {
+    "key": "FO",
+    "name": "Faroe Islands",
+    "count": 594
+   },
+   {
+    "key": "FR",
+    "name": "France",
+    "count": 706264
+   },
+   {
+    "key": "GA",
+    "name": "Gabon",
+    "count": 1392
+   },
+   {
+    "key": "GB",
+    "name": "United Kingdom",
+    "count": 1267367
+   },
+   {
+    "key": "GD",
+    "name": "Grenada",
+    "count": 1985
+   },
+   {
+    "key": "GE",
+    "name": "Georgia",
+    "count": 7044
+   },
+   {
+    "key": "GF",
+    "name": "French Guiana",
+    "count": 1399
+   },
+   {
+    "key": "GG",
+    "name": "Guernsey",
+    "count": 6
+   },
+   {
+    "key": "GH",
+    "name": "Ghana",
+    "count": 29765
+   },
+   {
+    "key": "GI",
+    "name": "Gibraltar",
+    "count": 239
+   },
+   {
+    "key": "GL",
+    "name": "Greenland",
+    "count": 960
+   },
+   {
+    "key": "GM",
+    "name": "Gambia",
+    "count": 1441
+   },
+   {
+    "key": "GN",
+    "name": "Guinea",
+    "count": 911
+   },
+   {
+    "key": "GP",
+    "name": "Guadeloupe",
+    "count": 2270
+   },
+   {
+    "key": "GQ",
+    "name": "Equatorial Guinea",
+    "count": 29
+   },
+   {
+    "key": "GR",
+    "name": "Greece",
+    "count": 119710
+   },
+   {
+    "key": "GT",
+    "name": "Guatemala",
+    "count": 1789
+   },
+   {
+    "key": "GU",
+    "name": "Guam",
+    "count": 603
+   },
+   {
+    "key": "GW",
+    "name": "Guinea-Bissau",
+    "count": 402
+   },
+   {
+    "key": "GY",
+    "name": "Guyana",
+    "count": 389
+   },
+   {
+    "key": "HK",
+    "name": "Hong Kong",
+    "count": 156230
+   },
+   {
+    "key": "HN",
+    "name": "Honduras",
+    "count": 1002
+   },
+   {
+    "key": "HR",
+    "name": "Croatia",
+    "count": 39478
+   },
+   {
+    "key": "HT",
+    "name": "Haiti",
+    "count": 707
+   },
+   {
+    "key": "HU",
+    "name": "Hungary",
+    "count": 69167
+   },
+   {
+    "key": "ID",
+    "name": "Indonesia",
+    "count": 102794
+   },
+   {
+    "key": "IE",
+    "name": "Ireland",
+    "count": 95127
+   },
+   {
+    "key": "IL",
+    "name": "Israel",
+    "count": 138750
+   },
+   {
+    "key": "IM",
+    "name": "Isle of Man",
+    "count": 68
+   },
+   {
+    "key": "IN",
+    "name": "India",
+    "count": 1120067
+   },
+   {
+    "key": "IQ",
+    "name": "Iraq",
+    "count": 44289
+   },
+   {
+    "key": "IR",
+    "name": "Iran",
+    "count": 416308
+   },
+   {
+    "key": "IS",
+    "name": "Iceland",
+    "count": 10735
+   },
+   {
+    "key": "IT",
+    "name": "Italy",
+    "count": 702312
+   },
+   {
+    "key": "JE",
+    "name": "Jersey",
+    "count": 232
+   },
+   {
+    "key": "JM",
+    "name": "Jamaica",
+    "count": 2746
+   },
+   {
+    "key": "JO",
+    "name": "Jordan",
+    "count": 33893
+   },
+   {
+    "key": "JP",
+    "name": "Japan",
+    "count": 839077
+   },
+   {
+    "key": "KE",
+    "name": "Kenya",
+    "count": 34005
+   },
+   {
+    "key": "KG",
+    "name": "Kyrgyzstan",
+    "count": 1885
+   },
+   {
+    "key": "KH",
+    "name": "Cambodia",
+    "count": 2734
+   },
+   {
+    "key": "KI",
+    "name": "Kiribati",
+    "count": 16
+   },
+   {
+    "key": "KN",
+    "name": "St. Kitts & Nevis",
+    "count": 1018
+   },
+   {
+    "key": "KP",
+    "name": "North Korea",
+    "count": 1212
+   },
+   {
+    "key": "KR",
+    "name": "South Korea",
+    "count": 589130
+   },
+   {
+    "key": "KW",
+    "name": "Kuwait",
+    "count": 13765
+   },
+   {
+    "key": "KY",
+    "name": "Cayman Islands",
+    "count": 89
+   },
+   {
+    "key": "KZ",
+    "name": "Kazakhstan",
+    "count": 15504
+   },
+   {
+    "key": "LA",
+    "name": "Laos",
+    "count": 1631
+   },
+   {
+    "key": "LB",
+    "name": "Lebanon",
+    "count": 23203
+   },
+   {
+    "key": "LC",
+    "name": "Saint Lucia",
+    "count": 111
+   },
+   {
+    "key": "LI",
+    "name": "Liechtenstein",
+    "count": 832
+   },
+   {
+    "key": "LK",
+    "name": "Sri Lanka",
+    "count": 16214
+   },
+   {
+    "key": "LR",
+    "name": "Liberia",
+    "count": 466
+   },
+   {
+    "key": "LS",
+    "name": "Lesotho",
+    "count": 462
+   },
+   {
+    "key": "LT",
+    "name": "Lithuania",
+    "count": 25329
+   },
+   {
+    "key": "LU",
+    "name": "Luxembourg",
+    "count": 12642
+   },
+   {
+    "key": "LV",
+    "name": "Latvia",
+    "count": 10809
+   },
+   {
+    "key": "LY",
+    "name": "Libya",
+    "count": 4143
+   },
+   {
+    "key": "MA",
+    "name": "Morocco",
+    "count": 47484
+   },
+   {
+    "key": "MC",
+    "name": "Monaco",
+    "count": 1013
+   },
+   {
+    "key": "MD",
+    "name": "Moldova",
+    "count": 2293
+   },
+   {
+    "key": "ME",
+    "name": "Montenegro",
+    "count": 2708
+   },
+   {
+    "key": "MG",
+    "name": "Madagascar",
+    "count": 2559
+   },
+   {
+    "key": "MK",
+    "name": "North Macedonia",
+    "count": 5765
+   },
+   {
+    "key": "ML",
+    "name": "Mali",
+    "count": 2819
+   },
+   {
+    "key": "MM",
+    "name": "Myanmar",
+    "count": 2667
+   },
+   {
+    "key": "MN",
+    "name": "Mongolia",
+    "count": 3186
+   },
+   {
+    "key": "MO",
+    "name": "Macao",
+    "count": 21085
+   },
+   {
+    "key": "MP",
+    "name": "Northern Mariana Is.",
+    "count": 65
+   },
+   {
+    "key": "MQ",
+    "name": "Martinique",
+    "count": 910
+   },
+   {
+    "key": "MR",
+    "name": "Mauritania",
+    "count": 458
+   },
+   {
+    "key": "MS",
+    "name": "Montserrat",
+    "count": 91
+   },
+   {
+    "key": "MT",
+    "name": "Malta",
+    "count": 5166
+   },
+   {
+    "key": "MU",
+    "name": "Mauritius",
+    "count": 2007
+   },
+   {
+    "key": "MV",
+    "name": "Maldives",
+    "count": 236
+   },
+   {
+    "key": "MW",
+    "name": "Malawi",
+    "count": 5351
+   },
+   {
+    "key": "MX",
+    "name": "Mexico",
+    "count": 164491
+   },
+   {
+    "key": "MY",
+    "name": "Malaysia",
+    "count": 179462
+   },
+   {
+    "key": "MZ",
+    "name": "Mozambique",
+    "count": 3314
+   },
+   {
+    "key": "NA",
+    "name": "Namibia",
+    "count": 2861
+   },
+   {
+    "key": "NC",
+    "name": "New Caledonia",
+    "count": 1570
+   },
+   {
+    "key": "NE",
+    "name": "Niger",
+    "count": 1496
+   },
+   {
+    "key": "NG",
+    "name": "Nigeria",
+    "count": 102280
+   },
+   {
+    "key": "NI",
+    "name": "Nicaragua",
+    "count": 848
+   },
+   {
+    "key": "NL",
+    "name": "Netherlands",
+    "count": 382860
+   },
+   {
+    "key": "NO",
+    "name": "Norway",
+    "count": 149155
+   },
+   {
+    "key": "NP",
+    "name": "Nepal",
+    "count": 14418
+   },
+   {
+    "key": "NZ",
+    "name": "New Zealand",
+    "count": 100168
+   },
+   {
+    "key": "OM",
+    "name": "Oman",
+    "count": 15432
+   },
+   {
+    "key": "PA",
+    "name": "Panama",
+    "count": 4603
+   },
+   {
+    "key": "PE",
+    "name": "Peru",
+    "count": 20438
+   },
+   {
+    "key": "PF",
+    "name": "French Polynesia",
+    "count": 1451
+   },
+   {
+    "key": "PG",
+    "name": "Papua New Guinea",
+    "count": 1264
+   },
+   {
+    "key": "PH",
+    "name": "Philippines",
+    "count": 25238
+   },
+   {
+    "key": "PK",
+    "name": "Pakistan",
+    "count": 154894
+   },
+   {
+    "key": "PL",
+    "name": "Poland",
+    "count": 300542
+   },
+   {
+    "key": "PR",
+    "name": "Puerto Rico",
+    "count": 8863
+   },
+   {
+    "key": "PS",
+    "name": "Palestine",
+    "count": 7308
+   },
+   {
+    "key": "PT",
+    "name": "Portugal",
+    "count": 171019
+   },
+   {
+    "key": "PW",
+    "name": "Palau",
+    "count": 144
+   },
+   {
+    "key": "PY",
+    "name": "Paraguay",
+    "count": 1904
+   },
+   {
+    "key": "QA",
+    "name": "Qatar",
+    "count": 28068
+   },
+   {
+    "key": "RE",
+    "name": "Réunion",
+    "count": 3414
+   },
+   {
+    "key": "RO",
+    "name": "Romania",
+    "count": 70434
+   },
+   {
+    "key": "RS",
+    "name": "Serbia",
+    "count": 48817
+   },
+   {
+    "key": "RU",
+    "name": "Russia",
+    "count": 331227
+   },
+   {
+    "key": "RW",
+    "name": "Rwanda",
+    "count": 4102
+   },
+   {
+    "key": "SA",
+    "name": "Saudi Arabia",
+    "count": 227050
+   },
+   {
+    "key": "SB",
+    "name": "Solomon Islands",
+    "count": 47
+   },
+   {
+    "key": "SC",
+    "name": "Seychelles",
+    "count": 299
+   },
+   {
+    "key": "SD",
+    "name": "Sudan",
+    "count": 9538
+   },
+   {
+    "key": "SE",
+    "name": "Sweden",
+    "count": 276711
+   },
+   {
+    "key": "SG",
+    "name": "Singapore",
+    "count": 137909
+   },
+   {
+    "key": "SI",
+    "name": "Slovenia",
+    "count": 38162
+   },
+   {
+    "key": "SJ",
+    "name": "Svalbard and Jan Mayen",
+    "count": 1103
+   },
+   {
+    "key": "SK",
+    "name": "Slovakia",
+    "count": 41059
+   },
+   {
+    "key": "SL",
+    "name": "Sierra Leone",
+    "count": 1228
+   },
+   {
+    "key": "SM",
+    "name": "San Marino",
+    "count": 198
+   },
+   {
+    "key": "SN",
+    "name": "Senegal",
+    "count": 7097
+   },
+   {
+    "key": "SO",
+    "name": "Somalia",
+    "count": 595
+   },
+   {
+    "key": "SR",
+    "name": "Suriname",
+    "count": 342
+   },
+   {
+    "key": "SS",
+    "name": "South Sudan",
+    "count": 226
+   },
+   {
+    "key": "ST",
+    "name": "São Tomé & Príncipe",
+    "count": 45
+   },
+   {
+    "key": "SV",
+    "name": "El Salvador",
+    "count": 590
+   },
+   {
+    "key": "SX",
+    "name": "Sint Maarten",
+    "count": 231
+   },
+   {
+    "key": "SY",
+    "name": "Syria",
+    "count": 4632
+   },
+   {
+    "key": "SZ",
+    "name": "Eswatini",
+    "count": 863
+   },
+   {
+    "key": "TC",
+    "name": "Turks & Caicos Islands",
+    "count": 16
+   },
+   {
+    "key": "TD",
+    "name": "Chad",
+    "count": 591
+   },
+   {
+    "key": "TG",
+    "name": "Togo",
+    "count": 2174
+   },
+   {
+    "key": "TH",
+    "name": "Thailand",
+    "count": 110791
+   },
+   {
+    "key": "TJ",
+    "name": "Tajikistan",
+    "count": 724
+   },
+   {
+    "key": "TL",
+    "name": "Timor-Leste",
+    "count": 135
+   },
+   {
+    "key": "TM",
+    "name": "Turkmenistan",
+    "count": 34
+   },
+   {
+    "key": "TN",
+    "name": "Tunisia",
+    "count": 51000
+   },
+   {
+    "key": "TO",
+    "name": "Tonga",
+    "count": 79
+   },
+   {
+    "key": "TR",
+    "name": "Turkey",
+    "count": 336833
+   },
+   {
+    "key": "TT",
+    "name": "Trinidad & Tobago",
+    "count": 3356
+   },
+   {
+    "key": "TV",
+    "name": "Tuvalu",
+    "count": 21
+   },
+   {
+    "key": "TW",
+    "name": "Taiwan",
+    "count": 247585
+   },
+   {
+    "key": "TZ",
+    "name": "Tanzania",
+    "count": 15143
+   },
+   {
+    "key": "UA",
+    "name": "Ukraine",
+    "count": 51337
+   },
+   {
+    "key": "UG",
+    "name": "Uganda",
+    "count": 17747
+   },
+   {
+    "key": "US",
+    "name": "United States",
+    "count": 4139267
+   },
+   {
+    "key": "UY",
+    "name": "Uruguay",
+    "count": 10727
+   },
+   {
+    "key": "UZ",
+    "name": "Uzbekistan",
+    "count": 5657
+   },
+   {
+    "key": "VA",
+    "name": "Vatican City",
+    "count": 20
+   },
+   {
+    "key": "VC",
+    "name": "St. Vincent & Grenadines",
+    "count": 63
+   },
+   {
+    "key": "VE",
+    "name": "Venezuela",
+    "count": 7132
+   },
+   {
+    "key": "VG",
+    "name": "British Virgin Islands",
+    "count": 34
+   },
+   {
+    "key": "VI",
+    "name": "US Virgin Islands",
+    "count": 359
+   },
+   {
+    "key": "VN",
+    "name": "Vietnam",
+    "count": 69020
+   },
+   {
+    "key": "VU",
+    "name": "Vanuatu",
+    "count": 58
+   },
+   {
+    "key": "WS",
+    "name": "Samoa",
+    "count": 224
+   },
+   {
+    "key": "XK",
+    "name": "Kosovo",
+    "count": 3855
+   },
+   {
+    "key": "YE",
+    "name": "Yemen",
+    "count": 6181
+   },
+   {
+    "key": "YT",
+    "name": "Mayotte",
+    "count": 79
+   },
+   {
+    "key": "ZA",
+    "name": "South Africa",
+    "count": 152798
+   },
+   {
+    "key": "ZM",
+    "name": "Zambia",
+    "count": 4878
+   },
+   {
+    "key": "ZW",
+    "name": "Zimbabwe",
+    "count": 6703
+   }
+  ],
+  "cRet": [
+   {
+    "key": "AE",
+    "name": "United Arab Emirates",
+    "count": 162
+   },
+   {
+    "key": "AF",
+    "name": "Afghanistan",
+    "count": 32
+   },
+   {
+    "key": "AG",
+    "name": "Antigua and Barbuda",
+    "count": 1
+   },
+   {
+    "key": "AL",
+    "name": "Albania",
+    "count": 2
+   },
+   {
+    "key": "AM",
+    "name": "Armenia",
+    "count": 4
+   },
+   {
+    "key": "AO",
+    "name": "Angola",
+    "count": 2
+   },
+   {
+    "key": "AR",
+    "name": "Argentina",
+    "count": 27
+   },
+   {
+    "key": "AT",
+    "name": "Austria",
+    "count": 33
+   },
+   {
+    "key": "AU",
+    "name": "Australia",
+    "count": 462
+   },
+   {
+    "key": "AW",
+    "name": "Aruba",
+    "count": 1
+   },
+   {
+    "key": "AZ",
+    "name": "Azerbaijan",
+    "count": 14
+   },
+   {
+    "key": "BA",
+    "name": "Bosnia & Herzegovina",
+    "count": 11
+   },
+   {
+    "key": "BD",
+    "name": "Bangladesh",
+    "count": 323
+   },
+   {
+    "key": "BE",
+    "name": "Belgium",
+    "count": 75
+   },
+   {
+    "key": "BF",
+    "name": "Burkina Faso",
+    "count": 2
+   },
+   {
+    "key": "BG",
+    "name": "Bulgaria",
+    "count": 12
+   },
+   {
+    "key": "BH",
+    "name": "Bahrain",
+    "count": 29
+   },
+   {
+    "key": "BJ",
+    "name": "Benin",
+    "count": 5
+   },
+   {
+    "key": "BM",
+    "name": "Bermuda",
+    "count": 1
+   },
+   {
+    "key": "BN",
+    "name": "Brunei",
+    "count": 16
+   },
+   {
+    "key": "BR",
+    "name": "Brazil",
+    "count": 181
+   },
+   {
+    "key": "BT",
+    "name": "Bhutan",
+    "count": 1
+   },
+   {
+    "key": "BW",
+    "name": "Botswana",
+    "count": 12
+   },
+   {
+    "key": "BY",
+    "name": "Belarus",
+    "count": 28
+   },
+   {
+    "key": "BZ",
+    "name": "Belize",
+    "count": 1
+   },
+   {
+    "key": "CA",
+    "name": "Canada",
+    "count": 333
+   },
+   {
+    "key": "CD",
+    "name": "DR Congo",
+    "count": 4
+   },
+   {
+    "key": "CG",
+    "name": "Congo",
+    "count": 3
+   },
+   {
+    "key": "CH",
+    "name": "Switzerland",
+    "count": 86
+   },
+   {
+    "key": "CI",
+    "name": "Ivory Coast",
+    "count": 2
+   },
+   {
+    "key": "CL",
+    "name": "Chile",
+    "count": 62
+   },
+   {
+    "key": "CM",
+    "name": "Cameroon",
+    "count": 14
+   },
+   {
+    "key": "CN",
+    "name": "China",
+    "count": 22846
+   },
+   {
+    "key": "CO",
+    "name": "Colombia",
+    "count": 55
+   },
+   {
+    "key": "CU",
+    "name": "Cuba",
+    "count": 3
+   },
+   {
+    "key": "CW",
+    "name": "Curaçao",
+    "count": 4
+   },
+   {
+    "key": "CY",
+    "name": "Cyprus",
+    "count": 74
+   },
+   {
+    "key": "CZ",
+    "name": "Czechia",
+    "count": 87
+   },
+   {
+    "key": "DE",
+    "name": "Germany",
+    "count": 428
+   },
+   {
+    "key": "DJ",
+    "name": "Djibouti",
+    "count": 1
+   },
+   {
+    "key": "DK",
+    "name": "Denmark",
+    "count": 79
+   },
+   {
+    "key": "DM",
+    "name": "Dominica",
+    "count": 1
+   },
+   {
+    "key": "DO",
+    "name": "Dominican Rep.",
+    "count": 2
+   },
+   {
+    "key": "DZ",
+    "name": "Algeria",
+    "count": 57
+   },
+   {
+    "key": "EC",
+    "name": "Ecuador",
+    "count": 23
+   },
+   {
+    "key": "EE",
+    "name": "Estonia",
+    "count": 8
+   },
+   {
+    "key": "EG",
+    "name": "Egypt",
+    "count": 1192
+   },
+   {
+    "key": "ES",
+    "name": "Spain",
+    "count": 298
+   },
+   {
+    "key": "ET",
+    "name": "Ethiopia",
+    "count": 483
+   },
+   {
+    "key": "FI",
+    "name": "Finland",
+    "count": 48
+   },
+   {
+    "key": "FJ",
+    "name": "Fiji",
+    "count": 1
+   },
+   {
+    "key": "FO",
+    "name": "Faroe Islands",
+    "count": 7
+   },
+   {
+    "key": "FR",
+    "name": "France",
+    "count": 332
+   },
+   {
+    "key": "GA",
+    "name": "Gabon",
+    "count": 3
+   },
+   {
+    "key": "GB",
+    "name": "United Kingdom",
+    "count": 764
+   },
+   {
+    "key": "GD",
+    "name": "Grenada",
+    "count": 4
+   },
+   {
+    "key": "GE",
+    "name": "Georgia",
+    "count": 15
+   },
+   {
+    "key": "GF",
+    "name": "French Guiana",
+    "count": 1
+   },
+   {
+    "key": "GH",
+    "name": "Ghana",
+    "count": 82
+   },
+   {
+    "key": "GM",
+    "name": "Gambia",
+    "count": 8
+   },
+   {
+    "key": "GR",
+    "name": "Greece",
+    "count": 78
+   },
+   {
+    "key": "GT",
+    "name": "Guatemala",
+    "count": 1
+   },
+   {
+    "key": "HK",
+    "name": "Hong Kong",
+    "count": 139
+   },
+   {
+    "key": "HN",
+    "name": "Honduras",
+    "count": 1
+   },
+   {
+    "key": "HR",
+    "name": "Croatia",
+    "count": 11
+   },
+   {
+    "key": "HT",
+    "name": "Haiti",
+    "count": 1
+   },
+   {
+    "key": "HU",
+    "name": "Hungary",
+    "count": 40
+   },
+   {
+    "key": "ID",
+    "name": "Indonesia",
+    "count": 150
+   },
+   {
+    "key": "IE",
+    "name": "Ireland",
+    "count": 52
+   },
+   {
+    "key": "IL",
+    "name": "Israel",
+    "count": 40
+   },
+   {
+    "key": "IN",
+    "name": "India",
+    "count": 3862
+   },
+   {
+    "key": "IQ",
+    "name": "Iraq",
+    "count": 419
+   },
+   {
+    "key": "IR",
+    "name": "Iran",
+    "count": 1336
+   },
+   {
+    "key": "IS",
+    "name": "Iceland",
+    "count": 3
+   },
+   {
+    "key": "IT",
+    "name": "Italy",
+    "count": 465
+   },
+   {
+    "key": "JM",
+    "name": "Jamaica",
+    "count": 1
+   },
+   {
+    "key": "JO",
+    "name": "Jordan",
+    "count": 152
+   },
+   {
+    "key": "JP",
+    "name": "Japan",
+    "count": 520
+   },
+   {
+    "key": "KE",
+    "name": "Kenya",
+    "count": 23
+   },
+   {
+    "key": "KG",
+    "name": "Kyrgyzstan",
+    "count": 30
+   },
+   {
+    "key": "KH",
+    "name": "Cambodia",
+    "count": 3
+   },
+   {
+    "key": "KP",
+    "name": "North Korea",
+    "count": 2
+   },
+   {
+    "key": "KR",
+    "name": "South Korea",
+    "count": 866
+   },
+   {
+    "key": "KW",
+    "name": "Kuwait",
+    "count": 42
+   },
+   {
+    "key": "KZ",
+    "name": "Kazakhstan",
+    "count": 125
+   },
+   {
+    "key": "LB",
+    "name": "Lebanon",
+    "count": 28
+   },
+   {
+    "key": "LK",
+    "name": "Sri Lanka",
+    "count": 20
+   },
+   {
+    "key": "LT",
+    "name": "Lithuania",
+    "count": 13
+   },
+   {
+    "key": "LU",
+    "name": "Luxembourg",
+    "count": 4
+   },
+   {
+    "key": "LV",
+    "name": "Latvia",
+    "count": 3
+   },
+   {
+    "key": "LY",
+    "name": "Libya",
+    "count": 6
+   },
+   {
+    "key": "MA",
+    "name": "Morocco",
+    "count": 62
+   },
+   {
+    "key": "MD",
+    "name": "Moldova",
+    "count": 1
+   },
+   {
+    "key": "ME",
+    "name": "Montenegro",
+    "count": 1
+   },
+   {
+    "key": "MG",
+    "name": "Madagascar",
+    "count": 3
+   },
+   {
+    "key": "MK",
+    "name": "North Macedonia",
+    "count": 3
+   },
+   {
+    "key": "ML",
+    "name": "Mali",
+    "count": 4
+   },
+   {
+    "key": "MM",
+    "name": "Myanmar",
+    "count": 2
+   },
+   {
+    "key": "MN",
+    "name": "Mongolia",
+    "count": 5
+   },
+   {
+    "key": "MO",
+    "name": "Macao",
+    "count": 114
+   },
+   {
+    "key": "MQ",
+    "name": "Martinique",
+    "count": 1
+   },
+   {
+    "key": "MT",
+    "name": "Malta",
+    "count": 9
+   },
+   {
+    "key": "MV",
+    "name": "Maldives",
+    "count": 3
+   },
+   {
+    "key": "MW",
+    "name": "Malawi",
+    "count": 3
+   },
+   {
+    "key": "MX",
+    "name": "Mexico",
+    "count": 81
+   },
+   {
+    "key": "MY",
+    "name": "Malaysia",
+    "count": 643
+   },
+   {
+    "key": "MZ",
+    "name": "Mozambique",
+    "count": 1
+   },
+   {
+    "key": "NA",
+    "name": "Namibia",
+    "count": 2
+   },
+   {
+    "key": "NC",
+    "name": "New Caledonia",
+    "count": 1
+   },
+   {
+    "key": "NE",
+    "name": "Niger",
+    "count": 5
+   },
+   {
+    "key": "NG",
+    "name": "Nigeria",
+    "count": 159
+   },
+   {
+    "key": "NI",
+    "name": "Nicaragua",
+    "count": 1
+   },
+   {
+    "key": "NL",
+    "name": "Netherlands",
+    "count": 137
+   },
+   {
+    "key": "NO",
+    "name": "Norway",
+    "count": 92
+   },
+   {
+    "key": "NP",
+    "name": "Nepal",
+    "count": 35
+   },
+   {
+    "key": "NZ",
+    "name": "New Zealand",
+    "count": 49
+   },
+   {
+    "key": "OM",
+    "name": "Oman",
+    "count": 80
+   },
+   {
+    "key": "PA",
+    "name": "Panama",
+    "count": 3
+   },
+   {
+    "key": "PE",
+    "name": "Peru",
+    "count": 33
+   },
+   {
+    "key": "PF",
+    "name": "French Polynesia",
+    "count": 2
+   },
+   {
+    "key": "PG",
+    "name": "Papua New Guinea",
+    "count": 4
+   },
+   {
+    "key": "PH",
+    "name": "Philippines",
+    "count": 90
+   },
+   {
+    "key": "PK",
+    "name": "Pakistan",
+    "count": 1335
+   },
+   {
+    "key": "PL",
+    "name": "Poland",
+    "count": 178
+   },
+   {
+    "key": "PR",
+    "name": "Puerto Rico",
+    "count": 2
+   },
+   {
+    "key": "PS",
+    "name": "Palestine",
+    "count": 30
+   },
+   {
+    "key": "PT",
+    "name": "Portugal",
+    "count": 75
+   },
+   {
+    "key": "QA",
+    "name": "Qatar",
+    "count": 47
+   },
+   {
+    "key": "RE",
+    "name": "Réunion",
+    "count": 1
+   },
+   {
+    "key": "RO",
+    "name": "Romania",
+    "count": 86
+   },
+   {
+    "key": "RS",
+    "name": "Serbia",
+    "count": 48
+   },
+   {
+    "key": "RU",
+    "name": "Russia",
+    "count": 400
+   },
+   {
+    "key": "RW",
+    "name": "Rwanda",
+    "count": 8
+   },
+   {
+    "key": "SA",
+    "name": "Saudi Arabia",
+    "count": 2194
+   },
+   {
+    "key": "SD",
+    "name": "Sudan",
+    "count": 47
+   },
+   {
+    "key": "SE",
+    "name": "Sweden",
+    "count": 151
+   },
+   {
+    "key": "SG",
+    "name": "Singapore",
+    "count": 105
+   },
+   {
+    "key": "SI",
+    "name": "Slovenia",
+    "count": 6
+   },
+   {
+    "key": "SJ",
+    "name": "Svalbard and Jan Mayen",
+    "count": 1
+   },
+   {
+    "key": "SK",
+    "name": "Slovakia",
+    "count": 34
+   },
+   {
+    "key": "SN",
+    "name": "Senegal",
+    "count": 11
+   },
+   {
+    "key": "SO",
+    "name": "Somalia",
+    "count": 2
+   },
+   {
+    "key": "SS",
+    "name": "South Sudan",
+    "count": 2
+   },
+   {
+    "key": "SV",
+    "name": "El Salvador",
+    "count": 1
+   },
+   {
+    "key": "SY",
+    "name": "Syria",
+    "count": 6
+   },
+   {
+    "key": "SZ",
+    "name": "Eswatini",
+    "count": 3
+   },
+   {
+    "key": "TD",
+    "name": "Chad",
+    "count": 1
+   },
+   {
+    "key": "TH",
+    "name": "Thailand",
+    "count": 252
+   },
+   {
+    "key": "TJ",
+    "name": "Tajikistan",
+    "count": 1
+   },
+   {
+    "key": "TN",
+    "name": "Tunisia",
+    "count": 106
+   },
+   {
+    "key": "TR",
+    "name": "Turkey",
+    "count": 534
+   },
+   {
+    "key": "TT",
+    "name": "Trinidad & Tobago",
+    "count": 6
+   },
+   {
+    "key": "TW",
+    "name": "Taiwan",
+    "count": 370
+   },
+   {
+    "key": "TZ",
+    "name": "Tanzania",
+    "count": 13
+   },
+   {
+    "key": "UA",
+    "name": "Ukraine",
+    "count": 71
+   },
+   {
+    "key": "UG",
+    "name": "Uganda",
+    "count": 8
+   },
+   {
+    "key": "US",
+    "name": "United States",
+    "count": 2417
+   },
+   {
+    "key": "UY",
+    "name": "Uruguay",
+    "count": 5
+   },
+   {
+    "key": "UZ",
+    "name": "Uzbekistan",
+    "count": 39
+   },
+   {
+    "key": "VE",
+    "name": "Venezuela",
+    "count": 2
+   },
+   {
+    "key": "VN",
+    "name": "Vietnam",
+    "count": 270
+   },
+   {
+    "key": "WS",
+    "name": "Samoa",
+    "count": 2
+   },
+   {
+    "key": "XK",
+    "name": "Kosovo",
+    "count": 10
+   },
+   {
+    "key": "YE",
+    "name": "Yemen",
+    "count": 58
+   },
+   {
+    "key": "ZA",
+    "name": "South Africa",
+    "count": 172
+   },
+   {
+    "key": "ZM",
+    "name": "Zambia",
+    "count": 6
+   },
+   {
+    "key": "ZW",
+    "name": "Zimbabwe",
+    "count": 4
+   }
+  ],
+  "pAll": [
+   {
+    "key": "I102149020",
+    "name": "University of North Carolina at Charlotte",
+    "count": 160
+   },
+   {
+    "key": "I10902133",
+    "name": "Universitat Jaume I",
+    "count": 185
+   },
+   {
+    "key": "I114173286",
+    "name": "Gujarat University",
+    "count": 108
+   },
+   {
+    "key": "I118020396",
+    "name": "Swarthmore College",
+    "count": 19
+   },
+   {
+    "key": "I119942284",
+    "name": "Missouri State University",
+    "count": 174
+   },
+   {
+    "key": "I120156002",
+    "name": "Boise State University",
+    "count": 98
+   },
+   {
+    "key": "I12315562",
+    "name": "Texas Tech University",
+    "count": 130
+   },
+   {
+    "key": "I123758333",
+    "name": "İstanbul Sabahattin Zaim Üniversitesi",
+    "count": 94
+   },
+   {
+    "key": "I12469534",
+    "name": "Quaid-i-Azam University",
+    "count": 274
+   },
+   {
+    "key": "I126145234",
+    "name": "Chaoyang University of Technology",
+    "count": 89
+   },
+   {
+    "key": "I127339247",
+    "name": "California State University System",
+    "count": 91
+   },
+   {
+    "key": "I1281319737",
+    "name": "Canada's Drug Agency",
+    "count": 454
+   },
+   {
+    "key": "I128590013",
+    "name": "National Technological University",
+    "count": 347
+   },
+   {
+    "key": "I128956969",
+    "name": "Texas Christian University",
+    "count": 100
+   },
+   {
+    "key": "I1292896151",
+    "name": "Forest Research Institute Malaysia",
+    "count": 372
+   },
+   {
+    "key": "I130294970",
+    "name": "Częstochowa University of Technology",
+    "count": 851
+   },
+   {
+    "key": "I1306643176",
+    "name": "National Kidney Foundation",
+    "count": 61
+   },
+   {
+    "key": "I130913789",
+    "name": "Instituto Federal da Bahia",
+    "count": 73
+   },
+   {
+    "key": "I131249849",
+    "name": "Oregon State University",
+    "count": 40
+   },
+   {
+    "key": "I1313142568",
+    "name": "Florida Museum of Natural History",
+    "count": 39
+   },
+   {
+    "key": "I131651094",
+    "name": "University of Denver",
+    "count": 68
+   },
+   {
+    "key": "I1326498283",
+    "name": "Institut national de recherche en sciences et technologies du numérique",
+    "count": 25
+   },
+   {
+    "key": "I1333577951",
+    "name": "California Department of Fish and Wildlife",
+    "count": 130
+   },
+   {
+    "key": "I1334226719",
+    "name": "American Academy of Orthopaedic Surgeons",
+    "count": 1346
+   },
+   {
+    "key": "I133731052",
+    "name": "University of Helsinki",
+    "count": 218
+   },
+   {
+    "key": "I138900291",
+    "name": "Nipissing University",
+    "count": 148
+   },
+   {
+    "key": "I141445968",
+    "name": "Ton Duc Thang University",
+    "count": 125
+   },
+   {
+    "key": "I142476485",
+    "name": "École Polytechnique",
+    "count": 197
+   },
+   {
+    "key": "I142617266",
+    "name": "University of Crete",
+    "count": 100
+   },
+   {
+    "key": "I145872427",
+    "name": "Radboud University Nijmegen",
+    "count": 11
+   },
+   {
+    "key": "I149292303",
+    "name": "Troy University",
+    "count": 53
+   },
+   {
+    "key": "I149581226",
+    "name": "Hawaii Pacific University",
+    "count": 141
+   },
+   {
+    "key": "I151934421",
+    "name": "University of Northern British Columbia",
+    "count": 65
+   },
+   {
+    "key": "I154338468",
+    "name": "University of Fribourg",
+    "count": 174
+   },
+   {
+    "key": "I155284866",
+    "name": "Maharishi Markandeshwar University, Mullana",
+    "count": 369
+   },
+   {
+    "key": "I157286207",
+    "name": "National University of Ireland, Maynooth",
+    "count": 65
+   },
+   {
+    "key": "I157696592",
+    "name": "Universiti Malaysia Terengganu",
+    "count": 450
+   },
+   {
+    "key": "I158579660",
+    "name": "European Centre for Minority Issues",
+    "count": 39
+   },
+   {
+    "key": "I162148367",
+    "name": "Pontificia Universidad Católica de Chile",
+    "count": 127
+   },
+   {
+    "key": "I166613482",
+    "name": "Minnesota State University Moorhead",
+    "count": 25
+   },
+   {
+    "key": "I168161088",
+    "name": "American Educational Research Association",
+    "count": 37
+   },
+   {
+    "key": "I169138485",
+    "name": "Cedarville University",
+    "count": 19
+   },
+   {
+    "key": "I170481763",
+    "name": "Yukon University",
+    "count": 229
+   },
+   {
+    "key": "I174167972",
+    "name": "British Columbia Institute of Technology",
+    "count": 150
+   },
+   {
+    "key": "I174183983",
+    "name": "Maria Curie-Skłodowska University",
+    "count": 302
+   },
+   {
+    "key": "I176453806",
+    "name": "University of Potsdam",
+    "count": 26
+   },
+   {
+    "key": "I181233156",
+    "name": "University of Oregon",
+    "count": 115
+   },
+   {
+    "key": "I181656237",
+    "name": "Queen Margaret University",
+    "count": 239
+   },
+   {
+    "key": "I183697816",
+    "name": "Bangladesh University of Engineering and Technology",
+    "count": 63
+   },
+   {
+    "key": "I185849064",
+    "name": "National University of Health Sciences",
+    "count": 916
+   },
+   {
+    "key": "I186335123",
+    "name": "East Carolina University",
+    "count": 215
+   },
+   {
+    "key": "I186862513",
+    "name": "Osh State University",
+    "count": 5
+   },
+   {
+    "key": "I190861549",
+    "name": "Arts et Métiers",
+    "count": 62
+   },
+   {
+    "key": "I191429286",
+    "name": "Sam Houston State University",
+    "count": 59
+   },
+   {
+    "key": "I192545095",
+    "name": "United States Military Academy",
+    "count": 125
+   },
+   {
+    "key": "I193700539",
+    "name": "Tilburg University",
+    "count": 35
+   },
+   {
+    "key": "I195459967",
+    "name": "Mizoram University",
+    "count": 182
+   },
+   {
+    "key": "I195460627",
+    "name": "University of Aberdeen",
+    "count": 1
+   },
+   {
+    "key": "I196551433",
+    "name": "Yerevan State University",
+    "count": 30
+   },
+   {
+    "key": "I197323543",
+    "name": "Johannes Gutenberg University Mainz",
+    "count": 28
+   },
+   {
+    "key": "I198244214",
+    "name": "Université Clermont Auvergne",
+    "count": 65
+   },
+   {
+    "key": "I203339264",
+    "name": "Université de Lyon",
+    "count": 76
+   },
+   {
+    "key": "I203899302",
+    "name": "Universiti Teknologi Petronas",
+    "count": 56
+   },
+   {
+    "key": "I205050746",
+    "name": "Community College of Baltimore County",
+    "count": 18
+   },
+   {
+    "key": "I206945453",
+    "name": "Paderborn University",
+    "count": 54
+   },
+   {
+    "key": "I220840466",
+    "name": "Chettinad Academy of Research and Education",
+    "count": 294
+   },
+   {
+    "key": "I223464139",
+    "name": "Linnaeus University",
+    "count": 64
+   },
+   {
+    "key": "I249163148",
+    "name": "Centro Universitário Eurípedes de Marilia",
+    "count": 64
+   },
+   {
+    "key": "I25041050",
+    "name": "Augusta University",
+    "count": 102
+   },
+   {
+    "key": "I2610724",
+    "name": "Chemnitz University of Technology",
+    "count": 90
+   },
+   {
+    "key": "I268303160",
+    "name": "Medical University of Warsaw",
+    "count": 58
+   },
+   {
+    "key": "I2799343336",
+    "name": "Korea International Cooperation Agency",
+    "count": 145
+   },
+   {
+    "key": "I2799709066",
+    "name": "Bangladesh Academy of Sciences",
+    "count": 50
+   },
+   {
+    "key": "I2800289440",
+    "name": "Columbia Southern University",
+    "count": 10
+   },
+   {
+    "key": "I2801024494",
+    "name": "HCA Healthcare",
+    "count": 194
+   },
+   {
+    "key": "I2801072731",
+    "name": "Academy of Performing Arts in Prague",
+    "count": 45
+   },
+   {
+    "key": "I2801223450",
+    "name": "Institute of Natural Sciences",
+    "count": 102
+   },
+   {
+    "key": "I2801508065",
+    "name": "Society of Economic Geologists",
+    "count": 922
+   },
+   {
+    "key": "I2801974073",
+    "name": "Leibniz Institute for Psychology (ZPID)",
+    "count": 435
+   },
+   {
+    "key": "I2802166871",
+    "name": "Universidad Católica del Norte",
+    "count": 876
+   },
+   {
+    "key": "I2802285097",
+    "name": "Ontario Shores Centre for Mental Health Sciences",
+    "count": 49
+   },
+   {
+    "key": "I2802488147",
+    "name": "School of Advanced Study",
+    "count": 234
+   },
+   {
+    "key": "I2802663610",
+    "name": "Bangladesh Medical Research Council",
+    "count": 247
+   },
+   {
+    "key": "I2802685865",
+    "name": "Botanical Society of Britain and Ireland",
+    "count": 113
+   },
+   {
+    "key": "I2802789436",
+    "name": "Japanese Geotechnical Society",
+    "count": 991
+   },
+   {
+    "key": "I2921105892",
+    "name": "Jardin Botanique de Genève",
+    "count": 218
+   },
+   {
+    "key": "I3020398883",
+    "name": "Central Mining Institute",
+    "count": 238
+   },
+   {
+    "key": "I3123573182",
+    "name": "Transilvania University of Brașov",
+    "count": 134
+   },
+   {
+    "key": "I38517508",
+    "name": "Technical University of Applied Sciences Wildau",
+    "count": 238
+   },
+   {
+    "key": "I38538140",
+    "name": "Asian Institute of Technology",
+    "count": 337
+   },
+   {
+    "key": "I39470171",
+    "name": "Ontario Tech University",
+    "count": 19
+   },
+   {
+    "key": "I39804081",
+    "name": "Sorbonne Université",
+    "count": 57
+   },
+   {
+    "key": "I4210086451",
+    "name": "University of Food Technologies",
+    "count": 106
+   },
+   {
+    "key": "I4210087690",
+    "name": "Physiological Society",
+    "count": 591
+   },
+   {
+    "key": "I4210088157",
+    "name": "Japan Primary Care Association",
+    "count": 382
+   },
+   {
+    "key": "I4210088446",
+    "name": "National Board for Certified Counselors",
+    "count": 250
+   },
+   {
+    "key": "I4210088718",
+    "name": "Universidad Católica Silva Henríquez",
+    "count": 302
+   },
+   {
+    "key": "I4210090448",
+    "name": "University Press of Florida",
+    "count": 404
+   },
+   {
+    "key": "I4210090802",
+    "name": "International Council of Associations for Science Education",
+    "count": 278
+   },
+   {
+    "key": "I4210091588",
+    "name": "Christian Business Faculty Association",
+    "count": 81
+   },
+   {
+    "key": "I4210093313",
+    "name": "Association for Documentary Editing",
+    "count": 18
+   },
+   {
+    "key": "I4210093370",
+    "name": "Past Global Changes",
+    "count": 479
+   },
+   {
+    "key": "I4210093729",
+    "name": "GeoScienceWorld",
+    "count": 776
+   },
+   {
+    "key": "I4210094012",
+    "name": "National Center for Global Health and Medicine",
+    "count": 193
+   },
+   {
+    "key": "I4210094603",
+    "name": "Fucape Business School",
+    "count": 307
+   },
+   {
+    "key": "I4210094658",
+    "name": "Institut za filozofiju",
+    "count": 173
+   },
+   {
+    "key": "I4210096066",
+    "name": "Open Knowledge (United Kingdom)",
+    "count": 12
+   },
+   {
+    "key": "I4210097652",
+    "name": "Universitas Prof. Dr. Hazairin SH.",
+    "count": 10
+   },
+   {
+    "key": "I4210097731",
+    "name": "Instituto Superior de Entre Douro e Vouga",
+    "count": 131
+   },
+   {
+    "key": "I4210098088",
+    "name": "Unity Health System",
+    "count": 75
+   },
+   {
+    "key": "I4210099654",
+    "name": "National Institute of Biological Resources",
+    "count": 191
+   },
+   {
+    "key": "I4210101791",
+    "name": "Nebraska Academy of Sciences",
+    "count": 35
+   },
+   {
+    "key": "I4210102116",
+    "name": "ISPA - Instituto Universitário",
+    "count": 231
+   },
+   {
+    "key": "I4210104709",
+    "name": "National Research & Development Institute for Textiles and Leather",
+    "count": 520
+   },
+   {
+    "key": "I4210104760",
+    "name": "Institute of Industrial Organic Chemistry",
+    "count": 342
+   },
+   {
+    "key": "I4210104836",
+    "name": "Institute of Hydroengineering",
+    "count": 81
+   },
+   {
+    "key": "I4210105683",
+    "name": "Universidade Regional de Blumenau",
+    "count": 384
+   },
+   {
+    "key": "I4210105926",
+    "name": "Institute of Mathematics and Informatics",
+    "count": 87
+   },
+   {
+    "key": "I4210106014",
+    "name": "Canadian Urological Association",
+    "count": 1808
+   },
+   {
+    "key": "I4210106281",
+    "name": "Global Science and Technology Forum",
+    "count": 30
+   },
+   {
+    "key": "I4210107336",
+    "name": "Społeczna Akademia Nauk",
+    "count": 49
+   },
+   {
+    "key": "I4210108073",
+    "name": "Cappadocia University",
+    "count": 75
+   },
+   {
+    "key": "I4210109760",
+    "name": "Universitas Teuku Umar",
+    "count": 37
+   },
+   {
+    "key": "I4210110266",
+    "name": "Biophysical Society",
+    "count": 63
+   },
+   {
+    "key": "I4210111253",
+    "name": "Society for Biomedical Diabetes Research",
+    "count": 94
+   },
+   {
+    "key": "I4210111586",
+    "name": "California Institute of Behavioral Neurosciences and Psychology (United States)",
+    "count": 30
+   },
+   {
+    "key": "I4210112429",
+    "name": "Royal Institution of Naval Architects",
+    "count": 351
+   },
+   {
+    "key": "I4210114156",
+    "name": "Vlokh Institute of Physical Optics",
+    "count": 193
+   },
+   {
+    "key": "I4210114681",
+    "name": "National Institute for Research and Development in Informatics - ICI Bucharest",
+    "count": 420
+   },
+   {
+    "key": "I4210115698",
+    "name": "Sociedade Brasileira de Econometria",
+    "count": 74
+   },
+   {
+    "key": "I4210116196",
+    "name": "IPEC-Americas",
+    "count": 163
+   },
+   {
+    "key": "I4210116999",
+    "name": "Alanya University",
+    "count": 169
+   },
+   {
+    "key": "I4210117114",
+    "name": "Korean Marketing Association",
+    "count": 183
+   },
+   {
+    "key": "I4210117444",
+    "name": "Universitas Komputer Indonesia",
+    "count": 15
+   },
+   {
+    "key": "I4210117901",
+    "name": "Poznan Supercomputing and Networking Center",
+    "count": 131
+   },
+   {
+    "key": "I4210118721",
+    "name": "University of St. Augustine for Health Sciences",
+    "count": 13
+   },
+   {
+    "key": "I4210118812",
+    "name": "British Association for Chinese Studies",
+    "count": 81
+   },
+   {
+    "key": "I4210119925",
+    "name": "The English Linguistics Society of Korea",
+    "count": 127
+   },
+   {
+    "key": "I4210122686",
+    "name": "River Publishers (Denmark)",
+    "count": 412
+   },
+   {
+    "key": "I4210124252",
+    "name": "Canadian Association for the Study of Adult Education",
+    "count": 114
+   },
+   {
+    "key": "I4210124295",
+    "name": "University Niccolò Cusano",
+    "count": 209
+   },
+   {
+    "key": "I4210125243",
+    "name": "Italian University Line",
+    "count": 140
+   },
+   {
+    "key": "I4210125339",
+    "name": "Taiwan Food and Drug Administration",
+    "count": 1596
+   },
+   {
+    "key": "I4210125983",
+    "name": "Institución Universitaria Colombo Americana",
+    "count": 146
+   },
+   {
+    "key": "I4210127363",
+    "name": "Institute of Management Sciences Peshawar",
+    "count": 175
+   },
+   {
+    "key": "I4210127466",
+    "name": "Korean Society of Mathematical Education",
+    "count": 86
+   },
+   {
+    "key": "I4210127821",
+    "name": "Mackay Junior College of Medicine, Nursing and Management",
+    "count": 110
+   },
+   {
+    "key": "I4210128920",
+    "name": "Universidad CES",
+    "count": 228
+   },
+   {
+    "key": "I4210130232",
+    "name": "BioMedPress",
+    "count": 662
+   },
+   {
+    "key": "I4210130604",
+    "name": "Kalam Institute of Health Technology",
+    "count": 16
+   },
+   {
+    "key": "I4210131263",
+    "name": "Universidad Privada del Valle",
+    "count": 40
+   },
+   {
+    "key": "I4210131388",
+    "name": "Fundación Universitaria María Cano",
+    "count": 67
+   },
+   {
+    "key": "I4210132200",
+    "name": "International Union of Radio Science",
+    "count": 125
+   },
+   {
+    "key": "I4210132261",
+    "name": "The Korean Society of Hematology",
+    "count": 489
+   },
+   {
+    "key": "I4210132402",
+    "name": "Nepal Health Research Council",
+    "count": 750
+   },
+   {
+    "key": "I4210132573",
+    "name": "Association for Institutional Research",
+    "count": 22
+   },
+   {
+    "key": "I4210132737",
+    "name": "Wireilla Scientific Publications (Australia)",
+    "count": 194
+   },
+   {
+    "key": "I4210132768",
+    "name": "Association of British Clinical Diabetologists",
+    "count": 322
+   },
+   {
+    "key": "I4210133694",
+    "name": "Japanese Society of Clinical Neuropsychopharmacology",
+    "count": 50
+   },
+   {
+    "key": "I4210134262",
+    "name": "National Information Standards Organization",
+    "count": 5
+   },
+   {
+    "key": "I4210134957",
+    "name": "The National Institute of Research – Development for Machines and Installations Designed for Agriculture and Food Industry",
+    "count": 622
+   },
+   {
+    "key": "I4210136276",
+    "name": "NASK National Research Institute",
+    "count": 15
+   },
+   {
+    "key": "I4210137915",
+    "name": "Society of Wood Science and Technology",
+    "count": 27
+   },
+   {
+    "key": "I4210138323",
+    "name": "BioAxis DNA Research Centre (India)",
+    "count": 886
+   },
+   {
+    "key": "I4210141695",
+    "name": "Corporación Universitaria Iberoamericana",
+    "count": 121
+   },
+   {
+    "key": "I4210143113",
+    "name": "Ukrainian-American Concordia University",
+    "count": 60
+   },
+   {
+    "key": "I4210146044",
+    "name": "École Normale Supérieure de Rennes",
+    "count": 154
+   },
+   {
+    "key": "I4210146265",
+    "name": "American Medical Writers Association",
+    "count": 133
+   },
+   {
+    "key": "I4210147614",
+    "name": "The Canadian Association of Professional Academic Librarians",
+    "count": 50
+   },
+   {
+    "key": "I4210147669",
+    "name": "Institute of Chemical Engineering",
+    "count": 210
+   },
+   {
+    "key": "I4210148621",
+    "name": "Luxembourg Institute of Socio-Economic Research",
+    "count": 426
+   },
+   {
+    "key": "I4210149572",
+    "name": "Institution of Structural Engineers",
+    "count": 682
+   },
+   {
+    "key": "I4210151084",
+    "name": "TESL Canada Federation",
+    "count": 159
+   },
+   {
+    "key": "I4210151659",
+    "name": "Sikh Foundation",
+    "count": 58
+   },
+   {
+    "key": "I4210152028",
+    "name": "Institute of Biomedical Chemistry",
+    "count": 429
+   },
+   {
+    "key": "I4210154370",
+    "name": "Korea Association of Information Systems",
+    "count": 134
+   },
+   {
+    "key": "I4210155267",
+    "name": "Institute for Tourism",
+    "count": 260
+   },
+   {
+    "key": "I4210156191",
+    "name": "Corporación Universitaria Autónoma del Cauca",
+    "count": 50
+   },
+   {
+    "key": "I4210156528",
+    "name": "Institute of Oceanography and Fisheries",
+    "count": 199
+   },
+   {
+    "key": "I4210161867",
+    "name": "Católica del Norte Fundación Universitaria",
+    "count": 276
+   },
+   {
+    "key": "I4210163105",
+    "name": "Canadian Aeronautics and Space Institute",
+    "count": 11
+   },
+   {
+    "key": "I4210166799",
+    "name": "Sociedade Brasileira de Microeletrônica",
+    "count": 362
+   },
+   {
+    "key": "I4210167105",
+    "name": "Universidad Nacional Hermilio Valdizán",
+    "count": 43
+   },
+   {
+    "key": "I430641",
+    "name": "United States Air Force Academy",
+    "count": 158
+   },
+   {
+    "key": "I43522216",
+    "name": "California State University, Sacramento",
+    "count": 45
+   },
+   {
+    "key": "I43814544",
+    "name": "Sathyabama Institute of Science and Technology",
+    "count": 55
+   },
+   {
+    "key": "I4387152915",
+    "name": "South African Society for Animal Science",
+    "count": 678
+   },
+   {
+    "key": "I4387153198",
+    "name": "TU Delft OPEN Publishing",
+    "count": 433
+   },
+   {
+    "key": "I4387153357",
+    "name": "Cornell Lab of Ornithology",
+    "count": 147
+   },
+   {
+    "key": "I4387153839",
+    "name": "Association of European Schools of Planning",
+    "count": 140
+   },
+   {
+    "key": "I4387153939",
+    "name": "Milano University Press",
+    "count": 118
+   },
+   {
+    "key": "I4387154273",
+    "name": "ESIC University",
+    "count": 15
+   },
+   {
+    "key": "I4387154788",
+    "name": "Research Society on Marijuana",
+    "count": 62
+   },
+   {
+    "key": "I4387155515",
+    "name": "Rovedar",
+    "count": 39
+   },
+   {
+    "key": "I4387155642",
+    "name": "Science Hub",
+    "count": 7
+   },
+   {
+    "key": "I4387155777",
+    "name": "European Association of Zoos and Aquaria",
+    "count": 223
+   },
+   {
+    "key": "I4387156102",
+    "name": "Human Computation Institute",
+    "count": 50
+   },
+   {
+    "key": "I4387156357",
+    "name": "International Scientific Network",
+    "count": 124
+   },
+   {
+    "key": "I4387156358",
+    "name": "Pandawa Institute",
+    "count": 33
+   },
+   {
+    "key": "I4388446366",
+    "name": "Indiana University Indianapolis",
+    "count": 26
+   },
+   {
+    "key": "I4388446413",
+    "name": "Meteorological Research Institute",
+    "count": 12
+   },
+   {
+    "key": "I4388891759",
+    "name": "Rajagiri College of Social Sciences (Autonomous)",
+    "count": 145
+   },
+   {
+    "key": "I4388891761",
+    "name": "LIDSEN Publishing Inc. (United States)",
+    "count": 1157
+   },
+   {
+    "key": "I4389425263",
+    "name": "EMS Press",
+    "count": 1357
+   },
+   {
+    "key": "I4391012546",
+    "name": "Commonwealth of Learning",
+    "count": 199
+   },
+   {
+    "key": "I4391767643",
+    "name": "Arizona-Nevada Academy of Science",
+    "count": 39
+   },
+   {
+    "key": "I4392021135",
+    "name": "Transnational Press London",
+    "count": 284
+   },
+   {
+    "key": "I4392738086",
+    "name": "InnoRenew CoE",
+    "count": 3
+   },
+   {
+    "key": "I4394709092",
+    "name": "OICC Press (United Kingdom)",
+    "count": 670
+   },
+   {
+    "key": "I4396570480",
+    "name": "Open Access Publishing Association",
+    "count": 183
+   },
+   {
+    "key": "I4396570525",
+    "name": "Synsint Research Group",
+    "count": 54
+   },
+   {
+    "key": "I4401726966",
+    "name": "Instituto Colombiano del Petróleo y Energías de la Transición - Icpet",
+    "count": 140
+   },
+   {
+    "key": "I4402553982",
+    "name": "IPMA Srbija",
+    "count": 92
+   },
+   {
+    "key": "I4402554076",
+    "name": "R Foundation for Statistical Computing",
+    "count": 488
+   },
+   {
+    "key": "I4403928189",
+    "name": "Centre for Biodiversity Genomics",
+    "count": 37
+   },
+   {
+    "key": "I4403928218",
+    "name": "IP Innovative Publication Pvt. Ltd. (India)",
+    "count": 1267
+   },
+   {
+    "key": "I4403928277",
+    "name": "Bentham Science Publishers (United Arab Emirates)",
+    "count": 793
+   },
+   {
+    "key": "I4404532903",
+    "name": "Compuscript (Ireland)",
+    "count": 348
+   },
+   {
+    "key": "I4404532904",
+    "name": "Westcliff University",
+    "count": 55
+   },
+   {
+    "key": "I4404532920",
+    "name": "Indian Society of Agricultural Engineers",
+    "count": 198
+   },
+   {
+    "key": "I4405252986",
+    "name": "Editorial de la Universidad de Cantabria",
+    "count": 179
+   },
+   {
+    "key": "I4405253145",
+    "name": "Publishing House “Akademperiodyka” of the National Academy of Sciences of Ukraine",
+    "count": 391
+   },
+   {
+    "key": "I4405253280",
+    "name": "Université Bourgogne Europe",
+    "count": 120
+   },
+   {
+    "key": "I4405253417",
+    "name": "City Space Architecture",
+    "count": 310
+   },
+   {
+    "key": "I4405253503",
+    "name": "Australian College of Perioperative Nurses",
+    "count": 219
+   },
+   {
+    "key": "I4405253617",
+    "name": "TheCombinatorics Consortium",
+    "count": 244
+   },
+   {
+    "key": "I4405253877",
+    "name": "Life Science Alliance LLC (United States)",
+    "count": 869
+   },
+   {
+    "key": "I4405254290",
+    "name": "İzmir Akademi Derneği",
+    "count": 36
+   },
+   {
+    "key": "I4405254463",
+    "name": "Academia.edu Journals",
+    "count": 4464
+   },
+   {
+    "key": "I4405254578",
+    "name": "Evercare Hospital Dhaka",
+    "count": 55
+   },
+   {
+    "key": "I4405254812",
+    "name": "Shodh Sagar (India)",
+    "count": 2317
+   },
+   {
+    "key": "I4405255294",
+    "name": "International Viticulture and Enology Society",
+    "count": 95
+   },
+   {
+    "key": "I4405255547",
+    "name": "Société Arithmétique de Bordeaux",
+    "count": 374
+   },
+   {
+    "key": "I4405255601",
+    "name": "Aletheia - Associação Científica e Cultural",
+    "count": 502
+   },
+   {
+    "key": "I4405255689",
+    "name": "The Evaluation Center",
+    "count": 99
+   },
+   {
+    "key": "I4405255930",
+    "name": "Presses Universitaires de Franche-Comté",
+    "count": 146
+   },
+   {
+    "key": "I4405255970",
+    "name": "Unesp de Marília",
+    "count": 240
+   },
+   {
+    "key": "I4405256396",
+    "name": "Academic Perpective",
+    "count": 21
+   },
+   {
+    "key": "I4405256725",
+    "name": "ALERT Geomaterials – Alliance of Laboratories in Europe for Education, Research and Technology",
+    "count": 13
+   },
+   {
+    "key": "I4405257157",
+    "name": "IUCN Species Survival Commission",
+    "count": 193
+   },
+   {
+    "key": "I4405258024",
+    "name": "Société de Mathématiques Appliquées et Industrielles",
+    "count": 109
+   },
+   {
+    "key": "I4405258159",
+    "name": "Geographical Society of Northern Finland",
+    "count": 80
+   },
+   {
+    "key": "I4405258285",
+    "name": "BirdLife Finland",
+    "count": 140
+   },
+   {
+    "key": "I4405258466",
+    "name": "The Finnish Society of Built Environment Research",
+    "count": 20
+   },
+   {
+    "key": "I4405258724",
+    "name": "European Molecular Biology Network (EMBnet)",
+    "count": 144
+   },
+   {
+    "key": "I4405258769",
+    "name": "Yonsei University Mirae Campus",
+    "count": 118
+   },
+   {
+    "key": "I4405258862",
+    "name": "Université de Toulouse",
+    "count": 286
+   },
+   {
+    "key": "I4405259139",
+    "name": "Binaytara",
+    "count": 68
+   },
+   {
+    "key": "I4405259220",
+    "name": "Institut Agama Islam Negeri Langsa",
+    "count": 67
+   },
+   {
+    "key": "I4405259720",
+    "name": "Leading English Education and Resource Network",
+    "count": 260
+   },
+   {
+    "key": "I4405260827",
+    "name": "Finnish Society for Tribology",
+    "count": 72
+   },
+   {
+    "key": "I4405260886",
+    "name": "The Blyth Institute",
+    "count": 48
+   },
+   {
+    "key": "I4405260940",
+    "name": "Escola d'Administració Pública de Catalunya",
+    "count": 405
+   },
+   {
+    "key": "I4405261332",
+    "name": "Łukasiewicz Research Network - Poznań Institute of Technology",
+    "count": 206
+   },
+   {
+    "key": "I4405261628",
+    "name": "International Organization Center of Academic Research (Türkiye)",
+    "count": 357
+   },
+   {
+    "key": "I4405261837",
+    "name": "Finnish Anthropological Society",
+    "count": 132
+   },
+   {
+    "key": "I4405262458",
+    "name": "Integrative Centre for Research & Innovation in Biology",
+    "count": 28
+   },
+   {
+    "key": "I4405262818",
+    "name": "Marine Acoustics Society of Japan",
+    "count": 73
+   },
+   {
+    "key": "I4405263220",
+    "name": "Sociedad Ibérica para la Conservación y Estudio de los Mamíferos",
+    "count": 91
+   },
+   {
+    "key": "I4405263510",
+    "name": "Lepidus (Brazil)",
+    "count": 116
+   },
+   {
+    "key": "I4405263607",
+    "name": "The Korean Association of International Studies",
+    "count": 133
+   },
+   {
+    "key": "I4405264959",
+    "name": "Instituto Brasileiro de Ensino, Desenvolvimento e Pesquisa",
+    "count": 482
+   },
+   {
+    "key": "I4405265423",
+    "name": "Bangladesh Academy of Dentistry International",
+    "count": 53
+   },
+   {
+    "key": "I4405265928",
+    "name": "Associação Portuguesa dos Recursos Hídricos",
+    "count": 160
+   },
+   {
+    "key": "I4405266075",
+    "name": "Indian Society of Geomatics (ISG)",
+    "count": 27
+   },
+   {
+    "key": "I4405266089",
+    "name": "Society of Land Measurements and Cadastre from Transylvania",
+    "count": 15
+   },
+   {
+    "key": "I4405266126",
+    "name": "The Association of Engineers, India",
+    "count": 92
+   },
+   {
+    "key": "I4405266228",
+    "name": "International Association for Political Science Students",
+    "count": 140
+   },
+   {
+    "key": "I4405266293",
+    "name": "North American Cartographic Information Society",
+    "count": 276
+   },
+   {
+    "key": "I4405266330",
+    "name": "International Association for Computerized Adaptive Testing",
+    "count": 10
+   },
+   {
+    "key": "I4405266432",
+    "name": "Union of Researchers of Macedonia",
+    "count": 1483
+   },
+   {
+    "key": "I4405266449",
+    "name": "Polish Communication Association",
+    "count": 133
+   },
+   {
+    "key": "I4405266469",
+    "name": "Magnolia Press (New Zealand)",
+    "count": 87
+   },
+   {
+    "key": "I4405266482",
+    "name": "Scientific Oasis",
+    "count": 306
+   },
+   {
+    "key": "I4405266556",
+    "name": "Utah Geological Association",
+    "count": 98
+   },
+   {
+    "key": "I4405266628",
+    "name": "Australian Society of Plastic Surgeons",
+    "count": 171
+   },
+   {
+    "key": "I4405266662",
+    "name": "The Radio and Electronics Association of Vietnam (REV)",
+    "count": 77
+   },
+   {
+    "key": "I4405266720",
+    "name": "Canadian Geriatrics Society",
+    "count": 206
+   },
+   {
+    "key": "I4405266751",
+    "name": "Societe Francaise de Photogrammetrie",
+    "count": 127
+   },
+   {
+    "key": "I4405266784",
+    "name": "Pediatric Orthopaedic Society of North America",
+    "count": 291
+   },
+   {
+    "key": "I4405266788",
+    "name": "Societa di Ortoflorofrutticoltura Italiana (SOI)",
+    "count": 113
+   },
+   {
+    "key": "I4405266817",
+    "name": "Indian Society for Ecological Economics (INSEE)",
+    "count": 164
+   },
+   {
+    "key": "I4405267164",
+    "name": "Meditech Foundation",
+    "count": 36
+   },
+   {
+    "key": "I4405267783",
+    "name": "Haemnet Ltd. (United Kingdom)",
+    "count": 174
+   },
+   {
+    "key": "I4405269275",
+    "name": "International Tennis Federation",
+    "count": 248
+   },
+   {
+    "key": "I4405269614",
+    "name": "Southeast Asian Regional Center for Graduate Study and Research in Agriculture",
+    "count": 107
+   },
+   {
+    "key": "I4405271172",
+    "name": "National Academic Advising Association",
+    "count": 162
+   },
+   {
+    "key": "I4405271758",
+    "name": "International Society for Human Ethology",
+    "count": 126
+   },
+   {
+    "key": "I4405272220",
+    "name": "Association of Reptilian and Amphibian Veterinarians",
+    "count": 260
+   },
+   {
+    "key": "I4405272245",
+    "name": "The Beryl Institute",
+    "count": 409
+   },
+   {
+    "key": "I4405272673",
+    "name": "Australasian College of Paramedicine",
+    "count": 235
+   },
+   {
+    "key": "I4405272997",
+    "name": "Japanese Dental Science Federation",
+    "count": 55
+   },
+   {
+    "key": "I4405273023",
+    "name": "Association for Education in Journalism and Mass Communication",
+    "count": 39
+   },
+   {
+    "key": "I4405273290",
+    "name": "International Whaling Commission",
+    "count": 159
+   },
+   {
+    "key": "I4405273390",
+    "name": "White Horse Press (United Kingdom)",
+    "count": 55
+   },
+   {
+    "key": "I4405274635",
+    "name": "Sekolah Tinggi Ilmu Ekonomi Malangkucecwara",
+    "count": 97
+   },
+   {
+    "key": "I4405275060",
+    "name": "Universitas Kusuma Husada Surakarta",
+    "count": 219
+   },
+   {
+    "key": "I4405275459",
+    "name": "Politeknik Ganesha Medan",
+    "count": 48
+   },
+   {
+    "key": "I4405276624",
+    "name": "International Association for Cryptologic Research",
+    "count": 332
+   },
+   {
+    "key": "I4405279695",
+    "name": "Society for the Preservation of Natural History Collections",
+    "count": 68
+   },
+   {
+    "key": "I4405281307",
+    "name": "Camarines Sur Polytechnic Colleges",
+    "count": 6
+   },
+   {
+    "key": "I4405285843",
+    "name": "Research Institute of Oral Science, School of Dentistry at Matsudo, Nihon University",
+    "count": 202
+   },
+   {
+    "key": "I4405286835",
+    "name": "Research Institute for Economics & Business Administration, Kobe University",
+    "count": 12
+   },
+   {
+    "key": "I44265643",
+    "name": "Rowan University",
+    "count": 32
+   },
+   {
+    "key": "I45204951",
+    "name": "University of Calabria",
+    "count": 139
+   },
+   {
+    "key": "I48018076",
+    "name": "Christ University",
+    "count": 240
+   },
+   {
+    "key": "I50219554",
+    "name": "Amar Telidji University of Laghouat",
+    "count": 108
+   },
+   {
+    "key": "I530967",
+    "name": "Toronto Metropolitan University",
+    "count": 197
+   },
+   {
+    "key": "I55060895",
+    "name": "University of Greenwich",
+    "count": 190
+   },
+   {
+    "key": "I5593406",
+    "name": "Universitat Ramon Llull",
+    "count": 125
+   },
+   {
+    "key": "I59946547",
+    "name": "Camilo José Cela University",
+    "count": 132
+   },
+   {
+    "key": "I63135867",
+    "name": "University of Cincinnati",
+    "count": 117
+   },
+   {
+    "key": "I65760639",
+    "name": "Wolfram Research (United States)",
+    "count": 159
+   },
+   {
+    "key": "I66200439",
+    "name": "Naresuan University",
+    "count": 107
+   },
+   {
+    "key": "I6902469",
+    "name": "Brandeis University",
+    "count": 98
+   },
+   {
+    "key": "I74319210",
+    "name": "Chitkara University",
+    "count": 322
+   },
+   {
+    "key": "I79510175",
+    "name": "Cardiff University",
+    "count": 219
+   },
+   {
+    "key": "I79817857",
+    "name": "University of Guelph",
+    "count": 79
+   },
+   {
+    "key": "I80046288",
+    "name": "Walden University",
+    "count": 342
+   },
+   {
+    "key": "I82724352",
+    "name": "Universiti Teknologi MARA",
+    "count": 183
+   },
+   {
+    "key": "I82828225",
+    "name": "King Mongkut's University of Technology North Bangkok",
+    "count": 269
+   },
+   {
+    "key": "I83328450",
+    "name": "Miami University",
+    "count": 57
+   },
+   {
+    "key": "I858936495",
+    "name": "ZHAW Zurich University of Applied Sciences",
+    "count": 218
+   },
+   {
+    "key": "I88081825",
+    "name": "Empire State University",
+    "count": 76
+   },
+   {
+    "key": "I88596544",
+    "name": "Universidade Lusófona",
+    "count": 423
+   },
+   {
+    "key": "I88694374",
+    "name": "Marshall University",
+    "count": 266
+   },
+   {
+    "key": "I894721429",
+    "name": "EAE Business School",
+    "count": 82
+   },
+   {
+    "key": "I904495901",
+    "name": "Ruhr University Bochum",
+    "count": 308
+   },
+   {
+    "key": "I905180023",
+    "name": "Eastern University",
+    "count": 96
+   },
+   {
+    "key": "I90871651",
+    "name": "University of Toledo",
+    "count": 44
+   },
+   {
+    "key": "I913481162",
+    "name": "Wageningen University & Research",
+    "count": 28
+   },
+   {
+    "key": "I92251255",
+    "name": "University of Split",
+    "count": 306
+   },
+   {
+    "key": "I924318406",
+    "name": "MacEwan University",
+    "count": 22
+   },
+   {
+    "key": "I92864154",
+    "name": "University of Buckingham",
+    "count": 682
+   },
+   {
+    "key": "I92961808",
+    "name": "Riau University",
+    "count": 28
+   },
+   {
+    "key": "I94625822",
+    "name": "Universiti Utara Malaysia",
+    "count": 230
+   },
+   {
+    "key": "I95023434",
+    "name": "University of KwaZulu-Natal",
+    "count": 147
+   },
+   {
+    "key": "I96698942",
+    "name": "University of Cumbria",
+    "count": 55
+   },
+   {
+    "key": "I97565354",
+    "name": "University of Lausanne",
+    "count": 61
+   },
+   {
+    "key": "I98559091",
+    "name": "University of Rzeszów",
+    "count": 345
+   },
+   {
+    "key": "I9927081",
+    "name": "Aalto University",
+    "count": 531
+   },
+   {
+    "key": "I99312532",
+    "name": "Turkish Air Force Academy",
+    "count": 136
+   },
+   {
+    "key": "P4310310973",
+    "name": "University of Calgary",
+    "count": 294
+   },
+   {
+    "key": "P4310310974",
+    "name": "BioéthiqueOnline",
+    "count": 83
+   },
+   {
+    "key": "P4310310987",
+    "name": "Multidisciplinary Digital Publishing Institute",
+    "count": 834492
+   },
+   {
+    "key": "P4310310988",
+    "name": "ANU Press",
+    "count": 269
+   },
+   {
+    "key": "P4310310998",
+    "name": "University of Tripoli",
+    "count": 537
+   },
+   {
+    "key": "P4310310999",
+    "name": "University of Malawi College of Medicine",
+    "count": 342
+   },
+   {
+    "key": "P4310311006",
+    "name": "Med Journals Editions",
+    "count": 391
+   },
+   {
+    "key": "P4310311016",
+    "name": "National Postgraduate Medical College of Nigeria",
+    "count": 362
+   },
+   {
+    "key": "P4310311017",
+    "name": "Pharmacotherapy Group, University of Benin, Benin City",
+    "count": 2630
+   },
+   {
+    "key": "P4310311033",
+    "name": "Surgical Sciences Research Soc, Zaria",
+    "count": 218
+   },
+   {
+    "key": "P4310311036",
+    "name": "Makerere University",
+    "count": 1601
+   },
+   {
+    "key": "P4310311037",
+    "name": "African Field Epidemiology Network",
+    "count": 7023
+   },
+   {
+    "key": "P4310311040",
+    "name": "Council for the Development of Social Science Research in Africa",
+    "count": 156
+   },
+   {
+    "key": "P4310311045",
+    "name": "ELEWA BIOSCIENCES, F.a.C.T.LTD",
+    "count": 1173
+   },
+   {
+    "key": "P4310311046",
+    "name": "Chemical Society of Ethiopia",
+    "count": 481
+   },
+   {
+    "key": "P4310311049",
+    "name": "Jimma University",
+    "count": 33
+   },
+   {
+    "key": "P4310311056",
+    "name": "Lavoisier publishing",
+    "count": 522
+   },
+   {
+    "key": "P4310311067",
+    "name": "International Public Policy Association",
+    "count": 76
+   },
+   {
+    "key": "P4310311090",
+    "name": "Publications de l'Université de Provence",
+    "count": 93
+   },
+   {
+    "key": "P4310311095",
+    "name": "Muséum national d'histoire naturelle",
+    "count": 1521
+   },
+   {
+    "key": "P4310311096",
+    "name": "ADERA",
+    "count": 422
+   },
+   {
+    "key": "P4310311106",
+    "name": "Institut des Mondes Africains",
+    "count": 86
+   },
+   {
+    "key": "P4310311111",
+    "name": "UMR 1563 « Ambiances Architectures Urbanités »",
+    "count": 85
+   },
+   {
+    "key": "P4310311132",
+    "name": "Advanced Electromagnetics",
+    "count": 368
+   },
+   {
+    "key": "P4310311133",
+    "name": "Société Francophone de Primatologie",
+    "count": 144
+   },
+   {
+    "key": "P4310311141",
+    "name": "Association des Professeurs de Langues des IUT (APLIUT)",
+    "count": 205
+   },
+   {
+    "key": "P4310311153",
+    "name": "Consortium of European Natural History Museums",
+    "count": 1052
+   },
+   {
+    "key": "P4310311164",
+    "name": "University of Montpellier",
+    "count": 18
+   },
+   {
+    "key": "P4310311171",
+    "name": "Presses Universitaires du Midi",
+    "count": 121
+   },
+   {
+    "key": "P4310311177",
+    "name": "Center for South Asian Studies",
+    "count": 175
+   },
+   {
+    "key": "P4310311182",
+    "name": "Water Alternatives Association",
+    "count": 148
+   },
+   {
+    "key": "P4310311184",
+    "name": "University of Lille",
+    "count": 150
+   },
+   {
+    "key": "P4310311186",
+    "name": "Institute of Urban Planning and Alpine Geography",
+    "count": 412
+   },
+   {
+    "key": "P4310311194",
+    "name": "Métropoles",
+    "count": 116
+   },
+   {
+    "key": "P4310311207",
+    "name": "International Mire Conservation Group and International Peat Society",
+    "count": 277
+   },
+   {
+    "key": "P4310311218",
+    "name": "University of Reims",
+    "count": 273
+   },
+   {
+    "key": "P4310311221",
+    "name": "Fondation Maison des Sciences de l’Homme",
+    "count": 709
+   },
+   {
+    "key": "P4310311223",
+    "name": "Anthropology of Food",
+    "count": 175
+   },
+   {
+    "key": "P4310311224",
+    "name": "Éditions Touristiques Européennes",
+    "count": 168
+   },
+   {
+    "key": "P4310311225",
+    "name": "Association Française de Linguistique Cognitive",
+    "count": 53
+   },
+   {
+    "key": "P4310311240",
+    "name": "Editions ESKA",
+    "count": 283
+   },
+   {
+    "key": "P4310311252",
+    "name": "University of Limoges",
+    "count": 274
+   },
+   {
+    "key": "P4310311259",
+    "name": "Laboratoires Servier",
+    "count": 165
+   },
+   {
+    "key": "P4310311265",
+    "name": "ADR Temporalités",
+    "count": 164
+   },
+   {
+    "key": "P4310311282",
+    "name": "Ministry of Culture",
+    "count": 283
+   },
+   {
+    "key": "P4310311288",
+    "name": "Etudes Scientifiques Spécialisées Appliquées aux Communications Humaines, Economiques, Sociales et Symboliques",
+    "count": 187
+   },
+   {
+    "key": "P4310311302",
+    "name": "Société botanique de France",
+    "count": 327
+   },
+   {
+    "key": "P4310311316",
+    "name": "Société hydrotechnique de France",
+    "count": 426
+   },
+   {
+    "key": "P4310311320",
+    "name": "Société Mathématique de France",
+    "count": 505
+   },
+   {
+    "key": "P4310311321",
+    "name": "Association Œconomia",
+    "count": 182
+   },
+   {
+    "key": "P4310311324",
+    "name": "Netcom Association",
+    "count": 175
+   },
+   {
+    "key": "P4310311334",
+    "name": "Presses universitaires de Caen",
+    "count": 84
+   },
+   {
+    "key": "P4310311340",
+    "name": "Nicolas Turenne",
+    "count": 94
+   },
+   {
+    "key": "P4310311346",
+    "name": "Centre international de psychosomatique",
+    "count": 266
+   },
+   {
+    "key": "P4310311353",
+    "name": "Publications scientifiques du Muséum",
+    "count": 146
+   },
+   {
+    "key": "P4310311362",
+    "name": "Image Processing On Line",
+    "count": 156
+   },
+   {
+    "key": "P4310311363",
+    "name": "Laboratoire Éco-anthropologie et Ethnobiologie",
+    "count": 179
+   },
+   {
+    "key": "P4310311378",
+    "name": "Société française des sciences de l’information et de la communication",
+    "count": 505
+   }
+  ],
+  "pRet": [
+   {
+    "key": "I2801974073",
+    "name": "Leibniz Institute for Psychology (ZPID)",
+    "count": 1
+   },
+   {
+    "key": "I4210088718",
+    "name": "Universidad Católica Silva Henríquez",
+    "count": 1
+   },
+   {
+    "key": "I4210132261",
+    "name": "The Korean Society of Hematology",
+    "count": 1
+   },
+   {
+    "key": "I4210132402",
+    "name": "Nepal Health Research Council",
+    "count": 1
+   },
+   {
+    "key": "I98559091",
+    "name": "University of Rzeszów",
+    "count": 1
+   },
+   {
+    "key": "P4310310987",
+    "name": "Multidisciplinary Digital Publishing Institute",
+    "count": 607
+   },
+   {
+    "key": "P4310310999",
+    "name": "University of Malawi College of Medicine",
+    "count": 1
+   },
+   {
+    "key": "P4310311017",
+    "name": "Pharmacotherapy Group, University of Benin, Benin City",
+    "count": 6
+   },
+   {
+    "key": "P4310311036",
+    "name": "Makerere University",
+    "count": 1
+   },
+   {
+    "key": "P4310311037",
+    "name": "African Field Epidemiology Network",
+    "count": 4
+   },
+   {
+    "key": "P4310311056",
+    "name": "Lavoisier publishing",
+    "count": 1
+   },
+   {
+    "key": "P4310311608",
+    "name": "Portland Press",
+    "count": 263
+   },
+   {
+    "key": "P4310311647",
+    "name": "University of Oxford",
+    "count": 10
+   },
+   {
+    "key": "P4310311648",
+    "name": "Oxford University Press",
+    "count": 292
+   },
+   {
+    "key": "P4310311650",
+    "name": "Geological Society of London",
+    "count": 1
+   },
+   {
+    "key": "P4310311669",
+    "name": "Institute of Physics",
+    "count": 18
+   },
+   {
+    "key": "P4310311678",
+    "name": "ICE Publishing",
+    "count": 1
+   },
+   {
+    "key": "P4310311710",
+    "name": "eLife Sciences Publications Ltd",
+    "count": 9
+   },
+   {
+    "key": "P4310311714",
+    "name": "Institution of Engineering and Technology",
+    "count": 52
+   },
+   {
+    "key": "P4310311721",
+    "name": "Cambridge University Press",
+    "count": 43
+   },
+   {
+    "key": "P4310311754",
+    "name": "Imperial College Press",
+    "count": 5
+   },
+   {
+    "key": "P4310311755",
+    "name": "Intellect",
+    "count": 2
+   },
+   {
+    "key": "P4310311767",
+    "name": "Cogent OA",
+    "count": 15
+   },
+   {
+    "key": "P4310311768",
+    "name": "Journal of Bone and Joint Surgery",
+    "count": 1
+   },
+   {
+    "key": "P4310311815",
+    "name": "British Editorial Society of Bone & Joint Surgery",
+    "count": 2
+   },
+   {
+    "key": "P4310311819",
+    "name": "Science and Information Organization",
+    "count": 18
+   },
+   {
+    "key": "P4310311847",
+    "name": "The Company of Biologists",
+    "count": 11
+   },
+   {
+    "key": "P4310311848",
+    "name": "Edinburgh University Global Health Society",
+    "count": 1
+   },
+   {
+    "key": "P4310311889",
+    "name": "Higher Education Press",
+    "count": 8
+   },
+   {
+    "key": "P4310311897",
+    "name": "Chinese Chemical Society",
+    "count": 1
+   },
+   {
+    "key": "P4310311901",
+    "name": "Tsinghua University Press",
+    "count": 3
+   },
+   {
+    "key": "P4310311934",
+    "name": "Peking University Press",
+    "count": 1
+   },
+   {
+    "key": "P4310311965",
+    "name": "Press of International Journal of Ophthalmology (IJO PRESS)",
+    "count": 5
+   },
+   {
+    "key": "P4310311974",
+    "name": "Associação Brasileira de Enfermagem",
+    "count": 1
+   },
+   {
+    "key": "P4310311975",
+    "name": "Colégio Brasileiro de Radiologia e Diagnóstico por Imagem",
+    "count": 1
+   },
+   {
+    "key": "P4310311980",
+    "name": "Associação Brasileira de Divulgação Científica",
+    "count": 23
+   },
+   {
+    "key": "P4310311986",
+    "name": "Instituto Internacional de Ecologia (Brazil)",
+    "count": 1
+   },
+   {
+    "key": "P4310312016",
+    "name": "Instituto Oswaldo Cruz, Ministério da Saúde",
+    "count": 1
+   },
+   {
+    "key": "P4310312033",
+    "name": "Brazilian Society of Assisted Reproduction",
+    "count": 2
+   },
+   {
+    "key": "P4310312043",
+    "name": "Instituto Brasileiro de Relações Internacionais",
+    "count": 1
+   },
+   {
+    "key": "P4310312079",
+    "name": "Instituto Brasileiro de Estudos e Pesquisas de Gastroenterologia (IBEPEGE)",
+    "count": 1
+   },
+   {
+    "key": "P4310312091",
+    "name": "Brazilian Society of Genetics",
+    "count": 1
+   },
+   {
+    "key": "P4310312094",
+    "name": "Colégio Brasileiro de Parasitologia Veterinaria",
+    "count": 1
+   },
+   {
+    "key": "P4310312138",
+    "name": "Brazilian Association of Sleep and Latin American Federation of Sleep Societies",
+    "count": 1
+   },
+   {
+    "key": "P4310312171",
+    "name": "Associação Neurologia Cognitiva e do Comportamento",
+    "count": 1
+   },
+   {
+    "key": "P4310312195",
+    "name": "Sociedade Brasileira Para o Desenvolvimento da Pesquisa em Cirurgia",
+    "count": 1
+   },
+   {
+    "key": "P4310312246",
+    "name": "Fundação Getúlio Vargas",
+    "count": 1
+   },
+   {
+    "key": "P4310312298",
+    "name": "Associação Brasileira de Estatística",
+    "count": 1
+   },
+   {
+    "key": "P4310312331",
+    "name": "University of São Paulo",
+    "count": 2
+   },
+   {
+    "key": "P4310312337",
+    "name": "Sociedade Brasileira de Ciência e Tecnologia de Alimentos",
+    "count": 1
+   },
+   {
+    "key": "P4310312367",
+    "name": "Federal University of Rio de Janeiro",
+    "count": 1
+   },
+   {
+    "key": "P4310312382",
+    "name": "Universidade Federal de Santa Maria",
+    "count": 1
+   },
+   {
+    "key": "P4310312456",
+    "name": "Associação Brasileira de Metalurgia e Materiais (ABM); Associação Brasileira de Cerâmica (ABC); Associação Brasileira de Polímer",
+    "count": 1
+   },
+   {
+    "key": "P4310312519",
+    "name": "Sociedade Brasileira de Virologia",
+    "count": 1
+   },
+   {
+    "key": "P4310312543",
+    "name": "Associação Brasileira de Saúde Coletiva",
+    "count": 1
+   },
+   {
+    "key": "P4310312556",
+    "name": "University Association for Research in Fundamental Psychopathology",
+    "count": 1
+   },
+   {
+    "key": "P4310312584",
+    "name": "Colégio Brasileiro de Cirurgia Digestiva",
+    "count": 3
+   },
+   {
+    "key": "P4310312897",
+    "name": "College of Family Physicians Canada",
+    "count": 1
+   },
+   {
+    "key": "P4310312929",
+    "name": "Canadian Science Publishing",
+    "count": 44
+   },
+   {
+    "key": "P4310312982",
+    "name": "International Information and Engineering Technology Association",
+    "count": 5
+   },
+   {
+    "key": "P4310312984",
+    "name": "Growing Science",
+    "count": 6
+   },
+   {
+    "key": "P4310313016",
+    "name": "Pulsus Group",
+    "count": 1
+   },
+   {
+    "key": "P4310313287",
+    "name": "Japanese Circulation Society",
+    "count": 3
+   },
+   {
+    "key": "P4310313307",
+    "name": "Tohoku University",
+    "count": 2
+   },
+   {
+    "key": "P4310313348",
+    "name": "Japan Atherosclerosis Society",
+    "count": 1
+   },
+   {
+    "key": "P4310313359",
+    "name": "National Institute of Infectious Diseases",
+    "count": 2
+   },
+   {
+    "key": "P4310313382",
+    "name": "Pharmaceutical Society of Japan",
+    "count": 3
+   },
+   {
+    "key": "P4310313437",
+    "name": "Japan Society for Analytical Chemistry",
+    "count": 1
+   },
+   {
+    "key": "P4310313482",
+    "name": "Japanese Society of Veterinary Science",
+    "count": 1
+   },
+   {
+    "key": "P4310313504",
+    "name": "Japanese Heart Journal Assoc",
+    "count": 3
+   },
+   {
+    "key": "P4310313581",
+    "name": "National Institute of Occupational Safety and Health",
+    "count": 1
+   },
+   {
+    "key": "P4310313675",
+    "name": "Dustri-Verlag",
+    "count": 1
+   },
+   {
+    "key": "P4310313744",
+    "name": "kassel university press",
+    "count": 30
+   },
+   {
+    "key": "P4310313756",
+    "name": "Copernicus Publications",
+    "count": 1
+   },
+   {
+    "key": "P4310313990",
+    "name": "De Gruyter",
+    "count": 100
+   },
+   {
+    "key": "P4310314085",
+    "name": "Scandinavian University Press/Universitetsforlaget",
+    "count": 1
+   },
+   {
+    "key": "P4310314124",
+    "name": "Oslo Bioimpedance Group",
+    "count": 1
+   },
+   {
+    "key": "P4310314217",
+    "name": "Institute of Experimental Botany of the Czech Academy of Sciences",
+    "count": 1
+   },
+   {
+    "key": "P4310314228",
+    "name": "Institute of Vertebrate Biology",
+    "count": 1
+   },
+   {
+    "key": "P4310314239",
+    "name": "University of Defence",
+    "count": 1
+   },
+   {
+    "key": "P4310314295",
+    "name": "Masaryk University",
+    "count": 1
+   },
+   {
+    "key": "P4310314325",
+    "name": "CTU Central Library",
+    "count": 1
+   },
+   {
+    "key": "P4310314421",
+    "name": "University of Ostrava",
+    "count": 1
+   },
+   {
+    "key": "P4310314442",
+    "name": "AEPress",
+    "count": 2
+   },
+   {
+    "key": "P4310314547",
+    "name": "Editura Medicală Universitară Iuliu Hatieganu",
+    "count": 1
+   },
+   {
+    "key": "P4310314766",
+    "name": "Faculty of Mechanical Engineering and Naval Architecture",
+    "count": 1
+   },
+   {
+    "key": "P4310315009",
+    "name": "Institute of Advanced Engineering and Science (IAES)",
+    "count": 1
+   },
+   {
+    "key": "P4310315170",
+    "name": "State Polytechnics of Andalas",
+    "count": 2
+   },
+   {
+    "key": "P4310315173",
+    "name": "Diponegoro University",
+    "count": 1
+   },
+   {
+    "key": "P4310315322",
+    "name": "AOSIS",
+    "count": 1
+   },
+   {
+    "key": "P4310315368",
+    "name": "University of El Oued",
+    "count": 337
+   },
+   {
+    "key": "P4310315438",
+    "name": "Budapest University of Technology and Economics",
+    "count": 1
+   },
+   {
+    "key": "P4310315543",
+    "name": "SPIE",
+    "count": 67
+   },
+   {
+    "key": "P4310315546",
+    "name": "Exeley Inc",
+    "count": 5
+   },
+   {
+    "key": "P4310315571",
+    "name": "University of California, Davis",
+    "count": 1
+   },
+   {
+    "key": "P4310315581",
+    "name": "Centers for Disease Control and Prevention",
+    "count": 6
+   },
+   {
+    "key": "P4310315620",
+    "name": "American Society of Nephrology",
+    "count": 2
+   },
+   {
+    "key": "P4310315647",
+    "name": "Pure Earth",
+    "count": 1
+   },
+   {
+    "key": "P4310315658",
+    "name": "American Society of Tropical Medicine and Hygiene",
+    "count": 2
+   },
+   {
+    "key": "P4310315671",
+    "name": "Lippincott Williams & Wilkins",
+    "count": 136
+   },
+   {
+    "key": "P4310315672",
+    "name": "University of Chicago Press",
+    "count": 5
+   },
+   {
+    "key": "P4310315673",
+    "name": "Cell Press",
+    "count": 119
+   },
+   {
+    "key": "P4310315676",
+    "name": "Rockefeller University Press",
+    "count": 2
+   },
+   {
+    "key": "P4310315679",
+    "name": "Optica Publishing Group",
+    "count": 18
+   },
+   {
+    "key": "P4310315681",
+    "name": "Marcel Dekker",
+    "count": 3
+   },
+   {
+    "key": "P4310315682",
+    "name": "University of Hawaii Press",
+    "count": 1
+   },
+   {
+    "key": "P4310315687",
+    "name": "CIG Media Group",
+    "count": 1
+   },
+   {
+    "key": "P4310315693",
+    "name": "University of California Press",
+    "count": 2
+   },
+   {
+    "key": "P4310315706",
+    "name": "Public Library of Science",
+    "count": 638
+   },
+   {
+    "key": "P4310315709",
+    "name": "American Institute of Aeronautics and Astronautics",
+    "count": 2
+   },
+   {
+    "key": "P4310315718",
+    "name": "The MIT Press",
+    "count": 2
+   },
+   {
+    "key": "P4310315730",
+    "name": "Begell House",
+    "count": 4
+   },
+   {
+    "key": "P4310315734",
+    "name": "American Academy of Pediatrics",
+    "count": 3
+   },
+   {
+    "key": "P4310315735",
+    "name": "Baishideng Publishing Group",
+    "count": 5
+   },
+   {
+    "key": "P4310315740",
+    "name": "Landes Bioscience",
+    "count": 2
+   },
+   {
+    "key": "P4310315747",
+    "name": "American Society of Civil Engineers",
+    "count": 12
+   },
+   {
+    "key": "P4310315809",
+    "name": "American Geophysical Union",
+    "count": 8
+   },
+   {
+    "key": "P4310315810",
+    "name": "Allied Academies",
+    "count": 1
+   },
+   {
+    "key": "P4310315823",
+    "name": "American Association for the Advancement of Science",
+    "count": 33
+   },
+   {
+    "key": "P4310315842",
+    "name": "AIMS Press",
+    "count": 2
+   },
+   {
+    "key": "P4310315844",
+    "name": "American Institute of Mathematical Sciences",
+    "count": 4
+   },
+   {
+    "key": "P4310315909",
+    "name": "Cold Spring Harbor Laboratory Press",
+    "count": 1
+   },
+   {
+    "key": "P4310315912",
+    "name": "American Economic Association",
+    "count": 1
+   },
+   {
+    "key": "P4310315919",
+    "name": "Association for Research in Vision and Ophthalmology",
+    "count": 1
+   },
+   {
+    "key": "P4310315931",
+    "name": "Radiological Society of North America",
+    "count": 2
+   },
+   {
+    "key": "P4310316065",
+    "name": "University of Minnesota Libraries Publishing",
+    "count": 10
+   },
+   {
+    "key": "P4310316112",
+    "name": "American Academy of Family Physicians",
+    "count": 1
+   },
+   {
+    "key": "P4310316165",
+    "name": "American Society of Neuroradiology",
+    "count": 3
+   },
+   {
+    "key": "P4310316185",
+    "name": "Society for Sedimentary Geology",
+    "count": 1
+   },
+   {
+    "key": "P4310316266",
+    "name": "Academy of Management",
+    "count": 1
+   },
+   {
+    "key": "P4310316283",
+    "name": "American Society for Pharmacology and Experimental Therapeutics",
+    "count": 6
+   },
+   {
+    "key": "P4310316290",
+    "name": "American Accounting Association",
+    "count": 2
+   },
+   {
+    "key": "P4310316295",
+    "name": "AlphaMed Press",
+    "count": 1
+   },
+   {
+    "key": "P4310316297",
+    "name": "Impact Journals LLC",
+    "count": 201
+   },
+   {
+    "key": "P4310316311",
+    "name": "American Thoracic Society",
+    "count": 8
+   },
+   {
+    "key": "P4310316361",
+    "name": "Accreditation Council for Graduate Medical Education",
+    "count": 2
+   },
+   {
+    "key": "P4310316445",
+    "name": "Purdue University",
+    "count": 1
+   },
+   {
+    "key": "P4310316470",
+    "name": "American Society for Enology and Viticulture",
+    "count": 1
+   },
+   {
+    "key": "P4310316678",
+    "name": "Society of Exploration Geophysicists",
+    "count": 3
+   },
+   {
+    "key": "P4310316685",
+    "name": "Society for Conservation Biology",
+    "count": 1
+   },
+   {
+    "key": "P4310316708",
+    "name": "Aerospace Medical Association",
+    "count": 1
+   },
+   {
+    "key": "P4310316779",
+    "name": "Cureus, Inc.",
+    "count": 131
+   },
+   {
+    "key": "P4310316812",
+    "name": "American College of Physicians",
+    "count": 3
+   },
+   {
+    "key": "P4310316854",
+    "name": "Seismological Society of America",
+    "count": 2
+   },
+   {
+    "key": "P4310316861",
+    "name": "American Association of Neurological Surgeons",
+    "count": 2
+   },
+   {
+    "key": "P4310316898",
+    "name": "International Medical Society",
+    "count": 1
+   },
+   {
+    "key": "P4310317160",
+    "name": "Foundation for Rehabilitation Information",
+    "count": 1
+   },
+   {
+    "key": "P4310317444",
+    "name": "Nencki Institute of Experimental Biology",
+    "count": 1
+   },
+   {
+    "key": "P4310317518",
+    "name": "Vilnius Gediminas Technical University",
+    "count": 3
+   },
+   {
+    "key": "P4310317633",
+    "name": "University of Florence",
+    "count": 1
+   },
+   {
+    "key": "P4310317820",
+    "name": "Karger Publishers",
+    "count": 195
+   },
+   {
+    "key": "P4310317825",
+    "name": "Inderscience Publishers",
+    "count": 30
+   },
+   {
+    "key": "P4310317833",
+    "name": "European Respiratory Society",
+    "count": 1
+   },
+   {
+    "key": "P4310317839",
+    "name": "Trans Tech Publications",
+    "count": 27
+   },
+   {
+    "key": "P4310317973",
+    "name": "Ivyspring International Publisher",
+    "count": 17
+   },
+   {
+    "key": "P4310318003",
+    "name": "Royal Australian College of General Practitioners",
+    "count": 2
+   },
+   {
+    "key": "P4310318014",
+    "name": "Australasian Medical Journal pty ltd.",
+    "count": 1
+   },
+   {
+    "key": "P4310318016",
+    "name": "Codon Publications",
+    "count": 1
+   },
+   {
+    "key": "P4310318068",
+    "name": "Engineering, Technology & Applied Science Research",
+    "count": 3
+   },
+   {
+    "key": "P4310318078",
+    "name": "Hellenic Centre for Marine Research",
+    "count": 2
+   },
+   {
+    "key": "P4310318270",
+    "name": "Federation of Turkish Pathology Societies",
+    "count": 1
+   },
+   {
+    "key": "P4310318309",
+    "name": "AVES Yayincilik",
+    "count": 3
+   },
+   {
+    "key": "P4310318422",
+    "name": "Scientific and Technological Research Council of Turkey (TUBITAK)",
+    "count": 2
+   },
+   {
+    "key": "P4310318429",
+    "name": "KARE Publishing",
+    "count": 3
+   },
+   {
+    "key": "P4310318547",
+    "name": "Wolters Kluwer",
+    "count": 73
+   },
+   {
+    "key": "P4310318577",
+    "name": "IOS Press",
+    "count": 961
+   },
+   {
+    "key": "P4310318594",
+    "name": "Kowsar Medical (Netherlands)",
+    "count": 3
+   },
+   {
+    "key": "P4310318596",
+    "name": "Kowsar Publishing",
+    "count": 1
+   },
+   {
+    "key": "P4310318655",
+    "name": "JCDR Research and Publications Private Limited",
+    "count": 7
+   },
+   {
+    "key": "P4310318686",
+    "name": "All India Institute of Medical Sciences, New Delhi",
+    "count": 1
+   },
+   {
+    "key": "P4310318718",
+    "name": "Uttar Pradesh Zoological Society",
+    "count": 2
+   },
+   {
+    "key": "P4310318737",
+    "name": "Indian Council of Agricultural Research",
+    "count": 1
+   },
+   {
+    "key": "P4310318837",
+    "name": "Universidad de Antioquia",
+    "count": 1
+   },
+   {
+    "key": "P4310318852",
+    "name": "National Institute of Health",
+    "count": 1
+   },
+   {
+    "key": "P4310318869",
+    "name": "University of La Sabana",
+    "count": 1
+   },
+   {
+    "key": "P4310318897",
+    "name": "International Center for Tropical Agriculture",
+    "count": 1
+   },
+   {
+    "key": "P4310318911",
+    "name": "National University of Colombia",
+    "count": 1
+   },
+   {
+    "key": "P4310319005",
+    "name": "Sharif University of Technology",
+    "count": 3
+   },
+   {
+    "key": "P4310319029",
+    "name": "Shahrekord University of Medical Sciences",
+    "count": 2
+   },
+   {
+    "key": "P4310319032",
+    "name": "Isfahan University of Medical Sciences",
+    "count": 1
+   },
+   {
+    "key": "P4310319056",
+    "name": "Shahid Sadoghi University of Medical Sciences of Yazd",
+    "count": 2
+   },
+   {
+    "key": "P4310319060",
+    "name": "West Asia Organization for Cancer Prevention",
+    "count": 2
+   },
+   {
+    "key": "P4310319102",
+    "name": "Tabriz University of Medical Sciences",
+    "count": 2
+   },
+   {
+    "key": "P4310319133",
+    "name": "Mashhad University of Medical Sciences",
+    "count": 1
+   },
+   {
+    "key": "P4310319141",
+    "name": "Tehran University of Medical Sciences",
+    "count": 3
+   },
+   {
+    "key": "P4310319241",
+    "name": "Progressive Sustainable Developers Nepal",
+    "count": 1
+   },
+   {
+    "key": "P4310319257",
+    "name": "Oman Medical Specialty Board",
+    "count": 2
+   },
+   {
+    "key": "P4310319258",
+    "name": "Sultan Qaboos University",
+    "count": 2
+   },
+   {
+    "key": "P4310319271",
+    "name": "Professional Medical Publications",
+    "count": 2
+   },
+   {
+    "key": "P4310319291",
+    "name": "University of Karachi",
+    "count": 2
+   },
+   {
+    "key": "P4310319295",
+    "name": "Iqra University",
+    "count": 1
+   },
+   {
+    "key": "P4310319379",
+    "name": "Guizhou Academy of Agricultural Sciences",
+    "count": 1
+   },
+   {
+    "key": "P4310319383",
+    "name": "Walailak University",
+    "count": 1
+   },
+   {
+    "key": "P4310319396",
+    "name": "Knowledge E",
+    "count": 1
+   },
+   {
+    "key": "P4310319409",
+    "name": "Korean Academy of Conservative Dentistry",
+    "count": 1
+   },
+   {
+    "key": "P4310319411",
+    "name": "Korean Society of Pathologists & the Korean Society for Cytopathology",
+    "count": 1
+   },
+   {
+    "key": "P4310319427",
+    "name": "Korean Society for Biochemistry and Molecular Biology",
+    "count": 1
+   },
+   {
+    "key": "P4310319460",
+    "name": "Korean Association for the Study of the Liver",
+    "count": 1
+   },
+   {
+    "key": "P4310319462",
+    "name": "Asian-Australasian Association of Animal Production Societies",
+    "count": 1
+   },
+   {
+    "key": "P4310319467",
+    "name": "Yonsei University College of Medicine",
+    "count": 3
+   },
+   {
+    "key": "P4310319469",
+    "name": "Korean Pediatric Society",
+    "count": 1
+   },
+   {
+    "key": "P4310319470",
+    "name": "Korean Society of Pediatric Endocrinology",
+    "count": 1
+   },
+   {
+    "key": "P4310319472",
+    "name": "Korean Society of Gynecologic Oncology",
+    "count": 1
+   },
+   {
+    "key": "P4310319473",
+    "name": "Korean Spine Society",
+    "count": 1
+   },
+   {
+    "key": "P4310319474",
+    "name": "Korean Cancer Association",
+    "count": 2
+   },
+   {
+    "key": "P4310319484",
+    "name": "Korean Neurosurgical Society",
+    "count": 2
+   },
+   {
+    "key": "P4310319497",
+    "name": "Korean Ophthalmological Society",
+    "count": 1
+   },
+   {
+    "key": "P4310319499",
+    "name": "Korean Society of Veterinary Science",
+    "count": 1
+   },
+   {
+    "key": "P4310319500",
+    "name": "Korean Society of Anesthesiologists",
+    "count": 2
+   },
+   {
+    "key": "P4310319514",
+    "name": "Korean Pharmacopuncture Institute",
+    "count": 1
+   },
+   {
+    "key": "P4310319516",
+    "name": "Korean Society for the Study of Obesity",
+    "count": 1
+   },
+   {
+    "key": "P4310319518",
+    "name": "Korean Society of Animal Sciences and Technology",
+    "count": 1
+   },
+   {
+    "key": "P4310319525",
+    "name": "Korean Society of Epidemiology",
+    "count": 1
+   },
+   {
+    "key": "P4310319529",
+    "name": "Electronics and Telecommunications Research Institute",
+    "count": 1
+   },
+   {
+    "key": "P4310319531",
+    "name": "Korean Society of Otorhinolaryngology-Head and Neck Surgery",
+    "count": 1
+   },
+   {
+    "key": "P4310319535",
+    "name": "Ibn Sina Trust",
+    "count": 1
+   },
+   {
+    "key": "P4310319702",
+    "name": "Palgrave Macmillan",
+    "count": 13
+   },
+   {
+    "key": "P4310319721",
+    "name": "American Society for Cell Biology",
+    "count": 3
+   },
+   {
+    "key": "P4310319722",
+    "name": "The Permanente Press",
+    "count": 1
+   },
+   {
+    "key": "P4310319739",
+    "name": "Society for Neuroscience",
+    "count": 4
+   },
+   {
+    "key": "P4310319748",
+    "name": "EDP Sciences",
+    "count": 10
+   },
+   {
+    "key": "P4310319787",
+    "name": "Royal Society",
+    "count": 21
+   },
+   {
+    "key": "P4310319798",
+    "name": "Association for Computing Machinery",
+    "count": 31
+   },
+   {
+    "key": "P4310319799",
+    "name": "National Institute of Environmental Health Sciences",
+    "count": 2
+   },
+   {
+    "key": "P4310319805",
+    "name": "Ahmad Dahlan University",
+    "count": 3
+   },
+   {
+    "key": "P4310319808",
+    "name": "Institute of Electrical and Electronics Engineers",
+    "count": 197
+   },
+   {
+    "key": "P4310319811",
+    "name": "Emerald Publishing Limited",
+    "count": 290
+   },
+   {
+    "key": "P4310319815",
+    "name": "World Scientific",
+    "count": 38
+   },
+   {
+    "key": "P4310319844",
+    "name": "Genetics Society of America",
+    "count": 1
+   },
+   {
+    "key": "P4310319845",
+    "name": "Geological Society of America",
+    "count": 1
+   },
+   {
+    "key": "P4310319847",
+    "name": "Routledge",
+    "count": 16
+   },
+   {
+    "key": "P4310319869",
+    "name": "Hindawi Publishing Corporation",
+    "count": 10571
+   },
+   {
+    "key": "P4310319871",
+    "name": "Hogrefe Verlag",
+    "count": 1
+   },
+   {
+    "key": "P4310319900",
+    "name": "Springer Science+Business Media",
+    "count": 4601
+   },
+   {
+    "key": "P4310319908",
+    "name": "Nature Portfolio",
+    "count": 445
+   },
+   {
+    "key": "P4310319913",
+    "name": "PAGEPress (Italy)",
+    "count": 6
+   },
+   {
+    "key": "P4310319937",
+    "name": "Bioscientifica",
+    "count": 3
+   },
+   {
+    "key": "P4310319945",
+    "name": "BMJ",
+    "count": 37
+   },
+   {
+    "key": "P4310319965",
+    "name": "Springer Nature",
+    "count": 458
+   },
+   {
+    "key": "P4310319972",
+    "name": "Springer International Publishing",
+    "count": 5
+   },
+   {
+    "key": "P4310319982",
+    "name": "Science Press",
+    "count": 2
+   },
+   {
+    "key": "P4310319986",
+    "name": "Springer VS",
+    "count": 1
+   },
+   {
+    "key": "P4310320000",
+    "name": "Thieme Medical Publishers (Germany)",
+    "count": 19
+   },
+   {
+    "key": "P4310320006",
+    "name": "American Chemical Society",
+    "count": 203
+   },
+   {
+    "key": "P4310320017",
+    "name": "SAGE Publishing",
+    "count": 1145
+   },
+   {
+    "key": "P4310320052",
+    "name": "National Academy of Sciences",
+    "count": 17
+   },
+   {
+    "key": "P4310320061",
+    "name": "AIP Publishing",
+    "count": 1
+   },
+   {
+    "key": "P4310320062",
+    "name": "International Scientific Information Inc.",
+    "count": 116
+   },
+   {
+    "key": "P4310320063",
+    "name": "Lectito Journals",
+    "count": 3
+   },
+   {
+    "key": "P4310320072",
+    "name": "Canadian Medical Association",
+    "count": 2
+   },
+   {
+    "key": "P4310320079",
+    "name": "Bentham Science Publishers",
+    "count": 106
+   },
+   {
+    "key": "P4310320083",
+    "name": "IOP Publishing",
+    "count": 76
+   },
+   {
+    "key": "P4310320101",
+    "name": "Korean Academy of Medical Sciences",
+    "count": 1
+   },
+   {
+    "key": "P4310320104",
+    "name": "PeerJ, Inc.",
+    "count": 9
+   },
+   {
+    "key": "P4310320108",
+    "name": "Springer Nature (Netherlands)",
+    "count": 6
+   },
+   {
+    "key": "P4310320125",
+    "name": "John Libbey Eurotext",
+    "count": 1
+   },
+   {
+    "key": "P4310320155",
+    "name": "American Physiological Society",
+    "count": 12
+   },
+   {
+    "key": "P4310320186",
+    "name": "Birkhäuser",
+    "count": 15
+   },
+   {
+    "key": "P4310320226",
+    "name": "Acoustical Society of America",
+    "count": 1
+   },
+   {
+    "key": "P4310320239",
+    "name": "Massachusetts Medical Society",
+    "count": 5
+   },
+   {
+    "key": "P4310320252",
+    "name": "American Academy of Arts and Sciences",
+    "count": 1
+   },
+   {
+    "key": "P4310320256",
+    "name": "BioMed Central",
+    "count": 632
+   },
+   {
+    "key": "P4310320257",
+    "name": "American Institute of Physics",
+    "count": 47
+   },
+   {
+    "key": "P4310320259",
+    "name": "American Medical Association",
+    "count": 26
+   },
+   {
+    "key": "P4310320261",
+    "name": "American Physical Society",
+    "count": 17
+   },
+   {
+    "key": "P4310320262",
+    "name": "American Psychological Association",
+    "count": 27
+   },
+   {
+    "key": "P4310320263",
+    "name": "American Society for Microbiology",
+    "count": 32
+   },
+   {
+    "key": "P4310320267",
+    "name": "Pleiades Publishing",
+    "count": 97
+   },
+   {
+    "key": "P4310320273",
+    "name": "American Association for Cancer Research",
+    "count": 32
+   },
+   {
+    "key": "P4310320277",
+    "name": "American Public Health Association",
+    "count": 2
+   },
+   {
+    "key": "P4310320279",
+    "name": "American Society for Clinical Investigation",
+    "count": 19
+   },
+   {
+    "key": "P4310320289",
+    "name": "Beilstein Institute for the Advancement of Chemical Sciences",
+    "count": 2
+   },
+   {
+    "key": "P4310320298",
+    "name": "IWA Publishing",
+    "count": 16
+   },
+   {
+    "key": "P4310320302",
+    "name": "CSIRO Publishing",
+    "count": 1
+   },
+   {
+    "key": "P4310320316",
+    "name": "Future Science Ltd",
+    "count": 2
+   },
+   {
+    "key": "P4310320318",
+    "name": "Stockholm University Press",
+    "count": 1
+   },
+   {
+    "key": "P4310320322",
+    "name": "De Gruyter Open",
+    "count": 37
+   },
+   {
+    "key": "P4310320326",
+    "name": "Korean Society of Environmental Helath and Toxicology",
+    "count": 1
+   },
+   {
+    "key": "P4310320330",
+    "name": "Adis, Springer Healthcare",
+    "count": 8
+   },
+   {
+    "key": "P4310320331",
+    "name": "Galenos Yayinevi",
+    "count": 5
+   },
+   {
+    "key": "P4310320332",
+    "name": "Termedia Publishing House",
+    "count": 11
+   },
+   {
+    "key": "P4310320337",
+    "name": "Carol Davila University of Medicine and Pharmacy Publishing House",
+    "count": 2
+   },
+   {
+    "key": "P4310320345",
+    "name": "KeAi",
+    "count": 1
+   },
+   {
+    "key": "P4310320346",
+    "name": "KeAi",
+    "count": 1
+   },
+   {
+    "key": "P4310320348",
+    "name": "Dove Medical Press",
+    "count": 648
+   },
+   {
+    "key": "P4310320357",
+    "name": "Faculty of 1000",
+    "count": 15
+   },
+   {
+    "key": "P4310320364",
+    "name": "Akadémiai Kiadó",
+    "count": 2
+   },
+   {
+    "key": "P4310320373",
+    "name": "Annual Reviews",
+    "count": 1
+   },
+   {
+    "key": "P4310320408",
+    "name": "Korean Association of Internal Medicine",
+    "count": 4
+   },
+   {
+    "key": "P4310320412",
+    "name": "Spandidos Publishing",
+    "count": 936
+   },
+   {
+    "key": "P4310320416",
+    "name": "MyJOVE",
+    "count": 3
+   },
+   {
+    "key": "P4310320424",
+    "name": "IGI Global",
+    "count": 19
+   },
+   {
+    "key": "P4310320442",
+    "name": "Maney Publishing",
+    "count": 7
+   },
+   {
+    "key": "P4310320443",
+    "name": "Mary Ann Liebert, Inc.",
+    "count": 66
+   },
+   {
+    "key": "P4310320448",
+    "name": "Medknow",
+    "count": 142
+   },
+   {
+    "key": "P4310320449",
+    "name": "Informa",
+    "count": 217
+   },
+   {
+    "key": "P4310320466",
+    "name": "OMICS Publishing Group",
+    "count": 7
+   },
+   {
+    "key": "P4310320480",
+    "name": "Scientific Research Publishing",
+    "count": 130
+   },
+   {
+    "key": "P4310320497",
+    "name": "Microbiology Society",
+    "count": 6
+   },
+   {
+    "key": "P4310320499",
+    "name": "Springer Publishing",
+    "count": 1
+   },
+   {
+    "key": "P4310320511",
+    "name": "Ubiquity Press",
+    "count": 1
+   },
+   {
+    "key": "P4310320527",
+    "name": "Frontiers Media",
+    "count": 689
+   },
+   {
+    "key": "P4310320547",
+    "name": "Taylor & Francis",
+    "count": 1527
+   },
+   {
+    "key": "P4310320555",
+    "name": "International Union of Crystallography",
+    "count": 3
+   },
+   {
+    "key": "P4310320556",
+    "name": "Royal Society of Chemistry",
+    "count": 422
+   },
+   {
+    "key": "P4310320561",
+    "name": "Brill",
+    "count": 1
+   },
+   {
+    "key": "P4310320595",
+    "name": "Wiley",
+    "count": 2983
+   },
+   {
+    "key": "P4310320608",
+    "name": "JMIR Publications",
+    "count": 17
+   },
+   {
+    "key": "P4310320623",
+    "name": "Haworth Press",
+    "count": 1
+   },
+   {
+    "key": "P4310320666",
+    "name": "World Scientific and Engineering Academy and Society",
+    "count": 1
+   },
+   {
+    "key": "P4310320695",
+    "name": "Avoxa",
+    "count": 2
+   },
+   {
+    "key": "P4310320755",
+    "name": "IEEE Magnetics Society",
+    "count": 1
+   },
+   {
+    "key": "P4310320842",
+    "name": "Sciedu Press",
+    "count": 4
+   },
+   {
+    "key": "P4310320848",
+    "name": "Frontiers in Bioscience",
+    "count": 11
+   },
+   {
+    "key": "P4310320855",
+    "name": "Sciencedomain International",
+    "count": 5
+   },
+   {
+    "key": "P4310320967",
+    "name": "EDP Open",
+    "count": 1
+   },
+   {
+    "key": "P4310320990",
+    "name": "Elsevier BV",
+    "count": 4633
+   },
+   {
+    "key": "P4310320994",
+    "name": "e-Century Publishing Corporation",
+    "count": 4
+   },
+   {
+    "key": "P4310321027",
+    "name": "IEEE Sensors Council",
+    "count": 1
+   },
+   {
+    "key": "P4310321047",
+    "name": "American Arachnological Society",
+    "count": 1
+   },
+   {
+    "key": "P4310321074",
+    "name": "Academic Journals",
+    "count": 2
+   },
+   {
+    "key": "P4310321119",
+    "name": "Future Medicine",
+    "count": 18
+   },
+   {
+    "key": "P4310321135",
+    "name": "Georg Thieme Verlag",
+    "count": 7
+   },
+   {
+    "key": "P4310321139",
+    "name": "Spanish National Research Council",
+    "count": 1
+   },
+   {
+    "key": "P4310321145",
+    "name": "European Alliance for Innovation",
+    "count": 18
+   },
+   {
+    "key": "P4310321182",
+    "name": "International University of Sarajevo",
+    "count": 1
+   },
+   {
+    "key": "P4310321195",
+    "name": "OmniaScience",
+    "count": 1
+   },
+   {
+    "key": "P4310321320",
+    "name": "American Society of Mechanical Engineers",
+    "count": 13
+   },
+   {
+    "key": "P4310321340",
+    "name": "IEEE Council on Superconductivity",
+    "count": 1
+   },
+   {
+    "key": "P4310321392",
+    "name": "Penerbit Universiti Sains Malaysia",
+    "count": 2
+   },
+   {
+    "key": "P4310321453",
+    "name": "Faculty of Agronomy in Čačak",
+    "count": 3
+   },
+   {
+    "key": "P4310321518",
+    "name": "African Journals OnLine",
+    "count": 1
+   },
+   {
+    "key": "P4310321594",
+    "name": "Serbian Genetics Society",
+    "count": 31
+   },
+   {
+    "key": "P4310321601",
+    "name": "Serbian Chemical Society",
+    "count": 1
+   },
+   {
+    "key": "P4310321616",
+    "name": "University of Niš",
+    "count": 3
+   },
+   {
+    "key": "P4310321621",
+    "name": "Medicina Oral S.L.",
+    "count": 3
+   },
+   {
+    "key": "P4310321646",
+    "name": "American Scientific Publishers",
+    "count": 10
+   },
+   {
+    "key": "P4310321666",
+    "name": "Springer Vienna",
+    "count": 3
+   },
+   {
+    "key": "P4310321805",
+    "name": "University of Science Malaysia",
+    "count": 2
+   },
+   {
+    "key": "P4310321814",
+    "name": "AME Publishing Company",
+    "count": 43
+   },
+   {
+    "key": "P4310321868",
+    "name": "Centre of Sociological Research, Ternopil, Ukraine",
+    "count": 1
+   },
+   {
+    "key": "P4310321950",
+    "name": "Cadmus Press",
+    "count": 4
+   },
+   {
+    "key": "P4310322006",
+    "name": "Arán Ediciones",
+    "count": 2
+   },
+   {
+    "key": "P4310322021",
+    "name": "Vinča Institute of Nuclear Sciences",
+    "count": 1
+   },
+   {
+    "key": "P4310322142",
+    "name": "Human Kinetics",
+    "count": 7
+   },
+   {
+    "key": "P4310322158",
+    "name": "Institute of Mathematics of the Czech Academy of Sciences",
+    "count": 1
+   },
+   {
+    "key": "P4310322185",
+    "name": "European Association of Science Editors",
+    "count": 1
+   },
+   {
+    "key": "P4310322218",
+    "name": "ID Design 2012/DOOEL Skopje",
+    "count": 6
+   },
+   {
+    "key": "P4310322281",
+    "name": "Engineering Society for Corrosion, Belgrade, Serbia",
+    "count": 1
+   },
+   {
+    "key": "P4310322325",
+    "name": "Association of Basic Medical Sciences of Federation of Bosnia and Herzegovina",
+    "count": 3
+   },
+   {
+    "key": "P4310322363",
+    "name": "Academy of Medical Sciences of Bosnia and Herzegovina",
+    "count": 1
+   },
+   {
+    "key": "P4310322531",
+    "name": "Canadian Center of Science and Education",
+    "count": 8
+   },
+   {
+    "key": "P4310322753",
+    "name": "IMR Press",
+    "count": 1
+   },
+   {
+    "key": "P4320800526",
+    "name": "American Society for Horticultural Science",
+    "count": 1
+   },
+   {
+    "key": "P4320800528",
+    "name": "Edizioni Minerva Medica",
+    "count": 8
+   },
+   {
+    "key": "P4320800545",
+    "name": "International Institute of Anticancer Research (IIAR) Conferences 1997. Athens, Greece. Abstracts",
+    "count": 7
+   },
+   {
+    "key": "P4320800573",
+    "name": "European Scientific Institute",
+    "count": 2
+   },
+   {
+    "key": "P4320800577",
+    "name": "Coastal Education and Research Foundation",
+    "count": 1
+   },
+   {
+    "key": "P4320800604",
+    "name": "Institute of Electronics, Information and Communication Engineers",
+    "count": 3
+   },
+   {
+    "key": "P4320800605",
+    "name": "American Association of Avian Pathologists",
+    "count": 2
+   },
+   {
+    "key": "P4320800609",
+    "name": "ASTM International",
+    "count": 126
+   },
+   {
+    "key": "P4320800624",
+    "name": "Slack Incorporated (United States)",
+    "count": 3
+   },
+   {
+    "key": "P4320800695",
+    "name": "American Association for Laboratory Animal Science",
+    "count": 1
+   },
+   {
+    "key": "P4322614468",
+    "name": "SAE International",
+    "count": 2
+   },
+   {
+    "key": "P4322614515",
+    "name": "Scientific.net",
+    "count": 1
+   },
+   {
+    "key": "P4322632787",
+    "name": "Mark Allen Group",
+    "count": 1
+   },
+   {
+    "key": "P4322633623",
+    "name": "Research Foundation of Ribeirão Preto",
+    "count": 20
+   },
+   {
+    "key": "P4322696581",
+    "name": "Quintessence Publishing Company",
+    "count": 1
+   },
+   {
+    "key": "P4322697004",
+    "name": "Medip Academy",
+    "count": 2
+   },
+   {
+    "key": "P4322697005",
+    "name": "Asian Network for Scientific Information",
+    "count": 1
+   },
+   {
+    "key": "P4322697006",
+    "name": "Science Publications",
+    "count": 1
+   },
+   {
+    "key": "P4322697010",
+    "name": "Biomedical Research Foundation",
+    "count": 15
+   },
+   {
+    "key": "P4322697029",
+    "name": "Hans Publishers",
+    "count": 4
+   },
+   {
+    "key": "P4322697801",
+    "name": "Innovare Academic Sciences",
+    "count": 2
+   },
+   {
+    "key": "P4322765267",
+    "name": "Cellular and Molecular Biology Association",
+    "count": 2
+   },
+   {
+    "key": "P4322765269",
+    "name": "Japan Institute of Metals",
+    "count": 2
+   },
+   {
+    "key": "P4323237076",
+    "name": "Japan Oil Chemists' Society",
+    "count": 5
+   },
+   {
+    "key": "P4323283868",
+    "name": "Scientific Journal Publishers Limited",
+    "count": 1
+   },
+   {
+    "key": "P4323283980",
+    "name": "Center for Academic Publications Japan",
+    "count": 1
+   },
+   {
+    "key": "P4323283984",
+    "name": "Clinical Laboratory Publications",
+    "count": 2
+   },
+   {
+    "key": "P4323293546",
+    "name": "British Leprosy Relief Association",
+    "count": 1
+   },
+   {
+    "key": "P4323431162",
+    "name": "Defence Scientific Information and Documentation Centre",
+    "count": 1
+   },
+   {
+    "key": "P4323862651",
+    "name": "OAE Publishing",
+    "count": 2
+   },
+   {
+    "key": "P4324000061",
+    "name": "Tech Science Press",
+    "count": 3
+   },
+   {
+    "key": "P4324001547",
+    "name": "Korean Dermatological Association",
+    "count": 2
+   },
+   {
+    "key": "P4324044484",
+    "name": "JVE International",
+    "count": 3
+   },
+   {
+    "key": "P4324046841",
+    "name": "Korea Multimedia Society",
+    "count": 1
+   },
+   {
+    "key": "P4324113678",
+    "name": "Kowsar Publishing Company",
+    "count": 12
+   },
+   {
+    "key": "P4324114078",
+    "name": "Dipika Charan of MedScience (India) publications",
+    "count": 1
+   },
+   {
+    "key": "P4324309662",
+    "name": "Fuji Technology Press Ltd.",
+    "count": 1
+   },
+   {
+    "key": "P4327872747",
+    "name": "Forum for Medical Ethics Society",
+    "count": 1
+   },
+   {
+    "key": "P4327874767",
+    "name": "Turkish Neurosurgical Society",
+    "count": 1
+   },
+   {
+    "key": "P4327876853",
+    "name": "Marine Technology Society",
+    "count": 1
+   },
+   {
+    "key": "P4327876862",
+    "name": "Open Science Publishers LLP",
+    "count": 1
+   },
+   {
+    "key": "P4328135221",
+    "name": "Elmer Press Inc.",
+    "count": 9
+   },
+   {
+    "key": "P4328141805",
+    "name": "Macrothink Institute",
+    "count": 1
+   },
+   {
+    "key": "P4328143497",
+    "name": "Modestum Limited",
+    "count": 12
+   },
+   {
+    "key": "P4360969184",
+    "name": "The Japanese Association Of Rural Medicine",
+    "count": 1
+   },
+   {
+    "key": "P4360969222",
+    "name": "The Korean Society of Pharmacology",
+    "count": 2
+   },
+   {
+    "key": "P4360969232",
+    "name": "EManuscript Services",
+    "count": 1
+   }
+  ],
+  "fAll": [
+   {
+    "key": "11",
+    "name": "Agricultural and Biological Sciences",
+    "count": 1152816
+   },
+   {
+    "key": "12",
+    "name": "Arts and Humanities",
+    "count": 300959
+   },
+   {
+    "key": "13",
+    "name": "Biochemistry, Genetics and Molecular Biology",
+    "count": 1133793
+   },
+   {
+    "key": "14",
+    "name": "Business, Management and Accounting",
+    "count": 399231
+   },
+   {
+    "key": "15",
+    "name": "Chemical Engineering",
+    "count": 171234
+   },
+   {
+    "key": "16",
+    "name": "Chemistry",
+    "count": 665408
+   },
+   {
+    "key": "17",
+    "name": "Computer Science",
+    "count": 868050
+   },
+   {
+    "key": "18",
+    "name": "Decision Sciences",
+    "count": 190811
+   },
+   {
+    "key": "19",
+    "name": "Earth and Planetary Sciences",
+    "count": 461749
+   },
+   {
+    "key": "20",
+    "name": "Economics, Econometrics and Finance",
+    "count": 353820
+   },
+   {
+    "key": "21",
+    "name": "Energy",
+    "count": 361698
+   },
+   {
+    "key": "22",
+    "name": "Engineering",
+    "count": 2459177
+   },
+   {
+    "key": "23",
+    "name": "Environmental Science",
+    "count": 954860
+   },
+   {
+    "key": "24",
+    "name": "Immunology and Microbiology",
+    "count": 315848
+   },
+   {
+    "key": "25",
+    "name": "Materials Science",
+    "count": 1119031
+   },
+   {
+    "key": "26",
+    "name": "Mathematics",
+    "count": 466907
+   },
+   {
+    "key": "27",
+    "name": "Medicine",
+    "count": 4809095
+   },
+   {
+    "key": "28",
+    "name": "Neuroscience",
+    "count": 370846
+   },
+   {
+    "key": "29",
+    "name": "Nursing",
+    "count": 145703
+   },
+   {
+    "key": "30",
+    "name": "Pharmacology, Toxicology and Pharmaceutics",
+    "count": 152821
+   },
+   {
+    "key": "31",
+    "name": "Physics and Astronomy",
+    "count": 819676
+   },
+   {
+    "key": "32",
+    "name": "Psychology",
+    "count": 489467
+   },
+   {
+    "key": "33",
+    "name": "Social Sciences",
+    "count": 1389029
+   },
+   {
+    "key": "34",
+    "name": "Veterinary",
+    "count": 39988
+   },
+   {
+    "key": "35",
+    "name": "Dentistry",
+    "count": 174917
+   },
+   {
+    "key": "36",
+    "name": "Health Professions",
+    "count": 259428
+   }
+  ],
+  "fRet": [
+   {
+    "key": "11",
+    "name": "Agricultural and Biological Sciences",
+    "count": 1055
+   },
+   {
+    "key": "12",
+    "name": "Arts and Humanities",
+    "count": 338
+   },
+   {
+    "key": "13",
+    "name": "Biochemistry, Genetics and Molecular Biology",
+    "count": 5485
+   },
+   {
+    "key": "14",
+    "name": "Business, Management and Accounting",
+    "count": 1007
+   },
+   {
+    "key": "15",
+    "name": "Chemical Engineering",
+    "count": 268
+   },
+   {
+    "key": "16",
+    "name": "Chemistry",
+    "count": 875
+   },
+   {
+    "key": "17",
+    "name": "Computer Science",
+    "count": 4895
+   },
+   {
+    "key": "18",
+    "name": "Decision Sciences",
+    "count": 959
+   },
+   {
+    "key": "19",
+    "name": "Earth and Planetary Sciences",
+    "count": 266
+   },
+   {
+    "key": "20",
+    "name": "Economics, Econometrics and Finance",
+    "count": 597
+   },
+   {
+    "key": "21",
+    "name": "Energy",
+    "count": 573
+   },
+   {
+    "key": "22",
+    "name": "Engineering",
+    "count": 3926
+   },
+   {
+    "key": "23",
+    "name": "Environmental Science",
+    "count": 1091
+   },
+   {
+    "key": "24",
+    "name": "Immunology and Microbiology",
+    "count": 475
+   },
+   {
+    "key": "25",
+    "name": "Materials Science",
+    "count": 1355
+   },
+   {
+    "key": "26",
+    "name": "Mathematics",
+    "count": 396
+   },
+   {
+    "key": "27",
+    "name": "Medicine",
+    "count": 8958
+   },
+   {
+    "key": "28",
+    "name": "Neuroscience",
+    "count": 663
+   },
+   {
+    "key": "29",
+    "name": "Nursing",
+    "count": 170
+   },
+   {
+    "key": "30",
+    "name": "Pharmacology, Toxicology and Pharmaceutics",
+    "count": 411
+   },
+   {
+    "key": "31",
+    "name": "Physics and Astronomy",
+    "count": 357
+   },
+   {
+    "key": "32",
+    "name": "Psychology",
+    "count": 410
+   },
+   {
+    "key": "33",
+    "name": "Social Sciences",
+    "count": 2409
+   },
+   {
+    "key": "34",
+    "name": "Veterinary",
+    "count": 11
+   },
+   {
+    "key": "35",
+    "name": "Dentistry",
+    "count": 215
+   },
+   {
+    "key": "36",
+    "name": "Health Professions",
+    "count": 425
+   }
+  ],
+  "yAll": [
+   {
+    "key": "2015",
+    "name": "2015",
+    "count": 2178544
+   },
+   {
+    "key": "2016",
+    "name": "2016",
+    "count": 2272087
+   },
+   {
+    "key": "2017",
+    "name": "2017",
+    "count": 2311815
+   },
+   {
+    "key": "2018",
+    "name": "2018",
+    "count": 2384218
+   },
+   {
+    "key": "2019",
+    "name": "2019",
+    "count": 2530037
+   },
+   {
+    "key": "2020",
+    "name": "2020",
+    "count": 2781487
+   },
+   {
+    "key": "2021",
+    "name": "2021",
+    "count": 2888315
+   },
+   {
+    "key": "2022",
+    "name": "2022",
+    "count": 2884801
+   }
+  ],
+  "yRet": [
+   {
+    "key": "2015",
+    "name": "2015",
+    "count": 1739
+   },
+   {
+    "key": "2016",
+    "name": "2016",
+    "count": 1687
+   },
+   {
+    "key": "2017",
+    "name": "2017",
+    "count": 2329
+   },
+   {
+    "key": "2018",
+    "name": "2018",
+    "count": 3247
+   },
+   {
+    "key": "2019",
+    "name": "2019",
+    "count": 3529
+   },
+   {
+    "key": "2020",
+    "name": "2020",
+    "count": 4880
+   },
+   {
+    "key": "2021",
+    "name": "2021",
+    "count": 7315
+   },
+   {
+    "key": "2022",
+    "name": "2022",
+    "count": 12894
+   }
+  ]
+ }
+}

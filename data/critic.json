@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T05:39:09.380Z",
+ "at": "2026-12-01T16:07:45.495Z",
  "sites": {
   "research-trend": {
    "ok": true,
@@ -34,6 +34,19 @@
     }
    ],
    "collectedAt": "2026-11-30T05:39:00.445Z"
+  },
+  "retractions": {
+   "ok": false,
+   "score": 75,
+   "errors": 1,
+   "warns": 0,
+   "findings": [
+    {
+     "level": "error",
+     "msg": "「撤回の多い出版社」の行が 1 行しかない"
+    }
+   ],
+   "collectedAt": "2026-12-01T16:07:30.304Z"
   }
  }
 }
