@@ -1,6 +1,6 @@
 {
  "collectedAt": "2026-12-01T16:13:10.293Z",
- "builtAt": "2026-12-01T16:13:47.207Z",
+ "builtAt": "2026-12-01T16:20:31.760Z",
  "period": {
   "ja": "2015〜2022年に出版された主要誌の論文",
   "en": "Core-journal articles published 2015–2022",
@@ -2182,11 +2182,11 @@
     "es": "Retractaciones por año de publicación"
    },
    "desc": {
-    "ja": "出版された年ごとの、論文1万本あたりの撤回数。新しい年はまだ撤回が進んでいない。",
-    "en": "Retractions per 10,000 papers by year of publication. Recent years have had less time for retractions.",
-    "zh": "按出版年份统计的每1万篇撤回数。较新的年份撤回尚未完全显现。",
-    "ko": "출판 연도별 논문 1만 편당 철회 수. 최근 연도는 아직 철회가 덜 진행됐습니다.",
-    "es": "Retractaciones por cada 10.000 artículos según el año de publicación. Los años recientes han tenido menos tiempo."
+    "ja": "出版された年ごとの、論文1万本あたりの撤回数。特定の出版社による大量撤回があると、その年が突出する。撤回は出版から何年もあとに起きることがあるので、新しい年の数字はこれから増える可能性がある。",
+    "en": "Retractions per 10,000 papers by year of publication. Mass retractions by a single publisher can make one year stand out. Retractions can come years after publication, so figures for recent years may still rise.",
+    "zh": "按出版年份统计的每1万篇撤回数。若某出版商大规模撤稿，该年份会格外突出。撤回可能在出版多年后才发生，因此较新年份的数字今后可能上升。",
+    "ko": "출판 연도별 논문 1만 편당 철회 수. 특정 출판사의 대량 철회가 있으면 그 해가 두드러집니다. 철회는 출판 몇 년 뒤에 일어나기도 해서 최근 연도의 수치는 앞으로 늘 수 있습니다.",
+    "es": "Retractaciones por cada 10.000 artículos según el año de publicación. Las retractaciones masivas de una sola editorial pueden hacer destacar un año. Pueden llegar años después de la publicación, así que las cifras de los años recientes aún pueden subir."
    },
    "columns": [
     {
