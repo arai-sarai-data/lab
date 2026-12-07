@@ -1,6 +1,6 @@
 {
- "collectedAt": "2026-12-01T16:13:10.293Z",
- "builtAt": "2026-12-01T16:20:31.760Z",
+ "collectedAt": "2026-12-07T01:48:43.654Z",
+ "builtAt": "2026-12-07T01:49:10.296Z",
  "period": {
   "ja": "2015〜2022年に出版された主要誌の論文",
   "en": "Core-journal articles published 2015–2022",
@@ -10,34 +10,34 @@
  },
  "stats": {
   "world": 18.6,
-  "totAll": 20231304,
-  "totRet": 37620
+  "totAll": 20160689,
+  "totRet": 37520
  },
  "headlines": {
   "ja": [
    "撤回がいちばん多い国はエチオピアで、論文1万本あたり115.2本（全体は18.6本）。",
-   "日本は72か国中45位、1万本あたり6.2本。",
-   "出版社では「Hindawi Publishing Corporation」が1万本あたり640.2本でいちばん多い。"
+   "日本は72か国中46位、1万本あたり6.2本。",
+   "出版社では「Hindawi Publishing Corporation」が1万本あたり640.6本でいちばん多い。"
   ],
   "en": [
    "Highest retraction rate: Ethiopia, 115.2 per 10,000 papers (overall 18.6).",
-   "Japan ranks 45 of 72, at 6.2 per 10,000.",
-   "Among publishers, Hindawi Publishing Corporation has the most: 640.2 per 10,000."
+   "Japan ranks 46 of 72, at 6.2 per 10,000.",
+   "Among publishers, Hindawi Publishing Corporation has the most: 640.6 per 10,000."
   ],
   "zh": [
    "撤回率最高的国家是埃塞俄比亚，每1万篇 115.2 篇（整体 18.6 篇）。",
-   "日本在72个国家中排第45，每1万篇 6.2 篇。",
-   "出版商中“Hindawi Publishing Corporation”最多，每1万篇 640.2 篇。"
+   "日本在72个国家中排第46，每1万篇 6.2 篇。",
+   "出版商中“Hindawi Publishing Corporation”最多，每1万篇 640.6 篇。"
   ],
   "ko": [
    "철회율이 가장 높은 나라는 에티오피아, 논문 1만 편당 115.2편(전체 18.6편).",
-   "일본은 72개국 중 45위, 1만 편당 6.2편.",
-   "출판사 중에서는 ‘Hindawi Publishing Corporation’가 1만 편당 640.2편으로 가장 많다."
+   "일본은 72개국 중 46위, 1만 편당 6.2편.",
+   "출판사 중에서는 ‘Hindawi Publishing Corporation’가 1만 편당 640.6편으로 가장 많다."
   ],
   "es": [
    "Mayor tasa de retractación: Etiopía, 115.2 por cada 10.000 artículos (en conjunto, 18.6).",
-   "Japón ocupa el puesto 45 de 72, con 6.2 por cada 10.000.",
-   "Entre las editoriales, Hindawi Publishing Corporation es la que más tiene: 640.2 por cada 10.000."
+   "Japón ocupa el puesto 46 de 72, con 6.2 por cada 10.000.",
+   "Entre las editoriales, Hindawi Publishing Corporation es la que más tiene: 640.6 por cada 10.000."
   ]
  },
  "views": [
@@ -111,722 +111,722 @@
     {
      "key": "ET",
      "name": "Ethiopia",
-     "papers": 41929,
-     "retracted": 483,
+     "papers": 41830,
+     "retracted": 482,
      "per10k": 115.2,
      "country": "ET",
      "_rank": 1,
-     "_prev": null
+     "_prev": 1
     },
     {
      "key": "SA",
      "name": "Saudi Arabia",
-     "papers": 227050,
-     "retracted": 2194,
-     "per10k": 96.6,
+     "papers": 226853,
+     "retracted": 2189,
+     "per10k": 96.5,
      "country": "SA",
      "_rank": 2,
-     "_prev": null
+     "_prev": 2
     },
     {
      "key": "IQ",
      "name": "Iraq",
-     "papers": 44289,
-     "retracted": 419,
-     "per10k": 94.6,
+     "papers": 44334,
+     "retracted": 412,
+     "per10k": 92.9,
      "country": "IQ",
      "_rank": 3,
-     "_prev": null
+     "_prev": 3
     },
     {
      "key": "PK",
      "name": "Pakistan",
-     "papers": 154894,
-     "retracted": 1335,
-     "per10k": 86.2,
+     "papers": 154610,
+     "retracted": 1327,
+     "per10k": 85.8,
      "country": "PK",
      "_rank": 4,
-     "_prev": null
+     "_prev": 4
     },
     {
      "key": "EG",
      "name": "Egypt",
-     "papers": 189715,
-     "retracted": 1192,
+     "papers": 189552,
+     "retracted": 1191,
      "per10k": 62.8,
      "country": "EG",
      "_rank": 5,
-     "_prev": null
+     "_prev": 5
     },
     {
      "key": "CN",
      "name": "China",
-     "papers": 3766730,
-     "retracted": 22846,
-     "per10k": 60.7,
+     "papers": 3756875,
+     "retracted": 22831,
+     "per10k": 60.8,
      "country": "CN",
      "_rank": 6,
-     "_prev": null
+     "_prev": 6
     },
     {
      "key": "BD",
      "name": "Bangladesh",
-     "papers": 54383,
-     "retracted": 323,
-     "per10k": 59.4,
+     "papers": 54248,
+     "retracted": 316,
+     "per10k": 58.3,
      "country": "BD",
      "_rank": 7,
-     "_prev": null
+     "_prev": 7
     },
     {
      "key": "MO",
      "name": "Macao",
-     "papers": 21085,
+     "papers": 21023,
      "retracted": 114,
-     "per10k": 54.1,
+     "per10k": 54.2,
      "country": "MO",
      "_rank": 8,
-     "_prev": null
+     "_prev": 8
     },
     {
      "key": "JO",
      "name": "Jordan",
-     "papers": 33893,
-     "retracted": 152,
-     "per10k": 44.8,
+     "papers": 33896,
+     "retracted": 150,
+     "per10k": 44.3,
      "country": "JO",
      "_rank": 9,
-     "_prev": null
+     "_prev": 9
     },
     {
      "key": "VN",
      "name": "Vietnam",
-     "papers": 69020,
-     "retracted": 270,
-     "per10k": 39.1,
+     "papers": 69001,
+     "retracted": 268,
+     "per10k": 38.8,
      "country": "VN",
      "_rank": 10,
-     "_prev": null
+     "_prev": 10
     },
     {
      "key": "MY",
      "name": "Malaysia",
-     "papers": 179462,
-     "retracted": 643,
-     "per10k": 35.8,
+     "papers": 179625,
+     "retracted": 646,
+     "per10k": 36,
      "country": "MY",
      "_rank": 11,
-     "_prev": null
+     "_prev": 11
     },
     {
      "key": "PH",
      "name": "Philippines",
-     "papers": 25238,
-     "retracted": 90,
-     "per10k": 35.7,
+     "papers": 25296,
+     "retracted": 88,
+     "per10k": 34.8,
      "country": "PH",
      "_rank": 12,
-     "_prev": null
+     "_prev": 12
     },
     {
      "key": "IN",
      "name": "India",
-     "papers": 1120067,
-     "retracted": 3862,
-     "per10k": 34.5,
+     "papers": 1122186,
+     "retracted": 3843,
+     "per10k": 34.2,
      "country": "IN",
      "_rank": 13,
-     "_prev": null
+     "_prev": 13
     },
     {
      "key": "AE",
      "name": "United Arab Emirates",
-     "papers": 48755,
-     "retracted": 162,
-     "per10k": 33.2,
+     "papers": 48653,
+     "retracted": 159,
+     "per10k": 32.7,
      "country": "AE",
      "_rank": 14,
-     "_prev": null
+     "_prev": 14
     },
     {
      "key": "IR",
      "name": "Iran",
-     "papers": 416308,
-     "retracted": 1336,
-     "per10k": 32.1,
+     "papers": 415476,
+     "retracted": 1324,
+     "per10k": 31.9,
      "country": "IR",
      "_rank": 15,
-     "_prev": null
+     "_prev": 15
     },
     {
      "key": "CY",
      "name": "Cyprus",
-     "papers": 24198,
-     "retracted": 74,
-     "per10k": 30.6,
+     "papers": 24142,
+     "retracted": 75,
+     "per10k": 31.1,
      "country": "CY",
      "_rank": 16,
-     "_prev": null
+     "_prev": 16
     },
     {
      "key": "GH",
      "name": "Ghana",
-     "papers": 29765,
-     "retracted": 82,
-     "per10k": 27.5,
+     "papers": 29711,
+     "retracted": 83,
+     "per10k": 27.9,
      "country": "GH",
      "_rank": 17,
-     "_prev": null
+     "_prev": 17
     },
     {
      "key": "TH",
      "name": "Thailand",
-     "papers": 110791,
-     "retracted": 252,
-     "per10k": 22.7,
+     "papers": 110799,
+     "retracted": 248,
+     "per10k": 22.4,
      "country": "TH",
      "_rank": 18,
-     "_prev": null
+     "_prev": 18
     },
     {
      "key": "TN",
      "name": "Tunisia",
-     "papers": 51000,
+     "papers": 50967,
      "retracted": 106,
      "per10k": 20.8,
      "country": "TN",
      "_rank": 19,
-     "_prev": null
+     "_prev": 19
     },
     {
      "key": "QA",
      "name": "Qatar",
-     "papers": 28068,
+     "papers": 27967,
      "retracted": 47,
-     "per10k": 16.7,
+     "per10k": 16.8,
      "country": "QA",
      "_rank": 20,
-     "_prev": null
-    },
-    {
-     "key": "PE",
-     "name": "Peru",
-     "papers": 20438,
-     "retracted": 33,
-     "per10k": 16.1,
-     "country": "PE",
-     "_rank": 21,
-     "_prev": null
+     "_prev": 20
     },
     {
      "key": "TR",
      "name": "Turkey",
-     "papers": 336833,
-     "retracted": 534,
-     "per10k": 15.9,
+     "papers": 336533,
+     "retracted": 532,
+     "per10k": 15.8,
      "country": "TR",
+     "_rank": 21,
+     "_prev": 22
+    },
+    {
+     "key": "PE",
+     "name": "Peru",
+     "papers": 20411,
+     "retracted": 32,
+     "per10k": 15.7,
+     "country": "PE",
      "_rank": 22,
-     "_prev": null
+     "_prev": 21
     },
     {
      "key": "NG",
      "name": "Nigeria",
-     "papers": 102280,
-     "retracted": 159,
-     "per10k": 15.5,
+     "papers": 102295,
+     "retracted": 157,
+     "per10k": 15.3,
      "country": "NG",
      "_rank": 23,
-     "_prev": null
+     "_prev": 23
     },
     {
      "key": "TW",
      "name": "Taiwan",
-     "papers": 247585,
-     "retracted": 370,
+     "papers": 247391,
+     "retracted": 369,
      "per10k": 14.9,
      "country": "TW",
      "_rank": 24,
-     "_prev": null
+     "_prev": 24
     },
     {
      "key": "KR",
      "name": "South Korea",
-     "papers": 589130,
-     "retracted": 866,
+     "papers": 588207,
+     "retracted": 864,
      "per10k": 14.7,
      "country": "KR",
      "_rank": 25,
-     "_prev": null
+     "_prev": 25
     },
     {
      "key": "ID",
      "name": "Indonesia",
-     "papers": 102794,
-     "retracted": 150,
-     "per10k": 14.6,
+     "papers": 103212,
+     "retracted": 149,
+     "per10k": 14.4,
      "country": "ID",
      "_rank": 26,
-     "_prev": null
+     "_prev": 26
     },
     {
      "key": "UA",
      "name": "Ukraine",
-     "papers": 51337,
+     "papers": 51417,
      "retracted": 71,
      "per10k": 13.8,
      "country": "UA",
      "_rank": 27,
-     "_prev": null
+     "_prev": 27
     },
     {
      "key": "MA",
      "name": "Morocco",
-     "papers": 47484,
+     "papers": 47517,
      "retracted": 62,
-     "per10k": 13.1,
+     "per10k": 13,
      "country": "MA",
      "_rank": 28,
-     "_prev": null
+     "_prev": 28
     },
     {
      "key": "DZ",
      "name": "Algeria",
-     "papers": 46678,
+     "papers": 46647,
      "retracted": 57,
      "per10k": 12.2,
      "country": "DZ",
      "_rank": 29,
-     "_prev": null
-    },
-    {
-     "key": "RO",
-     "name": "Romania",
-     "papers": 70434,
-     "retracted": 86,
-     "per10k": 12.2,
-     "country": "RO",
-     "_rank": 30,
-     "_prev": null
+     "_prev": 29
     },
     {
      "key": "LB",
      "name": "Lebanon",
-     "papers": 23203,
+     "papers": 23145,
      "retracted": 28,
      "per10k": 12.1,
      "country": "LB",
-     "_rank": 31,
-     "_prev": null
+     "_rank": 30,
+     "_prev": 31
     },
     {
      "key": "RU",
      "name": "Russia",
-     "papers": 331227,
-     "retracted": 400,
-     "per10k": 12.1,
+     "papers": 330626,
+     "retracted": 395,
+     "per10k": 11.9,
      "country": "RU",
+     "_rank": 31,
+     "_prev": 32
+    },
+    {
+     "key": "RO",
+     "name": "Romania",
+     "papers": 70300,
+     "retracted": 82,
+     "per10k": 11.7,
+     "country": "RO",
      "_rank": 32,
-     "_prev": null
+     "_prev": 30
     },
     {
      "key": "ZA",
      "name": "South Africa",
-     "papers": 152798,
-     "retracted": 172,
+     "papers": 152448,
+     "retracted": 173,
      "per10k": 11.3,
      "country": "ZA",
      "_rank": 33,
-     "_prev": null
+     "_prev": 33
     },
     {
      "key": "RS",
      "name": "Serbia",
-     "papers": 48817,
+     "papers": 48736,
      "retracted": 48,
      "per10k": 9.8,
      "country": "RS",
      "_rank": 34,
-     "_prev": null
+     "_prev": 34
     },
     {
      "key": "HK",
      "name": "Hong Kong",
-     "papers": 156230,
-     "retracted": 139,
-     "per10k": 8.9,
+     "papers": 155563,
+     "retracted": 136,
+     "per10k": 8.7,
      "country": "HK",
      "_rank": 35,
-     "_prev": null
+     "_prev": 35
     },
     {
      "key": "SK",
      "name": "Slovakia",
-     "papers": 41059,
+     "papers": 41112,
      "retracted": 34,
      "per10k": 8.3,
      "country": "SK",
      "_rank": 36,
-     "_prev": null
+     "_prev": 36
     },
     {
      "key": "CO",
      "name": "Colombia",
-     "papers": 67935,
+     "papers": 67975,
      "retracted": 55,
      "per10k": 8.1,
      "country": "CO",
      "_rank": 37,
-     "_prev": null
+     "_prev": 37
     },
     {
      "key": "SG",
      "name": "Singapore",
-     "papers": 137909,
+     "papers": 137408,
      "retracted": 105,
      "per10k": 7.6,
      "country": "SG",
      "_rank": 38,
-     "_prev": null
+     "_prev": 38
     },
     {
      "key": "AU",
      "name": "Australia",
-     "papers": 663158,
-     "retracted": 462,
-     "per10k": 7,
+     "papers": 661061,
+     "retracted": 459,
+     "per10k": 6.9,
      "country": "AU",
      "_rank": 39,
-     "_prev": null
-    },
-    {
-     "key": "KE",
-     "name": "Kenya",
-     "papers": 34005,
-     "retracted": 23,
-     "per10k": 6.8,
-     "country": "KE",
-     "_rank": 40,
-     "_prev": null
+     "_prev": 39
     },
     {
      "key": "CL",
      "name": "Chile",
-     "papers": 91927,
-     "retracted": 62,
-     "per10k": 6.7,
+     "papers": 91699,
+     "retracted": 63,
+     "per10k": 6.9,
      "country": "CL",
+     "_rank": 40,
+     "_prev": 41
+    },
+    {
+     "key": "KE",
+     "name": "Kenya",
+     "papers": 33935,
+     "retracted": 23,
+     "per10k": 6.8,
+     "country": "KE",
      "_rank": 41,
-     "_prev": null
+     "_prev": 40
     },
     {
      "key": "CZ",
      "name": "Czechia",
-     "papers": 130814,
+     "papers": 130507,
      "retracted": 87,
      "per10k": 6.7,
      "country": "CZ",
      "_rank": 42,
-     "_prev": null
+     "_prev": 42
     },
     {
      "key": "IT",
      "name": "Italy",
-     "papers": 702312,
-     "retracted": 465,
+     "papers": 700179,
+     "retracted": 462,
      "per10k": 6.6,
      "country": "IT",
      "_rank": 43,
-     "_prev": null
+     "_prev": 43
     },
     {
      "key": "GR",
      "name": "Greece",
-     "papers": 119710,
+     "papers": 119320,
      "retracted": 78,
      "per10k": 6.5,
      "country": "GR",
      "_rank": 44,
-     "_prev": null
-    },
-    {
-     "key": "JP",
-     "name": "Japan",
-     "papers": 839077,
-     "retracted": 520,
-     "per10k": 6.2,
-     "country": "JP",
-     "_rank": 45,
-     "_prev": null
+     "_prev": 44
     },
     {
      "key": "NO",
      "name": "Norway",
-     "papers": 149155,
-     "retracted": 92,
-     "per10k": 6.2,
+     "papers": 148705,
+     "retracted": 93,
+     "per10k": 6.3,
      "country": "NO",
+     "_rank": 45,
+     "_prev": 46
+    },
+    {
+     "key": "JP",
+     "name": "Japan",
+     "papers": 837866,
+     "retracted": 518,
+     "per10k": 6.2,
+     "country": "JP",
      "_rank": 46,
-     "_prev": null
+     "_prev": 45
     },
     {
      "key": "GB",
      "name": "United Kingdom",
-     "papers": 1267367,
+     "papers": 1263522,
      "retracted": 764,
      "per10k": 6,
      "country": "GB",
      "_rank": 47,
-     "_prev": null
+     "_prev": 47
     },
     {
      "key": "PL",
      "name": "Poland",
-     "papers": 300542,
-     "retracted": 178,
-     "per10k": 5.9,
+     "papers": 299577,
+     "retracted": 175,
+     "per10k": 5.8,
      "country": "PL",
      "_rank": 48,
-     "_prev": null
-    },
-    {
-     "key": "HU",
-     "name": "Hungary",
-     "papers": 69167,
-     "retracted": 40,
-     "per10k": 5.8,
-     "country": "HU",
-     "_rank": 49,
-     "_prev": null
+     "_prev": 48
     },
     {
      "key": "US",
      "name": "United States",
-     "papers": 4139267,
-     "retracted": 2417,
+     "papers": 4127878,
+     "retracted": 2408,
      "per10k": 5.8,
      "country": "US",
-     "_rank": 50,
-     "_prev": null
+     "_rank": 49,
+     "_prev": 50
     },
     {
-     "key": "IE",
-     "name": "Ireland",
-     "papers": 95127,
-     "retracted": 52,
-     "per10k": 5.5,
-     "country": "IE",
-     "_rank": 51,
-     "_prev": null
+     "key": "HU",
+     "name": "Hungary",
+     "papers": 68982,
+     "retracted": 39,
+     "per10k": 5.7,
+     "country": "HU",
+     "_rank": 50,
+     "_prev": 49
     },
     {
      "key": "SE",
      "name": "Sweden",
-     "papers": 276711,
-     "retracted": 151,
+     "papers": 275884,
+     "retracted": 152,
      "per10k": 5.5,
      "country": "SE",
+     "_rank": 51,
+     "_prev": 52
+    },
+    {
+     "key": "IE",
+     "name": "Ireland",
+     "papers": 94815,
+     "retracted": 51,
+     "per10k": 5.4,
+     "country": "IE",
      "_rank": 52,
-     "_prev": null
+     "_prev": 51
     },
     {
      "key": "BG",
      "name": "Bulgaria",
-     "papers": 23425,
+     "papers": 23374,
      "retracted": 12,
      "per10k": 5.1,
      "country": "BG",
      "_rank": 53,
-     "_prev": null
+     "_prev": 53
     },
     {
      "key": "LT",
      "name": "Lithuania",
-     "papers": 25329,
+     "papers": 25322,
      "retracted": 13,
      "per10k": 5.1,
      "country": "LT",
      "_rank": 54,
-     "_prev": null
-    },
-    {
-     "key": "MX",
-     "name": "Mexico",
-     "papers": 164491,
-     "retracted": 81,
-     "per10k": 4.9,
-     "country": "MX",
-     "_rank": 55,
-     "_prev": null
-    },
-    {
-     "key": "NZ",
-     "name": "New Zealand",
-     "papers": 100168,
-     "retracted": 49,
-     "per10k": 4.9,
-     "country": "NZ",
-     "_rank": 56,
-     "_prev": null
+     "_prev": 54
     },
     {
      "key": "ES",
      "name": "Spain",
-     "papers": 616130,
+     "papers": 613981,
      "retracted": 298,
-     "per10k": 4.8,
+     "per10k": 4.9,
      "country": "ES",
-     "_rank": 57,
-     "_prev": null
+     "_rank": 55,
+     "_prev": 57
+    },
+    {
+     "key": "NZ",
+     "name": "New Zealand",
+     "papers": 99860,
+     "retracted": 49,
+     "per10k": 4.9,
+     "country": "NZ",
+     "_rank": 56,
+     "_prev": 56
     },
     {
      "key": "CA",
      "name": "Canada",
-     "papers": 701227,
-     "retracted": 333,
+     "papers": 699412,
+     "retracted": 331,
      "per10k": 4.7,
      "country": "CA",
-     "_rank": 58,
-     "_prev": null
+     "_rank": 57,
+     "_prev": 58
     },
     {
      "key": "FR",
      "name": "France",
-     "papers": 706264,
-     "retracted": 332,
+     "papers": 703279,
+     "retracted": 329,
      "per10k": 4.7,
      "country": "FR",
+     "_rank": 58,
+     "_prev": 59
+    },
+    {
+     "key": "MX",
+     "name": "Mexico",
+     "papers": 164084,
+     "retracted": 75,
+     "per10k": 4.6,
+     "country": "MX",
      "_rank": 59,
-     "_prev": null
+     "_prev": 55
     },
     {
      "key": "PT",
      "name": "Portugal",
-     "papers": 171019,
+     "papers": 170455,
      "retracted": 75,
      "per10k": 4.4,
      "country": "PT",
      "_rank": 60,
-     "_prev": null
+     "_prev": 60
     },
     {
      "key": "DK",
      "name": "Denmark",
-     "papers": 187816,
+     "papers": 187107,
      "retracted": 79,
      "per10k": 4.2,
      "country": "DK",
      "_rank": 61,
-     "_prev": null
+     "_prev": 61
     },
     {
      "key": "DE",
      "name": "Germany",
-     "papers": 1046478,
-     "retracted": 428,
-     "per10k": 4.1,
+     "papers": 1042705,
+     "retracted": 422,
+     "per10k": 4,
      "country": "DE",
      "_rank": 62,
-     "_prev": null
-    },
-    {
-     "key": "FI",
-     "name": "Finland",
-     "papers": 134294,
-     "retracted": 48,
-     "per10k": 3.6,
-     "country": "FI",
-     "_rank": 63,
-     "_prev": null
-    },
-    {
-     "key": "NL",
-     "name": "Netherlands",
-     "papers": 382860,
-     "retracted": 137,
-     "per10k": 3.6,
-     "country": "NL",
-     "_rank": 64,
-     "_prev": null
+     "_prev": 62
     },
     {
      "key": "BE",
      "name": "Belgium",
-     "papers": 217037,
+     "papers": 216289,
      "retracted": 75,
      "per10k": 3.5,
      "country": "BE",
+     "_rank": 63,
+     "_prev": 65
+    },
+    {
+     "key": "FI",
+     "name": "Finland",
+     "papers": 133971,
+     "retracted": 47,
+     "per10k": 3.5,
+     "country": "FI",
+     "_rank": 64,
+     "_prev": 63
+    },
+    {
+     "key": "NL",
+     "name": "Netherlands",
+     "papers": 381753,
+     "retracted": 135,
+     "per10k": 3.5,
+     "country": "NL",
      "_rank": 65,
-     "_prev": null
+     "_prev": 64
     },
     {
      "key": "BR",
      "name": "Brazil",
-     "papers": 558529,
-     "retracted": 181,
+     "papers": 557435,
+     "retracted": 180,
      "per10k": 3.2,
      "country": "BR",
      "_rank": 66,
-     "_prev": null
+     "_prev": 66
     },
     {
      "key": "AR",
      "name": "Argentina",
-     "papers": 88326,
+     "papers": 88094,
      "retracted": 27,
      "per10k": 3.1,
      "country": "AR",
      "_rank": 67,
-     "_prev": null
-    },
-    {
-     "key": "CH",
-     "name": "Switzerland",
-     "papers": 300989,
-     "retracted": 86,
-     "per10k": 2.9,
-     "country": "CH",
-     "_rank": 68,
-     "_prev": null
-    },
-    {
-     "key": "IL",
-     "name": "Israel",
-     "papers": 138750,
-     "retracted": 40,
-     "per10k": 2.9,
-     "country": "IL",
-     "_rank": 69,
-     "_prev": null
+     "_prev": 67
     },
     {
      "key": "HR",
      "name": "Croatia",
-     "papers": 39478,
-     "retracted": 11,
-     "per10k": 2.8,
+     "papers": 39288,
+     "retracted": 12,
+     "per10k": 3.1,
      "country": "HR",
+     "_rank": 68,
+     "_prev": 70
+    },
+    {
+     "key": "CH",
+     "name": "Switzerland",
+     "papers": 299730,
+     "retracted": 86,
+     "per10k": 2.9,
+     "country": "CH",
+     "_rank": 69,
+     "_prev": 68
+    },
+    {
+     "key": "IL",
+     "name": "Israel",
+     "papers": 138406,
+     "retracted": 39,
+     "per10k": 2.8,
+     "country": "IL",
      "_rank": 70,
-     "_prev": null
+     "_prev": 69
     },
     {
      "key": "AT",
      "name": "Austria",
-     "papers": 161411,
-     "retracted": 33,
+     "papers": 160819,
+     "retracted": 32,
      "per10k": 2,
      "country": "AT",
      "_rank": 71,
-     "_prev": null
+     "_prev": 71
     },
     {
      "key": "SI",
      "name": "Slovenia",
-     "papers": 38162,
+     "papers": 38082,
      "retracted": 6,
      "per10k": 1.6,
      "country": "SI",
      "_rank": 72,
-     "_prev": null
+     "_prev": 72
     }
    ],
    "sort": {
@@ -834,7 +834,7 @@
     "dir": -1
    },
    "highlight": "JP",
-   "hasPrev": false
+   "hasPrev": true
   },
   {
    "id": "publishers",
@@ -907,532 +907,532 @@
     {
      "key": "P4310319869",
      "name": "Hindawi Publishing Corporation",
-     "papers": 165125,
-     "retracted": 10571,
-     "per10k": 640.2,
+     "papers": 164906,
+     "retracted": 10564,
+     "per10k": 640.6,
      "url": "https://openalex.org/publishers/P4310319869",
      "_rank": 1,
-     "_prev": null
+     "_prev": 1
     },
     {
      "key": "P4310320412",
      "name": "Spandidos Publishing",
-     "papers": 40693,
-     "retracted": 936,
-     "per10k": 230,
+     "papers": 40303,
+     "retracted": 935,
+     "per10k": 232,
      "url": "https://openalex.org/publishers/P4310320412",
      "_rank": 2,
-     "_prev": null
+     "_prev": 2
     },
     {
      "key": "P4310318577",
      "name": "IOS Press",
-     "papers": 42419,
-     "retracted": 961,
-     "per10k": 226.5,
+     "papers": 42315,
+     "retracted": 960,
+     "per10k": 226.9,
      "url": "https://openalex.org/publishers/P4310318577",
      "_rank": 3,
-     "_prev": null
+     "_prev": 3
     },
     {
      "key": "P4310320348",
      "name": "Dove Medical Press",
-     "papers": 50156,
-     "retracted": 648,
-     "per10k": 129.2,
+     "papers": 49786,
+     "retracted": 647,
+     "per10k": 130,
      "url": "https://openalex.org/publishers/P4310320348",
      "_rank": 4,
-     "_prev": null
+     "_prev": 4
     },
     {
      "key": "P4310320449",
      "name": "Informa",
-     "papers": 24907,
-     "retracted": 217,
-     "per10k": 87.1,
+     "papers": 24880,
+     "retracted": 219,
+     "per10k": 88,
      "url": "https://openalex.org/publishers/P4310320449",
      "_rank": 5,
-     "_prev": null
+     "_prev": 5
     },
     {
      "key": "P4310316297",
      "name": "Impact Journals LLC",
-     "papers": 26353,
-     "retracted": 201,
-     "per10k": 76.3,
+     "papers": 26333,
+     "retracted": 204,
+     "per10k": 77.5,
      "url": "https://openalex.org/publishers/P4310316297",
      "_rank": 6,
-     "_prev": null
+     "_prev": 6
     },
     {
      "key": "P4310316779",
      "name": "Cureus, Inc.",
-     "papers": 30017,
+     "papers": 30013,
      "retracted": 131,
      "per10k": 43.6,
      "url": "https://openalex.org/publishers/P4310316779",
      "_rank": 7,
-     "_prev": null
+     "_prev": 7
     },
     {
      "key": "P4310317820",
      "name": "Karger Publishers",
-     "papers": 49130,
+     "papers": 49071,
      "retracted": 195,
      "per10k": 39.7,
      "url": "https://openalex.org/publishers/P4310317820",
      "_rank": 8,
-     "_prev": null
-    },
-    {
-     "key": "P4310315706",
-     "name": "Public Library of Science",
-     "papers": 172779,
-     "retracted": 638,
-     "per10k": 36.9,
-     "url": "https://openalex.org/publishers/P4310315706",
-     "_rank": 9,
-     "_prev": null
+     "_prev": 8
     },
     {
      "key": "P4310315673",
      "name": "Cell Press",
-     "papers": 32372,
+     "papers": 31370,
      "retracted": 119,
-     "per10k": 36.8,
+     "per10k": 37.9,
      "url": "https://openalex.org/publishers/P4310315673",
+     "_rank": 9,
+     "_prev": 10
+    },
+    {
+     "key": "P4310315706",
+     "name": "Public Library of Science",
+     "papers": 172719,
+     "retracted": 637,
+     "per10k": 36.9,
+     "url": "https://openalex.org/publishers/P4310315706",
      "_rank": 10,
-     "_prev": null
+     "_prev": 9
     },
     {
      "key": "P4310319900",
      "name": "Springer Science+Business Media",
-     "papers": 1478046,
-     "retracted": 4601,
-     "per10k": 31.1,
+     "papers": 1467866,
+     "retracted": 4578,
+     "per10k": 31.2,
      "url": "https://openalex.org/publishers/P4310319900",
      "_rank": 11,
-     "_prev": null
+     "_prev": 11
     },
     {
      "key": "P4310320017",
      "name": "SAGE Publishing",
-     "papers": 484950,
-     "retracted": 1145,
+     "papers": 484697,
+     "retracted": 1142,
      "per10k": 23.6,
      "url": "https://openalex.org/publishers/P4310320017",
      "_rank": 12,
-     "_prev": null
+     "_prev": 12
     },
     {
      "key": "P4310320256",
      "name": "BioMed Central",
-     "papers": 268501,
-     "retracted": 632,
+     "papers": 268193,
+     "retracted": 629,
      "per10k": 23.5,
      "url": "https://openalex.org/publishers/P4310320256",
      "_rank": 13,
-     "_prev": null
+     "_prev": 13
     },
     {
      "key": "P4310319811",
      "name": "Emerald Publishing Limited",
-     "papers": 124527,
+     "papers": 124458,
      "retracted": 290,
      "per10k": 23.3,
      "url": "https://openalex.org/publishers/P4310319811",
      "_rank": 14,
-     "_prev": null
+     "_prev": 14
     },
     {
      "key": "P4310320527",
      "name": "Frontiers Media",
-     "papers": 302394,
-     "retracted": 689,
-     "per10k": 22.8,
+     "papers": 302270,
+     "retracted": 691,
+     "per10k": 22.9,
      "url": "https://openalex.org/publishers/P4310320527",
      "_rank": 15,
-     "_prev": null
+     "_prev": 15
     },
     {
      "key": "P4310320480",
      "name": "Scientific Research Publishing",
-     "papers": 65030,
+     "papers": 65019,
      "retracted": 130,
      "per10k": 20,
      "url": "https://openalex.org/publishers/P4310320480",
      "_rank": 16,
-     "_prev": null
+     "_prev": 16
     },
     {
      "key": "P4310319965",
      "name": "Springer Nature",
-     "papers": 233994,
-     "retracted": 458,
+     "papers": 232765,
+     "retracted": 457,
      "per10k": 19.6,
      "url": "https://openalex.org/publishers/P4310319965",
      "_rank": 17,
-     "_prev": null
+     "_prev": 17
     },
     {
      "key": "P4310320595",
      "name": "Wiley",
-     "papers": 1546663,
-     "retracted": 2983,
-     "per10k": 19.3,
+     "papers": 1544522,
+     "retracted": 2968,
+     "per10k": 19.2,
      "url": "https://openalex.org/publishers/P4310320595",
      "_rank": 18,
-     "_prev": null
+     "_prev": 18
     },
     {
      "key": "P4310320547",
      "name": "Taylor & Francis",
-     "papers": 798822,
-     "retracted": 1527,
+     "papers": 797399,
+     "retracted": 1523,
      "per10k": 19.1,
      "url": "https://openalex.org/publishers/P4310320547",
      "_rank": 19,
-     "_prev": null
+     "_prev": 19
     },
     {
      "key": "P4310320079",
      "name": "Bentham Science Publishers",
-     "papers": 55946,
-     "retracted": 106,
-     "per10k": 18.9,
+     "papers": 55933,
+     "retracted": 105,
+     "per10k": 18.8,
      "url": "https://openalex.org/publishers/P4310320079",
      "_rank": 20,
-     "_prev": null
+     "_prev": 20
     },
     {
      "key": "P4310319908",
      "name": "Nature Portfolio",
-     "papers": 292646,
+     "papers": 292254,
      "retracted": 445,
      "per10k": 15.2,
      "url": "https://openalex.org/publishers/P4310319908",
      "_rank": 21,
-     "_prev": null
+     "_prev": 21
     },
     {
      "key": "P4310320273",
      "name": "American Association for Cancer Research",
-     "papers": 21301,
+     "papers": 21247,
      "retracted": 32,
-     "per10k": 15,
+     "per10k": 15.1,
      "url": "https://openalex.org/publishers/P4310320273",
      "_rank": 22,
-     "_prev": null
+     "_prev": 22
     },
     {
      "key": "P4310320556",
      "name": "Royal Society of Chemistry",
-     "papers": 290571,
-     "retracted": 422,
+     "papers": 290418,
+     "retracted": 421,
      "per10k": 14.5,
      "url": "https://openalex.org/publishers/P4310320556",
      "_rank": 23,
-     "_prev": null
+     "_prev": 23
     },
     {
      "key": "P4310321814",
      "name": "AME Publishing Company",
-     "papers": 34252,
+     "papers": 33919,
      "retracted": 43,
-     "per10k": 12.6,
+     "per10k": 12.7,
      "url": "https://openalex.org/publishers/P4310321814",
      "_rank": 24,
-     "_prev": null
+     "_prev": 24
     },
     {
      "key": "P4310313990",
      "name": "De Gruyter",
-     "papers": 81949,
+     "papers": 81901,
      "retracted": 100,
      "per10k": 12.2,
      "url": "https://openalex.org/publishers/P4310313990",
      "_rank": 25,
-     "_prev": null
+     "_prev": 25
     },
     {
      "key": "P4310311714",
      "name": "Institution of Engineering and Technology",
-     "papers": 44148,
+     "papers": 44127,
      "retracted": 52,
      "per10k": 11.8,
      "url": "https://openalex.org/publishers/P4310311714",
      "_rank": 26,
-     "_prev": null
-    },
-    {
-     "key": "P4310320443",
-     "name": "Mary Ann Liebert, Inc.",
-     "papers": 56568,
-     "retracted": 66,
-     "per10k": 11.7,
-     "url": "https://openalex.org/publishers/P4310320443",
-     "_rank": 27,
-     "_prev": null
+     "_prev": 26
     },
     {
      "key": "P4310318547",
      "name": "Wolters Kluwer",
-     "papers": 62819,
+     "papers": 62317,
      "retracted": 73,
-     "per10k": 11.6,
+     "per10k": 11.7,
      "url": "https://openalex.org/publishers/P4310318547",
+     "_rank": 27,
+     "_prev": 28
+    },
+    {
+     "key": "P4310320443",
+     "name": "Mary Ann Liebert, Inc.",
+     "papers": 56558,
+     "retracted": 66,
+     "per10k": 11.7,
+     "url": "https://openalex.org/publishers/P4310320443",
      "_rank": 28,
-     "_prev": null
+     "_prev": 27
     },
     {
      "key": "P4310320990",
      "name": "Elsevier BV",
-     "papers": 4170322,
-     "retracted": 4633,
+     "papers": 4147963,
+     "retracted": 4609,
      "per10k": 11.1,
      "url": "https://openalex.org/publishers/P4310320990",
      "_rank": 29,
-     "_prev": null
+     "_prev": 29
     },
     {
      "key": "P4310320267",
      "name": "Pleiades Publishing",
-     "papers": 92410,
+     "papers": 92089,
      "retracted": 97,
      "per10k": 10.5,
      "url": "https://openalex.org/publishers/P4310320267",
      "_rank": 30,
-     "_prev": null
+     "_prev": 30
     },
     {
      "key": "P4310319787",
      "name": "Royal Society",
-     "papers": 20365,
+     "papers": 20354,
      "retracted": 21,
      "per10k": 10.3,
      "url": "https://openalex.org/publishers/P4310319787",
      "_rank": 31,
-     "_prev": null
+     "_prev": 31
     },
     {
      "key": "P4310320424",
      "name": "IGI Global",
-     "papers": 20221,
+     "papers": 20222,
      "retracted": 19,
      "per10k": 9.4,
      "url": "https://openalex.org/publishers/P4310320424",
      "_rank": 32,
-     "_prev": null
-    },
-    {
-     "key": "P4310320448",
-     "name": "Medknow",
-     "papers": 157211,
-     "retracted": 142,
-     "per10k": 9,
-     "url": "https://openalex.org/publishers/P4310320448",
-     "_rank": 33,
-     "_prev": null
+     "_prev": 32
     },
     {
      "key": "P4310319798",
      "name": "Association for Computing Machinery",
-     "papers": 34945,
+     "papers": 34935,
      "retracted": 31,
      "per10k": 8.9,
      "url": "https://openalex.org/publishers/P4310319798",
+     "_rank": 33,
+     "_prev": 34
+    },
+    {
+     "key": "P4310320448",
+     "name": "Medknow",
+     "papers": 157091,
+     "retracted": 137,
+     "per10k": 8.7,
+     "url": "https://openalex.org/publishers/P4310320448",
      "_rank": 34,
-     "_prev": null
+     "_prev": 33
     },
     {
      "key": "P4310315823",
      "name": "American Association for the Advancement of Science",
-     "papers": 41898,
+     "papers": 41875,
      "retracted": 33,
      "per10k": 7.9,
      "url": "https://openalex.org/publishers/P4310315823",
      "_rank": 35,
-     "_prev": null
+     "_prev": 35
     },
     {
      "key": "P4310320322",
      "name": "De Gruyter Open",
-     "papers": 48996,
+     "papers": 48898,
      "retracted": 37,
      "per10k": 7.6,
      "url": "https://openalex.org/publishers/P4310320322",
      "_rank": 36,
-     "_prev": null
+     "_prev": 36
     },
     {
      "key": "P4310310987",
      "name": "Multidisciplinary Digital Publishing Institute",
-     "papers": 834492,
-     "retracted": 607,
+     "papers": 832514,
+     "retracted": 609,
      "per10k": 7.3,
      "url": "https://openalex.org/publishers/P4310310987",
      "_rank": 37,
-     "_prev": null
+     "_prev": 37
     },
     {
      "key": "P4310320263",
      "name": "American Society for Microbiology",
-     "papers": 46383,
+     "papers": 46379,
      "retracted": 32,
      "per10k": 6.9,
      "url": "https://openalex.org/publishers/P4310320263",
      "_rank": 38,
-     "_prev": null
-    },
-    {
-     "key": "P4310320262",
-     "name": "American Psychological Association",
-     "papers": 39738,
-     "retracted": 27,
-     "per10k": 6.8,
-     "url": "https://openalex.org/publishers/P4310320262",
-     "_rank": 39,
-     "_prev": null
+     "_prev": 38
     },
     {
      "key": "P4310311648",
      "name": "Oxford University Press",
-     "papers": 450212,
+     "papers": 448731,
      "retracted": 292,
      "per10k": 6.5,
      "url": "https://openalex.org/publishers/P4310311648",
+     "_rank": 39,
+     "_prev": 40
+    },
+    {
+     "key": "P4310320262",
+     "name": "American Psychological Association",
+     "papers": 39714,
+     "retracted": 26,
+     "per10k": 6.5,
+     "url": "https://openalex.org/publishers/P4310320262",
      "_rank": 40,
-     "_prev": null
+     "_prev": 39
     },
     {
      "key": "P4310320186",
      "name": "Birkhäuser",
-     "papers": 24955,
+     "papers": 24950,
      "retracted": 15,
      "per10k": 6,
      "url": "https://openalex.org/publishers/P4310320186",
      "_rank": 41,
-     "_prev": null
+     "_prev": 41
     },
     {
      "key": "P4310320052",
      "name": "National Academy of Sciences",
-     "papers": 29702,
+     "papers": 29692,
      "retracted": 17,
      "per10k": 5.7,
      "url": "https://openalex.org/publishers/P4310320052",
      "_rank": 42,
-     "_prev": null
+     "_prev": 42
     },
     {
      "key": "P4310319815",
      "name": "World Scientific",
-     "papers": 70661,
+     "papers": 70645,
      "retracted": 38,
      "per10k": 5.4,
      "url": "https://openalex.org/publishers/P4310319815",
      "_rank": 43,
-     "_prev": null
+     "_prev": 43
     },
     {
      "key": "P4310320259",
      "name": "American Medical Association",
-     "papers": 48109,
-     "retracted": 26,
+     "papers": 45989,
+     "retracted": 25,
      "per10k": 5.4,
      "url": "https://openalex.org/publishers/P4310320259",
      "_rank": 44,
-     "_prev": null
+     "_prev": 44
     },
     {
      "key": "P4310317839",
      "name": "Trans Tech Publications",
-     "papers": 53219,
+     "papers": 53216,
      "retracted": 27,
      "per10k": 5.1,
      "url": "https://openalex.org/publishers/P4310317839",
      "_rank": 45,
-     "_prev": null
+     "_prev": 45
     },
     {
      "key": "P4310319808",
      "name": "Institute of Electrical and Electronics Engineers",
-     "papers": 392031,
+     "papers": 391942,
      "retracted": 197,
      "per10k": 5,
      "url": "https://openalex.org/publishers/P4310319808",
      "_rank": 46,
-     "_prev": null
+     "_prev": 46
     },
     {
      "key": "P4310320006",
      "name": "American Chemical Society",
-     "papers": 409197,
-     "retracted": 203,
-     "per10k": 5,
+     "papers": 409057,
+     "retracted": 202,
+     "per10k": 4.9,
      "url": "https://openalex.org/publishers/P4310320006",
      "_rank": 47,
-     "_prev": null
+     "_prev": 47
     },
     {
      "key": "P4310321320",
      "name": "American Society of Mechanical Engineers",
-     "papers": 27026,
+     "papers": 27011,
      "retracted": 13,
      "per10k": 4.8,
      "url": "https://openalex.org/publishers/P4310321320",
      "_rank": 48,
-     "_prev": null
+     "_prev": 48
     },
     {
      "key": "P4310320083",
      "name": "IOP Publishing",
-     "papers": 162334,
+     "papers": 162269,
      "retracted": 76,
      "per10k": 4.7,
      "url": "https://openalex.org/publishers/P4310320083",
      "_rank": 49,
-     "_prev": null
+     "_prev": 49
     },
     {
      "key": "P4310320257",
      "name": "American Institute of Physics",
-     "papers": 110198,
+     "papers": 110149,
      "retracted": 47,
      "per10k": 4.3,
      "url": "https://openalex.org/publishers/P4310320257",
      "_rank": 50,
-     "_prev": null
+     "_prev": 50
     },
     {
      "key": "P4310317825",
      "name": "Inderscience Publishers",
-     "papers": 71591,
+     "papers": 71595,
      "retracted": 30,
      "per10k": 4.2,
      "url": "https://openalex.org/publishers/P4310317825",
      "_rank": 51,
-     "_prev": null
+     "_prev": 51
     },
     {
      "key": "P4310315747",
      "name": "American Society of Civil Engineers",
-     "papers": 29975,
+     "papers": 29919,
      "retracted": 12,
      "per10k": 4,
      "url": "https://openalex.org/publishers/P4310315747",
      "_rank": 52,
-     "_prev": null
+     "_prev": 52
     },
     {
      "key": "P4310315671",
      "name": "Lippincott Williams & Wilkins",
-     "papers": 367954,
-     "retracted": 136,
+     "papers": 367324,
+     "retracted": 135,
      "per10k": 3.7,
      "url": "https://openalex.org/publishers/P4310315671",
      "_rank": 53,
-     "_prev": null
+     "_prev": 53
     },
     {
      "key": "P4310315809",
@@ -1442,207 +1442,207 @@
      "per10k": 3.5,
      "url": "https://openalex.org/publishers/P4310315809",
      "_rank": 54,
-     "_prev": null
+     "_prev": 54
     },
     {
      "key": "P4310319945",
      "name": "BMJ",
-     "papers": 106780,
+     "papers": 106665,
      "retracted": 37,
      "per10k": 3.5,
      "url": "https://openalex.org/publishers/P4310319945",
      "_rank": 55,
-     "_prev": null
-    },
-    {
-     "key": "P4310322531",
-     "name": "Canadian Center of Science and Education",
-     "papers": 24615,
-     "retracted": 8,
-     "per10k": 3.3,
-     "url": "https://openalex.org/publishers/P4310322531",
-     "_rank": 56,
-     "_prev": null
+     "_prev": 55
     },
     {
      "key": "P4310319748",
      "name": "EDP Sciences",
-     "papers": 31432,
+     "papers": 31355,
      "retracted": 10,
      "per10k": 3.2,
      "url": "https://openalex.org/publishers/P4310319748",
+     "_rank": 56,
+     "_prev": 57
+    },
+    {
+     "key": "P4310322531",
+     "name": "Canadian Center of Science and Education",
+     "papers": 24619,
+     "retracted": 8,
+     "per10k": 3.2,
+     "url": "https://openalex.org/publishers/P4310322531",
      "_rank": 57,
-     "_prev": null
+     "_prev": 56
     },
     {
      "key": "P4364118893",
      "name": "Blue Eyes Intelligence Engineering and Sciences Publication",
-     "papers": 29985,
+     "papers": 29986,
      "retracted": 9,
      "per10k": 3,
      "url": "https://openalex.org/publishers/P4364118893",
      "_rank": 58,
-     "_prev": null
+     "_prev": 58
     },
     {
      "key": "P4310319847",
      "name": "Routledge",
-     "papers": 54986,
+     "papers": 54969,
      "retracted": 16,
      "per10k": 2.9,
      "url": "https://openalex.org/publishers/P4310319847",
      "_rank": 59,
-     "_prev": null
+     "_prev": 59
     },
     {
      "key": "P4310321646",
      "name": "American Scientific Publishers",
-     "papers": 35844,
+     "papers": 35839,
      "retracted": 10,
      "per10k": 2.8,
      "url": "https://openalex.org/publishers/P4310321646",
      "_rank": 60,
-     "_prev": null
+     "_prev": 60
     },
     {
      "key": "P4310311721",
      "name": "Cambridge University Press",
-     "papers": 170722,
-     "retracted": 43,
+     "papers": 170551,
+     "retracted": 42,
      "per10k": 2.5,
      "url": "https://openalex.org/publishers/P4310311721",
      "_rank": 61,
-     "_prev": null
+     "_prev": 61
     },
     {
      "key": "P4310315679",
      "name": "Optica Publishing Group",
-     "papers": 71927,
+     "papers": 71876,
      "retracted": 18,
      "per10k": 2.5,
      "url": "https://openalex.org/publishers/P4310315679",
      "_rank": 62,
-     "_prev": null
+     "_prev": 62
     },
     {
      "key": "P4310311669",
      "name": "Institute of Physics",
-     "papers": 75281,
+     "papers": 75270,
      "retracted": 18,
      "per10k": 2.4,
      "url": "https://openalex.org/publishers/P4310311669",
      "_rank": 63,
-     "_prev": null
+     "_prev": 63
     },
     {
      "key": "P4310320000",
      "name": "Thieme Medical Publishers (Germany)",
-     "papers": 100326,
+     "papers": 100044,
      "retracted": 19,
      "per10k": 1.9,
      "url": "https://openalex.org/publishers/P4310320000",
      "_rank": 64,
-     "_prev": null
+     "_prev": 64
     },
     {
      "key": "P4310320855",
      "name": "Sciencedomain International",
-     "papers": 36573,
+     "papers": 36550,
      "retracted": 5,
      "per10k": 1.4,
      "url": "https://openalex.org/publishers/P4310320855",
      "_rank": 65,
-     "_prev": null
+     "_prev": 65
     },
     {
      "key": "P4310320261",
      "name": "American Physical Society",
-     "papers": 162359,
+     "papers": 162192,
      "retracted": 17,
      "per10k": 1,
      "url": "https://openalex.org/publishers/P4310320261",
      "_rank": 66,
-     "_prev": null
+     "_prev": 66
     },
     {
      "key": "P4322697004",
      "name": "Medip Academy",
-     "papers": 21248,
+     "papers": 20991,
      "retracted": 2,
-     "per10k": 0.9,
+     "per10k": 1,
      "url": "https://openalex.org/publishers/P4322697004",
      "_rank": 67,
-     "_prev": null
+     "_prev": 67
     },
     {
      "key": "P4310320466",
      "name": "OMICS Publishing Group",
-     "papers": 115893,
+     "papers": 115854,
      "retracted": 7,
      "per10k": 0.6,
      "url": "https://openalex.org/publishers/P4310320466",
      "_rank": 68,
-     "_prev": null
+     "_prev": 68
     },
     {
      "key": "P4310319982",
      "name": "Science Press",
-     "papers": 48694,
+     "papers": 48678,
      "retracted": 2,
      "per10k": 0.4,
      "url": "https://openalex.org/publishers/P4310319982",
      "_rank": 69,
-     "_prev": null
+     "_prev": 69
     },
     {
      "key": "P4310313756",
      "name": "Copernicus Publications",
-     "papers": 44359,
+     "papers": 44346,
      "retracted": 1,
      "per10k": 0.2,
      "url": "https://openalex.org/publishers/P4310313756",
      "_rank": 70,
-     "_prev": null
+     "_prev": 70
     },
     {
      "key": "P4310312106",
      "name": "Brazilian Journal of Development",
-     "papers": 22077,
+     "papers": 22076,
      "retracted": 0,
      "per10k": 0,
      "url": "https://openalex.org/publishers/P4310312106",
      "_rank": 71,
-     "_prev": null
+     "_prev": 71
     },
     {
      "key": "P4310320093",
      "name": "MedCrave Group",
-     "papers": 22292,
+     "papers": 22323,
      "retracted": 0,
      "per10k": 0,
      "url": "https://openalex.org/publishers/P4310320093",
      "_rank": 72,
-     "_prev": null
+     "_prev": 72
     },
     {
      "key": "P4310321855",
      "name": "Magnolia Press",
-     "papers": 26598,
+     "papers": 26585,
      "retracted": 0,
      "per10k": 0,
      "url": "https://openalex.org/publishers/P4310321855",
      "_rank": 73,
-     "_prev": null
+     "_prev": 73
     },
     {
      "key": "P4322614448",
      "name": "Excellent Publishers",
-     "papers": 23255,
+     "papers": 23259,
      "retracted": 0,
      "per10k": 0,
      "url": "https://openalex.org/publishers/P4322614448",
      "_rank": 74,
-     "_prev": null
+     "_prev": 74
     },
     {
      "key": "P4322614460",
@@ -1652,17 +1652,17 @@
      "per10k": 0,
      "url": "https://openalex.org/publishers/P4322614460",
      "_rank": 75,
-     "_prev": null
+     "_prev": 75
     },
     {
      "key": "P4322614584",
      "name": "AkiNik Publications",
-     "papers": 27837,
+     "papers": 27836,
      "retracted": 0,
      "per10k": 0,
      "url": "https://openalex.org/publishers/P4322614584",
      "_rank": 76,
-     "_prev": null
+     "_prev": 76
     },
     {
      "key": "P4376906000",
@@ -1672,14 +1672,14 @@
      "per10k": 0,
      "url": "https://openalex.org/publishers/P4376906000",
      "_rank": 77,
-     "_prev": null
+     "_prev": 77
     }
    ],
    "sort": {
     "key": "per10k",
     "dir": -1
    },
-   "hasPrev": false
+   "hasPrev": true
   },
   {
    "id": "fields",
@@ -1751,9 +1751,9 @@
     {
      "key": "17",
      "name": "Computer Science",
-     "papers": 868050,
-     "retracted": 4895,
-     "per10k": 56.4,
+     "papers": 865073,
+     "retracted": 4890,
+     "per10k": 56.5,
      "field": {
       "ja": "計算機科学",
       "en": "Computer Science",
@@ -1762,13 +1762,13 @@
       "es": "Informática"
      },
      "_rank": 1,
-     "_prev": null
+     "_prev": 1
     },
     {
      "key": "18",
      "name": "Decision Sciences",
-     "papers": 190811,
-     "retracted": 959,
+     "papers": 190311,
+     "retracted": 958,
      "per10k": 50.3,
      "field": {
       "ja": "意思決定科学",
@@ -1778,14 +1778,14 @@
       "es": "Ciencias de la decisión"
      },
      "_rank": 2,
-     "_prev": null
+     "_prev": 2
     },
     {
      "key": "13",
      "name": "Biochemistry, Genetics and Molecular Biology",
-     "papers": 1133793,
-     "retracted": 5485,
-     "per10k": 48.4,
+     "papers": 1126354,
+     "retracted": 5466,
+     "per10k": 48.5,
      "field": {
       "ja": "生化学・遺伝学・分子生物学",
       "en": "Biochemistry, Genetics and Molecular Biology",
@@ -1794,14 +1794,14 @@
       "es": "Bioquímica, genética y biología molecular"
      },
      "_rank": 3,
-     "_prev": null
+     "_prev": 3
     },
     {
      "key": "30",
      "name": "Pharmacology, Toxicology and Pharmaceutics",
-     "papers": 152821,
+     "papers": 152270,
      "retracted": 411,
-     "per10k": 26.9,
+     "per10k": 27,
      "field": {
       "ja": "薬理学・毒性学・薬学",
       "en": "Pharmacology, Toxicology and Pharmaceutics",
@@ -1810,14 +1810,14 @@
       "es": "Farmacología y toxicología"
      },
      "_rank": 4,
-     "_prev": null
+     "_prev": 4
     },
     {
      "key": "14",
      "name": "Business, Management and Accounting",
-     "papers": 399231,
-     "retracted": 1007,
-     "per10k": 25.2,
+     "papers": 398261,
+     "retracted": 1009,
+     "per10k": 25.3,
      "field": {
       "ja": "経営・会計",
       "en": "Business, Management and Accounting",
@@ -1826,13 +1826,13 @@
       "es": "Negocios, gestión y contabilidad"
      },
      "_rank": 5,
-     "_prev": null
+     "_prev": 5
     },
     {
      "key": "27",
      "name": "Medicine",
-     "papers": 4809095,
-     "retracted": 8958,
+     "papers": 4790548,
+     "retracted": 8926,
      "per10k": 18.6,
      "field": {
       "ja": "医学",
@@ -1842,14 +1842,14 @@
       "es": "Medicina"
      },
      "_rank": 6,
-     "_prev": null
+     "_prev": 6
     },
     {
      "key": "28",
      "name": "Neuroscience",
-     "papers": 370846,
-     "retracted": 663,
-     "per10k": 17.9,
+     "papers": 369590,
+     "retracted": 655,
+     "per10k": 17.7,
      "field": {
       "ja": "神経科学",
       "en": "Neuroscience",
@@ -1858,14 +1858,14 @@
       "es": "Neurociencia"
      },
      "_rank": 7,
-     "_prev": null
+     "_prev": 7
     },
     {
      "key": "33",
      "name": "Social Sciences",
-     "papers": 1389029,
-     "retracted": 2409,
-     "per10k": 17.3,
+     "papers": 1386005,
+     "retracted": 2407,
+     "per10k": 17.4,
      "field": {
       "ja": "社会科学",
       "en": "Social Sciences",
@@ -1874,14 +1874,14 @@
       "es": "Ciencias sociales"
      },
      "_rank": 8,
-     "_prev": null
+     "_prev": 8
     },
     {
      "key": "20",
      "name": "Economics, Econometrics and Finance",
-     "papers": 353820,
-     "retracted": 597,
-     "per10k": 16.9,
+     "papers": 352788,
+     "retracted": 598,
+     "per10k": 17,
      "field": {
       "ja": "経済・金融",
       "en": "Economics, Econometrics and Finance",
@@ -1890,13 +1890,13 @@
       "es": "Economía y finanzas"
      },
      "_rank": 9,
-     "_prev": null
+     "_prev": 9
     },
     {
      "key": "36",
      "name": "Health Professions",
-     "papers": 259428,
-     "retracted": 425,
+     "papers": 258853,
+     "retracted": 424,
      "per10k": 16.4,
      "field": {
       "ja": "医療専門職",
@@ -1906,13 +1906,13 @@
       "es": "Profesiones sanitarias"
      },
      "_rank": 10,
-     "_prev": null
+     "_prev": 10
     },
     {
      "key": "22",
      "name": "Engineering",
-     "papers": 2459177,
-     "retracted": 3926,
+     "papers": 2452749,
+     "retracted": 3925,
      "per10k": 16,
      "field": {
       "ja": "工学",
@@ -1922,14 +1922,14 @@
       "es": "Ingeniería"
      },
      "_rank": 11,
-     "_prev": null
+     "_prev": 11
     },
     {
      "key": "21",
      "name": "Energy",
-     "papers": 361698,
+     "papers": 359893,
      "retracted": 573,
-     "per10k": 15.8,
+     "per10k": 15.9,
      "field": {
       "ja": "エネルギー",
       "en": "Energy",
@@ -1938,14 +1938,14 @@
       "es": "Energía"
      },
      "_rank": 12,
-     "_prev": null
+     "_prev": 12
     },
     {
      "key": "15",
      "name": "Chemical Engineering",
-     "papers": 171234,
-     "retracted": 268,
-     "per10k": 15.7,
+     "papers": 170525,
+     "retracted": 265,
+     "per10k": 15.5,
      "field": {
       "ja": "化学工学",
       "en": "Chemical Engineering",
@@ -1954,13 +1954,13 @@
       "es": "Ingeniería química"
      },
      "_rank": 13,
-     "_prev": null
+     "_prev": 13
     },
     {
      "key": "24",
      "name": "Immunology and Microbiology",
-     "papers": 315848,
-     "retracted": 475,
+     "papers": 314638,
+     "retracted": 473,
      "per10k": 15,
      "field": {
       "ja": "免疫学・微生物学",
@@ -1970,14 +1970,14 @@
       "es": "Inmunología y microbiología"
      },
      "_rank": 14,
-     "_prev": null
+     "_prev": 14
     },
     {
      "key": "16",
      "name": "Chemistry",
-     "papers": 665408,
-     "retracted": 875,
-     "per10k": 13.1,
+     "papers": 661698,
+     "retracted": 871,
+     "per10k": 13.2,
      "field": {
       "ja": "化学",
       "en": "Chemistry",
@@ -1986,30 +1986,14 @@
       "es": "Química"
      },
      "_rank": 15,
-     "_prev": null
-    },
-    {
-     "key": "35",
-     "name": "Dentistry",
-     "papers": 174917,
-     "retracted": 215,
-     "per10k": 12.3,
-     "field": {
-      "ja": "歯学",
-      "en": "Dentistry",
-      "zh": "牙医学",
-      "ko": "치의학",
-      "es": "Odontología"
-     },
-     "_rank": 16,
-     "_prev": null
+     "_prev": 15
     },
     {
      "key": "25",
      "name": "Materials Science",
-     "papers": 1119031,
-     "retracted": 1355,
-     "per10k": 12.1,
+     "papers": 1113432,
+     "retracted": 1353,
+     "per10k": 12.2,
      "field": {
       "ja": "材料科学",
       "en": "Materials Science",
@@ -2017,15 +2001,31 @@
       "ko": "재료과학",
       "es": "Ciencia de materiales"
      },
+     "_rank": 16,
+     "_prev": 17
+    },
+    {
+     "key": "35",
+     "name": "Dentistry",
+     "papers": 174461,
+     "retracted": 213,
+     "per10k": 12.2,
+     "field": {
+      "ja": "歯学",
+      "en": "Dentistry",
+      "zh": "牙医学",
+      "ko": "치의학",
+      "es": "Odontología"
+     },
      "_rank": 17,
-     "_prev": null
+     "_prev": 16
     },
     {
      "key": "29",
      "name": "Nursing",
-     "papers": 145703,
-     "retracted": 170,
-     "per10k": 11.7,
+     "papers": 145217,
+     "retracted": 168,
+     "per10k": 11.6,
      "field": {
       "ja": "看護学",
       "en": "Nursing",
@@ -2034,13 +2034,13 @@
       "es": "Enfermería"
      },
      "_rank": 18,
-     "_prev": null
+     "_prev": 18
     },
     {
      "key": "23",
      "name": "Environmental Science",
-     "papers": 954860,
-     "retracted": 1091,
+     "papers": 951870,
+     "retracted": 1082,
      "per10k": 11.4,
      "field": {
       "ja": "環境科学",
@@ -2050,12 +2050,12 @@
       "es": "Ciencias ambientales"
      },
      "_rank": 19,
-     "_prev": null
+     "_prev": 19
     },
     {
      "key": "12",
      "name": "Arts and Humanities",
-     "papers": 300959,
+     "papers": 300611,
      "retracted": 338,
      "per10k": 11.2,
      "field": {
@@ -2066,13 +2066,13 @@
       "es": "Artes y humanidades"
      },
      "_rank": 20,
-     "_prev": null
+     "_prev": 20
     },
     {
      "key": "11",
      "name": "Agricultural and Biological Sciences",
-     "papers": 1152816,
-     "retracted": 1055,
+     "papers": 1149119,
+     "retracted": 1052,
      "per10k": 9.2,
      "field": {
       "ja": "農学・生物学",
@@ -2082,13 +2082,13 @@
       "es": "Ciencias agrícolas y biológicas"
      },
      "_rank": 21,
-     "_prev": null
+     "_prev": 21
     },
     {
      "key": "26",
      "name": "Mathematics",
-     "papers": 466907,
-     "retracted": 396,
+     "papers": 466569,
+     "retracted": 395,
      "per10k": 8.5,
      "field": {
       "ja": "数学",
@@ -2098,13 +2098,13 @@
       "es": "Matemáticas"
      },
      "_rank": 22,
-     "_prev": null
+     "_prev": 22
     },
     {
      "key": "32",
      "name": "Psychology",
-     "papers": 489467,
-     "retracted": 410,
+     "papers": 488267,
+     "retracted": 408,
      "per10k": 8.4,
      "field": {
       "ja": "心理学",
@@ -2114,13 +2114,13 @@
       "es": "Psicología"
      },
      "_rank": 23,
-     "_prev": null
+     "_prev": 23
     },
     {
      "key": "19",
      "name": "Earth and Planetary Sciences",
-     "papers": 461749,
-     "retracted": 266,
+     "papers": 460605,
+     "retracted": 265,
      "per10k": 5.8,
      "field": {
       "ja": "地球惑星科学",
@@ -2130,14 +2130,14 @@
       "es": "Ciencias de la Tierra y planetarias"
      },
      "_rank": 24,
-     "_prev": null
+     "_prev": 24
     },
     {
      "key": "31",
      "name": "Physics and Astronomy",
-     "papers": 819676,
-     "retracted": 357,
-     "per10k": 4.4,
+     "papers": 817465,
+     "retracted": 355,
+     "per10k": 4.3,
      "field": {
       "ja": "物理学・天文学",
       "en": "Physics and Astronomy",
@@ -2146,14 +2146,14 @@
       "es": "Física y astronomía"
      },
      "_rank": 25,
-     "_prev": null
+     "_prev": 25
     },
     {
      "key": "34",
      "name": "Veterinary",
-     "papers": 39988,
-     "retracted": 11,
-     "per10k": 2.8,
+     "papers": 39853,
+     "retracted": 12,
+     "per10k": 3,
      "field": {
       "ja": "獣医学",
       "en": "Veterinary",
@@ -2162,7 +2162,7 @@
       "es": "Veterinaria"
      },
      "_rank": 26,
-     "_prev": null
+     "_prev": 26
     }
    ],
    "minRows": 5,
@@ -2170,7 +2170,7 @@
     "key": "per10k",
     "dir": -1
    },
-   "hasPrev": false
+   "hasPrev": true
   },
   {
    "id": "years",
@@ -2242,82 +2242,82 @@
     {
      "key": "2022",
      "name": "2022",
-     "papers": 2884801,
-     "retracted": 12894,
-     "per10k": 44.7,
+     "papers": 2872427,
+     "retracted": 12859,
+     "per10k": 44.8,
      "year": "2022",
      "_rank": 1,
-     "_prev": null
+     "_prev": 1
     },
     {
      "key": "2021",
      "name": "2021",
-     "papers": 2888315,
-     "retracted": 7315,
-     "per10k": 25.3,
+     "papers": 2879068,
+     "retracted": 7302,
+     "per10k": 25.4,
      "year": "2021",
      "_rank": 2,
-     "_prev": null
+     "_prev": 2
     },
     {
      "key": "2020",
      "name": "2020",
-     "papers": 2781487,
-     "retracted": 4880,
+     "papers": 2772431,
+     "retracted": 4865,
      "per10k": 17.5,
      "year": "2020",
      "_rank": 3,
-     "_prev": null
+     "_prev": 3
     },
     {
      "key": "2019",
      "name": "2019",
-     "papers": 2530037,
-     "retracted": 3529,
-     "per10k": 13.9,
+     "papers": 2521597,
+     "retracted": 3528,
+     "per10k": 14,
      "year": "2019",
      "_rank": 4,
-     "_prev": null
+     "_prev": 4
     },
     {
      "key": "2018",
      "name": "2018",
-     "papers": 2384218,
-     "retracted": 3247,
+     "papers": 2376213,
+     "retracted": 3239,
      "per10k": 13.6,
      "year": "2018",
      "_rank": 5,
-     "_prev": null
+     "_prev": 5
     },
     {
      "key": "2017",
      "name": "2017",
-     "papers": 2311815,
-     "retracted": 2329,
+     "papers": 2303249,
+     "retracted": 2324,
      "per10k": 10.1,
      "year": "2017",
      "_rank": 6,
-     "_prev": null
+     "_prev": 6
     },
     {
      "key": "2015",
      "name": "2015",
-     "papers": 2178544,
-     "retracted": 1739,
-     "per10k": 8,
+     "papers": 2172068,
+     "retracted": 1724,
+     "per10k": 7.9,
      "year": "2015",
      "_rank": 7,
-     "_prev": null
+     "_prev": 7
     },
     {
      "key": "2016",
      "name": "2016",
-     "papers": 2272087,
-     "retracted": 1687,
+     "papers": 2263636,
+     "retracted": 1679,
      "per10k": 7.4,
      "year": "2016",
      "_rank": 8,
-     "_prev": null
+     "_prev": 8
     }
    ],
    "minRows": 5,
@@ -2325,7 +2325,7 @@
     "key": "per10k",
     "dir": -1
    },
-   "hasPrev": false
+   "hasPrev": true
   }
  ]
 }
