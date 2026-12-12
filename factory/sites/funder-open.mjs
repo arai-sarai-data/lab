@@ -12,7 +12,7 @@ const isJP = name => JP_FUNDERS.some(re => re.test(name || ''));
 export const meta = {
   id: 'funder-open',
   order: 50,
-  dataVersion: 1,
+  dataVersion: 2,
   title: L('税金で行われた研究、無料で読める？', 'Publicly Funded Research: Can You Read It for Free?', '公共资助的研究，能免费阅读吗？', '세금으로 한 연구, 무료로 읽을 수 있을까?', 'Investigación con fondos públicos: ¿se puede leer gratis?'),
   tagline: L(
     '研究費を出した機関ごとに、その成果の論文が誰でも無料で読める（オープンアクセス）割合を並べる。',
