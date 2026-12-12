@@ -1,0 +1,11 @@
+{
+ "id": "funder-open",
+ "ok": false,
+ "at": "2026-12-12T08:15:52.284Z",
+ "error": "HTTP 400: {\"error\":\"Invalid query parameters error.\",\"message\":\"Cannot group by funders.country_code: it is looked up from the related funders at query time. Group by funders.id instead.\"}\n",
+ "calls": 401,
+ "costUsd": 0.04,
+ "errors": [
+  "https://api.openalex.org/works?filter=publication_year%3A2024%2Ctype%3Aarticle%2Cprimary_location.source.is_core%3Atrue&group_by=funders.country_code&per_page=100&cursor=*&mailto=arai-sarai-data%40proton.me&api_key=*** → HTTP 400: {\"error\":\"Invalid query parameters error.\",\"message\":\"Cannot group by funders.country_code: it is looked up from the related funders at query time. Group by funders.id instead.\"}\n"
+ ]
+}
