@@ -1,0 +1,2664 @@
+{
+ "collectedAt": "2026-12-12T08:22:15.299Z",
+ "builtAt": "2026-12-12T08:25:56.463Z",
+ "period": {
+  "ja": "2024年に出版された主要誌の論文",
+  "en": "Core-journal articles published in 2024",
+  "zh": "2024年出版的主要期刊论文",
+  "ko": "2024년 출판된 주요 학술지 논문",
+  "es": "Artículos de revistas principales publicados en 2024"
+ },
+ "stats": {
+  "world": 66.9,
+  "papers": 3132017,
+  "oaPapers": 2096371,
+  "funders": 116
+ },
+ "headlines": {
+  "ja": [
+   "研究費を出した機関ごとに見ると、無料で読める論文の割合は最も低い「National University's Basic Research Foundation of China」で27.5%、最も高い「Department of Health and Social Care」で99%（全体は66.9%）。",
+   "論文数が多い上位10機関の中で、無料で読める割合がいちばん低いのは「China Postdoctoral Science Foundation」の43%。",
+   "日本の「Ministry of Education, Culture, Sports, Science and Technology」の成果論文は85.8%が無料で読める（116機関中50位）。"
+  ],
+  "en": [
+   "By funder, the share of papers free to read ranges from 27.5% (National University's Basic Research Foundation of China) to 99% (Department of Health and Social Care); overall 66.9%.",
+   "Among the 10 funders with the most papers, the lowest free-to-read share is China Postdoctoral Science Foundation: 43%.",
+   "85.8% of papers funded by Ministry of Education, Culture, Sports, Science and Technology (Japan) are free to read — rank 50 of 116 funders."
+  ],
+  "zh": [
+   "按资助机构看，可免费阅读的论文比例最低为27.5%（National University's Basic Research Foundation of China），最高为99%（Department of Health and Social Care）；整体66.9%。",
+   "在论文数最多的10个机构中，可免费阅读比例最低的是“China Postdoctoral Science Foundation”，为43%。",
+   "日本“Ministry of Education, Culture, Sports, Science and Technology”资助的论文中85.8%可免费阅读（116个机构中第50）。"
+  ],
+  "ko": [
+   "연구비 지원 기관별로 무료 열람 비율은 27.5%(National University's Basic Research Foundation of China)에서 99%(Department of Health and Social Care)까지, 전체는 66.9%.",
+   "논문 수 상위 10개 기관 중 무료 열람 비율이 가장 낮은 곳은 ‘China Postdoctoral Science Foundation’으로 43%.",
+   "일본 ‘Ministry of Education, Culture, Sports, Science and Technology’의 성과 논문은 85.8%를 무료로 읽을 수 있습니다(116개 기관 중 50위)."
+  ],
+  "es": [
+   "Por financiador, la proporción de lectura gratuita va del 27.5% (National University's Basic Research Foundation of China) al 99% (Department of Health and Social Care); en conjunto, 66.9%.",
+   "Entre los 10 financiadores con más artículos, la menor proporción gratuita es la de China Postdoctoral Science Foundation: 43%.",
+   "El 85.8% de los artículos financiados por Ministry of Education, Culture, Sports, Science and Technology (Japón) se puede leer gratis: puesto 50 de 116."
+  ]
+ },
+ "views": [
+  {
+   "id": "closed",
+   "title": {
+    "ja": "無料で読める割合が低い資金提供機関",
+    "en": "Funders with the lowest free-to-read share",
+    "zh": "可免费阅读比例低的资助机构",
+    "ko": "무료 열람 비율이 낮은 연구비 지원 기관",
+    "es": "Financiadores con menor proporción gratuita"
+   },
+   "desc": {
+    "ja": "論文が3000本以上ある機関を、無料で読める割合の低い順に。 同じ条件の全論文では 66.9% が無料で読める。",
+    "en": "Funders with 3000+ papers, lowest free-to-read share first. Across all papers on the same terms, 66.9% are free to read.",
+    "zh": "论文3000篇以上的机构，按可免费阅读比例由低到高。 同条件下全部论文中，66.9% 可免费阅读。",
+    "ko": "논문 3000편 이상 기관을 무료 열람 비율이 낮은 순으로. 같은 조건의 전체 논문 중 66.9%를 무료로 읽을 수 있습니다.",
+    "es": "Financiadores con 3000+ artículos, de menor a mayor proporción gratuita. En todos los artículos con las mismas condiciones, el 66.9% se puede leer gratis."
+   },
+   "columns": [
+    {
+     "key": "name",
+     "type": "text",
+     "link": "url",
+     "label": {
+      "ja": "資金提供機関",
+      "en": "Funder",
+      "zh": "资助机构",
+      "ko": "연구비 지원 기관",
+      "es": "Financiador"
+     }
+    },
+    {
+     "key": "share",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "無料で読める割合",
+      "en": "Share free to read",
+      "zh": "可免费阅读比例",
+      "ko": "무료 열람 비율",
+      "es": "Proporción gratuita"
+     }
+    },
+    {
+     "key": "oa",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "無料で読める数",
+      "en": "Free to read",
+      "zh": "可免费阅读数",
+      "ko": "무료 열람 수",
+      "es": "De lectura gratuita"
+     }
+    },
+    {
+     "key": "papers",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "論文数（2024年）",
+      "en": "Papers (2024)",
+      "zh": "论文数（2024年）",
+      "ko": "논문 수(2024년)",
+      "es": "Artículos (2024)"
+     }
+    }
+   ],
+   "rows": [
+    {
+     "key": "F4320328119",
+     "name": "National University's Basic Research Foundation of China",
+     "papers": 5002,
+     "oa": 1374,
+     "share": 27.5,
+     "url": "https://openalex.org/funders/F4320328119",
+     "_rank": 1,
+     "_prev": null
+    },
+    {
+     "key": "F4320320721",
+     "name": "Council of Scientific and Industrial Research, India",
+     "papers": 6430,
+     "oa": 2380,
+     "share": 37,
+     "url": "https://openalex.org/funders/F4320320721",
+     "_rank": 2,
+     "_prev": null
+    },
+    {
+     "key": "F4320320767",
+     "name": "University Grants Commission",
+     "papers": 5576,
+     "oa": 2070,
+     "share": 37.1,
+     "url": "https://openalex.org/funders/F4320320767",
+     "_rank": 3,
+     "_prev": null
+    },
+    {
+     "key": "F4320323086",
+     "name": "Natural Science Foundation of Liaoning Province",
+     "papers": 3203,
+     "oa": 1197,
+     "share": 37.4,
+     "url": "https://openalex.org/funders/F4320323086",
+     "_rank": 4,
+     "_prev": null
+    },
+    {
+     "key": "F4320323085",
+     "name": "Natural Science Foundation of Heilongjiang Province",
+     "papers": 3937,
+     "oa": 1503,
+     "share": 38.2,
+     "url": "https://openalex.org/funders/F4320323085",
+     "_rank": 5,
+     "_prev": null
+    },
+    {
+     "key": "F4320322163",
+     "name": "Natural Science Foundation of Hebei Province",
+     "papers": 5960,
+     "oa": 2286,
+     "share": 38.4,
+     "url": "https://openalex.org/funders/F4320322163",
+     "_rank": 6,
+     "_prev": null
+    },
+    {
+     "key": "F4320322919",
+     "name": "Natural Science Foundation of Beijing Municipality",
+     "papers": 6698,
+     "oa": 2662,
+     "share": 39.7,
+     "url": "https://openalex.org/funders/F4320322919",
+     "_rank": 7,
+     "_prev": null
+    },
+    {
+     "key": "F4320322769",
+     "name": "Natural Science Foundation of Jiangsu Province",
+     "papers": 14213,
+     "oa": 5717,
+     "share": 40.2,
+     "url": "https://openalex.org/funders/F4320322769",
+     "_rank": 8,
+     "_prev": null
+    },
+    {
+     "key": "F4320323172",
+     "name": "Natural Science Foundation of Chongqing",
+     "papers": 6025,
+     "oa": 2431,
+     "share": 40.3,
+     "url": "https://openalex.org/funders/F4320323172",
+     "_rank": 9,
+     "_prev": null
+    },
+    {
+     "key": "F4320327912",
+     "name": "Higher Education Discipline Innovation Project",
+     "papers": 5657,
+     "oa": 2304,
+     "share": 40.7,
+     "url": "https://openalex.org/funders/F4320327912",
+     "_rank": 10,
+     "_prev": null
+    },
+    {
+     "key": "F4320324173",
+     "name": "Natural Science Foundation of Shaanxi Province",
+     "papers": 3145,
+     "oa": 1283,
+     "share": 40.8,
+     "url": "https://openalex.org/funders/F4320324173",
+     "_rank": 11,
+     "_prev": null
+    },
+    {
+     "key": "F4320322665",
+     "name": "Natural Science Foundation of Jiangxi Province",
+     "papers": 4293,
+     "oa": 1766,
+     "share": 41.1,
+     "url": "https://openalex.org/funders/F4320322665",
+     "_rank": 12,
+     "_prev": null
+    },
+    {
+     "key": "F4320322843",
+     "name": "Natural Science Foundation of Hunan Province",
+     "papers": 8530,
+     "oa": 3546,
+     "share": 41.6,
+     "url": "https://openalex.org/funders/F4320322843",
+     "_rank": 13,
+     "_prev": null
+    },
+    {
+     "key": "F4320323845",
+     "name": "Natural Science Foundation of Henan Province",
+     "papers": 3302,
+     "oa": 1389,
+     "share": 42.1,
+     "url": "https://openalex.org/funders/F4320323845",
+     "_rank": 14,
+     "_prev": null
+    },
+    {
+     "key": "F4320324174",
+     "name": "Natural Science Foundation of Shandong Province",
+     "papers": 20108,
+     "oa": 8457,
+     "share": 42.1,
+     "url": "https://openalex.org/funders/F4320324174",
+     "_rank": 15,
+     "_prev": null
+    },
+    {
+     "key": "F4320320719",
+     "name": "Department of Science and Technology, Ministry of Science and Technology, India",
+     "papers": 16308,
+     "oa": 6895,
+     "share": 42.3,
+     "url": "https://openalex.org/funders/F4320320719",
+     "_rank": 16,
+     "_prev": null
+    },
+    {
+     "key": "F4320321543",
+     "name": "China Postdoctoral Science Foundation",
+     "papers": 30911,
+     "oa": 13282,
+     "share": 43,
+     "url": "https://openalex.org/funders/F4320321543",
+     "_rank": 17,
+     "_prev": null
+    },
+    {
+     "key": "F4320321001",
+     "name": "National Natural Science Foundation of China",
+     "papers": 474506,
+     "oa": 207293,
+     "share": 43.7,
+     "url": "https://openalex.org/funders/F4320321001",
+     "_rank": 18,
+     "_prev": null
+    },
+    {
+     "key": "F4320321540",
+     "name": "Ministry of Science and Technology of the People's Republic of China",
+     "papers": 9292,
+     "oa": 4194,
+     "share": 45.1,
+     "url": "https://openalex.org/funders/F4320321540",
+     "_rank": 19,
+     "_prev": null
+    },
+    {
+     "key": "F4320322186",
+     "name": "Natural Science Foundation of Hubei Province",
+     "papers": 5892,
+     "oa": 2660,
+     "share": 45.1,
+     "url": "https://openalex.org/funders/F4320322186",
+     "_rank": 20,
+     "_prev": null
+    },
+    {
+     "key": "F4320322847",
+     "name": "Youth Innovation Promotion Association of the Chinese Academy of Sciences",
+     "papers": 4637,
+     "oa": 2095,
+     "share": 45.2,
+     "url": "https://openalex.org/funders/F4320322847",
+     "_rank": 21,
+     "_prev": null
+    },
+    {
+     "key": "F4320321106",
+     "name": "Ministry of Education of the People's Republic of China",
+     "papers": 5611,
+     "oa": 2564,
+     "share": 45.7,
+     "url": "https://openalex.org/funders/F4320321106",
+     "_rank": 22,
+     "_prev": null
+    },
+    {
+     "key": "F4320327518",
+     "name": "Priority Academic Program Development of Jiangsu Higher Education Institutions",
+     "papers": 4516,
+     "oa": 2062,
+     "share": 45.7,
+     "url": "https://openalex.org/funders/F4320327518",
+     "_rank": 23,
+     "_prev": null
+    },
+    {
+     "key": "F4320327557",
+     "name": "National Office for Philosophy and Social Sciences",
+     "papers": 5663,
+     "oa": 2636,
+     "share": 46.5,
+     "url": "https://openalex.org/funders/F4320327557",
+     "_rank": 24,
+     "_prev": null
+    },
+    {
+     "key": "F4320326705",
+     "name": "Science, Technology and Innovation Commission of Shenzhen Municipality",
+     "papers": 3608,
+     "oa": 1680,
+     "share": 46.6,
+     "url": "https://openalex.org/funders/F4320326705",
+     "_rank": 25,
+     "_prev": null
+    },
+    {
+     "key": "F4320309612",
+     "name": "Natural Science Foundation of Shanghai",
+     "papers": 5138,
+     "oa": 2418,
+     "share": 47.1,
+     "url": "https://openalex.org/funders/F4320309612",
+     "_rank": 26,
+     "_prev": null
+    },
+    {
+     "key": "F4320321878",
+     "name": "Natural Science Foundation of Fujian Province",
+     "papers": 6777,
+     "oa": 3265,
+     "share": 48.2,
+     "url": "https://openalex.org/funders/F4320321878",
+     "_rank": 27,
+     "_prev": null
+    },
+    {
+     "key": "F4320322768",
+     "name": "Natural Science Foundation of Guangxi Province",
+     "papers": 3432,
+     "oa": 1658,
+     "share": 48.3,
+     "url": "https://openalex.org/funders/F4320322768",
+     "_rank": 28,
+     "_prev": null
+    },
+    {
+     "key": "F4320324099",
+     "name": "Russian Science Foundation",
+     "papers": 11313,
+     "oa": 5535,
+     "share": 48.9,
+     "url": "https://openalex.org/funders/F4320324099",
+     "_rank": 29,
+     "_prev": null
+    },
+    {
+     "key": "F4320322030",
+     "name": "Ministry of Science, ICT and Future Planning",
+     "papers": 5075,
+     "oa": 2515,
+     "share": 49.6,
+     "url": "https://openalex.org/funders/F4320322030",
+     "_rank": 30,
+     "_prev": null
+    },
+    {
+     "key": "F4320321921",
+     "name": "Natural Science Foundation of Guangdong Province",
+     "papers": 9445,
+     "oa": 4694,
+     "share": 49.7,
+     "url": "https://openalex.org/funders/F4320321921",
+     "_rank": 31,
+     "_prev": null
+    },
+    {
+     "key": "F4320327494",
+     "name": "Ministry of Science and Higher Education of the Russian Federation",
+     "papers": 5786,
+     "oa": 2954,
+     "share": 51.1,
+     "url": "https://openalex.org/funders/F4320327494",
+     "_rank": 32,
+     "_prev": null
+    },
+    {
+     "key": "F4320321514",
+     "name": "Central South University",
+     "papers": 3178,
+     "oa": 1654,
+     "share": 52,
+     "url": "https://openalex.org/funders/F4320321514",
+     "_rank": 33,
+     "_prev": null
+    },
+    {
+     "key": "F4320321885",
+     "name": "Science and Technology Commission of Shanghai Municipality",
+     "papers": 8566,
+     "oa": 4454,
+     "share": 52,
+     "url": "https://openalex.org/funders/F4320321885",
+     "_rank": 34,
+     "_prev": null
+    },
+    {
+     "key": "F4320324433",
+     "name": "King Khalid University",
+     "papers": 4313,
+     "oa": 2243,
+     "share": 52,
+     "url": "https://openalex.org/funders/F4320324433",
+     "_rank": 35,
+     "_prev": null
+    },
+    {
+     "key": "F4320320717",
+     "name": "Department of Biotechnology, Ministry of Science and Technology, India",
+     "papers": 3744,
+     "oa": 1996,
+     "share": 53.3,
+     "url": "https://openalex.org/funders/F4320320717",
+     "_rank": 36,
+     "_prev": null
+    },
+    {
+     "key": "F4320321408",
+     "name": "Ministry of Education",
+     "papers": 4062,
+     "oa": 2223,
+     "share": 54.7,
+     "url": "https://openalex.org/funders/F4320321408",
+     "_rank": 37,
+     "_prev": null
+    },
+    {
+     "key": "F4320320769",
+     "name": "Indian Council of Agricultural Research",
+     "papers": 3306,
+     "oa": 1865,
+     "share": 56.4,
+     "url": "https://openalex.org/funders/F4320320769",
+     "_rank": 38,
+     "_prev": null
+    },
+    {
+     "key": "F4320322980",
+     "name": "Fundação de Amparo à Pesquisa do Estado de Minas Gerais",
+     "papers": 3513,
+     "oa": 1993,
+     "share": 56.7,
+     "url": "https://openalex.org/funders/F4320322980",
+     "_rank": 39,
+     "_prev": null
+    },
+    {
+     "key": "F4320321145",
+     "name": "King Saud University",
+     "papers": 12682,
+     "oa": 7327,
+     "share": 57.8,
+     "url": "https://openalex.org/funders/F4320321145",
+     "_rank": 40,
+     "_prev": null
+    },
+    {
+     "key": "F4320321605",
+     "name": "Government of Jiangsu Province",
+     "papers": 18671,
+     "oa": 10792,
+     "share": 57.8,
+     "url": "https://openalex.org/funders/F4320321605",
+     "_rank": 41,
+     "_prev": null
+    },
+    {
+     "key": "F4320320720",
+     "name": "Indian Council of Medical Research",
+     "papers": 3356,
+     "oa": 1969,
+     "share": 58.7,
+     "url": "https://openalex.org/funders/F4320320720",
+     "_rank": 42,
+     "_prev": null
+    },
+    {
+     "key": "F4320321681",
+     "name": "Ministry of Trade, Industry and Energy",
+     "papers": 6146,
+     "oa": 3652,
+     "share": 59.4,
+     "url": "https://openalex.org/funders/F4320321681",
+     "_rank": 43,
+     "_prev": null
+    },
+    {
+     "key": "F4320321133",
+     "name": "Chinese Academy of Sciences",
+     "papers": 19731,
+     "oa": 11924,
+     "share": 60.4,
+     "url": "https://openalex.org/funders/F4320321133",
+     "_rank": 44,
+     "_prev": null
+    },
+    {
+     "key": "F2461203286",
+     "name": "National Science and Technology Council",
+     "papers": 11701,
+     "oa": 7108,
+     "share": 60.7,
+     "url": "https://openalex.org/funders/F2461203286",
+     "_rank": 45,
+     "_prev": null
+    },
+    {
+     "key": "F4320322990",
+     "name": "Sichuan University",
+     "papers": 4017,
+     "oa": 2437,
+     "share": 60.7,
+     "url": "https://openalex.org/funders/F4320322990",
+     "_rank": 46,
+     "_prev": null
+    },
+    {
+     "key": "F4320322484",
+     "name": "Princess Nourah Bint Abdulrahman University",
+     "papers": 3331,
+     "oa": 2049,
+     "share": 61.5,
+     "url": "https://openalex.org/funders/F4320322484",
+     "_rank": 47,
+     "_prev": null
+    },
+    {
+     "key": "F4320322120",
+     "name": "National Research Foundation of Korea",
+     "papers": 33035,
+     "oa": 20437,
+     "share": 61.9,
+     "url": "https://openalex.org/funders/F4320322120",
+     "_rank": 48,
+     "_prev": null
+    },
+    {
+     "key": "F4320322174",
+     "name": "People's Government of Jilin Province",
+     "papers": 5210,
+     "oa": 3230,
+     "share": 62,
+     "url": "https://openalex.org/funders/F4320322174",
+     "_rank": 49,
+     "_prev": null
+    },
+    {
+     "key": "F4320321091",
+     "name": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior",
+     "papers": 24025,
+     "oa": 15009,
+     "share": 62.5,
+     "url": "https://openalex.org/funders/F4320321091",
+     "_rank": 50,
+     "_prev": null
+    },
+    {
+     "key": "F4320322025",
+     "name": "Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+     "papers": 27364,
+     "oa": 17324,
+     "share": 63.3,
+     "url": "https://openalex.org/funders/F4320322025",
+     "_rank": 51,
+     "_prev": null
+    },
+    {
+     "key": "F4320322724",
+     "name": "Ministry of Education, India",
+     "papers": 7414,
+     "oa": 4728,
+     "share": 63.8,
+     "url": "https://openalex.org/funders/F4320322724",
+     "_rank": 52,
+     "_prev": null
+    },
+    {
+     "key": "F4320322795",
+     "name": "Ministry of Science and Technology, Taiwan",
+     "papers": 5071,
+     "oa": 3251,
+     "share": 64.1,
+     "url": "https://openalex.org/funders/F4320322795",
+     "_rank": 53,
+     "_prev": null
+    },
+    {
+     "key": "F4320322999",
+     "name": "Shanghai Jiao Tong University",
+     "papers": 3892,
+     "oa": 2546,
+     "share": 65.4,
+     "url": "https://openalex.org/funders/F4320322999",
+     "_rank": 54,
+     "_prev": null
+    },
+    {
+     "key": "F4320322927",
+     "name": "Zhejiang University",
+     "papers": 3723,
+     "oa": 2497,
+     "share": 67.1,
+     "url": "https://openalex.org/funders/F4320322927",
+     "_rank": 55,
+     "_prev": null
+    },
+    {
+     "key": "F4320328359",
+     "name": "Ministry of Science and ICT, South Korea",
+     "papers": 19925,
+     "oa": 13517,
+     "share": 67.8,
+     "url": "https://openalex.org/funders/F4320328359",
+     "_rank": 56,
+     "_prev": null
+    },
+    {
+     "key": "F4320322749",
+     "name": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro",
+     "papers": 3508,
+     "oa": 2383,
+     "share": 67.9,
+     "url": "https://openalex.org/funders/F4320322749",
+     "_rank": 57,
+     "_prev": null
+    },
+    {
+     "key": "F4320322725",
+     "name": "China Scholarship Council",
+     "papers": 14077,
+     "oa": 9833,
+     "share": 69.9,
+     "url": "https://openalex.org/funders/F4320322725",
+     "_rank": 58,
+     "_prev": null
+    },
+    {
+     "key": "F4320321739",
+     "name": "Secretaría de Ciencia, Humanidades, Tecnología e Innovación",
+     "papers": 5159,
+     "oa": 3624,
+     "share": 70.2,
+     "url": "https://openalex.org/funders/F4320321739",
+     "_rank": 59,
+     "_prev": null
+    },
+    {
+     "key": "F4320320997",
+     "name": "Fundação de Amparo à Pesquisa do Estado de São Paulo",
+     "papers": 10574,
+     "oa": 7517,
+     "share": 71.1,
+     "url": "https://openalex.org/funders/F4320320997",
+     "_rank": 60,
+     "_prev": null
+    },
+    {
+     "key": "F4320322626",
+     "name": "Türkiye Bilimsel ve Teknolojik Araştırma Kurumu",
+     "papers": 7603,
+     "oa": 5703,
+     "share": 75,
+     "url": "https://openalex.org/funders/F4320322626",
+     "_rank": 61,
+     "_prev": null
+    },
+    {
+     "key": "F4320324787",
+     "name": "Peking University",
+     "papers": 3779,
+     "oa": 2940,
+     "share": 77.8,
+     "url": "https://openalex.org/funders/F4320324787",
+     "_rank": 62,
+     "_prev": null
+    },
+    {
+     "key": "F4320321594",
+     "name": "Consejo Nacional de Investigaciones Científicas y Técnicas",
+     "papers": 3981,
+     "oa": 3153,
+     "share": 79.2,
+     "url": "https://openalex.org/funders/F4320321594",
+     "_rank": 63,
+     "_prev": null
+    },
+    {
+     "key": "F4320321006",
+     "name": "Grantová Agentura České Republiky",
+     "papers": 4180,
+     "oa": 3460,
+     "share": 82.8,
+     "url": "https://openalex.org/funders/F4320321006",
+     "_rank": 64,
+     "_prev": null
+    },
+    {
+     "key": "F4320322252",
+     "name": "Israel Science Foundation",
+     "papers": 3697,
+     "oa": 3122,
+     "share": 84.4,
+     "url": "https://openalex.org/funders/F4320322252",
+     "_rank": 65,
+     "_prev": null
+    },
+    {
+     "key": "F4320321005",
+     "name": "Ministerstvo Školství, Mládeže a Tělovýchovy",
+     "papers": 3248,
+     "oa": 2752,
+     "share": 84.7,
+     "url": "https://openalex.org/funders/F4320321005",
+     "_rank": 66,
+     "_prev": null
+    },
+    {
+     "key": "F4320320912",
+     "name": "Ministry of Education, Culture, Sports, Science and Technology",
+     "papers": 9147,
+     "oa": 7851,
+     "share": 85.8,
+     "url": "https://openalex.org/funders/F4320320912",
+     "country": "JP",
+     "_rank": 67,
+     "_prev": null
+    },
+    {
+     "key": "F4320322511",
+     "name": "Narodowe Centrum Nauki",
+     "papers": 6842,
+     "oa": 5915,
+     "share": 86.5,
+     "url": "https://openalex.org/funders/F4320322511",
+     "_rank": 68,
+     "_prev": null
+    },
+    {
+     "key": "F4320308269",
+     "name": "Alexander von Humboldt-Stiftung",
+     "papers": 3505,
+     "oa": 3036,
+     "share": 86.6,
+     "url": "https://openalex.org/funders/F4320308269",
+     "_rank": 69,
+     "_prev": null
+    },
+    {
+     "key": "F4320306076",
+     "name": "National Science Foundation",
+     "papers": 67174,
+     "oa": 58230,
+     "share": 86.7,
+     "url": "https://openalex.org/funders/F4320306076",
+     "_rank": 70,
+     "_prev": null
+    },
+    {
+     "key": "F4320311405",
+     "name": "Japan Agency for Medical Research and Development",
+     "papers": 4633,
+     "oa": 4059,
+     "share": 87.6,
+     "url": "https://openalex.org/funders/F4320311405",
+     "country": "JP",
+     "_rank": 71,
+     "_prev": null
+    },
+    {
+     "key": "F4320306127",
+     "name": "U.S. Department of Veterans Affairs",
+     "papers": 4940,
+     "oa": 4356,
+     "share": 88.2,
+     "url": "https://openalex.org/funders/F4320306127",
+     "_rank": 72,
+     "_prev": null
+    },
+    {
+     "key": "F4320306114",
+     "name": "U.S. Department of Agriculture",
+     "papers": 9704,
+     "oa": 8839,
+     "share": 91.1,
+     "url": "https://openalex.org/funders/F4320306114",
+     "_rank": 73,
+     "_prev": null
+    },
+    {
+     "key": "F4320321781",
+     "name": "Ministero della Salute",
+     "papers": 3972,
+     "oa": 3623,
+     "share": 91.2,
+     "url": "https://openalex.org/funders/F4320321781",
+     "_rank": 74,
+     "_prev": null
+    },
+    {
+     "key": "F4320320671",
+     "name": "National Research Foundation",
+     "papers": 21304,
+     "oa": 19472,
+     "share": 91.4,
+     "url": "https://openalex.org/funders/F4320320671",
+     "_rank": 75,
+     "_prev": null
+    },
+    {
+     "key": "F4320321655",
+     "name": "Science and Technology Development Fund",
+     "papers": 4256,
+     "oa": 3897,
+     "share": 91.6,
+     "url": "https://openalex.org/funders/F4320321655",
+     "_rank": 76,
+     "_prev": null
+    },
+    {
+     "key": "F4320325957",
+     "name": "Novo Nordisk Fonden",
+     "papers": 3673,
+     "oa": 3374,
+     "share": 91.9,
+     "url": "https://openalex.org/funders/F4320325957",
+     "_rank": 77,
+     "_prev": null
+    },
+    {
+     "key": "F4320306078",
+     "name": "U.S. Department of Defense",
+     "papers": 6141,
+     "oa": 5664,
+     "share": 92.2,
+     "url": "https://openalex.org/funders/F4320306078",
+     "_rank": 78,
+     "_prev": null
+    },
+    {
+     "key": "F4320306084",
+     "name": "U.S. Department of Energy",
+     "papers": 22533,
+     "oa": 20814,
+     "share": 92.4,
+     "url": "https://openalex.org/funders/F4320306084",
+     "_rank": 79,
+     "_prev": null
+    },
+    {
+     "key": "F4320321873",
+     "name": "Ministero dell’Istruzione, dell’Università e della Ricerca",
+     "papers": 5137,
+     "oa": 4755,
+     "share": 92.6,
+     "url": "https://openalex.org/funders/F4320321873",
+     "_rank": 80,
+     "_prev": null
+    },
+    {
+     "key": "F4320306101",
+     "name": "National Aeronautics and Space Administration",
+     "papers": 13171,
+     "oa": 12217,
+     "share": 92.8,
+     "url": "https://openalex.org/funders/F4320306101",
+     "_rank": 81,
+     "_prev": null
+    },
+    {
+     "key": "F4320315885",
+     "name": "Australian Government",
+     "papers": 7207,
+     "oa": 6711,
+     "share": 93.1,
+     "url": "https://openalex.org/funders/F4320315885",
+     "_rank": 82,
+     "_prev": null
+    },
+    {
+     "key": "F4320306085",
+     "name": "U.S. Department of Health and Human Services",
+     "papers": 7463,
+     "oa": 6964,
+     "share": 93.3,
+     "url": "https://openalex.org/funders/F4320306085",
+     "_rank": 83,
+     "_prev": null
+    },
+    {
+     "key": "F4320310145",
+     "name": "Johns Hopkins University",
+     "papers": 3643,
+     "oa": 3408,
+     "share": 93.5,
+     "url": "https://openalex.org/funders/F4320310145",
+     "_rank": 84,
+     "_prev": null
+    },
+    {
+     "key": "F4320320883",
+     "name": "Agence Nationale de la Recherche",
+     "papers": 17538,
+     "oa": 16426,
+     "share": 93.7,
+     "url": "https://openalex.org/funders/F4320320883",
+     "_rank": 85,
+     "_prev": null
+    },
+    {
+     "key": "F4320320006",
+     "name": "Royal Society",
+     "papers": 4222,
+     "oa": 3964,
+     "share": 93.9,
+     "url": "https://openalex.org/funders/F4320320006",
+     "_rank": 86,
+     "_prev": null
+    },
+    {
+     "key": "F4320320879",
+     "name": "Deutsche Forschungsgemeinschaft",
+     "papers": 34742,
+     "oa": 32634,
+     "share": 93.9,
+     "url": "https://openalex.org/funders/F4320320879",
+     "_rank": 87,
+     "_prev": null
+    },
+    {
+     "key": "F4320309370",
+     "name": "University of Pennsylvania",
+     "papers": 3171,
+     "oa": 2987,
+     "share": 94.2,
+     "url": "https://openalex.org/funders/F4320309370",
+     "_rank": 88,
+     "_prev": null
+    },
+    {
+     "key": "F4320306164",
+     "name": "Simons Foundation",
+     "papers": 3157,
+     "oa": 2988,
+     "share": 94.6,
+     "url": "https://openalex.org/funders/F4320306164",
+     "_rank": 89,
+     "_prev": null
+    },
+    {
+     "key": "F4320322930",
+     "name": "Ministerio de Ciencia e Innovación",
+     "papers": 15741,
+     "oa": 14892,
+     "share": 94.6,
+     "url": "https://openalex.org/funders/F4320322930",
+     "_rank": 90,
+     "_prev": null
+    },
+    {
+     "key": "F4320315062",
+     "name": "Ministerio de Ciencia, Innovación y Universidades",
+     "papers": 7480,
+     "oa": 7097,
+     "share": 94.9,
+     "url": "https://openalex.org/funders/F4320315062",
+     "_rank": 91,
+     "_prev": null
+    },
+    {
+     "key": "F4320321114",
+     "name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
+     "papers": 11755,
+     "oa": 11155,
+     "share": 94.9,
+     "url": "https://openalex.org/funders/F4320321114",
+     "_rank": 92,
+     "_prev": null
+    },
+    {
+     "key": "F4320321730",
+     "name": "Fonds Wetenschappelijk Onderzoek",
+     "papers": 5328,
+     "oa": 5060,
+     "share": 95,
+     "url": "https://openalex.org/funders/F4320321730",
+     "_rank": 93,
+     "_prev": null
+    },
+    {
+     "key": "F4320322892",
+     "name": "Centre National de la Recherche Scientifique",
+     "papers": 7222,
+     "oa": 6864,
+     "share": 95,
+     "url": "https://openalex.org/funders/F4320322892",
+     "_rank": 94,
+     "_prev": null
+    },
+    {
+     "key": "F4320320300",
+     "name": "European Commission",
+     "papers": 72986,
+     "oa": 69558,
+     "share": 95.3,
+     "url": "https://openalex.org/funders/F4320320300",
+     "_rank": 95,
+     "_prev": null
+    },
+    {
+     "key": "F4320307765",
+     "name": "Pfizer",
+     "papers": 7004,
+     "oa": 6694,
+     "share": 95.6,
+     "url": "https://openalex.org/funders/F4320307765",
+     "_rank": 96,
+     "_prev": null
+    },
+    {
+     "key": "F4320307758",
+     "name": "Eli Lilly and Company",
+     "papers": 4405,
+     "oa": 4220,
+     "share": 95.8,
+     "url": "https://openalex.org/funders/F4320307758",
+     "_rank": 97,
+     "_prev": null
+    },
+    {
+     "key": "F4320323299",
+     "name": "Norges Forskningsråd",
+     "papers": 6015,
+     "oa": 5761,
+     "share": 95.8,
+     "url": "https://openalex.org/funders/F4320323299",
+     "_rank": 98,
+     "_prev": null
+    },
+    {
+     "key": "F4320321181",
+     "name": "Austrian Science Fund",
+     "papers": 4678,
+     "oa": 4496,
+     "share": 96.1,
+     "url": "https://openalex.org/funders/F4320321181",
+     "_rank": 99,
+     "_prev": null
+    },
+    {
+     "key": "F4320322434",
+     "name": "Max-Planck-Gesellschaft",
+     "papers": 3457,
+     "oa": 3322,
+     "share": 96.1,
+     "url": "https://openalex.org/funders/F4320322434",
+     "_rank": 100,
+     "_prev": null
+    },
+    {
+     "key": "F4320327336",
+     "name": "Vlaamse regering",
+     "papers": 4183,
+     "oa": 4023,
+     "share": 96.2,
+     "url": "https://openalex.org/funders/F4320327336",
+     "_rank": 101,
+     "_prev": null
+    },
+    {
+     "key": "F4320307115",
+     "name": "Bristol-Myers Squibb",
+     "papers": 3733,
+     "oa": 3594,
+     "share": 96.3,
+     "url": "https://openalex.org/funders/F4320307115",
+     "_rank": 102,
+     "_prev": null
+    },
+    {
+     "key": "F4320321505",
+     "name": "Generalitat de Catalunya",
+     "papers": 4341,
+     "oa": 4182,
+     "share": 96.3,
+     "url": "https://openalex.org/funders/F4320321505",
+     "_rank": 103,
+     "_prev": null
+    },
+    {
+     "key": "F4320307770",
+     "name": "AstraZeneca",
+     "papers": 5339,
+     "oa": 5146,
+     "share": 96.4,
+     "url": "https://openalex.org/funders/F4320307770",
+     "_rank": 104,
+     "_prev": null
+    },
+    {
+     "key": "F4320320290",
+     "name": "University of Oxford",
+     "papers": 3259,
+     "oa": 3153,
+     "share": 96.7,
+     "url": "https://openalex.org/funders/F4320320290",
+     "_rank": 105,
+     "_prev": null
+    },
+    {
+     "key": "F4320322581",
+     "name": "Vetenskapsrådet",
+     "papers": 9370,
+     "oa": 9072,
+     "share": 96.8,
+     "url": "https://openalex.org/funders/F4320322581",
+     "_rank": 106,
+     "_prev": null
+    },
+    {
+     "key": "F4320306137",
+     "name": "Bill and Melinda Gates Foundation",
+     "papers": 3913,
+     "oa": 3790,
+     "share": 96.9,
+     "url": "https://openalex.org/funders/F4320306137",
+     "_rank": 107,
+     "_prev": null
+    },
+    {
+     "key": "F4320320924",
+     "name": "Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung",
+     "papers": 10296,
+     "oa": 9988,
+     "share": 97,
+     "url": "https://openalex.org/funders/F4320320924",
+     "_rank": 108,
+     "_prev": null
+    },
+    {
+     "key": "F4320307781",
+     "name": "Sanofi",
+     "papers": 4263,
+     "oa": 4139,
+     "share": 97.1,
+     "url": "https://openalex.org/funders/F4320307781",
+     "_rank": 109,
+     "_prev": null
+    },
+    {
+     "key": "F4320319990",
+     "name": "National Institute for Health and Care Research",
+     "papers": 10551,
+     "oa": 10270,
+     "share": 97.3,
+     "url": "https://openalex.org/funders/F4320319990",
+     "_rank": 110,
+     "_prev": null
+    },
+    {
+     "key": "F4320314731",
+     "name": "UK Research and Innovation",
+     "papers": 7140,
+     "oa": 6963,
+     "share": 97.5,
+     "url": "https://openalex.org/funders/F4320314731",
+     "_rank": 111,
+     "_prev": null
+    },
+    {
+     "key": "F4320322436",
+     "name": "Novo Nordisk",
+     "papers": 4085,
+     "oa": 3981,
+     "share": 97.5,
+     "url": "https://openalex.org/funders/F4320322436",
+     "_rank": 112,
+     "_prev": null
+    },
+    {
+     "key": "F4320311904",
+     "name": "Wellcome Trust",
+     "papers": 8961,
+     "oa": 8746,
+     "share": 97.6,
+     "url": "https://openalex.org/funders/F4320311904",
+     "_rank": 113,
+     "_prev": null
+    },
+    {
+     "key": "F4320321108",
+     "name": "Research Council of Finland",
+     "papers": 4375,
+     "oa": 4281,
+     "share": 97.9,
+     "url": "https://openalex.org/funders/F4320321108",
+     "_rank": 114,
+     "_prev": null
+    },
+    {
+     "key": "F4320321800",
+     "name": "Nederlandse Organisatie voor Wetenschappelijk Onderzoek",
+     "papers": 7849,
+     "oa": 7742,
+     "share": 98.6,
+     "url": "https://openalex.org/funders/F4320321800",
+     "_rank": 115,
+     "_prev": null
+    },
+    {
+     "key": "F4320319994",
+     "name": "Department of Health and Social Care",
+     "papers": 3953,
+     "oa": 3913,
+     "share": 99,
+     "url": "https://openalex.org/funders/F4320319994",
+     "_rank": 116,
+     "_prev": null
+    }
+   ],
+   "sort": {
+    "key": "share",
+    "dir": 1
+   },
+   "highlight": "JP",
+   "hasPrev": false
+  },
+  {
+   "id": "open",
+   "title": {
+    "ja": "無料で読める割合が高い資金提供機関",
+    "en": "Funders with the highest free-to-read share",
+    "zh": "可免费阅读比例高的资助机构",
+    "ko": "무료 열람 비율이 높은 연구비 지원 기관",
+    "es": "Financiadores con mayor proporción gratuita"
+   },
+   "desc": {
+    "ja": "論文が3000本以上ある機関を、無料で読める割合の高い順に。 同じ条件の全論文では 66.9% が無料で読める。",
+    "en": "Funders with 3000+ papers, highest free-to-read share first. Across all papers on the same terms, 66.9% are free to read.",
+    "zh": "论文3000篇以上的机构，按可免费阅读比例由高到低。 同条件下全部论文中，66.9% 可免费阅读。",
+    "ko": "논문 3000편 이상 기관을 무료 열람 비율이 높은 순으로. 같은 조건의 전체 논문 중 66.9%를 무료로 읽을 수 있습니다.",
+    "es": "Financiadores con 3000+ artículos, de mayor a menor proporción gratuita. En todos los artículos con las mismas condiciones, el 66.9% se puede leer gratis."
+   },
+   "columns": [
+    {
+     "key": "name",
+     "type": "text",
+     "link": "url",
+     "label": {
+      "ja": "資金提供機関",
+      "en": "Funder",
+      "zh": "资助机构",
+      "ko": "연구비 지원 기관",
+      "es": "Financiador"
+     }
+    },
+    {
+     "key": "share",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "無料で読める割合",
+      "en": "Share free to read",
+      "zh": "可免费阅读比例",
+      "ko": "무료 열람 비율",
+      "es": "Proporción gratuita"
+     }
+    },
+    {
+     "key": "oa",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "無料で読める数",
+      "en": "Free to read",
+      "zh": "可免费阅读数",
+      "ko": "무료 열람 수",
+      "es": "De lectura gratuita"
+     }
+    },
+    {
+     "key": "papers",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "論文数（2024年）",
+      "en": "Papers (2024)",
+      "zh": "论文数（2024年）",
+      "ko": "논문 수(2024년)",
+      "es": "Artículos (2024)"
+     }
+    }
+   ],
+   "rows": [
+    {
+     "key": "F4320319994",
+     "name": "Department of Health and Social Care",
+     "papers": 3953,
+     "oa": 3913,
+     "share": 99,
+     "url": "https://openalex.org/funders/F4320319994",
+     "_rank": 1,
+     "_prev": null
+    },
+    {
+     "key": "F4320321800",
+     "name": "Nederlandse Organisatie voor Wetenschappelijk Onderzoek",
+     "papers": 7849,
+     "oa": 7742,
+     "share": 98.6,
+     "url": "https://openalex.org/funders/F4320321800",
+     "_rank": 2,
+     "_prev": null
+    },
+    {
+     "key": "F4320321108",
+     "name": "Research Council of Finland",
+     "papers": 4375,
+     "oa": 4281,
+     "share": 97.9,
+     "url": "https://openalex.org/funders/F4320321108",
+     "_rank": 3,
+     "_prev": null
+    },
+    {
+     "key": "F4320311904",
+     "name": "Wellcome Trust",
+     "papers": 8961,
+     "oa": 8746,
+     "share": 97.6,
+     "url": "https://openalex.org/funders/F4320311904",
+     "_rank": 4,
+     "_prev": null
+    },
+    {
+     "key": "F4320314731",
+     "name": "UK Research and Innovation",
+     "papers": 7140,
+     "oa": 6963,
+     "share": 97.5,
+     "url": "https://openalex.org/funders/F4320314731",
+     "_rank": 5,
+     "_prev": null
+    },
+    {
+     "key": "F4320322436",
+     "name": "Novo Nordisk",
+     "papers": 4085,
+     "oa": 3981,
+     "share": 97.5,
+     "url": "https://openalex.org/funders/F4320322436",
+     "_rank": 6,
+     "_prev": null
+    },
+    {
+     "key": "F4320319990",
+     "name": "National Institute for Health and Care Research",
+     "papers": 10551,
+     "oa": 10270,
+     "share": 97.3,
+     "url": "https://openalex.org/funders/F4320319990",
+     "_rank": 7,
+     "_prev": null
+    },
+    {
+     "key": "F4320307781",
+     "name": "Sanofi",
+     "papers": 4263,
+     "oa": 4139,
+     "share": 97.1,
+     "url": "https://openalex.org/funders/F4320307781",
+     "_rank": 8,
+     "_prev": null
+    },
+    {
+     "key": "F4320320924",
+     "name": "Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung",
+     "papers": 10296,
+     "oa": 9988,
+     "share": 97,
+     "url": "https://openalex.org/funders/F4320320924",
+     "_rank": 9,
+     "_prev": null
+    },
+    {
+     "key": "F4320306137",
+     "name": "Bill and Melinda Gates Foundation",
+     "papers": 3913,
+     "oa": 3790,
+     "share": 96.9,
+     "url": "https://openalex.org/funders/F4320306137",
+     "_rank": 10,
+     "_prev": null
+    },
+    {
+     "key": "F4320322581",
+     "name": "Vetenskapsrådet",
+     "papers": 9370,
+     "oa": 9072,
+     "share": 96.8,
+     "url": "https://openalex.org/funders/F4320322581",
+     "_rank": 11,
+     "_prev": null
+    },
+    {
+     "key": "F4320320290",
+     "name": "University of Oxford",
+     "papers": 3259,
+     "oa": 3153,
+     "share": 96.7,
+     "url": "https://openalex.org/funders/F4320320290",
+     "_rank": 12,
+     "_prev": null
+    },
+    {
+     "key": "F4320307770",
+     "name": "AstraZeneca",
+     "papers": 5339,
+     "oa": 5146,
+     "share": 96.4,
+     "url": "https://openalex.org/funders/F4320307770",
+     "_rank": 13,
+     "_prev": null
+    },
+    {
+     "key": "F4320307115",
+     "name": "Bristol-Myers Squibb",
+     "papers": 3733,
+     "oa": 3594,
+     "share": 96.3,
+     "url": "https://openalex.org/funders/F4320307115",
+     "_rank": 14,
+     "_prev": null
+    },
+    {
+     "key": "F4320321505",
+     "name": "Generalitat de Catalunya",
+     "papers": 4341,
+     "oa": 4182,
+     "share": 96.3,
+     "url": "https://openalex.org/funders/F4320321505",
+     "_rank": 15,
+     "_prev": null
+    },
+    {
+     "key": "F4320327336",
+     "name": "Vlaamse regering",
+     "papers": 4183,
+     "oa": 4023,
+     "share": 96.2,
+     "url": "https://openalex.org/funders/F4320327336",
+     "_rank": 16,
+     "_prev": null
+    },
+    {
+     "key": "F4320321181",
+     "name": "Austrian Science Fund",
+     "papers": 4678,
+     "oa": 4496,
+     "share": 96.1,
+     "url": "https://openalex.org/funders/F4320321181",
+     "_rank": 17,
+     "_prev": null
+    },
+    {
+     "key": "F4320322434",
+     "name": "Max-Planck-Gesellschaft",
+     "papers": 3457,
+     "oa": 3322,
+     "share": 96.1,
+     "url": "https://openalex.org/funders/F4320322434",
+     "_rank": 18,
+     "_prev": null
+    },
+    {
+     "key": "F4320307758",
+     "name": "Eli Lilly and Company",
+     "papers": 4405,
+     "oa": 4220,
+     "share": 95.8,
+     "url": "https://openalex.org/funders/F4320307758",
+     "_rank": 19,
+     "_prev": null
+    },
+    {
+     "key": "F4320323299",
+     "name": "Norges Forskningsråd",
+     "papers": 6015,
+     "oa": 5761,
+     "share": 95.8,
+     "url": "https://openalex.org/funders/F4320323299",
+     "_rank": 20,
+     "_prev": null
+    },
+    {
+     "key": "F4320307765",
+     "name": "Pfizer",
+     "papers": 7004,
+     "oa": 6694,
+     "share": 95.6,
+     "url": "https://openalex.org/funders/F4320307765",
+     "_rank": 21,
+     "_prev": null
+    },
+    {
+     "key": "F4320320300",
+     "name": "European Commission",
+     "papers": 72986,
+     "oa": 69558,
+     "share": 95.3,
+     "url": "https://openalex.org/funders/F4320320300",
+     "_rank": 22,
+     "_prev": null
+    },
+    {
+     "key": "F4320321730",
+     "name": "Fonds Wetenschappelijk Onderzoek",
+     "papers": 5328,
+     "oa": 5060,
+     "share": 95,
+     "url": "https://openalex.org/funders/F4320321730",
+     "_rank": 23,
+     "_prev": null
+    },
+    {
+     "key": "F4320322892",
+     "name": "Centre National de la Recherche Scientifique",
+     "papers": 7222,
+     "oa": 6864,
+     "share": 95,
+     "url": "https://openalex.org/funders/F4320322892",
+     "_rank": 24,
+     "_prev": null
+    },
+    {
+     "key": "F4320315062",
+     "name": "Ministerio de Ciencia, Innovación y Universidades",
+     "papers": 7480,
+     "oa": 7097,
+     "share": 94.9,
+     "url": "https://openalex.org/funders/F4320315062",
+     "_rank": 25,
+     "_prev": null
+    },
+    {
+     "key": "F4320321114",
+     "name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
+     "papers": 11755,
+     "oa": 11155,
+     "share": 94.9,
+     "url": "https://openalex.org/funders/F4320321114",
+     "_rank": 26,
+     "_prev": null
+    },
+    {
+     "key": "F4320306164",
+     "name": "Simons Foundation",
+     "papers": 3157,
+     "oa": 2988,
+     "share": 94.6,
+     "url": "https://openalex.org/funders/F4320306164",
+     "_rank": 27,
+     "_prev": null
+    },
+    {
+     "key": "F4320322930",
+     "name": "Ministerio de Ciencia e Innovación",
+     "papers": 15741,
+     "oa": 14892,
+     "share": 94.6,
+     "url": "https://openalex.org/funders/F4320322930",
+     "_rank": 28,
+     "_prev": null
+    },
+    {
+     "key": "F4320309370",
+     "name": "University of Pennsylvania",
+     "papers": 3171,
+     "oa": 2987,
+     "share": 94.2,
+     "url": "https://openalex.org/funders/F4320309370",
+     "_rank": 29,
+     "_prev": null
+    },
+    {
+     "key": "F4320320006",
+     "name": "Royal Society",
+     "papers": 4222,
+     "oa": 3964,
+     "share": 93.9,
+     "url": "https://openalex.org/funders/F4320320006",
+     "_rank": 30,
+     "_prev": null
+    },
+    {
+     "key": "F4320320879",
+     "name": "Deutsche Forschungsgemeinschaft",
+     "papers": 34742,
+     "oa": 32634,
+     "share": 93.9,
+     "url": "https://openalex.org/funders/F4320320879",
+     "_rank": 31,
+     "_prev": null
+    },
+    {
+     "key": "F4320320883",
+     "name": "Agence Nationale de la Recherche",
+     "papers": 17538,
+     "oa": 16426,
+     "share": 93.7,
+     "url": "https://openalex.org/funders/F4320320883",
+     "_rank": 32,
+     "_prev": null
+    },
+    {
+     "key": "F4320310145",
+     "name": "Johns Hopkins University",
+     "papers": 3643,
+     "oa": 3408,
+     "share": 93.5,
+     "url": "https://openalex.org/funders/F4320310145",
+     "_rank": 33,
+     "_prev": null
+    },
+    {
+     "key": "F4320306085",
+     "name": "U.S. Department of Health and Human Services",
+     "papers": 7463,
+     "oa": 6964,
+     "share": 93.3,
+     "url": "https://openalex.org/funders/F4320306085",
+     "_rank": 34,
+     "_prev": null
+    },
+    {
+     "key": "F4320315885",
+     "name": "Australian Government",
+     "papers": 7207,
+     "oa": 6711,
+     "share": 93.1,
+     "url": "https://openalex.org/funders/F4320315885",
+     "_rank": 35,
+     "_prev": null
+    },
+    {
+     "key": "F4320306101",
+     "name": "National Aeronautics and Space Administration",
+     "papers": 13171,
+     "oa": 12217,
+     "share": 92.8,
+     "url": "https://openalex.org/funders/F4320306101",
+     "_rank": 36,
+     "_prev": null
+    },
+    {
+     "key": "F4320321873",
+     "name": "Ministero dell’Istruzione, dell’Università e della Ricerca",
+     "papers": 5137,
+     "oa": 4755,
+     "share": 92.6,
+     "url": "https://openalex.org/funders/F4320321873",
+     "_rank": 37,
+     "_prev": null
+    },
+    {
+     "key": "F4320306084",
+     "name": "U.S. Department of Energy",
+     "papers": 22533,
+     "oa": 20814,
+     "share": 92.4,
+     "url": "https://openalex.org/funders/F4320306084",
+     "_rank": 38,
+     "_prev": null
+    },
+    {
+     "key": "F4320306078",
+     "name": "U.S. Department of Defense",
+     "papers": 6141,
+     "oa": 5664,
+     "share": 92.2,
+     "url": "https://openalex.org/funders/F4320306078",
+     "_rank": 39,
+     "_prev": null
+    },
+    {
+     "key": "F4320325957",
+     "name": "Novo Nordisk Fonden",
+     "papers": 3673,
+     "oa": 3374,
+     "share": 91.9,
+     "url": "https://openalex.org/funders/F4320325957",
+     "_rank": 40,
+     "_prev": null
+    },
+    {
+     "key": "F4320321655",
+     "name": "Science and Technology Development Fund",
+     "papers": 4256,
+     "oa": 3897,
+     "share": 91.6,
+     "url": "https://openalex.org/funders/F4320321655",
+     "_rank": 41,
+     "_prev": null
+    },
+    {
+     "key": "F4320320671",
+     "name": "National Research Foundation",
+     "papers": 21304,
+     "oa": 19472,
+     "share": 91.4,
+     "url": "https://openalex.org/funders/F4320320671",
+     "_rank": 42,
+     "_prev": null
+    },
+    {
+     "key": "F4320321781",
+     "name": "Ministero della Salute",
+     "papers": 3972,
+     "oa": 3623,
+     "share": 91.2,
+     "url": "https://openalex.org/funders/F4320321781",
+     "_rank": 43,
+     "_prev": null
+    },
+    {
+     "key": "F4320306114",
+     "name": "U.S. Department of Agriculture",
+     "papers": 9704,
+     "oa": 8839,
+     "share": 91.1,
+     "url": "https://openalex.org/funders/F4320306114",
+     "_rank": 44,
+     "_prev": null
+    },
+    {
+     "key": "F4320306127",
+     "name": "U.S. Department of Veterans Affairs",
+     "papers": 4940,
+     "oa": 4356,
+     "share": 88.2,
+     "url": "https://openalex.org/funders/F4320306127",
+     "_rank": 45,
+     "_prev": null
+    },
+    {
+     "key": "F4320311405",
+     "name": "Japan Agency for Medical Research and Development",
+     "papers": 4633,
+     "oa": 4059,
+     "share": 87.6,
+     "url": "https://openalex.org/funders/F4320311405",
+     "country": "JP",
+     "_rank": 46,
+     "_prev": null
+    },
+    {
+     "key": "F4320306076",
+     "name": "National Science Foundation",
+     "papers": 67174,
+     "oa": 58230,
+     "share": 86.7,
+     "url": "https://openalex.org/funders/F4320306076",
+     "_rank": 47,
+     "_prev": null
+    },
+    {
+     "key": "F4320308269",
+     "name": "Alexander von Humboldt-Stiftung",
+     "papers": 3505,
+     "oa": 3036,
+     "share": 86.6,
+     "url": "https://openalex.org/funders/F4320308269",
+     "_rank": 48,
+     "_prev": null
+    },
+    {
+     "key": "F4320322511",
+     "name": "Narodowe Centrum Nauki",
+     "papers": 6842,
+     "oa": 5915,
+     "share": 86.5,
+     "url": "https://openalex.org/funders/F4320322511",
+     "_rank": 49,
+     "_prev": null
+    },
+    {
+     "key": "F4320320912",
+     "name": "Ministry of Education, Culture, Sports, Science and Technology",
+     "papers": 9147,
+     "oa": 7851,
+     "share": 85.8,
+     "url": "https://openalex.org/funders/F4320320912",
+     "country": "JP",
+     "_rank": 50,
+     "_prev": null
+    },
+    {
+     "key": "F4320321005",
+     "name": "Ministerstvo Školství, Mládeže a Tělovýchovy",
+     "papers": 3248,
+     "oa": 2752,
+     "share": 84.7,
+     "url": "https://openalex.org/funders/F4320321005",
+     "_rank": 51,
+     "_prev": null
+    },
+    {
+     "key": "F4320322252",
+     "name": "Israel Science Foundation",
+     "papers": 3697,
+     "oa": 3122,
+     "share": 84.4,
+     "url": "https://openalex.org/funders/F4320322252",
+     "_rank": 52,
+     "_prev": null
+    },
+    {
+     "key": "F4320321006",
+     "name": "Grantová Agentura České Republiky",
+     "papers": 4180,
+     "oa": 3460,
+     "share": 82.8,
+     "url": "https://openalex.org/funders/F4320321006",
+     "_rank": 53,
+     "_prev": null
+    },
+    {
+     "key": "F4320321594",
+     "name": "Consejo Nacional de Investigaciones Científicas y Técnicas",
+     "papers": 3981,
+     "oa": 3153,
+     "share": 79.2,
+     "url": "https://openalex.org/funders/F4320321594",
+     "_rank": 54,
+     "_prev": null
+    },
+    {
+     "key": "F4320324787",
+     "name": "Peking University",
+     "papers": 3779,
+     "oa": 2940,
+     "share": 77.8,
+     "url": "https://openalex.org/funders/F4320324787",
+     "_rank": 55,
+     "_prev": null
+    },
+    {
+     "key": "F4320322626",
+     "name": "Türkiye Bilimsel ve Teknolojik Araştırma Kurumu",
+     "papers": 7603,
+     "oa": 5703,
+     "share": 75,
+     "url": "https://openalex.org/funders/F4320322626",
+     "_rank": 56,
+     "_prev": null
+    },
+    {
+     "key": "F4320320997",
+     "name": "Fundação de Amparo à Pesquisa do Estado de São Paulo",
+     "papers": 10574,
+     "oa": 7517,
+     "share": 71.1,
+     "url": "https://openalex.org/funders/F4320320997",
+     "_rank": 57,
+     "_prev": null
+    },
+    {
+     "key": "F4320321739",
+     "name": "Secretaría de Ciencia, Humanidades, Tecnología e Innovación",
+     "papers": 5159,
+     "oa": 3624,
+     "share": 70.2,
+     "url": "https://openalex.org/funders/F4320321739",
+     "_rank": 58,
+     "_prev": null
+    },
+    {
+     "key": "F4320322725",
+     "name": "China Scholarship Council",
+     "papers": 14077,
+     "oa": 9833,
+     "share": 69.9,
+     "url": "https://openalex.org/funders/F4320322725",
+     "_rank": 59,
+     "_prev": null
+    },
+    {
+     "key": "F4320322749",
+     "name": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro",
+     "papers": 3508,
+     "oa": 2383,
+     "share": 67.9,
+     "url": "https://openalex.org/funders/F4320322749",
+     "_rank": 60,
+     "_prev": null
+    },
+    {
+     "key": "F4320328359",
+     "name": "Ministry of Science and ICT, South Korea",
+     "papers": 19925,
+     "oa": 13517,
+     "share": 67.8,
+     "url": "https://openalex.org/funders/F4320328359",
+     "_rank": 61,
+     "_prev": null
+    },
+    {
+     "key": "F4320322927",
+     "name": "Zhejiang University",
+     "papers": 3723,
+     "oa": 2497,
+     "share": 67.1,
+     "url": "https://openalex.org/funders/F4320322927",
+     "_rank": 62,
+     "_prev": null
+    },
+    {
+     "key": "F4320322999",
+     "name": "Shanghai Jiao Tong University",
+     "papers": 3892,
+     "oa": 2546,
+     "share": 65.4,
+     "url": "https://openalex.org/funders/F4320322999",
+     "_rank": 63,
+     "_prev": null
+    },
+    {
+     "key": "F4320322795",
+     "name": "Ministry of Science and Technology, Taiwan",
+     "papers": 5071,
+     "oa": 3251,
+     "share": 64.1,
+     "url": "https://openalex.org/funders/F4320322795",
+     "_rank": 64,
+     "_prev": null
+    },
+    {
+     "key": "F4320322724",
+     "name": "Ministry of Education, India",
+     "papers": 7414,
+     "oa": 4728,
+     "share": 63.8,
+     "url": "https://openalex.org/funders/F4320322724",
+     "_rank": 65,
+     "_prev": null
+    },
+    {
+     "key": "F4320322025",
+     "name": "Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+     "papers": 27364,
+     "oa": 17324,
+     "share": 63.3,
+     "url": "https://openalex.org/funders/F4320322025",
+     "_rank": 66,
+     "_prev": null
+    },
+    {
+     "key": "F4320321091",
+     "name": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior",
+     "papers": 24025,
+     "oa": 15009,
+     "share": 62.5,
+     "url": "https://openalex.org/funders/F4320321091",
+     "_rank": 67,
+     "_prev": null
+    },
+    {
+     "key": "F4320322174",
+     "name": "People's Government of Jilin Province",
+     "papers": 5210,
+     "oa": 3230,
+     "share": 62,
+     "url": "https://openalex.org/funders/F4320322174",
+     "_rank": 68,
+     "_prev": null
+    },
+    {
+     "key": "F4320322120",
+     "name": "National Research Foundation of Korea",
+     "papers": 33035,
+     "oa": 20437,
+     "share": 61.9,
+     "url": "https://openalex.org/funders/F4320322120",
+     "_rank": 69,
+     "_prev": null
+    },
+    {
+     "key": "F4320322484",
+     "name": "Princess Nourah Bint Abdulrahman University",
+     "papers": 3331,
+     "oa": 2049,
+     "share": 61.5,
+     "url": "https://openalex.org/funders/F4320322484",
+     "_rank": 70,
+     "_prev": null
+    },
+    {
+     "key": "F2461203286",
+     "name": "National Science and Technology Council",
+     "papers": 11701,
+     "oa": 7108,
+     "share": 60.7,
+     "url": "https://openalex.org/funders/F2461203286",
+     "_rank": 71,
+     "_prev": null
+    },
+    {
+     "key": "F4320322990",
+     "name": "Sichuan University",
+     "papers": 4017,
+     "oa": 2437,
+     "share": 60.7,
+     "url": "https://openalex.org/funders/F4320322990",
+     "_rank": 72,
+     "_prev": null
+    },
+    {
+     "key": "F4320321133",
+     "name": "Chinese Academy of Sciences",
+     "papers": 19731,
+     "oa": 11924,
+     "share": 60.4,
+     "url": "https://openalex.org/funders/F4320321133",
+     "_rank": 73,
+     "_prev": null
+    },
+    {
+     "key": "F4320321681",
+     "name": "Ministry of Trade, Industry and Energy",
+     "papers": 6146,
+     "oa": 3652,
+     "share": 59.4,
+     "url": "https://openalex.org/funders/F4320321681",
+     "_rank": 74,
+     "_prev": null
+    },
+    {
+     "key": "F4320320720",
+     "name": "Indian Council of Medical Research",
+     "papers": 3356,
+     "oa": 1969,
+     "share": 58.7,
+     "url": "https://openalex.org/funders/F4320320720",
+     "_rank": 75,
+     "_prev": null
+    },
+    {
+     "key": "F4320321145",
+     "name": "King Saud University",
+     "papers": 12682,
+     "oa": 7327,
+     "share": 57.8,
+     "url": "https://openalex.org/funders/F4320321145",
+     "_rank": 76,
+     "_prev": null
+    },
+    {
+     "key": "F4320321605",
+     "name": "Government of Jiangsu Province",
+     "papers": 18671,
+     "oa": 10792,
+     "share": 57.8,
+     "url": "https://openalex.org/funders/F4320321605",
+     "_rank": 77,
+     "_prev": null
+    },
+    {
+     "key": "F4320322980",
+     "name": "Fundação de Amparo à Pesquisa do Estado de Minas Gerais",
+     "papers": 3513,
+     "oa": 1993,
+     "share": 56.7,
+     "url": "https://openalex.org/funders/F4320322980",
+     "_rank": 78,
+     "_prev": null
+    },
+    {
+     "key": "F4320320769",
+     "name": "Indian Council of Agricultural Research",
+     "papers": 3306,
+     "oa": 1865,
+     "share": 56.4,
+     "url": "https://openalex.org/funders/F4320320769",
+     "_rank": 79,
+     "_prev": null
+    },
+    {
+     "key": "F4320321408",
+     "name": "Ministry of Education",
+     "papers": 4062,
+     "oa": 2223,
+     "share": 54.7,
+     "url": "https://openalex.org/funders/F4320321408",
+     "_rank": 80,
+     "_prev": null
+    },
+    {
+     "key": "F4320320717",
+     "name": "Department of Biotechnology, Ministry of Science and Technology, India",
+     "papers": 3744,
+     "oa": 1996,
+     "share": 53.3,
+     "url": "https://openalex.org/funders/F4320320717",
+     "_rank": 81,
+     "_prev": null
+    },
+    {
+     "key": "F4320321514",
+     "name": "Central South University",
+     "papers": 3178,
+     "oa": 1654,
+     "share": 52,
+     "url": "https://openalex.org/funders/F4320321514",
+     "_rank": 82,
+     "_prev": null
+    },
+    {
+     "key": "F4320321885",
+     "name": "Science and Technology Commission of Shanghai Municipality",
+     "papers": 8566,
+     "oa": 4454,
+     "share": 52,
+     "url": "https://openalex.org/funders/F4320321885",
+     "_rank": 83,
+     "_prev": null
+    },
+    {
+     "key": "F4320324433",
+     "name": "King Khalid University",
+     "papers": 4313,
+     "oa": 2243,
+     "share": 52,
+     "url": "https://openalex.org/funders/F4320324433",
+     "_rank": 84,
+     "_prev": null
+    },
+    {
+     "key": "F4320327494",
+     "name": "Ministry of Science and Higher Education of the Russian Federation",
+     "papers": 5786,
+     "oa": 2954,
+     "share": 51.1,
+     "url": "https://openalex.org/funders/F4320327494",
+     "_rank": 85,
+     "_prev": null
+    },
+    {
+     "key": "F4320321921",
+     "name": "Natural Science Foundation of Guangdong Province",
+     "papers": 9445,
+     "oa": 4694,
+     "share": 49.7,
+     "url": "https://openalex.org/funders/F4320321921",
+     "_rank": 86,
+     "_prev": null
+    },
+    {
+     "key": "F4320322030",
+     "name": "Ministry of Science, ICT and Future Planning",
+     "papers": 5075,
+     "oa": 2515,
+     "share": 49.6,
+     "url": "https://openalex.org/funders/F4320322030",
+     "_rank": 87,
+     "_prev": null
+    },
+    {
+     "key": "F4320324099",
+     "name": "Russian Science Foundation",
+     "papers": 11313,
+     "oa": 5535,
+     "share": 48.9,
+     "url": "https://openalex.org/funders/F4320324099",
+     "_rank": 88,
+     "_prev": null
+    },
+    {
+     "key": "F4320322768",
+     "name": "Natural Science Foundation of Guangxi Province",
+     "papers": 3432,
+     "oa": 1658,
+     "share": 48.3,
+     "url": "https://openalex.org/funders/F4320322768",
+     "_rank": 89,
+     "_prev": null
+    },
+    {
+     "key": "F4320321878",
+     "name": "Natural Science Foundation of Fujian Province",
+     "papers": 6777,
+     "oa": 3265,
+     "share": 48.2,
+     "url": "https://openalex.org/funders/F4320321878",
+     "_rank": 90,
+     "_prev": null
+    },
+    {
+     "key": "F4320309612",
+     "name": "Natural Science Foundation of Shanghai",
+     "papers": 5138,
+     "oa": 2418,
+     "share": 47.1,
+     "url": "https://openalex.org/funders/F4320309612",
+     "_rank": 91,
+     "_prev": null
+    },
+    {
+     "key": "F4320326705",
+     "name": "Science, Technology and Innovation Commission of Shenzhen Municipality",
+     "papers": 3608,
+     "oa": 1680,
+     "share": 46.6,
+     "url": "https://openalex.org/funders/F4320326705",
+     "_rank": 92,
+     "_prev": null
+    },
+    {
+     "key": "F4320327557",
+     "name": "National Office for Philosophy and Social Sciences",
+     "papers": 5663,
+     "oa": 2636,
+     "share": 46.5,
+     "url": "https://openalex.org/funders/F4320327557",
+     "_rank": 93,
+     "_prev": null
+    },
+    {
+     "key": "F4320321106",
+     "name": "Ministry of Education of the People's Republic of China",
+     "papers": 5611,
+     "oa": 2564,
+     "share": 45.7,
+     "url": "https://openalex.org/funders/F4320321106",
+     "_rank": 94,
+     "_prev": null
+    },
+    {
+     "key": "F4320327518",
+     "name": "Priority Academic Program Development of Jiangsu Higher Education Institutions",
+     "papers": 4516,
+     "oa": 2062,
+     "share": 45.7,
+     "url": "https://openalex.org/funders/F4320327518",
+     "_rank": 95,
+     "_prev": null
+    },
+    {
+     "key": "F4320322847",
+     "name": "Youth Innovation Promotion Association of the Chinese Academy of Sciences",
+     "papers": 4637,
+     "oa": 2095,
+     "share": 45.2,
+     "url": "https://openalex.org/funders/F4320322847",
+     "_rank": 96,
+     "_prev": null
+    },
+    {
+     "key": "F4320321540",
+     "name": "Ministry of Science and Technology of the People's Republic of China",
+     "papers": 9292,
+     "oa": 4194,
+     "share": 45.1,
+     "url": "https://openalex.org/funders/F4320321540",
+     "_rank": 97,
+     "_prev": null
+    },
+    {
+     "key": "F4320322186",
+     "name": "Natural Science Foundation of Hubei Province",
+     "papers": 5892,
+     "oa": 2660,
+     "share": 45.1,
+     "url": "https://openalex.org/funders/F4320322186",
+     "_rank": 98,
+     "_prev": null
+    },
+    {
+     "key": "F4320321001",
+     "name": "National Natural Science Foundation of China",
+     "papers": 474506,
+     "oa": 207293,
+     "share": 43.7,
+     "url": "https://openalex.org/funders/F4320321001",
+     "_rank": 99,
+     "_prev": null
+    },
+    {
+     "key": "F4320321543",
+     "name": "China Postdoctoral Science Foundation",
+     "papers": 30911,
+     "oa": 13282,
+     "share": 43,
+     "url": "https://openalex.org/funders/F4320321543",
+     "_rank": 100,
+     "_prev": null
+    },
+    {
+     "key": "F4320320719",
+     "name": "Department of Science and Technology, Ministry of Science and Technology, India",
+     "papers": 16308,
+     "oa": 6895,
+     "share": 42.3,
+     "url": "https://openalex.org/funders/F4320320719",
+     "_rank": 101,
+     "_prev": null
+    },
+    {
+     "key": "F4320323845",
+     "name": "Natural Science Foundation of Henan Province",
+     "papers": 3302,
+     "oa": 1389,
+     "share": 42.1,
+     "url": "https://openalex.org/funders/F4320323845",
+     "_rank": 102,
+     "_prev": null
+    },
+    {
+     "key": "F4320324174",
+     "name": "Natural Science Foundation of Shandong Province",
+     "papers": 20108,
+     "oa": 8457,
+     "share": 42.1,
+     "url": "https://openalex.org/funders/F4320324174",
+     "_rank": 103,
+     "_prev": null
+    },
+    {
+     "key": "F4320322843",
+     "name": "Natural Science Foundation of Hunan Province",
+     "papers": 8530,
+     "oa": 3546,
+     "share": 41.6,
+     "url": "https://openalex.org/funders/F4320322843",
+     "_rank": 104,
+     "_prev": null
+    },
+    {
+     "key": "F4320322665",
+     "name": "Natural Science Foundation of Jiangxi Province",
+     "papers": 4293,
+     "oa": 1766,
+     "share": 41.1,
+     "url": "https://openalex.org/funders/F4320322665",
+     "_rank": 105,
+     "_prev": null
+    },
+    {
+     "key": "F4320324173",
+     "name": "Natural Science Foundation of Shaanxi Province",
+     "papers": 3145,
+     "oa": 1283,
+     "share": 40.8,
+     "url": "https://openalex.org/funders/F4320324173",
+     "_rank": 106,
+     "_prev": null
+    },
+    {
+     "key": "F4320327912",
+     "name": "Higher Education Discipline Innovation Project",
+     "papers": 5657,
+     "oa": 2304,
+     "share": 40.7,
+     "url": "https://openalex.org/funders/F4320327912",
+     "_rank": 107,
+     "_prev": null
+    },
+    {
+     "key": "F4320323172",
+     "name": "Natural Science Foundation of Chongqing",
+     "papers": 6025,
+     "oa": 2431,
+     "share": 40.3,
+     "url": "https://openalex.org/funders/F4320323172",
+     "_rank": 108,
+     "_prev": null
+    },
+    {
+     "key": "F4320322769",
+     "name": "Natural Science Foundation of Jiangsu Province",
+     "papers": 14213,
+     "oa": 5717,
+     "share": 40.2,
+     "url": "https://openalex.org/funders/F4320322769",
+     "_rank": 109,
+     "_prev": null
+    },
+    {
+     "key": "F4320322919",
+     "name": "Natural Science Foundation of Beijing Municipality",
+     "papers": 6698,
+     "oa": 2662,
+     "share": 39.7,
+     "url": "https://openalex.org/funders/F4320322919",
+     "_rank": 110,
+     "_prev": null
+    },
+    {
+     "key": "F4320322163",
+     "name": "Natural Science Foundation of Hebei Province",
+     "papers": 5960,
+     "oa": 2286,
+     "share": 38.4,
+     "url": "https://openalex.org/funders/F4320322163",
+     "_rank": 111,
+     "_prev": null
+    },
+    {
+     "key": "F4320323085",
+     "name": "Natural Science Foundation of Heilongjiang Province",
+     "papers": 3937,
+     "oa": 1503,
+     "share": 38.2,
+     "url": "https://openalex.org/funders/F4320323085",
+     "_rank": 112,
+     "_prev": null
+    },
+    {
+     "key": "F4320323086",
+     "name": "Natural Science Foundation of Liaoning Province",
+     "papers": 3203,
+     "oa": 1197,
+     "share": 37.4,
+     "url": "https://openalex.org/funders/F4320323086",
+     "_rank": 113,
+     "_prev": null
+    },
+    {
+     "key": "F4320320767",
+     "name": "University Grants Commission",
+     "papers": 5576,
+     "oa": 2070,
+     "share": 37.1,
+     "url": "https://openalex.org/funders/F4320320767",
+     "_rank": 114,
+     "_prev": null
+    },
+    {
+     "key": "F4320320721",
+     "name": "Council of Scientific and Industrial Research, India",
+     "papers": 6430,
+     "oa": 2380,
+     "share": 37,
+     "url": "https://openalex.org/funders/F4320320721",
+     "_rank": 115,
+     "_prev": null
+    },
+    {
+     "key": "F4320328119",
+     "name": "National University's Basic Research Foundation of China",
+     "papers": 5002,
+     "oa": 1374,
+     "share": 27.5,
+     "url": "https://openalex.org/funders/F4320328119",
+     "_rank": 116,
+     "_prev": null
+    }
+   ],
+   "sort": {
+    "key": "share",
+    "dir": -1
+   },
+   "highlight": "JP",
+   "hasPrev": false
+  },
+  {
+   "id": "years",
+   "title": {
+    "ja": "世界全体の推移",
+    "en": "Worldwide trend",
+    "zh": "全球趋势",
+    "ko": "세계 전체 추이",
+    "es": "Tendencia mundial"
+   },
+   "desc": {
+    "ja": "主要誌の論文のうち、無料で読める割合の年ごとの変化（資金提供機関は問わない）。新しい年は、あとから無料公開されて数字が上がることがある。",
+    "en": "Share of core-journal papers that are free to read, by year (any funder or none). Recent years can still rise as papers are made free later.",
+    "zh": "主要期刊论文中可免费阅读比例的逐年变化（不区分资助机构）。较新年份的数字可能因日后开放而上升。",
+    "ko": "주요 학술지 논문 중 무료로 읽을 수 있는 비율의 연도별 변화(기관 무관). 최근 연도는 나중에 무료 공개되며 오를 수 있습니다.",
+    "es": "Proporción de artículos de revistas principales de lectura gratuita, por año (con o sin financiador). Los años recientes aún pueden subir."
+   },
+   "columns": [
+    {
+     "key": "year",
+     "type": "text",
+     "label": {
+      "ja": "出版年",
+      "en": "Year",
+      "zh": "出版年",
+      "ko": "출판 연도",
+      "es": "Año"
+     }
+    },
+    {
+     "key": "share",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "無料で読める割合",
+      "en": "Share free to read",
+      "zh": "可免费阅读比例",
+      "ko": "무료 열람 비율",
+      "es": "Proporción gratuita"
+     }
+    },
+    {
+     "key": "oa",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "無料で読める数",
+      "en": "Free to read",
+      "zh": "可免费阅读数",
+      "ko": "무료 열람 수",
+      "es": "De lectura gratuita"
+     }
+    },
+    {
+     "key": "papers",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "論文数（2024年）",
+      "en": "Papers (2024)",
+      "zh": "论文数（2024年）",
+      "ko": "논문 수(2024년)",
+      "es": "Artículos (2024)"
+     }
+    }
+   ],
+   "rows": [
+    {
+     "key": "2018",
+     "name": "2018",
+     "papers": 2374422,
+     "oa": 1274378,
+     "share": 53.7,
+     "year": "2018",
+     "_rank": 1,
+     "_prev": null
+    },
+    {
+     "key": "2019",
+     "name": "2019",
+     "papers": 2519618,
+     "oa": 1396909,
+     "share": 55.4,
+     "year": "2019",
+     "_rank": 2,
+     "_prev": null
+    },
+    {
+     "key": "2020",
+     "name": "2020",
+     "papers": 2769355,
+     "oa": 1644253,
+     "share": 59.4,
+     "year": "2020",
+     "_rank": 3,
+     "_prev": null
+    },
+    {
+     "key": "2021",
+     "name": "2021",
+     "papers": 2877212,
+     "oa": 1797510,
+     "share": 62.5,
+     "year": "2021",
+     "_rank": 4,
+     "_prev": null
+    },
+    {
+     "key": "2022",
+     "name": "2022",
+     "papers": 2874036,
+     "oa": 1884069,
+     "share": 65.6,
+     "year": "2022",
+     "_rank": 5,
+     "_prev": null
+    },
+    {
+     "key": "2023",
+     "name": "2023",
+     "papers": 2882011,
+     "oa": 1955888,
+     "share": 67.9,
+     "year": "2023",
+     "_rank": 6,
+     "_prev": null
+    },
+    {
+     "key": "2024",
+     "name": "2024",
+     "papers": 3132017,
+     "oa": 2096371,
+     "share": 66.9,
+     "year": "2024",
+     "_rank": 7,
+     "_prev": null
+    }
+   ],
+   "minRows": 4,
+   "sort": {
+    "key": "year",
+    "dir": 1
+   },
+   "hasPrev": false
+  }
+ ]
+}

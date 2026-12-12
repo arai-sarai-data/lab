@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T08:19:24.367Z",
+ "at": "2026-12-12T08:25:56.301Z",
  "sites": {
   "research-trend": {
    "ok": true,
@@ -52,6 +52,14 @@
     }
    ],
    "collectedAt": "2026-12-07T01:48:43.654Z"
+  },
+  "funder-open": {
+   "ok": true,
+   "score": 100,
+   "errors": 0,
+   "warns": 0,
+   "findings": [],
+   "collectedAt": "2026-12-12T08:22:15.299Z"
   }
  }
 }
