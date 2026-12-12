@@ -1,6 +1,6 @@
 {
  "collectedAt": "2026-12-12T08:22:15.299Z",
- "builtAt": "2026-12-12T08:25:56.463Z",
+ "builtAt": "2026-12-12T08:28:57.209Z",
  "period": {
   "ja": "2024年に出版された主要誌の論文",
   "en": "Core-journal articles published in 2024",
@@ -12,7 +12,8 @@
   "world": 66.9,
   "papers": 3132017,
   "oaPapers": 2096371,
-  "funders": 116
+  "funders": 116,
+  "capMin": 0
  },
  "headlines": {
   "ja": [
