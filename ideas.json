@@ -1,188 +1,208 @@
 {
-  "scoring": "score = 新規性(1-5) × 意外性(1-5) × 取りやすさ(1-5) × 社会的意味(1-5)。成長担当が毎週見直す。",
-  "ideas": [
-    {
-      "id": "research-trend",
-      "status": "live",
-      "title": "いま伸びている研究、消えていく研究",
-      "sources": [
-        "OpenAlex"
-      ]
-    },
-    {
-      "id": "research-value",
-      "status": "live",
-      "title": "研究のコスパ 世界ランキング",
-      "sources": [
-        "OpenAlex",
-        "World Bank"
-      ]
-    },
-    {
-      "id": "hidden-trials",
-      "status": "live",
-      "score": 400,
-      "title": "終わったのに結果を出さない臨床試験（スポンサー別・国別）",
-      "sources": [
-        "ClinicalTrials.gov API v2（キー不要）"
-      ],
-      "angle": "完了から1年以上たっても結果を登録していない試験の割合を、製薬会社・大学・国ごとに順位づけ。",
-      "note": "2026-11-30 公開。米国内に施設がある第2〜4相の完了試験に限定（FDAAA の対象に近い条件で公平に比べる）。"
-    },
-    {
-      "id": "retractions",
-      "status": "live",
-      "score": 320,
-      "title": "撤回論文の多い国・出版社・分野",
-      "sources": [
-        "Crossref（Retraction Watch データ, キー不要）",
-        "OpenAlex"
-      ],
-      "angle": "論文1万本あたりの撤回数。撤回までにかかった年数も。"
-    },
-    {
-      "id": "burden-vs-research",
-      "status": "todo",
-      "score": 300,
-      "title": "病気の重さと研究の量のずれ",
-      "sources": [
-        "WHO GHO API（キー不要）",
-        "OpenAlex"
-      ],
-      "angle": "死亡・障害の多さに比べて研究されていない病気の順位。"
-    },
-    {
-      "id": "funder-open",
-      "status": "todo",
-      "score": 240,
-      "title": "税金で行われた研究、無料で読める割合（資金提供機関別）",
-      "sources": [
-        "OpenAlex funders",
-        "Crossref"
-      ],
-      "angle": "公的資金の論文が有料の壁の向こうにある割合を、各国の資金提供機関ごとに。"
-    },
-    {
-      "id": "paper-patent-gap",
-      "status": "needs_key",
-      "score": 280,
-      "title": "論文は強いのに特許にならない国・分野",
-      "sources": [
-        "OpenAlex",
-        "PatentsView（無料キー）"
-      ],
-      "angle": "論文数シェアと特許数シェアの差。キー（PATENTSVIEW_API_KEY）が登録されたら着手。"
-    },
-    {
-      "id": "ai-share",
-      "status": "todo",
-      "score": 220,
-      "title": "AI論文の国別シェアの推移",
-      "sources": [
-        "arXiv API（キー不要）",
-        "OpenAlex"
-      ],
-      "angle": "毎週の新着AI論文の国別シェア。日本の順位の推移。"
-    },
-    {
-      "id": "species-attention",
-      "status": "todo",
-      "score": 180,
-      "title": "絶滅危惧種と研究されている量",
-      "sources": [
-        "GBIF（キー不要）",
-        "OpenAlex"
-      ],
-      "angle": "目立つ動物ばかり研究されていないか。"
-    },
-    {
-      "id": "nobel-pipeline",
-      "status": "todo",
-      "score": 160,
-      "title": "ノーベル賞受賞者が育った国と、いま働く国",
-      "sources": [
-        "Wikidata（キー不要）"
-      ],
-      "angle": "頭脳流出の収支。10月の発表時期に合わせて出す。"
-    },
-    {
-      "id": "industry-papers",
-      "status": "todo",
-      "score": 300,
-      "title": "企業が書く論文の割合 国別ランキング（研究は大学か企業か）",
-      "sources": [
-        "OpenAlex（institutions.type:company）",
-        "World Bank"
-      ],
-      "angle": "各国の論文のうち企業の研究者が著者に入る割合。日本の企業研究の存在感と推移。"
-    },
-    {
-      "id": "pandemic-afterlife",
-      "status": "todo",
-      "score": 260,
-      "title": "パンデミック後に消えた研究・残った研究",
-      "sources": [
-        "OpenAlex"
-      ],
-      "angle": "2020〜2022年に急増したテーマのその後。一過性のブームと定着した分野を分ける。"
-    },
-    {
-      "id": "trial-results-vs-papers",
-      "status": "todo",
-      "score": 320,
-      "title": "試験は終わった、結果はどこへ？（登録簿と論文の照合）",
-      "sources": [
-        "ClinicalTrials.gov API v2（キー不要）",
-        "OpenAlex（NCT番号の全文検索）"
-      ],
-      "angle": "完了した試験のうち、登録簿にも論文にも結果が無い割合。登録簿だけ・論文だけの割合も実施者別に。"
-    },
-    {
-      "id": "trial-geography",
-      "status": "todo",
-      "score": 240,
-      "title": "新薬の治験はどの国で行われているか（人口あたり）",
-      "sources": [
-        "ClinicalTrials.gov API v2（キー不要）",
-        "World Bank"
-      ],
-      "angle": "第3相試験の実施施設がある国を人口100万人あたりで順位づけ。日本は治験の空白地帯か（ドラッグ・ロス）。"
-    },
-    {
-      "id": "fda-warning-vs-trials",
-      "status": "todo",
-      "score": 200,
-      "title": "FDAに警告された会社と試験の結果登録",
-      "sources": [
-        "openFDA（キー不要）",
-        "ClinicalTrials.gov API v2"
-      ],
-      "angle": "openFDA の回収・警告の件数と、結果登録の遅れの関係を企業ごとに並べる。"
-    },
-    {
-      "id": "retraction-speed",
-      "status": "todo",
-      "score": 280,
-      "title": "撤回までにかかった年数 出版社・国ごと",
-      "sources": [
-        "Crossref（Retraction Watch データ, キー不要）"
-      ],
-      "angle": "問題が見つかってから撤回されるまでの遅さ。遅い出版社ほど誤った論文が引用され続ける。"
-    },
-    {
-      "id": "citing-retracted",
-      "status": "todo",
-      "score": 260,
-      "title": "撤回後も引用され続ける論文",
-      "sources": [
-        "OpenAlex（cites: と is_retracted）"
-      ],
-      "angle": "撤回された論文を撤回後に引用した論文の数を分野・国ごとに。"
-    }
-  ],
-  "improvements": [
-    "伸びている研究：テーマ名（英語）を日本語・中国語・韓国語・スペイン語に訳して表示する（訳語表を data に持つ）",
-    "研究のコスパ：共著を分数で数える方式（fractional counting）の列を併記して、小国に有利なゆがみを示す",
-    "各ランキングのシェア画像（OGP）を自動生成する"
-  ]
+ "scoring": "score = 新規性(1-5) × 意外性(1-5) × 取りやすさ(1-5) × 社会的意味(1-5)。成長担当が毎週見直す。",
+ "ideas": [
+  {
+   "id": "research-trend",
+   "status": "live",
+   "title": "いま伸びている研究、消えていく研究",
+   "sources": [
+    "OpenAlex"
+   ]
+  },
+  {
+   "id": "research-value",
+   "status": "live",
+   "title": "研究のコスパ 世界ランキング",
+   "sources": [
+    "OpenAlex",
+    "World Bank"
+   ]
+  },
+  {
+   "id": "hidden-trials",
+   "status": "live",
+   "score": 400,
+   "title": "終わったのに結果を出さない臨床試験（スポンサー別・国別）",
+   "sources": [
+    "ClinicalTrials.gov API v2（キー不要）"
+   ],
+   "angle": "完了から1年以上たっても結果を登録していない試験の割合を、製薬会社・大学・国ごとに順位づけ。",
+   "note": "2026-11-30 公開。米国内に施設がある第2〜4相の完了試験に限定（FDAAA の対象に近い条件で公平に比べる）。"
+  },
+  {
+   "id": "retractions",
+   "status": "live",
+   "score": 320,
+   "title": "撤回論文の多い国・出版社・分野",
+   "sources": [
+    "Crossref（Retraction Watch データ, キー不要）",
+    "OpenAlex"
+   ],
+   "angle": "論文1万本あたりの撤回数。撤回までにかかった年数も。"
+  },
+  {
+   "id": "burden-vs-research",
+   "status": "todo",
+   "score": 300,
+   "title": "病気の重さと研究の量のずれ",
+   "sources": [
+    "WHO GHO API（キー不要）",
+    "OpenAlex"
+   ],
+   "angle": "死亡・障害の多さに比べて研究されていない病気の順位。"
+  },
+  {
+   "id": "funder-open",
+   "status": "live",
+   "score": 240,
+   "title": "税金で行われた研究、無料で読める割合（資金提供機関別）",
+   "sources": [
+    "OpenAlex funders",
+    "Crossref"
+   ],
+   "angle": "公的資金の論文が有料の壁の向こうにある割合を、各国の資金提供機関ごとに。"
+  },
+  {
+   "id": "paper-patent-gap",
+   "status": "needs_key",
+   "score": 280,
+   "title": "論文は強いのに特許にならない国・分野",
+   "sources": [
+    "OpenAlex",
+    "PatentsView（無料キー）"
+   ],
+   "angle": "論文数シェアと特許数シェアの差。キー（PATENTSVIEW_API_KEY）が登録されたら着手。"
+  },
+  {
+   "id": "ai-share",
+   "status": "todo",
+   "score": 220,
+   "title": "AI論文の国別シェアの推移",
+   "sources": [
+    "arXiv API（キー不要）",
+    "OpenAlex"
+   ],
+   "angle": "毎週の新着AI論文の国別シェア。日本の順位の推移。"
+  },
+  {
+   "id": "species-attention",
+   "status": "todo",
+   "score": 180,
+   "title": "絶滅危惧種と研究されている量",
+   "sources": [
+    "GBIF（キー不要）",
+    "OpenAlex"
+   ],
+   "angle": "目立つ動物ばかり研究されていないか。"
+  },
+  {
+   "id": "nobel-pipeline",
+   "status": "todo",
+   "score": 160,
+   "title": "ノーベル賞受賞者が育った国と、いま働く国",
+   "sources": [
+    "Wikidata（キー不要）"
+   ],
+   "angle": "頭脳流出の収支。10月の発表時期に合わせて出す。"
+  },
+  {
+   "id": "industry-papers",
+   "status": "todo",
+   "score": 300,
+   "title": "企業が書く論文の割合 国別ランキング（研究は大学か企業か）",
+   "sources": [
+    "OpenAlex（institutions.type:company）",
+    "World Bank"
+   ],
+   "angle": "各国の論文のうち企業の研究者が著者に入る割合。日本の企業研究の存在感と推移。"
+  },
+  {
+   "id": "pandemic-afterlife",
+   "status": "todo",
+   "score": 260,
+   "title": "パンデミック後に消えた研究・残った研究",
+   "sources": [
+    "OpenAlex"
+   ],
+   "angle": "2020〜2022年に急増したテーマのその後。一過性のブームと定着した分野を分ける。"
+  },
+  {
+   "id": "trial-results-vs-papers",
+   "status": "todo",
+   "score": 320,
+   "title": "試験は終わった、結果はどこへ？（登録簿と論文の照合）",
+   "sources": [
+    "ClinicalTrials.gov API v2（キー不要）",
+    "OpenAlex（NCT番号の全文検索）"
+   ],
+   "angle": "完了した試験のうち、登録簿にも論文にも結果が無い割合。登録簿だけ・論文だけの割合も実施者別に。"
+  },
+  {
+   "id": "trial-geography",
+   "status": "todo",
+   "score": 240,
+   "title": "新薬の治験はどの国で行われているか（人口あたり）",
+   "sources": [
+    "ClinicalTrials.gov API v2（キー不要）",
+    "World Bank"
+   ],
+   "angle": "第3相試験の実施施設がある国を人口100万人あたりで順位づけ。日本は治験の空白地帯か（ドラッグ・ロス）。"
+  },
+  {
+   "id": "fda-warning-vs-trials",
+   "status": "todo",
+   "score": 200,
+   "title": "FDAに警告された会社と試験の結果登録",
+   "sources": [
+    "openFDA（キー不要）",
+    "ClinicalTrials.gov API v2"
+   ],
+   "angle": "openFDA の回収・警告の件数と、結果登録の遅れの関係を企業ごとに並べる。"
+  },
+  {
+   "id": "retraction-speed",
+   "status": "todo",
+   "score": 280,
+   "title": "撤回までにかかった年数 出版社・国ごと",
+   "sources": [
+    "Crossref（Retraction Watch データ, キー不要）"
+   ],
+   "angle": "問題が見つかってから撤回されるまでの遅さ。遅い出版社ほど誤った論文が引用され続ける。"
+  },
+  {
+   "id": "citing-retracted",
+   "status": "todo",
+   "score": 260,
+   "title": "撤回後も引用され続ける論文",
+   "sources": [
+    "OpenAlex（cites: と is_retracted）"
+   ],
+   "angle": "撤回された論文を撤回後に引用した論文の数を分野・国ごとに。"
+  },
+  {
+   "id": "apc-paid",
+   "status": "todo",
+   "score": 230,
+   "title": "論文の掲載料（APC）を最も払っている国・機関",
+   "sources": [
+    "OpenAlex（apc_paid）"
+   ],
+   "angle": "無料で読めるようにするために払われた掲載料の総額と1本あたりを、国・出版社別に。"
+  },
+  {
+   "id": "oa-gap-green",
+   "status": "todo",
+   "score": 200,
+   "title": "出版社では有料、でも別の場所で無料（グリーンOA）の国別割合",
+   "sources": [
+    "OpenAlex（best_oa_location）"
+   ],
+   "angle": "論文の無料公開が出版社経由か、リポジトリ経由かの国別の違い。"
+  }
+ ],
+ "improvements": [
+  "伸びている研究：テーマ名（英語）を日本語・中国語・韓国語・スペイン語に訳して表示する（訳語表を data に持つ）",
+  "研究のコスパ：共著を分数で数える方式（fractional counting）の列を併記して、小国に有利なゆがみを示す",
+  "各ランキングのシェア画像（OGP）を自動生成する"
+ ]
 }
