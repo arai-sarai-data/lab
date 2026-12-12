@@ -1,6 +1,6 @@
 // サイト：税金などで行われた研究は、無料で読めるか（資金提供機関別のオープンアクセス率、OpenAlex）
 // 注意：OpenAlex は絞り込みを重ねすぎると黙って無視する。ここでは「4条件以内の絞り込み＋group_by」で数え、割合は割り算で出す。
-import { oaGroupAll, oaShort, round, log } from '../lib.mjs';
+import { getJSON, oaGroupAll, oaCount, oaShort, round, log, sleep, MAILTO } from '../lib.mjs';
 
 const L = (ja, en, zh, ko, es) => ({ ja, en, zh, ko, es });
 const MIN_PAPERS = 3000;   // 順位に入れる最低の論文数（少ないと割合が大きく動く）
@@ -42,17 +42,34 @@ export async function collect() {
     r.capped = !!g.capped; r.minCount = g.minCount || 0;
     return r;
   };
-  log('funders'); const fAll = await grp(BASE, 'funders.id'), fOa = await grp(OA, 'funders.id');
+  // 資金提供機関は件数の多い順に先頭200件だけを取る（キーありのページ送りはキー順で、途中で打ち切ると大手が漏れる）
+  const top200 = async (f, by) => {
+    const q = new URLSearchParams({ filter: f, group_by: by, per_page: '200', mailto: MAILTO });
+    if (process.env.OPENALEX_API_KEY) q.set('api_key', process.env.OPENALEX_API_KEY);
+    const j = await getJSON(`https://api.openalex.org/works?${q}`);
+    const g = (j.group_by || []).filter(x => x.key && x.key !== 'unknown');
+    const r = g.map(x => ({ key: oaShort(x.key), name: x.key_display_name, count: x.count }));
+    r.capMin = g.length >= 200 ? Math.min(...g.map(x => x.count)) : 0;
+    return r;
+  };
+  log('funders'); const fAll = await top200(BASE, 'funders.id'), fOa = await top200(OA, 'funders.id');
+  const fCapMin = fAll.capMin;   // 200件で切れたとき、取れていない機関の論文数はこれ以下
+  const have = new Set(fOa.map(x => x.key));
+  for (const x of fAll.filter(x => x.count >= MIN_PAPERS && !have.has(x.key))) {   // 無料側の上位200に入らなかった機関は1件ずつ数える
+    log('oa count', x.name);
+    fOa.push({ key: x.key, name: x.name, count: await oaCount(`${OA},funders.id:${x.key}`) });
+    await sleep(120);
+  }
   // 世界全体の推移（資金提供機関は問わない）
   const YA = Y - 6, BY = `publication_year:${YA}-${Y},type:article,primary_location.source.is_core:true`;
   log('years'); const yAll = await grp(BY, 'publication_year'), yOa = await grp(BY + ',is_oa:true', 'publication_year');
-  return { Y, YA, fAll, fOa, yAll, yOa };
+  return { Y, YA, fAll, fOa, fCapMin, yAll, yOa };
 }
 
-// 全体の数と無料の数をつなぐ。上限で切れていて無料側に出てこないものは、数がわからないので落とす
+// 全体の数と無料の数をつなぐ
 function join(all, oa, min) {
   const o = Object.fromEntries(oa.map(x => [x.key, x.count]));
-  return all.filter(x => x.count >= min && (x.key in o || !oa.capped)).map(x => ({ key: x.key, name: x.name, papers: x.count, oa: o[x.key] || 0, share: round((o[x.key] || 0) / x.count * 100, 1) }));
+  return all.filter(x => x.count >= min).map(x => ({ key: x.key, name: x.name, papers: x.count, oa: o[x.key] || 0, share: round((o[x.key] || 0) / x.count * 100, 1) }));
 }
 
 export function build(raw) {
@@ -69,7 +86,7 @@ export function build(raw) {
   const cFund = { key: 'name', type: 'text', link: 'url', label: L('資金提供機関', 'Funder', '资助机构', '연구비 지원 기관', 'Financiador') };
   return {
     period: L(`${raw.Y}年に出版された主要誌の論文`, `Core-journal articles published in ${raw.Y}`, `${raw.Y}年出版的主要期刊论文`, `${raw.Y}년 출판된 주요 학술지 논문`, `Artículos de revistas principales publicados en ${raw.Y}`),
-    stats: { world, papers: tot?.count || 0, oaPapers: totOa?.count || 0, funders: funders.length },
+    stats: { world, papers: tot?.count || 0, oaPapers: totOa?.count || 0, funders: funders.length, capMin: raw.fCapMin || 0 },
     views: [
       { id: 'closed', title: L('無料で読める割合が低い資金提供機関', 'Funders with the lowest free-to-read share', '可免费阅读比例低的资助机构', '무료 열람 비율이 낮은 연구비 지원 기관', 'Financiadores con menor proporción gratuita'),
         desc: d(L(`論文が${MIN_PAPERS}本以上ある機関を、無料で読める割合の低い順に。`, `Funders with ${MIN_PAPERS}+ papers, lowest free-to-read share first.`, `论文${MIN_PAPERS}篇以上的机构，按可免费阅读比例由低到高。`, `논문 ${MIN_PAPERS}편 이상 기관을 무료 열람 비율이 낮은 순으로.`, `Financiadores con ${MIN_PAPERS}+ artículos, de menor a mayor proporción gratuita.`), avg),
@@ -87,6 +104,7 @@ export function build(raw) {
 export function selfCheck(out, add) {
   const s = out.stats;
   if (!(s.papers > 500000)) add('error', `対象の論文が ${s.papers} 本しかない。絞り込みの不具合を疑う`);
+  if (s.capMin >= MIN_PAPERS) add('error', `機関の一覧が200件で切れていて、${MIN_PAPERS}本以上の機関が漏れている可能性（取れた最小は${s.capMin}本）`);
   if (!(s.world > 25 && s.world < 90)) add('error', `全体の無料で読める割合 ${s.world}% はありえない値`);
   const f = out.views.find(v => v.id === 'closed').rows;
   if (f.length < 30) add('error', `資金提供機関の行が ${f.length} 行しかない`);
@@ -142,5 +160,5 @@ export async function mock() {
   const Y = new Date().getUTCFullYear() - 2, yAll = [], yOa = [];
   for (let y = Y - 6; y <= Y; y++) { const n = 2500000 + (y - Y) * 40000; yAll.push({ key: String(y), name: String(y), count: n }); yOa.push({ key: String(y), name: String(y), count: n * (0.5 + (y - Y + 6) * 0.01) | 0 }); }
   yAll.capped = yOa.capped = false;
-  return { Y, YA: Y - 6, fAll, fOa, yAll, yOa };
+  return { Y, YA: Y - 6, fAll, fOa, fCapMin: 0, yAll, yOa };
 }
