@@ -4,7 +4,6 @@ import { oaGroupAll, oaShort, round, log } from '../lib.mjs';
 
 const L = (ja, en, zh, ko, es) => ({ ja, en, zh, ko, es });
 const MIN_PAPERS = 3000;   // 順位に入れる最低の論文数（少ないと割合が大きく動く）
-const MIN_COUNTRY = 5000;  // 資金提供機関の国別に入れる最低の論文数
 
 // 日本の資金提供機関（行を強調表示するため。OpenAlex の表示名の前方一致）
 const JP_FUNDERS = [/^Japan /, /^Ministry of (Education|Health|Economy|Agriculture|the Environment|Internal Affairs).*Japan/i, /^Ministry of Education, Culture, Sports, Science/, /^New Energy and Industrial Technology/, /^RIKEN/i, /^Moonshot/, /^Core Research for Evolutional/, /^Strategic Innovation Promotion/, /^Cross-ministerial/, /Japan$/];
@@ -44,11 +43,10 @@ export async function collect() {
     return r;
   };
   log('funders'); const fAll = await grp(BASE, 'funders.id'), fOa = await grp(OA, 'funders.id');
-  log('funder countries'); const cAll = await grp(BASE, 'funders.country_code'), cOa = await grp(OA, 'funders.country_code');
   // 世界全体の推移（資金提供機関は問わない）
   const YA = Y - 6, BY = `publication_year:${YA}-${Y},type:article,primary_location.source.is_core:true`;
   log('years'); const yAll = await grp(BY, 'publication_year'), yOa = await grp(BY + ',is_oa:true', 'publication_year');
-  return { Y, YA, fAll, fOa, cAll, cOa, yAll, yOa };
+  return { Y, YA, fAll, fOa, yAll, yOa };
 }
 
 // 全体の数と無料の数をつなぐ。上限で切れていて無料側に出てこないものは、数がわからないので落とす
@@ -61,7 +59,6 @@ export function build(raw) {
   const tot = raw.yAll.find(x => String(x.key) === String(raw.Y)), totOa = raw.yOa.find(x => String(x.key) === String(raw.Y));
   const world = round((totOa?.count || 0) / (tot?.count || 1) * 100, 1);
   const funders = join(raw.fAll, raw.fOa, MIN_PAPERS).map(r => ({ ...r, url: `https://openalex.org/funders/${r.key}`, ...(isJP(r.name) ? { country: 'JP' } : {}) }));
-  const countries = join(raw.cAll, raw.cOa, MIN_COUNTRY).map(r => ({ ...r, country: r.key.toUpperCase() }));
   const years = join(raw.yAll, raw.yOa, 1).map(r => ({ ...r, year: String(r.key) }));
 
   const cN = { key: 'papers', type: 'num', noOutlier: true, label: L(`論文数（${raw.Y}年）`, `Papers (${raw.Y})`, `论文数（${raw.Y}年）`, `논문 수(${raw.Y}년)`, `Artículos (${raw.Y})`) };
@@ -80,9 +77,6 @@ export function build(raw) {
       { id: 'open', title: L('無料で読める割合が高い資金提供機関', 'Funders with the highest free-to-read share', '可免费阅读比例高的资助机构', '무료 열람 비율이 높은 연구비 지원 기관', 'Financiadores con mayor proporción gratuita'),
         desc: d(L(`論文が${MIN_PAPERS}本以上ある機関を、無料で読める割合の高い順に。`, `Funders with ${MIN_PAPERS}+ papers, highest free-to-read share first.`, `论文${MIN_PAPERS}篇以上的机构，按可免费阅读比例由高到低。`, `논문 ${MIN_PAPERS}편 이상 기관을 무료 열람 비율이 높은 순으로.`, `Financiadores con ${MIN_PAPERS}+ artículos, de mayor a menor proporción gratuita.`), avg),
         columns: [cFund, cS, cO, cN], rows: funders.map(r => ({ ...r })), sort: { key: 'share', dir: -1 }, highlight: 'JP' },
-      { id: 'countries', title: L('資金提供機関の国別', 'By the funder’s country', '按资助机构所在国家', '연구비 지원 기관의 나라별', 'Por país del financiador'),
-        desc: d(L('その国の機関が研究費を出した論文のうち、無料で読める割合。', 'Among papers funded by organizations based in each country, the share that is free to read.', '该国机构资助的论文中可免费阅读的比例。', '해당 나라 기관이 연구비를 낸 논문 중 무료로 읽을 수 있는 비율.', 'De los artículos financiados por organizaciones de cada país, la proporción de lectura gratuita.'), avg),
-        columns: [{ key: 'country', type: 'country', label: L('国・地域', 'Country', '国家/地区', '국가·지역', 'País') }, cS, cO, cN], rows: countries, sort: { key: 'share', dir: -1 }, highlight: 'JP' },
       { id: 'years', title: L('世界全体の推移', 'Worldwide trend', '全球趋势', '세계 전체 추이', 'Tendencia mundial'),
         desc: L('主要誌の論文のうち、無料で読める割合の年ごとの変化（資金提供機関は問わない）。新しい年は、あとから無料公開されて数字が上がることがある。', 'Share of core-journal papers that are free to read, by year (any funder or none). Recent years can still rise as papers are made free later.', '主要期刊论文中可免费阅读比例的逐年变化（不区分资助机构）。较新年份的数字可能因日后开放而上升。', '주요 학술지 논문 중 무료로 읽을 수 있는 비율의 연도별 변화(기관 무관). 최근 연도는 나중에 무료 공개되며 오를 수 있습니다.', 'Proporción de artículos de revistas principales de lectura gratuita, por año (con o sin financiador). Los años recientes aún pueden subir.'),
         columns: [{ key: 'year', type: 'text', label: L('出版年', 'Year', '出版年', '출판 연도', 'Año') }, cS, cO, cN], rows: years, minRows: 4, sort: { key: 'year', dir: 1 } },
@@ -145,11 +139,8 @@ export async function mock() {
   const fAll = [], fOa = [];
   names.forEach((n, i) => { const c = r(3000, 400000) / (1 + i / 5), o = Math.floor(c * (0.3 + Math.random() * 0.6)); fAll.push({ key: 'F' + i, name: n, count: Math.floor(c) }); fOa.push({ key: 'F' + i, name: n, count: o }); });
   fAll.capped = fOa.capped = false;
-  const cc = ['cn', 'us', 'jp', 'de', 'gb', 'kr', 'br', 'fr', 'it', 'au'];
-  const cAll = cc.map((k, i) => ({ key: k, name: k, count: r(20000, 500000) / (1 + i / 3) | 0 })), cOa = cAll.map(x => ({ ...x, count: x.count * 0.55 | 0 }));
-  cAll.capped = cOa.capped = false;
   const Y = new Date().getUTCFullYear() - 2, yAll = [], yOa = [];
   for (let y = Y - 6; y <= Y; y++) { const n = 2500000 + (y - Y) * 40000; yAll.push({ key: String(y), name: String(y), count: n }); yOa.push({ key: String(y), name: String(y), count: n * (0.5 + (y - Y + 6) * 0.01) | 0 }); }
   yAll.capped = yOa.capped = false;
-  return { Y, YA: Y - 6, fAll, fOa, cAll, cOa, yAll, yOa };
+  return { Y, YA: Y - 6, fAll, fOa, yAll, yOa };
 }
