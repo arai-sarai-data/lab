@@ -1,0 +1,6279 @@
+{
+ "collectedAt": "2026-12-14T05:26:24.232Z",
+ "dataVersion": 1,
+ "raw": {
+  "from": "2019-12-14",
+  "to": "2024-12-14",
+  "total": 18742,
+  "all": {
+   "n": 18742,
+   "reg": 8809,
+   "pap": 7844,
+   "none": 6373
+  },
+  "sponsors": {
+   "Novo Nordisk A/S": {
+    "n": 78,
+    "reg": 72,
+    "pap": 59,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Novartis Pharmaceuticals": {
+    "n": 204,
+    "reg": 196,
+    "pap": 114,
+    "none": 4,
+    "cls": "INDUSTRY"
+   },
+   "University of Maryland, Baltimore": {
+    "n": 32,
+    "reg": 27,
+    "pap": 11,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Latin American Cooperative Oncology Group": {
+    "n": 6,
+    "reg": 0,
+    "pap": 1,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Janssen Vaccines & Prevention B.V.": {
+    "n": 25,
+    "reg": 24,
+    "pap": 17,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Assistance Publique - Hôpitaux de Paris": {
+    "n": 104,
+    "reg": 3,
+    "pap": 63,
+    "none": 41,
+    "cls": "OTHER"
+   },
+   "Nourhan M.Aly": {
+    "n": 7,
+    "reg": 0,
+    "pap": 2,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Masonic Cancer Center, University of Minnesota": {
+    "n": 28,
+    "reg": 26,
+    "pap": 5,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "AbbVie": {
+    "n": 128,
+    "reg": 114,
+    "pap": 71,
+    "none": 11,
+    "cls": "INDUSTRY"
+   },
+   "Universidade Federal do Piauí": {
+    "n": 5,
+    "reg": 0,
+    "pap": 0,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Bayer": {
+    "n": 62,
+    "reg": 51,
+    "pap": 34,
+    "none": 5,
+    "cls": "INDUSTRY"
+   },
+   "Mansoura University": {
+    "n": 31,
+    "reg": 1,
+    "pap": 10,
+    "none": 21,
+    "cls": "OTHER"
+   },
+   "Jonsson Comprehensive Cancer Center": {
+    "n": 11,
+    "reg": 1,
+    "pap": 4,
+    "none": 6,
+    "cls": "OTHER"
+   },
+   "Hospital Clinic of Barcelona": {
+    "n": 7,
+    "reg": 1,
+    "pap": 3,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "New York Medical College": {
+    "n": 7,
+    "reg": 0,
+    "pap": 2,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "GlaxoSmithKline": {
+    "n": 110,
+    "reg": 110,
+    "pap": 64,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "AstraZeneca": {
+    "n": 124,
+    "reg": 123,
+    "pap": 76,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Mayo Clinic": {
+    "n": 107,
+    "reg": 101,
+    "pap": 32,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Research Insight LLC": {
+    "n": 6,
+    "reg": 0,
+    "pap": 1,
+    "none": 5,
+    "cls": "INDUSTRY"
+   },
+   "National Cancer Institute (NCI)": {
+    "n": 125,
+    "reg": 122,
+    "pap": 56,
+    "none": 2,
+    "cls": "NIH"
+   },
+   "The First Affiliated Hospital of Soochow University": {
+    "n": 13,
+    "reg": 1,
+    "pap": 3,
+    "none": 9,
+    "cls": "OTHER"
+   },
+   "Palvella Therapeutics, Inc.": {
+    "n": 5,
+    "reg": 1,
+    "pap": 1,
+    "none": 4,
+    "cls": "INDUSTRY"
+   },
+   "Ciusss de L'Est de l'Île de Montréal": {
+    "n": 6,
+    "reg": 0,
+    "pap": 5,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Ottawa Hospital Research Institute": {
+    "n": 25,
+    "reg": 4,
+    "pap": 12,
+    "none": 13,
+    "cls": "OTHER"
+   },
+   "Peking University People's Hospital": {
+    "n": 15,
+    "reg": 0,
+    "pap": 7,
+    "none": 8,
+    "cls": "OTHER"
+   },
+   "Hospital for Special Surgery, New York": {
+    "n": 15,
+    "reg": 14,
+    "pap": 2,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Sanofi": {
+    "n": 74,
+    "reg": 54,
+    "pap": 44,
+    "none": 8,
+    "cls": "INDUSTRY"
+   },
+   "The University of Texas Health Science Center, Houston": {
+    "n": 35,
+    "reg": 34,
+    "pap": 15,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "University of Zurich": {
+    "n": 17,
+    "reg": 0,
+    "pap": 13,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "CSL Behring": {
+    "n": 12,
+    "reg": 12,
+    "pap": 8,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Liverpool School of Tropical Medicine": {
+    "n": 6,
+    "reg": 0,
+    "pap": 6,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "University of Arizona": {
+    "n": 12,
+    "reg": 9,
+    "pap": 5,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Indiana University": {
+    "n": 32,
+    "reg": 31,
+    "pap": 13,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "University Hospital Heidelberg": {
+    "n": 5,
+    "reg": 0,
+    "pap": 2,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Centers for Disease Control and Prevention": {
+    "n": 11,
+    "reg": 6,
+    "pap": 8,
+    "none": 2,
+    "cls": "FED"
+   },
+   "Beni-Suef University": {
+    "n": 23,
+    "reg": 0,
+    "pap": 1,
+    "none": 22,
+    "cls": "OTHER"
+   },
+   "Icahn School of Medicine at Mount Sinai": {
+    "n": 29,
+    "reg": 25,
+    "pap": 7,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "University of Oklahoma": {
+    "n": 8,
+    "reg": 7,
+    "pap": 3,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Albert Einstein College of Medicine": {
+    "n": 6,
+    "reg": 5,
+    "pap": 0,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Mario Negri Institute for Pharmacological Research": {
+    "n": 11,
+    "reg": 3,
+    "pap": 6,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Poznan University of Physical Education": {
+    "n": 5,
+    "reg": 0,
+    "pap": 5,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Cancer Institute and Hospital, Chinese Academy of Medical Sciences": {
+    "n": 8,
+    "reg": 0,
+    "pap": 2,
+    "none": 6,
+    "cls": "OTHER"
+   },
+   "Hoffmann-La Roche": {
+    "n": 123,
+    "reg": 110,
+    "pap": 87,
+    "none": 8,
+    "cls": "INDUSTRY"
+   },
+   "Assiut University": {
+    "n": 76,
+    "reg": 1,
+    "pap": 14,
+    "none": 61,
+    "cls": "OTHER"
+   },
+   "Vanderbilt University Medical Center": {
+    "n": 39,
+    "reg": 35,
+    "pap": 17,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Centre hospitalier de l'Université de Montréal (CHUM)": {
+    "n": 6,
+    "reg": 0,
+    "pap": 3,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Karyopharm Therapeutics Inc": {
+    "n": 6,
+    "reg": 4,
+    "pap": 3,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Institut de Recherches Internationales Servier": {
+    "n": 8,
+    "reg": 5,
+    "pap": 1,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Regeneron Pharmaceuticals": {
+    "n": 43,
+    "reg": 43,
+    "pap": 28,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Karuna Therapeutics, Inc., a Bristol Myers Squibb company": {
+    "n": 5,
+    "reg": 5,
+    "pap": 2,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Eli Lilly and Company": {
+    "n": 123,
+    "reg": 122,
+    "pap": 94,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Pfizer": {
+    "n": 146,
+    "reg": 146,
+    "pap": 108,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "University of Miami": {
+    "n": 31,
+    "reg": 29,
+    "pap": 7,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Baxalta now part of Shire": {
+    "n": 12,
+    "reg": 12,
+    "pap": 5,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Hasanuddin University": {
+    "n": 7,
+    "reg": 0,
+    "pap": 0,
+    "none": 7,
+    "cls": "OTHER"
+   },
+   "Bristol-Myers Squibb": {
+    "n": 106,
+    "reg": 104,
+    "pap": 61,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Ohio State University": {
+    "n": 11,
+    "reg": 11,
+    "pap": 6,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Hospices Civils de Lyon": {
+    "n": 24,
+    "reg": 0,
+    "pap": 16,
+    "none": 8,
+    "cls": "OTHER"
+   },
+   "London Health Sciences Centre Research Institute OR Lawson Research Institute of St. Joseph's": {
+    "n": 11,
+    "reg": 0,
+    "pap": 6,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "University of Oulu": {
+    "n": 6,
+    "reg": 0,
+    "pap": 2,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Merck Sharp & Dohme LLC": {
+    "n": 155,
+    "reg": 155,
+    "pap": 129,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Cairo University": {
+    "n": 89,
+    "reg": 1,
+    "pap": 15,
+    "none": 73,
+    "cls": "OTHER"
+   },
+   "University of Wisconsin, Madison": {
+    "n": 42,
+    "reg": 39,
+    "pap": 16,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Children's Hospital Medical Center, Cincinnati": {
+    "n": 17,
+    "reg": 16,
+    "pap": 8,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Sun Yat-sen University": {
+    "n": 63,
+    "reg": 2,
+    "pap": 31,
+    "none": 32,
+    "cls": "OTHER"
+   },
+   "University of Utah": {
+    "n": 29,
+    "reg": 23,
+    "pap": 8,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "M.D. Anderson Cancer Center": {
+    "n": 164,
+    "reg": 156,
+    "pap": 42,
+    "none": 8,
+    "cls": "OTHER"
+   },
+   "Shanghai East Hospital": {
+    "n": 6,
+    "reg": 0,
+    "pap": 3,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Northwestern University": {
+    "n": 36,
+    "reg": 28,
+    "pap": 17,
+    "none": 6,
+    "cls": "OTHER"
+   },
+   "University of Virginia": {
+    "n": 13,
+    "reg": 9,
+    "pap": 6,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Takeda": {
+    "n": 70,
+    "reg": 69,
+    "pap": 37,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Roswell Park Cancer Institute": {
+    "n": 12,
+    "reg": 12,
+    "pap": 3,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "GBG Forschungs GmbH": {
+    "n": 5,
+    "reg": 1,
+    "pap": 4,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "BioNTech SE": {
+    "n": 18,
+    "reg": 17,
+    "pap": 13,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "National Cancer Institute, Egypt": {
+    "n": 13,
+    "reg": 0,
+    "pap": 5,
+    "none": 8,
+    "cls": "OTHER"
+   },
+   "Shanghai Junshi Bioscience Co., Ltd.": {
+    "n": 22,
+    "reg": 2,
+    "pap": 11,
+    "none": 10,
+    "cls": "OTHER"
+   },
+   "The University of Texas Health Science Center at San Antonio": {
+    "n": 20,
+    "reg": 20,
+    "pap": 6,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Qilu Hospital of Shandong University": {
+    "n": 8,
+    "reg": 1,
+    "pap": 2,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "University Medical Center Groningen": {
+    "n": 16,
+    "reg": 0,
+    "pap": 8,
+    "none": 8,
+    "cls": "OTHER"
+   },
+   "Ionis Pharmaceuticals, Inc.": {
+    "n": 19,
+    "reg": 11,
+    "pap": 12,
+    "none": 4,
+    "cls": "INDUSTRY"
+   },
+   "New York State Psychiatric Institute": {
+    "n": 20,
+    "reg": 20,
+    "pap": 5,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Jiangsu Simcere Pharmaceutical Co., Ltd.": {
+    "n": 6,
+    "reg": 1,
+    "pap": 3,
+    "none": 2,
+    "cls": "INDUSTRY"
+   },
+   "Massachusetts General Hospital": {
+    "n": 71,
+    "reg": 66,
+    "pap": 29,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "McGill University": {
+    "n": 5,
+    "reg": 1,
+    "pap": 5,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Jiangsu HengRui Medicine Co., Ltd.": {
+    "n": 61,
+    "reg": 9,
+    "pap": 33,
+    "none": 27,
+    "cls": "INDUSTRY"
+   },
+   "Aldeyra Therapeutics, Inc.": {
+    "n": 19,
+    "reg": 17,
+    "pap": 3,
+    "none": 2,
+    "cls": "INDUSTRY"
+   },
+   "Ain Shams University": {
+    "n": 172,
+    "reg": 1,
+    "pap": 36,
+    "none": 136,
+    "cls": "OTHER"
+   },
+   "University Hospital, Ghent": {
+    "n": 29,
+    "reg": 5,
+    "pap": 10,
+    "none": 17,
+    "cls": "OTHER"
+   },
+   "Singapore General Hospital": {
+    "n": 6,
+    "reg": 0,
+    "pap": 0,
+    "none": 6,
+    "cls": "OTHER"
+   },
+   "RDC Clinical Pty Ltd": {
+    "n": 7,
+    "reg": 0,
+    "pap": 1,
+    "none": 6,
+    "cls": "INDUSTRY"
+   },
+   "Chong Kun Dang Pharmaceutical": {
+    "n": 18,
+    "reg": 0,
+    "pap": 4,
+    "none": 14,
+    "cls": "INDUSTRY"
+   },
+   "General Hospital of Shenyang Military Region": {
+    "n": 8,
+    "reg": 0,
+    "pap": 5,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Dana-Farber Cancer Institute": {
+    "n": 50,
+    "reg": 49,
+    "pap": 28,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "University of Monastir": {
+    "n": 10,
+    "reg": 0,
+    "pap": 2,
+    "none": 8,
+    "cls": "OTHER"
+   },
+   "Emory University": {
+    "n": 62,
+    "reg": 60,
+    "pap": 22,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "PTC Therapeutics": {
+    "n": 9,
+    "reg": 7,
+    "pap": 2,
+    "none": 2,
+    "cls": "INDUSTRY"
+   },
+   "Jazz Pharmaceuticals": {
+    "n": 13,
+    "reg": 13,
+    "pap": 9,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Oslo University Hospital": {
+    "n": 33,
+    "reg": 3,
+    "pap": 19,
+    "none": 14,
+    "cls": "OTHER"
+   },
+   "Centre Hospitalier Universitaire de Nice": {
+    "n": 12,
+    "reg": 0,
+    "pap": 5,
+    "none": 7,
+    "cls": "OTHER"
+   },
+   "University of Alabama at Birmingham": {
+    "n": 53,
+    "reg": 52,
+    "pap": 19,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Copenhagen University Hospital, Rigshospitalet": {
+    "n": 19,
+    "reg": 1,
+    "pap": 13,
+    "none": 6,
+    "cls": "OTHER"
+   },
+   "ARCAGY/ GINECO GROUP": {
+    "n": 5,
+    "reg": 0,
+    "pap": 4,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Kyntra Bio": {
+    "n": 8,
+    "reg": 5,
+    "pap": 2,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Aerie Pharmaceuticals": {
+    "n": 9,
+    "reg": 9,
+    "pap": 6,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "University of Edinburgh": {
+    "n": 10,
+    "reg": 4,
+    "pap": 5,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Beijing Tiantan Hospital": {
+    "n": 23,
+    "reg": 0,
+    "pap": 16,
+    "none": 7,
+    "cls": "OTHER"
+   },
+   "Vanda Pharmaceuticals": {
+    "n": 12,
+    "reg": 11,
+    "pap": 5,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "National Institute of Allergy and Infectious Diseases (NIAID)": {
+    "n": 107,
+    "reg": 104,
+    "pap": 67,
+    "none": 2,
+    "cls": "NIH"
+   },
+   "Sanofi Pasteur, a Sanofi Company": {
+    "n": 40,
+    "reg": 32,
+    "pap": 24,
+    "none": 6,
+    "cls": "INDUSTRY"
+   },
+   "University of California, San Diego": {
+    "n": 43,
+    "reg": 28,
+    "pap": 15,
+    "none": 9,
+    "cls": "OTHER"
+   },
+   "Axsome Therapeutics, Inc.": {
+    "n": 13,
+    "reg": 6,
+    "pap": 1,
+    "none": 7,
+    "cls": "INDUSTRY"
+   },
+   "Allergan": {
+    "n": 39,
+    "reg": 31,
+    "pap": 10,
+    "none": 8,
+    "cls": "INDUSTRY"
+   },
+   "Universitas Indonesia": {
+    "n": 29,
+    "reg": 3,
+    "pap": 6,
+    "none": 21,
+    "cls": "OTHER"
+   },
+   "IRCCS San Raffaele": {
+    "n": 7,
+    "reg": 0,
+    "pap": 0,
+    "none": 7,
+    "cls": "OTHER"
+   },
+   "Mirum Pharmaceuticals, Inc.": {
+    "n": 8,
+    "reg": 8,
+    "pap": 4,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "University of Saskatchewan": {
+    "n": 6,
+    "reg": 0,
+    "pap": 2,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "All India Institute of Medical Sciences, Bhubaneswar": {
+    "n": 13,
+    "reg": 1,
+    "pap": 7,
+    "none": 6,
+    "cls": "OTHER"
+   },
+   "University of Aarhus": {
+    "n": 14,
+    "reg": 0,
+    "pap": 10,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Tri-Service General Hospital (TSGH)": {
+    "n": 6,
+    "reg": 0,
+    "pap": 1,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Seoul National University Bundang Hospital": {
+    "n": 11,
+    "reg": 0,
+    "pap": 4,
+    "none": 7,
+    "cls": "OTHER"
+   },
+   "South Valley University": {
+    "n": 5,
+    "reg": 0,
+    "pap": 0,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Advancing Clinical Therapeutics Globally for HIV/AIDS and Other Infections": {
+    "n": 7,
+    "reg": 7,
+    "pap": 6,
+    "none": 0,
+    "cls": "NETWORK"
+   },
+   "Butantan Institute": {
+    "n": 8,
+    "reg": 2,
+    "pap": 5,
+    "none": 3,
+    "cls": "OTHER_GOV"
+   },
+   "University of Guadalajara": {
+    "n": 8,
+    "reg": 3,
+    "pap": 1,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Institut Claudius Regaud": {
+    "n": 8,
+    "reg": 0,
+    "pap": 3,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Tonix Pharmaceuticals, Inc.": {
+    "n": 6,
+    "reg": 6,
+    "pap": 2,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "French Innovative Leukemia Organisation": {
+    "n": 5,
+    "reg": 0,
+    "pap": 1,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Millennium Pharmaceuticals, Inc.": {
+    "n": 8,
+    "reg": 8,
+    "pap": 5,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Haisco Pharmaceutical Group Co., Ltd.": {
+    "n": 22,
+    "reg": 0,
+    "pap": 13,
+    "none": 9,
+    "cls": "INDUSTRY"
+   },
+   "Centre Hospitalier Universitaire de Besancon": {
+    "n": 11,
+    "reg": 0,
+    "pap": 4,
+    "none": 7,
+    "cls": "OTHER"
+   },
+   "University Hospital, Basel, Switzerland": {
+    "n": 20,
+    "reg": 0,
+    "pap": 13,
+    "none": 7,
+    "cls": "OTHER"
+   },
+   "Johns Hopkins University": {
+    "n": 56,
+    "reg": 53,
+    "pap": 38,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "The University of Texas Medical Branch, Galveston": {
+    "n": 6,
+    "reg": 5,
+    "pap": 4,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Alexandria University": {
+    "n": 66,
+    "reg": 0,
+    "pap": 18,
+    "none": 48,
+    "cls": "OTHER"
+   },
+   "King Abdulaziz University": {
+    "n": 8,
+    "reg": 2,
+    "pap": 1,
+    "none": 6,
+    "cls": "OTHER"
+   },
+   "Janssen Research & Development, LLC": {
+    "n": 72,
+    "reg": 66,
+    "pap": 46,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "University of Sao Paulo": {
+    "n": 21,
+    "reg": 0,
+    "pap": 6,
+    "none": 15,
+    "cls": "OTHER"
+   },
+   "Yale University": {
+    "n": 49,
+    "reg": 46,
+    "pap": 15,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Shin Poong Pharmaceutical Co. Ltd.": {
+    "n": 7,
+    "reg": 1,
+    "pap": 2,
+    "none": 4,
+    "cls": "INDUSTRY"
+   },
+   "University of Texas Southwestern Medical Center": {
+    "n": 52,
+    "reg": 46,
+    "pap": 15,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Genzyme, a Sanofi Company": {
+    "n": 16,
+    "reg": 12,
+    "pap": 13,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Taisho Pharmaceutical Co., Ltd.": {
+    "n": 6,
+    "reg": 0,
+    "pap": 2,
+    "none": 4,
+    "cls": "INDUSTRY"
+   },
+   "UMC Utrecht": {
+    "n": 8,
+    "reg": 1,
+    "pap": 5,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Post Graduate Institute of Medical Education and Research, Chandigarh": {
+    "n": 16,
+    "reg": 0,
+    "pap": 8,
+    "none": 8,
+    "cls": "OTHER"
+   },
+   "LEO Pharma": {
+    "n": 20,
+    "reg": 19,
+    "pap": 12,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "University of Florida": {
+    "n": 38,
+    "reg": 37,
+    "pap": 17,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "University of Colorado, Denver": {
+    "n": 47,
+    "reg": 37,
+    "pap": 20,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Ann & Robert H Lurie Children's Hospital of Chicago": {
+    "n": 5,
+    "reg": 1,
+    "pap": 2,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Washington University School of Medicine": {
+    "n": 76,
+    "reg": 74,
+    "pap": 33,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Otsuka Pharmaceutical Development & Commercialization, Inc.": {
+    "n": 32,
+    "reg": 30,
+    "pap": 19,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Alexion Pharmaceuticals, Inc.": {
+    "n": 21,
+    "reg": 21,
+    "pap": 15,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Shanghai Hengrui Pharmaceutical Co., Ltd.": {
+    "n": 5,
+    "reg": 0,
+    "pap": 2,
+    "none": 3,
+    "cls": "INDUSTRY"
+   },
+   "Lakefront Biotherapeutics NV": {
+    "n": 8,
+    "reg": 8,
+    "pap": 6,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Mannkind Corporation": {
+    "n": 5,
+    "reg": 3,
+    "pap": 2,
+    "none": 2,
+    "cls": "INDUSTRY"
+   },
+   "Academic and Community Cancer Research United": {
+    "n": 5,
+    "reg": 5,
+    "pap": 1,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Hanmi Pharmaceutical Company Limited": {
+    "n": 15,
+    "reg": 2,
+    "pap": 8,
+    "none": 6,
+    "cls": "INDUSTRY"
+   },
+   "Revance Therapeutics, Inc.": {
+    "n": 7,
+    "reg": 5,
+    "pap": 2,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Tanta University": {
+    "n": 74,
+    "reg": 0,
+    "pap": 27,
+    "none": 47,
+    "cls": "OTHER"
+   },
+   "Teva Branded Pharmaceutical Products R&D, Inc.": {
+    "n": 11,
+    "reg": 11,
+    "pap": 6,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Istituto Romagnolo per lo Studio dei Tumori Dino Amadori IRST S.r.l. IRCCS": {
+    "n": 5,
+    "reg": 0,
+    "pap": 0,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Neurocrine Biosciences": {
+    "n": 12,
+    "reg": 8,
+    "pap": 3,
+    "none": 4,
+    "cls": "INDUSTRY"
+   },
+   "Columbia University": {
+    "n": 31,
+    "reg": 28,
+    "pap": 13,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Kite, A Gilead Company": {
+    "n": 7,
+    "reg": 7,
+    "pap": 6,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "SWOG Cancer Research Network": {
+    "n": 17,
+    "reg": 17,
+    "pap": 10,
+    "none": 0,
+    "cls": "NETWORK"
+   },
+   "Hospital do Coracao": {
+    "n": 8,
+    "reg": 0,
+    "pap": 8,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Boehringer Ingelheim": {
+    "n": 66,
+    "reg": 65,
+    "pap": 38,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "University of Chicago": {
+    "n": 21,
+    "reg": 21,
+    "pap": 10,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Duke University": {
+    "n": 53,
+    "reg": 52,
+    "pap": 22,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "The Methodist Hospital Research Institute": {
+    "n": 9,
+    "reg": 8,
+    "pap": 3,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Shanghai Fudan-Zhangjiang Bio-Pharmaceutical Co., Ltd.": {
+    "n": 6,
+    "reg": 0,
+    "pap": 1,
+    "none": 5,
+    "cls": "INDUSTRY"
+   },
+   "Antonios Likourezos": {
+    "n": 6,
+    "reg": 6,
+    "pap": 1,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Abramson Cancer Center at Penn Medicine": {
+    "n": 12,
+    "reg": 8,
+    "pap": 5,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Murdoch Childrens Research Institute": {
+    "n": 14,
+    "reg": 3,
+    "pap": 9,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Peking Union Medical College Hospital": {
+    "n": 31,
+    "reg": 0,
+    "pap": 13,
+    "none": 18,
+    "cls": "OTHER"
+   },
+   "Hellenic Institute for the Study of Sepsis": {
+    "n": 12,
+    "reg": 1,
+    "pap": 9,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "University of California, Los Angeles": {
+    "n": 33,
+    "reg": 27,
+    "pap": 16,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Grifols Therapeutics LLC": {
+    "n": 5,
+    "reg": 5,
+    "pap": 1,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "University of Washington": {
+    "n": 55,
+    "reg": 51,
+    "pap": 29,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "NewAmsterdam Pharma": {
+    "n": 8,
+    "reg": 8,
+    "pap": 5,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Chinese Academy of Medical Sciences": {
+    "n": 5,
+    "reg": 0,
+    "pap": 3,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Ohio State University Comprehensive Cancer Center": {
+    "n": 8,
+    "reg": 7,
+    "pap": 0,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Fondazione Policlinico Universitario Agostino Gemelli IRCCS": {
+    "n": 6,
+    "reg": 0,
+    "pap": 2,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Al-Azhar University": {
+    "n": 22,
+    "reg": 0,
+    "pap": 1,
+    "none": 21,
+    "cls": "OTHER"
+   },
+   "University of California, San Francisco": {
+    "n": 68,
+    "reg": 64,
+    "pap": 33,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Octapharma": {
+    "n": 7,
+    "reg": 7,
+    "pap": 3,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Amgen": {
+    "n": 61,
+    "reg": 60,
+    "pap": 29,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "George Washington University": {
+    "n": 5,
+    "reg": 5,
+    "pap": 3,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Zambon SpA": {
+    "n": 7,
+    "reg": 7,
+    "pap": 1,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "University Health Network, Toronto": {
+    "n": 43,
+    "reg": 6,
+    "pap": 9,
+    "none": 32,
+    "cls": "OTHER"
+   },
+   "JW Pharmaceutical": {
+    "n": 10,
+    "reg": 2,
+    "pap": 4,
+    "none": 5,
+    "cls": "INDUSTRY"
+   },
+   "University of Pennsylvania": {
+    "n": 43,
+    "reg": 39,
+    "pap": 17,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Thomas Jefferson University": {
+    "n": 16,
+    "reg": 7,
+    "pap": 5,
+    "none": 7,
+    "cls": "OTHER"
+   },
+   "Kasr El Aini Hospital": {
+    "n": 23,
+    "reg": 0,
+    "pap": 4,
+    "none": 19,
+    "cls": "OTHER"
+   },
+   "Fred Hutchinson Cancer Center": {
+    "n": 19,
+    "reg": 18,
+    "pap": 6,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Astellas Pharma China, Inc.": {
+    "n": 9,
+    "reg": 3,
+    "pap": 5,
+    "none": 2,
+    "cls": "INDUSTRY"
+   },
+   "University Hospital, Geneva": {
+    "n": 5,
+    "reg": 0,
+    "pap": 3,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Medical College of Wisconsin": {
+    "n": 24,
+    "reg": 24,
+    "pap": 11,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Memorial Sloan Kettering Cancer Center": {
+    "n": 109,
+    "reg": 103,
+    "pap": 12,
+    "none": 6,
+    "cls": "OTHER"
+   },
+   "Yonsei University": {
+    "n": 34,
+    "reg": 1,
+    "pap": 16,
+    "none": 18,
+    "cls": "OTHER"
+   },
+   "Janssen Sciences Ireland UC": {
+    "n": 5,
+    "reg": 5,
+    "pap": 3,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Technical University of Munich": {
+    "n": 8,
+    "reg": 0,
+    "pap": 2,
+    "none": 6,
+    "cls": "OTHER"
+   },
+   "BioMarin Pharmaceutical": {
+    "n": 8,
+    "reg": 7,
+    "pap": 5,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Brigham and Women's Hospital": {
+    "n": 48,
+    "reg": 37,
+    "pap": 26,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "SecuraBio": {
+    "n": 5,
+    "reg": 5,
+    "pap": 1,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "POLYSAN Scientific & Technological Pharmaceutical Company": {
+    "n": 8,
+    "reg": 0,
+    "pap": 2,
+    "none": 6,
+    "cls": "INDUSTRY"
+   },
+   "Weill Medical College of Cornell University": {
+    "n": 33,
+    "reg": 33,
+    "pap": 10,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Nektar Therapeutics": {
+    "n": 5,
+    "reg": 5,
+    "pap": 2,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Institut Curie": {
+    "n": 7,
+    "reg": 0,
+    "pap": 4,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "University Hospital, Brest": {
+    "n": 9,
+    "reg": 0,
+    "pap": 8,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "University of Cologne": {
+    "n": 9,
+    "reg": 1,
+    "pap": 4,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "King Edward Medical University": {
+    "n": 9,
+    "reg": 0,
+    "pap": 1,
+    "none": 8,
+    "cls": "OTHER"
+   },
+   "Chang Gung Memorial Hospital": {
+    "n": 20,
+    "reg": 2,
+    "pap": 11,
+    "none": 8,
+    "cls": "OTHER"
+   },
+   "Health Institutes of Turkey": {
+    "n": 8,
+    "reg": 0,
+    "pap": 3,
+    "none": 5,
+    "cls": "OTHER_GOV"
+   },
+   "Shanghai Zhongshan Hospital": {
+    "n": 10,
+    "reg": 0,
+    "pap": 2,
+    "none": 8,
+    "cls": "OTHER"
+   },
+   "University Hospital, Grenoble": {
+    "n": 6,
+    "reg": 0,
+    "pap": 2,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "University Hospital, Bordeaux": {
+    "n": 17,
+    "reg": 0,
+    "pap": 9,
+    "none": 8,
+    "cls": "OTHER"
+   },
+   "Bioverativ, a Sanofi company": {
+    "n": 6,
+    "reg": 6,
+    "pap": 5,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Qlaris Bio, Inc.": {
+    "n": 5,
+    "reg": 0,
+    "pap": 0,
+    "none": 5,
+    "cls": "INDUSTRY"
+   },
+   "Groupe Oncologie Radiotherapie Tete et Cou": {
+    "n": 6,
+    "reg": 0,
+    "pap": 4,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Shanghai Ninth People's Hospital Affiliated to Shanghai Jiao Tong University": {
+    "n": 6,
+    "reg": 0,
+    "pap": 3,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Baylor College of Medicine": {
+    "n": 18,
+    "reg": 16,
+    "pap": 6,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Keymed Biosciences Co.Ltd": {
+    "n": 14,
+    "reg": 0,
+    "pap": 8,
+    "none": 6,
+    "cls": "INDUSTRY"
+   },
+   "Baylor Research Institute": {
+    "n": 6,
+    "reg": 4,
+    "pap": 1,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Gustave Roussy, Cancer Campus, Grand Paris": {
+    "n": 13,
+    "reg": 0,
+    "pap": 7,
+    "none": 6,
+    "cls": "OTHER"
+   },
+   "Eisai Inc.": {
+    "n": 19,
+    "reg": 19,
+    "pap": 11,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Huashan Hospital": {
+    "n": 6,
+    "reg": 0,
+    "pap": 3,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Helwan University": {
+    "n": 9,
+    "reg": 0,
+    "pap": 3,
+    "none": 6,
+    "cls": "OTHER"
+   },
+   "UNICANCER": {
+    "n": 23,
+    "reg": 1,
+    "pap": 16,
+    "none": 7,
+    "cls": "OTHER"
+   },
+   "Arcutis Biotherapeutics, Inc.": {
+    "n": 16,
+    "reg": 16,
+    "pap": 10,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "UCB Biopharma SRL": {
+    "n": 27,
+    "reg": 25,
+    "pap": 23,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Innovent Biologics (Suzhou) Co. Ltd.": {
+    "n": 31,
+    "reg": 3,
+    "pap": 19,
+    "none": 11,
+    "cls": "INDUSTRY"
+   },
+   "Second Affiliated Hospital, Zhejiang University, School of Medicine": {
+    "n": 10,
+    "reg": 0,
+    "pap": 8,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Galderma R&D": {
+    "n": 29,
+    "reg": 27,
+    "pap": 9,
+    "none": 2,
+    "cls": "INDUSTRY"
+   },
+   "Virginia Commonwealth University": {
+    "n": 18,
+    "reg": 18,
+    "pap": 4,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Seoul National University Hospital": {
+    "n": 39,
+    "reg": 4,
+    "pap": 20,
+    "none": 18,
+    "cls": "OTHER"
+   },
+   "University of Cincinnati": {
+    "n": 15,
+    "reg": 10,
+    "pap": 7,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "NYU Langone Health": {
+    "n": 57,
+    "reg": 54,
+    "pap": 18,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "University of Sao Paulo General Hospital": {
+    "n": 15,
+    "reg": 1,
+    "pap": 9,
+    "none": 6,
+    "cls": "OTHER"
+   },
+   "MedSIR": {
+    "n": 14,
+    "reg": 4,
+    "pap": 8,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Imperial College London": {
+    "n": 14,
+    "reg": 8,
+    "pap": 6,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "BeiGene": {
+    "n": 41,
+    "reg": 39,
+    "pap": 25,
+    "none": 2,
+    "cls": "INDUSTRY"
+   },
+   "Intergroupe Francophone de Cancerologie Thoracique": {
+    "n": 7,
+    "reg": 0,
+    "pap": 2,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Eurofarma Laboratorios S.A.": {
+    "n": 6,
+    "reg": 0,
+    "pap": 0,
+    "none": 6,
+    "cls": "INDUSTRY"
+   },
+   "Otsuka Pharmaceutical Co., Ltd.": {
+    "n": 17,
+    "reg": 17,
+    "pap": 6,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Akeso": {
+    "n": 37,
+    "reg": 0,
+    "pap": 12,
+    "none": 25,
+    "cls": "INDUSTRY"
+   },
+   "Peking University Third Hospital": {
+    "n": 7,
+    "reg": 0,
+    "pap": 2,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Bausch Health Americas, Inc.": {
+    "n": 11,
+    "reg": 10,
+    "pap": 4,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Zagazig University": {
+    "n": 30,
+    "reg": 1,
+    "pap": 6,
+    "none": 23,
+    "cls": "OTHER_GOV"
+   },
+   "Nantes University Hospital": {
+    "n": 12,
+    "reg": 0,
+    "pap": 9,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Fudan University": {
+    "n": 35,
+    "reg": 0,
+    "pap": 20,
+    "none": 15,
+    "cls": "OTHER"
+   },
+   "University of Calgary": {
+    "n": 12,
+    "reg": 2,
+    "pap": 8,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Gangnam Severance Hospital": {
+    "n": 7,
+    "reg": 0,
+    "pap": 3,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Nanfang Hospital, Southern Medical University": {
+    "n": 11,
+    "reg": 0,
+    "pap": 6,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "HonorHealth Research Institute": {
+    "n": 8,
+    "reg": 8,
+    "pap": 4,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "VA Office of Research and Development": {
+    "n": 39,
+    "reg": 39,
+    "pap": 19,
+    "none": 0,
+    "cls": "FED"
+   },
+   "National Heart, Lung, and Blood Institute (NHLBI)": {
+    "n": 11,
+    "reg": 11,
+    "pap": 8,
+    "none": 0,
+    "cls": "NIH"
+   },
+   "Rambam Health Care Campus": {
+    "n": 6,
+    "reg": 0,
+    "pap": 2,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Swedish Orphan Biovitrum": {
+    "n": 9,
+    "reg": 9,
+    "pap": 3,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "University of Illinois Chicago": {
+    "n": 10,
+    "reg": 8,
+    "pap": 3,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Fundacion Clinic per a la Recerca Biomédica": {
+    "n": 7,
+    "reg": 2,
+    "pap": 2,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "University of Rochester": {
+    "n": 17,
+    "reg": 17,
+    "pap": 5,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Chulalongkorn University": {
+    "n": 11,
+    "reg": 0,
+    "pap": 7,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Benha University": {
+    "n": 17,
+    "reg": 1,
+    "pap": 2,
+    "none": 14,
+    "cls": "OTHER"
+   },
+   "Apellis Pharmaceuticals, Inc.": {
+    "n": 8,
+    "reg": 8,
+    "pap": 6,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Sohag University": {
+    "n": 17,
+    "reg": 0,
+    "pap": 5,
+    "none": 12,
+    "cls": "OTHER"
+   },
+   "Khyber Medical University Peshawar": {
+    "n": 5,
+    "reg": 0,
+    "pap": 2,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "University of Oxford": {
+    "n": 39,
+    "reg": 9,
+    "pap": 23,
+    "none": 13,
+    "cls": "OTHER"
+   },
+   "argenx": {
+    "n": 13,
+    "reg": 12,
+    "pap": 8,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Gamaleya Research Institute of Epidemiology and Microbiology, Health Ministry of the Russian Federation": {
+    "n": 6,
+    "reg": 0,
+    "pap": 3,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Fundacion SEIMC-GESIDA": {
+    "n": 9,
+    "reg": 2,
+    "pap": 3,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Seagen Inc.": {
+    "n": 7,
+    "reg": 7,
+    "pap": 4,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Tufts Medical Center": {
+    "n": 6,
+    "reg": 4,
+    "pap": 3,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Insel Gruppe AG, University Hospital Bern": {
+    "n": 27,
+    "reg": 3,
+    "pap": 20,
+    "none": 6,
+    "cls": "OTHER"
+   },
+   "Colgate Palmolive": {
+    "n": 29,
+    "reg": 1,
+    "pap": 4,
+    "none": 24,
+    "cls": "INDUSTRY"
+   },
+   "Bandim Health Project": {
+    "n": 6,
+    "reg": 2,
+    "pap": 5,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Medical University of South Carolina": {
+    "n": 45,
+    "reg": 45,
+    "pap": 19,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Damascus University": {
+    "n": 11,
+    "reg": 0,
+    "pap": 2,
+    "none": 9,
+    "cls": "OTHER"
+   },
+   "Asan Medical Center": {
+    "n": 33,
+    "reg": 2,
+    "pap": 17,
+    "none": 15,
+    "cls": "OTHER"
+   },
+   "Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins": {
+    "n": 41,
+    "reg": 41,
+    "pap": 11,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Celgene": {
+    "n": 32,
+    "reg": 30,
+    "pap": 16,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Apnimed": {
+    "n": 8,
+    "reg": 5,
+    "pap": 7,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Organon and Co": {
+    "n": 13,
+    "reg": 13,
+    "pap": 10,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Children's Hospital of Fudan University": {
+    "n": 12,
+    "reg": 0,
+    "pap": 1,
+    "none": 11,
+    "cls": "OTHER"
+   },
+   "Stanford University": {
+    "n": 56,
+    "reg": 53,
+    "pap": 28,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Institut für Klinische Krebsforschung IKF GmbH at Krankenhaus Nordwest": {
+    "n": 12,
+    "reg": 1,
+    "pap": 4,
+    "none": 7,
+    "cls": "OTHER"
+   },
+   "University College, London": {
+    "n": 20,
+    "reg": 8,
+    "pap": 12,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Centre Leon Berard": {
+    "n": 11,
+    "reg": 0,
+    "pap": 3,
+    "none": 8,
+    "cls": "OTHER"
+   },
+   "Brown University": {
+    "n": 15,
+    "reg": 13,
+    "pap": 3,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Kafrelsheikh University": {
+    "n": 19,
+    "reg": 0,
+    "pap": 11,
+    "none": 8,
+    "cls": "OTHER"
+   },
+   "Suez Canal University": {
+    "n": 6,
+    "reg": 0,
+    "pap": 1,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "H. Lundbeck A/S": {
+    "n": 17,
+    "reg": 8,
+    "pap": 16,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "St. Olavs Hospital": {
+    "n": 7,
+    "reg": 0,
+    "pap": 3,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "University of North Carolina, Chapel Hill": {
+    "n": 33,
+    "reg": 32,
+    "pap": 16,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Sinovac (Dalian) Vaccine Technology Co., Ltd.": {
+    "n": 5,
+    "reg": 0,
+    "pap": 1,
+    "none": 4,
+    "cls": "INDUSTRY"
+   },
+   "Incyte Corporation": {
+    "n": 41,
+    "reg": 40,
+    "pap": 20,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Zhejiang University": {
+    "n": 11,
+    "reg": 1,
+    "pap": 6,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "University Hospital, Lille": {
+    "n": 14,
+    "reg": 0,
+    "pap": 6,
+    "none": 8,
+    "cls": "OTHER"
+   },
+   "University of Minnesota": {
+    "n": 39,
+    "reg": 39,
+    "pap": 20,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Alliance for Clinical Trials in Oncology": {
+    "n": 8,
+    "reg": 8,
+    "pap": 8,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Radboud University Medical Center": {
+    "n": 36,
+    "reg": 1,
+    "pap": 17,
+    "none": 18,
+    "cls": "OTHER"
+   },
+   "Lee's Pharmaceutical Limited": {
+    "n": 5,
+    "reg": 1,
+    "pap": 3,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Hipra Scientific, S.L.U": {
+    "n": 7,
+    "reg": 0,
+    "pap": 2,
+    "none": 5,
+    "cls": "INDUSTRY"
+   },
+   "Chiesi Farmaceutici S.p.A.": {
+    "n": 12,
+    "reg": 7,
+    "pap": 6,
+    "none": 4,
+    "cls": "INDUSTRY"
+   },
+   "Jiangsu Province Centers for Disease Control and Prevention": {
+    "n": 14,
+    "reg": 0,
+    "pap": 8,
+    "none": 6,
+    "cls": "NETWORK"
+   },
+   "PrECOG, LLC.": {
+    "n": 5,
+    "reg": 5,
+    "pap": 3,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Henry Ford Health System": {
+    "n": 10,
+    "reg": 10,
+    "pap": 2,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Loma Linda University": {
+    "n": 7,
+    "reg": 4,
+    "pap": 1,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Hamad Medical Corporation": {
+    "n": 6,
+    "reg": 0,
+    "pap": 5,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Charite University, Berlin, Germany": {
+    "n": 13,
+    "reg": 0,
+    "pap": 6,
+    "none": 7,
+    "cls": "OTHER"
+   },
+   "RemeGen Co., Ltd.": {
+    "n": 14,
+    "reg": 0,
+    "pap": 9,
+    "none": 5,
+    "cls": "INDUSTRY"
+   },
+   "West China Hospital": {
+    "n": 7,
+    "reg": 0,
+    "pap": 5,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Helixmith Co., Ltd.": {
+    "n": 5,
+    "reg": 5,
+    "pap": 1,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Capital Medical University": {
+    "n": 11,
+    "reg": 1,
+    "pap": 4,
+    "none": 7,
+    "cls": "OTHER"
+   },
+   "Mahidol University": {
+    "n": 23,
+    "reg": 1,
+    "pap": 8,
+    "none": 14,
+    "cls": "OTHER"
+   },
+   "Maastricht University Medical Center": {
+    "n": 8,
+    "reg": 0,
+    "pap": 4,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Centre for Addiction and Mental Health": {
+    "n": 7,
+    "reg": 1,
+    "pap": 3,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Daiichi Sankyo Co., Ltd.": {
+    "n": 8,
+    "reg": 5,
+    "pap": 5,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Fondazione Italiana Linfomi - ETS": {
+    "n": 7,
+    "reg": 0,
+    "pap": 4,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Xijing Hospital of Digestive Diseases": {
+    "n": 12,
+    "reg": 0,
+    "pap": 4,
+    "none": 8,
+    "cls": "OTHER"
+   },
+   "Xiamen Amoytop Biotech Co., Ltd.": {
+    "n": 5,
+    "reg": 0,
+    "pap": 1,
+    "none": 4,
+    "cls": "INDUSTRY"
+   },
+   "Almirall, S.A.": {
+    "n": 6,
+    "reg": 3,
+    "pap": 0,
+    "none": 3,
+    "cls": "INDUSTRY"
+   },
+   "Novavax": {
+    "n": 16,
+    "reg": 5,
+    "pap": 10,
+    "none": 4,
+    "cls": "INDUSTRY"
+   },
+   "Jennifer Keiser": {
+    "n": 10,
+    "reg": 7,
+    "pap": 10,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Lallemand Health Solutions": {
+    "n": 8,
+    "reg": 0,
+    "pap": 2,
+    "none": 6,
+    "cls": "INDUSTRY"
+   },
+   "Northwell Health": {
+    "n": 14,
+    "reg": 11,
+    "pap": 7,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Hadassah Medical Organization": {
+    "n": 8,
+    "reg": 0,
+    "pap": 3,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "National Cancer Center, Korea": {
+    "n": 6,
+    "reg": 1,
+    "pap": 2,
+    "none": 3,
+    "cls": "OTHER_GOV"
+   },
+   "Inovio Pharmaceuticals": {
+    "n": 6,
+    "reg": 6,
+    "pap": 2,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "University of California, Irvine": {
+    "n": 11,
+    "reg": 9,
+    "pap": 4,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Royal Marsden NHS Foundation Trust": {
+    "n": 7,
+    "reg": 4,
+    "pap": 2,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Heron Therapeutics": {
+    "n": 8,
+    "reg": 8,
+    "pap": 0,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Seqirus": {
+    "n": 10,
+    "reg": 8,
+    "pap": 5,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Genetix Biotherapeutics Inc.": {
+    "n": 5,
+    "reg": 5,
+    "pap": 5,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Federico II University": {
+    "n": 6,
+    "reg": 0,
+    "pap": 0,
+    "none": 6,
+    "cls": "OTHER"
+   },
+   "Gruppo Italiano Malattie EMatologiche dell'Adulto": {
+    "n": 5,
+    "reg": 0,
+    "pap": 2,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "The Lymphoma Academic Research Organisation": {
+    "n": 8,
+    "reg": 0,
+    "pap": 6,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Cinnagen": {
+    "n": 10,
+    "reg": 1,
+    "pap": 7,
+    "none": 2,
+    "cls": "INDUSTRY"
+   },
+   "Samsung Medical Center": {
+    "n": 21,
+    "reg": 3,
+    "pap": 6,
+    "none": 13,
+    "cls": "OTHER"
+   },
+   "LENZ Therapeutics, Inc": {
+    "n": 5,
+    "reg": 5,
+    "pap": 0,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Montefiore Medical Center": {
+    "n": 20,
+    "reg": 18,
+    "pap": 8,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "University of Palermo": {
+    "n": 9,
+    "reg": 1,
+    "pap": 3,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Centre Hospitalier Universitaire Dijon": {
+    "n": 6,
+    "reg": 0,
+    "pap": 2,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Universitas Padjadjaran": {
+    "n": 14,
+    "reg": 0,
+    "pap": 2,
+    "none": 12,
+    "cls": "OTHER"
+   },
+   "Guangdong Provincial People's Hospital": {
+    "n": 9,
+    "reg": 0,
+    "pap": 6,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Valenta Pharm JSC": {
+    "n": 9,
+    "reg": 0,
+    "pap": 0,
+    "none": 9,
+    "cls": "INDUSTRY"
+   },
+   "Kyowa Kirin Co., Ltd.": {
+    "n": 18,
+    "reg": 0,
+    "pap": 10,
+    "none": 8,
+    "cls": "INDUSTRY"
+   },
+   "Tianjin Medical University Cancer Institute and Hospital": {
+    "n": 10,
+    "reg": 0,
+    "pap": 2,
+    "none": 8,
+    "cls": "OTHER"
+   },
+   "Zhejiang Cancer Hospital": {
+    "n": 10,
+    "reg": 0,
+    "pap": 3,
+    "none": 7,
+    "cls": "OTHER"
+   },
+   "ModernaTX, Inc.": {
+    "n": 24,
+    "reg": 23,
+    "pap": 21,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Chinese University of Hong Kong": {
+    "n": 29,
+    "reg": 1,
+    "pap": 5,
+    "none": 23,
+    "cls": "OTHER"
+   },
+   "Qilu Pharmaceutical Co., Ltd.": {
+    "n": 10,
+    "reg": 0,
+    "pap": 3,
+    "none": 7,
+    "cls": "INDUSTRY"
+   },
+   "Barbara Ann Karmanos Cancer Institute": {
+    "n": 8,
+    "reg": 8,
+    "pap": 3,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Damanhour University": {
+    "n": 14,
+    "reg": 0,
+    "pap": 4,
+    "none": 10,
+    "cls": "OTHER"
+   },
+   "PT Bio Farma": {
+    "n": 16,
+    "reg": 0,
+    "pap": 2,
+    "none": 14,
+    "cls": "INDUSTRY"
+   },
+   "Celltrion": {
+    "n": 12,
+    "reg": 9,
+    "pap": 8,
+    "none": 2,
+    "cls": "INDUSTRY"
+   },
+   "I.M. Sechenov First Moscow State Medical University": {
+    "n": 5,
+    "reg": 0,
+    "pap": 1,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "University of Baghdad": {
+    "n": 7,
+    "reg": 0,
+    "pap": 1,
+    "none": 6,
+    "cls": "OTHER"
+   },
+   "Daewon Pharmaceutical Co., Ltd.": {
+    "n": 5,
+    "reg": 0,
+    "pap": 2,
+    "none": 3,
+    "cls": "INDUSTRY"
+   },
+   "Yuhan Corporation": {
+    "n": 11,
+    "reg": 1,
+    "pap": 5,
+    "none": 6,
+    "cls": "INDUSTRY"
+   },
+   "KU Leuven": {
+    "n": 6,
+    "reg": 1,
+    "pap": 4,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Fondazione I.R.C.C.S. Istituto Neurologico Carlo Besta": {
+    "n": 6,
+    "reg": 0,
+    "pap": 3,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Endo USA Inc., a Keenova Therapeutics Company": {
+    "n": 11,
+    "reg": 9,
+    "pap": 0,
+    "none": 2,
+    "cls": "INDUSTRY"
+   },
+   "Astellas Pharma Global Development, Inc.": {
+    "n": 17,
+    "reg": 16,
+    "pap": 10,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "EuBiologics Co.,Ltd": {
+    "n": 5,
+    "reg": 0,
+    "pap": 3,
+    "none": 2,
+    "cls": "INDUSTRY"
+   },
+   "Vir Biotechnology, Inc.": {
+    "n": 5,
+    "reg": 5,
+    "pap": 3,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "University of Liege": {
+    "n": 11,
+    "reg": 0,
+    "pap": 8,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Henan Cancer Hospital": {
+    "n": 9,
+    "reg": 0,
+    "pap": 1,
+    "none": 8,
+    "cls": "OTHER_GOV"
+   },
+   "University Hospital, Strasbourg, France": {
+    "n": 5,
+    "reg": 0,
+    "pap": 4,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Biogen": {
+    "n": 19,
+    "reg": 18,
+    "pap": 13,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "University of Campinas, Brazil": {
+    "n": 5,
+    "reg": 0,
+    "pap": 2,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Staidson (Beijing) Biopharmaceuticals Co., Ltd": {
+    "n": 5,
+    "reg": 0,
+    "pap": 2,
+    "none": 3,
+    "cls": "INDUSTRY"
+   },
+   "Ipsen": {
+    "n": 12,
+    "reg": 12,
+    "pap": 5,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "University Hospitals Cleveland Medical Center": {
+    "n": 11,
+    "reg": 11,
+    "pap": 6,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Materia Medica Holding": {
+    "n": 11,
+    "reg": 11,
+    "pap": 1,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "University of Michigan Rogel Cancer Center": {
+    "n": 16,
+    "reg": 16,
+    "pap": 5,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "University of Missouri-Columbia": {
+    "n": 10,
+    "reg": 10,
+    "pap": 1,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Kissei Pharmaceutical Co., Ltd.": {
+    "n": 10,
+    "reg": 4,
+    "pap": 5,
+    "none": 4,
+    "cls": "INDUSTRY"
+   },
+   "Sidney Kimmel Comprehensive Cancer Center at Thomas Jefferson University": {
+    "n": 12,
+    "reg": 11,
+    "pap": 1,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "CSPC ZhongQi Pharmaceutical Technology Co., Ltd.": {
+    "n": 5,
+    "reg": 0,
+    "pap": 0,
+    "none": 5,
+    "cls": "INDUSTRY"
+   },
+   "University of Michigan": {
+    "n": 34,
+    "reg": 30,
+    "pap": 14,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Zealand University Hospital": {
+    "n": 14,
+    "reg": 1,
+    "pap": 6,
+    "none": 8,
+    "cls": "OTHER"
+   },
+   "Hutchison Medipharma Limited": {
+    "n": 6,
+    "reg": 1,
+    "pap": 4,
+    "none": 2,
+    "cls": "INDUSTRY"
+   },
+   "Wroclaw Medical University": {
+    "n": 7,
+    "reg": 0,
+    "pap": 1,
+    "none": 6,
+    "cls": "OTHER"
+   },
+   "Suzhou Zelgen Biopharmaceuticals Co.,Ltd": {
+    "n": 17,
+    "reg": 0,
+    "pap": 3,
+    "none": 14,
+    "cls": "INDUSTRY"
+   },
+   "Milton S. Hershey Medical Center": {
+    "n": 8,
+    "reg": 8,
+    "pap": 1,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "University of British Columbia": {
+    "n": 15,
+    "reg": 1,
+    "pap": 6,
+    "none": 8,
+    "cls": "OTHER"
+   },
+   "GE Healthcare": {
+    "n": 5,
+    "reg": 4,
+    "pap": 1,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "State University of New York at Buffalo": {
+    "n": 7,
+    "reg": 7,
+    "pap": 4,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Supernus Pharmaceuticals, Inc.": {
+    "n": 14,
+    "reg": 14,
+    "pap": 5,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "AIO-Studien-gGmbH": {
+    "n": 24,
+    "reg": 1,
+    "pap": 15,
+    "none": 9,
+    "cls": "OTHER"
+   },
+   "Children's Hospital of Philadelphia": {
+    "n": 11,
+    "reg": 10,
+    "pap": 3,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Andrei Iagaru": {
+    "n": 8,
+    "reg": 8,
+    "pap": 6,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Gilead Sciences": {
+    "n": 27,
+    "reg": 26,
+    "pap": 20,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "National Institute of Cardiovascular Diseases, Pakistan": {
+    "n": 6,
+    "reg": 0,
+    "pap": 3,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Peking University": {
+    "n": 10,
+    "reg": 1,
+    "pap": 3,
+    "none": 6,
+    "cls": "OTHER"
+   },
+   "GWT-TUD GmbH": {
+    "n": 6,
+    "reg": 0,
+    "pap": 1,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "University of California, Davis": {
+    "n": 9,
+    "reg": 6,
+    "pap": 0,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Rhythm Pharmaceuticals, Inc.": {
+    "n": 9,
+    "reg": 9,
+    "pap": 6,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Future University in Egypt": {
+    "n": 5,
+    "reg": 0,
+    "pap": 1,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Reckitt Benckiser Healthcare (UK) Limited": {
+    "n": 5,
+    "reg": 1,
+    "pap": 0,
+    "none": 4,
+    "cls": "INDUSTRY"
+   },
+   "H. Lee Moffitt Cancer Center and Research Institute": {
+    "n": 24,
+    "reg": 24,
+    "pap": 7,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Shanghai Mental Health Center": {
+    "n": 5,
+    "reg": 0,
+    "pap": 3,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Spanish Oncology Genito-Urinary Group": {
+    "n": 7,
+    "reg": 2,
+    "pap": 1,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Dompé Farmaceutici S.p.A": {
+    "n": 7,
+    "reg": 7,
+    "pap": 4,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "St. Petersburg State Pavlov Medical University": {
+    "n": 8,
+    "reg": 0,
+    "pap": 2,
+    "none": 6,
+    "cls": "OTHER"
+   },
+   "Intra-Cellular Therapies, Inc.": {
+    "n": 7,
+    "reg": 6,
+    "pap": 5,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Rhizen Pharmaceuticals SA": {
+    "n": 6,
+    "reg": 5,
+    "pap": 1,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Barcelona Institute for Global Health": {
+    "n": 5,
+    "reg": 0,
+    "pap": 4,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Ferring Pharmaceuticals": {
+    "n": 11,
+    "reg": 8,
+    "pap": 5,
+    "none": 3,
+    "cls": "INDUSTRY"
+   },
+   "Union Hospital, Tongji Medical College, Huazhong University of Science and Technology": {
+    "n": 7,
+    "reg": 0,
+    "pap": 3,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Aarhus University Hospital": {
+    "n": 7,
+    "reg": 1,
+    "pap": 6,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Actelion": {
+    "n": 14,
+    "reg": 12,
+    "pap": 9,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Menoufia University": {
+    "n": 19,
+    "reg": 0,
+    "pap": 0,
+    "none": 19,
+    "cls": "OTHER"
+   },
+   "Bio-Thera Solutions": {
+    "n": 6,
+    "reg": 0,
+    "pap": 3,
+    "none": 3,
+    "cls": "INDUSTRY"
+   },
+   "Indivior Inc.": {
+    "n": 5,
+    "reg": 5,
+    "pap": 5,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Abivax S.A.": {
+    "n": 6,
+    "reg": 5,
+    "pap": 2,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Population Health Research Institute": {
+    "n": 17,
+    "reg": 1,
+    "pap": 12,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Zhaoke (Guangzhou) Ophthalmology Pharmaceutical Ltd.": {
+    "n": 6,
+    "reg": 0,
+    "pap": 0,
+    "none": 6,
+    "cls": "INDUSTRY"
+   },
+   "Cukurova University": {
+    "n": 11,
+    "reg": 0,
+    "pap": 2,
+    "none": 9,
+    "cls": "OTHER"
+   },
+   "Scynexis, Inc.": {
+    "n": 5,
+    "reg": 5,
+    "pap": 1,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Centre Francois Baclesse": {
+    "n": 9,
+    "reg": 7,
+    "pap": 4,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Leiden University Medical Center": {
+    "n": 10,
+    "reg": 1,
+    "pap": 2,
+    "none": 7,
+    "cls": "OTHER"
+   },
+   "Vertex Pharmaceuticals Incorporated": {
+    "n": 33,
+    "reg": 32,
+    "pap": 25,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Region Skane": {
+    "n": 7,
+    "reg": 1,
+    "pap": 1,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Fundacion para la Formacion e Investigacion Sanitarias de la Region de Murcia": {
+    "n": 6,
+    "reg": 0,
+    "pap": 3,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Boston Children's Hospital": {
+    "n": 8,
+    "reg": 6,
+    "pap": 5,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Laboratorios Silanes S.A. de C.V.": {
+    "n": 7,
+    "reg": 0,
+    "pap": 3,
+    "none": 4,
+    "cls": "INDUSTRY"
+   },
+   "University of Kansas Medical Center": {
+    "n": 14,
+    "reg": 11,
+    "pap": 5,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Shanghai Institute Of Biological Products": {
+    "n": 10,
+    "reg": 0,
+    "pap": 1,
+    "none": 9,
+    "cls": "INDUSTRY"
+   },
+   "Harbour BioMed (Guangzhou) Co. Ltd.": {
+    "n": 5,
+    "reg": 0,
+    "pap": 2,
+    "none": 3,
+    "cls": "INDUSTRY"
+   },
+   "Pharmasoft": {
+    "n": 6,
+    "reg": 4,
+    "pap": 1,
+    "none": 2,
+    "cls": "INDUSTRY"
+   },
+   "University Hospital, Rouen": {
+    "n": 13,
+    "reg": 0,
+    "pap": 5,
+    "none": 8,
+    "cls": "OTHER"
+   },
+   "University of Southern California": {
+    "n": 12,
+    "reg": 5,
+    "pap": 5,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Medigen Vaccine Biologics Corp.": {
+    "n": 10,
+    "reg": 0,
+    "pap": 5,
+    "none": 5,
+    "cls": "INDUSTRY"
+   },
+   "Shenzhen Salubris Pharmaceuticals Co., Ltd.": {
+    "n": 9,
+    "reg": 0,
+    "pap": 2,
+    "none": 7,
+    "cls": "INDUSTRY"
+   },
+   "Akebia Therapeutics": {
+    "n": 7,
+    "reg": 7,
+    "pap": 7,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "UNC Lineberger Comprehensive Cancer Center": {
+    "n": 22,
+    "reg": 21,
+    "pap": 7,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Universitätsklinikum Hamburg-Eppendorf": {
+    "n": 5,
+    "reg": 0,
+    "pap": 3,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "National Cancer Center Hospital East": {
+    "n": 5,
+    "reg": 2,
+    "pap": 2,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Wake Forest University Health Sciences": {
+    "n": 44,
+    "reg": 44,
+    "pap": 13,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "ANRS, Emerging Infectious Diseases": {
+    "n": 6,
+    "reg": 0,
+    "pap": 4,
+    "none": 2,
+    "cls": "OTHER_GOV"
+   },
+   "ALK-Abelló A/S": {
+    "n": 5,
+    "reg": 5,
+    "pap": 3,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Shire": {
+    "n": 21,
+    "reg": 21,
+    "pap": 13,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Suzhou Kintor Pharmaceutical Inc,": {
+    "n": 6,
+    "reg": 2,
+    "pap": 1,
+    "none": 3,
+    "cls": "INDUSTRY"
+   },
+   "James J. Peters Veterans Affairs Medical Center": {
+    "n": 5,
+    "reg": 4,
+    "pap": 2,
+    "none": 0,
+    "cls": "FED"
+   },
+   "Sun Pharmaceutical Industries Limited": {
+    "n": 14,
+    "reg": 14,
+    "pap": 2,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Rennes University Hospital": {
+    "n": 12,
+    "reg": 0,
+    "pap": 4,
+    "none": 8,
+    "cls": "OTHER"
+   },
+   "Sinovac Biotech Co., Ltd": {
+    "n": 18,
+    "reg": 0,
+    "pap": 5,
+    "none": 13,
+    "cls": "INDUSTRY"
+   },
+   "The First Affiliated Hospital with Nanjing Medical University": {
+    "n": 8,
+    "reg": 0,
+    "pap": 5,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "University of Ulm": {
+    "n": 6,
+    "reg": 0,
+    "pap": 5,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Poitiers University Hospital": {
+    "n": 6,
+    "reg": 0,
+    "pap": 3,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Raziel Therapeutics Ltd.": {
+    "n": 7,
+    "reg": 6,
+    "pap": 0,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Case Comprehensive Cancer Center": {
+    "n": 13,
+    "reg": 10,
+    "pap": 5,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Boryung Pharmaceutical Co., Ltd": {
+    "n": 5,
+    "reg": 0,
+    "pap": 3,
+    "none": 2,
+    "cls": "INDUSTRY"
+   },
+   "Yuzuncu Yil University": {
+    "n": 6,
+    "reg": 0,
+    "pap": 1,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Acceleron Pharma, Inc., a wholly-owned subsidiary of Merck & Co., Inc., Rahway, NJ USA": {
+    "n": 6,
+    "reg": 6,
+    "pap": 6,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Sinovac Research and Development Co., Ltd.": {
+    "n": 12,
+    "reg": 0,
+    "pap": 7,
+    "none": 5,
+    "cls": "INDUSTRY"
+   },
+   "Oxford University Clinical Research Unit, Vietnam": {
+    "n": 7,
+    "reg": 0,
+    "pap": 5,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "TASK Applied Science": {
+    "n": 5,
+    "reg": 0,
+    "pap": 2,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "City of Hope Medical Center": {
+    "n": 18,
+    "reg": 17,
+    "pap": 4,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "China Medical University Hospital": {
+    "n": 5,
+    "reg": 0,
+    "pap": 0,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Biocad": {
+    "n": 7,
+    "reg": 0,
+    "pap": 0,
+    "none": 7,
+    "cls": "INDUSTRY"
+   },
+   "Ocular Therapeutix, Inc.": {
+    "n": 7,
+    "reg": 4,
+    "pap": 1,
+    "none": 3,
+    "cls": "INDUSTRY"
+   },
+   "Susanna Naggie, MD": {
+    "n": 8,
+    "reg": 8,
+    "pap": 1,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "University of Arkansas": {
+    "n": 7,
+    "reg": 7,
+    "pap": 2,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Fundación FLS de Lucha Contra el Sida, las Enfermedades Infecciosas y la Promoción de la Salud y la Ciencia": {
+    "n": 10,
+    "reg": 4,
+    "pap": 5,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Dow University of Health Sciences": {
+    "n": 9,
+    "reg": 2,
+    "pap": 5,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Versailles Hospital": {
+    "n": 5,
+    "reg": 0,
+    "pap": 1,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "London School of Hygiene and Tropical Medicine": {
+    "n": 23,
+    "reg": 4,
+    "pap": 17,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "University of Alberta": {
+    "n": 31,
+    "reg": 0,
+    "pap": 13,
+    "none": 18,
+    "cls": "OTHER"
+   },
+   "The University of Hong Kong": {
+    "n": 29,
+    "reg": 0,
+    "pap": 12,
+    "none": 17,
+    "cls": "OTHER"
+   },
+   "A.O.U. Città della Salute e della Scienza": {
+    "n": 5,
+    "reg": 0,
+    "pap": 1,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "University Hospital Tuebingen": {
+    "n": 10,
+    "reg": 0,
+    "pap": 5,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Georgetown University": {
+    "n": 13,
+    "reg": 8,
+    "pap": 6,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Handok Inc.": {
+    "n": 6,
+    "reg": 0,
+    "pap": 3,
+    "none": 3,
+    "cls": "INDUSTRY"
+   },
+   "Universitas Sebelas Maret": {
+    "n": 10,
+    "reg": 0,
+    "pap": 0,
+    "none": 10,
+    "cls": "OTHER"
+   },
+   "American University of Beirut Medical Center": {
+    "n": 8,
+    "reg": 0,
+    "pap": 2,
+    "none": 6,
+    "cls": "OTHER"
+   },
+   "Alto Neuroscience": {
+    "n": 5,
+    "reg": 0,
+    "pap": 0,
+    "none": 5,
+    "cls": "INDUSTRY"
+   },
+   "Drugs for Neglected Diseases": {
+    "n": 7,
+    "reg": 4,
+    "pap": 5,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Allakos Inc.": {
+    "n": 5,
+    "reg": 5,
+    "pap": 0,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Huahui Health": {
+    "n": 5,
+    "reg": 0,
+    "pap": 0,
+    "none": 5,
+    "cls": "INDUSTRY"
+   },
+   "Xijing Hospital": {
+    "n": 6,
+    "reg": 0,
+    "pap": 1,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Daiichi Sankyo": {
+    "n": 16,
+    "reg": 14,
+    "pap": 11,
+    "none": 2,
+    "cls": "INDUSTRY"
+   },
+   "Guerbet": {
+    "n": 6,
+    "reg": 6,
+    "pap": 3,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Zhujiang Hospital": {
+    "n": 7,
+    "reg": 0,
+    "pap": 1,
+    "none": 6,
+    "cls": "OTHER"
+   },
+   "University of Leeds": {
+    "n": 7,
+    "reg": 0,
+    "pap": 2,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Astellas Pharma Inc": {
+    "n": 8,
+    "reg": 7,
+    "pap": 4,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "The Hospital for Sick Children": {
+    "n": 12,
+    "reg": 0,
+    "pap": 5,
+    "none": 7,
+    "cls": "OTHER"
+   },
+   "Jaeb Center for Health Research": {
+    "n": 7,
+    "reg": 7,
+    "pap": 5,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Corcept Therapeutics": {
+    "n": 7,
+    "reg": 6,
+    "pap": 3,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Steno Diabetes Center Copenhagen": {
+    "n": 5,
+    "reg": 0,
+    "pap": 3,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Bispebjerg Hospital": {
+    "n": 6,
+    "reg": 0,
+    "pap": 3,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Fondazione IRCCS Istituto Nazionale dei Tumori, Milano": {
+    "n": 5,
+    "reg": 0,
+    "pap": 5,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "ViiV Healthcare": {
+    "n": 14,
+    "reg": 14,
+    "pap": 12,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Beth Israel Deaconess Medical Center": {
+    "n": 23,
+    "reg": 20,
+    "pap": 7,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Protagonist Therapeutics, Inc.": {
+    "n": 6,
+    "reg": 1,
+    "pap": 2,
+    "none": 4,
+    "cls": "INDUSTRY"
+   },
+   "The Cleveland Clinic": {
+    "n": 26,
+    "reg": 25,
+    "pap": 12,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Centre Henri Becquerel": {
+    "n": 5,
+    "reg": 0,
+    "pap": 2,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "University of Campania Luigi Vanvitelli": {
+    "n": 6,
+    "reg": 1,
+    "pap": 5,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "CanSino Biologics Inc.": {
+    "n": 9,
+    "reg": 0,
+    "pap": 6,
+    "none": 3,
+    "cls": "INDUSTRY"
+   },
+   "Penn State University": {
+    "n": 7,
+    "reg": 3,
+    "pap": 4,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "ACADIA Pharmaceuticals Inc.": {
+    "n": 9,
+    "reg": 9,
+    "pap": 5,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Canadian Cancer Trials Group": {
+    "n": 7,
+    "reg": 6,
+    "pap": 4,
+    "none": 1,
+    "cls": "NETWORK"
+   },
+   "Genentech, Inc.": {
+    "n": 18,
+    "reg": 15,
+    "pap": 15,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Chipscreen Biosciences, Ltd.": {
+    "n": 8,
+    "reg": 0,
+    "pap": 3,
+    "none": 5,
+    "cls": "INDUSTRY"
+   },
+   "Jules Bordet Institute": {
+    "n": 5,
+    "reg": 0,
+    "pap": 3,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Medical University of Graz": {
+    "n": 13,
+    "reg": 1,
+    "pap": 5,
+    "none": 8,
+    "cls": "OTHER"
+   },
+   "Medical University of Vienna": {
+    "n": 24,
+    "reg": 1,
+    "pap": 12,
+    "none": 11,
+    "cls": "OTHER"
+   },
+   "Vigonvita Life Sciences": {
+    "n": 5,
+    "reg": 0,
+    "pap": 3,
+    "none": 2,
+    "cls": "INDUSTRY"
+   },
+   "Universitaire Ziekenhuizen KU Leuven": {
+    "n": 19,
+    "reg": 3,
+    "pap": 11,
+    "none": 7,
+    "cls": "OTHER"
+   },
+   "Vinmec Research Institute of Stem Cell and Gene Technology": {
+    "n": 8,
+    "reg": 0,
+    "pap": 6,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Bausch & Lomb Incorporated": {
+    "n": 10,
+    "reg": 10,
+    "pap": 5,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Daewoong Pharmaceutical Co. LTD.": {
+    "n": 18,
+    "reg": 0,
+    "pap": 9,
+    "none": 9,
+    "cls": "INDUSTRY"
+   },
+   "University Hospital, Clermont-Ferrand": {
+    "n": 14,
+    "reg": 1,
+    "pap": 10,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "CytoDyn, Inc.": {
+    "n": 7,
+    "reg": 7,
+    "pap": 2,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Università Vita-Salute San Raffaele": {
+    "n": 5,
+    "reg": 0,
+    "pap": 4,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Anhui Zhifei Longcom Biologic Pharmacy Co., Ltd.": {
+    "n": 9,
+    "reg": 0,
+    "pap": 2,
+    "none": 7,
+    "cls": "INDUSTRY"
+   },
+   "Shiraz University of Medical Sciences": {
+    "n": 11,
+    "reg": 0,
+    "pap": 5,
+    "none": 6,
+    "cls": "OTHER"
+   },
+   "Shandong University": {
+    "n": 5,
+    "reg": 0,
+    "pap": 2,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Sheba Medical Center": {
+    "n": 7,
+    "reg": 0,
+    "pap": 3,
+    "none": 4,
+    "cls": "OTHER_GOV"
+   },
+   "RenJi Hospital": {
+    "n": 10,
+    "reg": 0,
+    "pap": 7,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "University of Malaya": {
+    "n": 6,
+    "reg": 0,
+    "pap": 0,
+    "none": 6,
+    "cls": "OTHER"
+   },
+   "Beijing InnoCare Pharma Tech Co., Ltd.": {
+    "n": 6,
+    "reg": 0,
+    "pap": 3,
+    "none": 3,
+    "cls": "INDUSTRY"
+   },
+   "Goethe University": {
+    "n": 7,
+    "reg": 0,
+    "pap": 4,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Uppsala University": {
+    "n": 6,
+    "reg": 0,
+    "pap": 4,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Sarepta Therapeutics, Inc.": {
+    "n": 5,
+    "reg": 4,
+    "pap": 5,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Shanghai Henlius Biotech": {
+    "n": 7,
+    "reg": 1,
+    "pap": 5,
+    "none": 2,
+    "cls": "INDUSTRY"
+   },
+   "Prisma Health-Upstate": {
+    "n": 5,
+    "reg": 5,
+    "pap": 1,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "University of Birmingham": {
+    "n": 11,
+    "reg": 3,
+    "pap": 5,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Queen Mary University of London": {
+    "n": 15,
+    "reg": 1,
+    "pap": 9,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "SCRI Development Innovations, LLC": {
+    "n": 9,
+    "reg": 9,
+    "pap": 1,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Heinrich-Heine University, Duesseldorf": {
+    "n": 5,
+    "reg": 0,
+    "pap": 2,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "St. Jude Children's Research Hospital": {
+    "n": 9,
+    "reg": 9,
+    "pap": 3,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Sun Yat-Sen Memorial Hospital of Sun Yat-Sen University": {
+    "n": 6,
+    "reg": 0,
+    "pap": 4,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Sichuan Haisco Pharmaceutical Group Co., Ltd": {
+    "n": 6,
+    "reg": 0,
+    "pap": 3,
+    "none": 3,
+    "cls": "INDUSTRY"
+   },
+   "EMD Serono Research & Development Institute, Inc.": {
+    "n": 11,
+    "reg": 11,
+    "pap": 8,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Shanghai Pharmaceuticals Holding Co., Ltd": {
+    "n": 7,
+    "reg": 0,
+    "pap": 4,
+    "none": 3,
+    "cls": "INDUSTRY"
+   },
+   "Sandoz": {
+    "n": 11,
+    "reg": 8,
+    "pap": 0,
+    "none": 3,
+    "cls": "INDUSTRY"
+   },
+   "Fujian Shengdi Pharmaceutical Co., Ltd.": {
+    "n": 6,
+    "reg": 0,
+    "pap": 2,
+    "none": 4,
+    "cls": "INDUSTRY"
+   },
+   "Janssen Pharmaceutical K.K.": {
+    "n": 6,
+    "reg": 6,
+    "pap": 1,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Hackensack Meridian Health": {
+    "n": 5,
+    "reg": 5,
+    "pap": 0,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "TG Therapeutics, Inc.": {
+    "n": 5,
+    "reg": 4,
+    "pap": 3,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Pontificia Universidad Catolica de Chile": {
+    "n": 9,
+    "reg": 0,
+    "pap": 8,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Fayoum University": {
+    "n": 5,
+    "reg": 0,
+    "pap": 2,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "University of Manitoba": {
+    "n": 5,
+    "reg": 0,
+    "pap": 2,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Odense University Hospital": {
+    "n": 6,
+    "reg": 0,
+    "pap": 5,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Ono Pharmaceutical Co., Ltd.": {
+    "n": 7,
+    "reg": 2,
+    "pap": 4,
+    "none": 2,
+    "cls": "INDUSTRY"
+   },
+   "Bial - Portela C S.A.": {
+    "n": 7,
+    "reg": 3,
+    "pap": 0,
+    "none": 4,
+    "cls": "INDUSTRY"
+   },
+   "ETOP IBCSG Partners Foundation": {
+    "n": 8,
+    "reg": 8,
+    "pap": 3,
+    "none": 0,
+    "cls": "NETWORK"
+   },
+   "Institute of Hematology & Blood Diseases Hospital, China": {
+    "n": 16,
+    "reg": 0,
+    "pap": 8,
+    "none": 8,
+    "cls": "OTHER"
+   },
+   "Shanghai General Hospital, Shanghai Jiao Tong University School of Medicine": {
+    "n": 6,
+    "reg": 0,
+    "pap": 1,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Sheffield Teaching Hospitals NHS Foundation Trust": {
+    "n": 7,
+    "reg": 3,
+    "pap": 1,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "October 6 University": {
+    "n": 6,
+    "reg": 0,
+    "pap": 1,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "The Netherlands Cancer Institute": {
+    "n": 15,
+    "reg": 0,
+    "pap": 6,
+    "none": 9,
+    "cls": "OTHER"
+   },
+   "Aziende Chimiche Riunite Angelini Francesco S.p.A": {
+    "n": 5,
+    "reg": 0,
+    "pap": 1,
+    "none": 4,
+    "cls": "INDUSTRY"
+   },
+   "Pharmacyclics LLC.": {
+    "n": 7,
+    "reg": 7,
+    "pap": 7,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Guangdong Raynovent Biotech Co., Ltd": {
+    "n": 5,
+    "reg": 0,
+    "pap": 4,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "University of Nebraska": {
+    "n": 15,
+    "reg": 15,
+    "pap": 4,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Shaheed Zulfiqar Ali Bhutto Medical University": {
+    "n": 5,
+    "reg": 0,
+    "pap": 0,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "University of Nove de Julho": {
+    "n": 6,
+    "reg": 0,
+    "pap": 1,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Sir Mortimer B. Davis - Jewish General Hospital": {
+    "n": 5,
+    "reg": 0,
+    "pap": 0,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Aalborg University Hospital": {
+    "n": 5,
+    "reg": 0,
+    "pap": 3,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Instituto Mexicano del Seguro Social": {
+    "n": 6,
+    "reg": 0,
+    "pap": 2,
+    "none": 4,
+    "cls": "OTHER_GOV"
+   },
+   "McMaster University": {
+    "n": 16,
+    "reg": 3,
+    "pap": 6,
+    "none": 8,
+    "cls": "OTHER"
+   },
+   "Aclaris Therapeutics, Inc.": {
+    "n": 5,
+    "reg": 4,
+    "pap": 1,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Zealand Pharma": {
+    "n": 5,
+    "reg": 5,
+    "pap": 1,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Alkahest, Inc.": {
+    "n": 5,
+    "reg": 5,
+    "pap": 1,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "University of New Mexico": {
+    "n": 7,
+    "reg": 7,
+    "pap": 4,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Rush University Medical Center": {
+    "n": 7,
+    "reg": 6,
+    "pap": 1,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "CStone Pharmaceuticals": {
+    "n": 9,
+    "reg": 2,
+    "pap": 5,
+    "none": 3,
+    "cls": "INDUSTRY"
+   },
+   "Gan and Lee Pharmaceuticals, USA": {
+    "n": 6,
+    "reg": 0,
+    "pap": 4,
+    "none": 2,
+    "cls": "INDUSTRY"
+   },
+   "Oramed, Ltd.": {
+    "n": 5,
+    "reg": 5,
+    "pap": 1,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Aswan University Hospital": {
+    "n": 5,
+    "reg": 0,
+    "pap": 0,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Sunnybrook Health Sciences Centre": {
+    "n": 12,
+    "reg": 5,
+    "pap": 6,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Valneva Austria GmbH": {
+    "n": 7,
+    "reg": 4,
+    "pap": 4,
+    "none": 2,
+    "cls": "INDUSTRY"
+   },
+   "HK inno.N Corporation": {
+    "n": 8,
+    "reg": 0,
+    "pap": 2,
+    "none": 6,
+    "cls": "INDUSTRY"
+   },
+   "Hope Biosciences Research Foundation": {
+    "n": 5,
+    "reg": 5,
+    "pap": 1,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Chia Tai Tianqing Pharmaceutical Group Co., Ltd.": {
+    "n": 8,
+    "reg": 0,
+    "pap": 5,
+    "none": 3,
+    "cls": "INDUSTRY"
+   },
+   "Medy-Tox": {
+    "n": 9,
+    "reg": 5,
+    "pap": 0,
+    "none": 4,
+    "cls": "INDUSTRY"
+   },
+   "Tulane University": {
+    "n": 5,
+    "reg": 4,
+    "pap": 2,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "AO GENERIUM": {
+    "n": 6,
+    "reg": 0,
+    "pap": 0,
+    "none": 6,
+    "cls": "INDUSTRY"
+   },
+   "Catalysis SL": {
+    "n": 9,
+    "reg": 0,
+    "pap": 0,
+    "none": 9,
+    "cls": "INDUSTRY"
+   },
+   "Serum Institute of India Pvt. Ltd.": {
+    "n": 6,
+    "reg": 0,
+    "pap": 5,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Boston Medical Center": {
+    "n": 7,
+    "reg": 6,
+    "pap": 5,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Universitair Ziekenhuis Brussel": {
+    "n": 5,
+    "reg": 0,
+    "pap": 1,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Peking University First Hospital": {
+    "n": 14,
+    "reg": 0,
+    "pap": 7,
+    "none": 7,
+    "cls": "OTHER"
+   },
+   "Salvat": {
+    "n": 5,
+    "reg": 4,
+    "pap": 3,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Azura Ophthalmics": {
+    "n": 5,
+    "reg": 4,
+    "pap": 1,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Ruijin Hospital": {
+    "n": 9,
+    "reg": 1,
+    "pap": 4,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Aristotle University Of Thessaloniki": {
+    "n": 7,
+    "reg": 0,
+    "pap": 2,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Taiwan Liposome Company": {
+    "n": 5,
+    "reg": 2,
+    "pap": 0,
+    "none": 3,
+    "cls": "INDUSTRY"
+   },
+   "Rutgers, The State University of New Jersey": {
+    "n": 13,
+    "reg": 13,
+    "pap": 3,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "AB Science": {
+    "n": 7,
+    "reg": 0,
+    "pap": 1,
+    "none": 6,
+    "cls": "INDUSTRY"
+   },
+   "Marinus Pharmaceuticals": {
+    "n": 5,
+    "reg": 5,
+    "pap": 2,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Makerere University": {
+    "n": 5,
+    "reg": 0,
+    "pap": 2,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "University of Auckland, New Zealand": {
+    "n": 5,
+    "reg": 0,
+    "pap": 3,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "University of Vermont": {
+    "n": 9,
+    "reg": 4,
+    "pap": 4,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Bangabandhu Sheikh Mujib Medical University, Dhaka, Bangladesh": {
+    "n": 16,
+    "reg": 0,
+    "pap": 1,
+    "none": 15,
+    "cls": "OTHER"
+   },
+   "Chinese PLA General Hospital": {
+    "n": 10,
+    "reg": 0,
+    "pap": 7,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Vanderbilt-Ingram Cancer Center": {
+    "n": 11,
+    "reg": 11,
+    "pap": 3,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Walter Reed National Military Medical Center": {
+    "n": 5,
+    "reg": 2,
+    "pap": 2,
+    "none": 2,
+    "cls": "FED"
+   },
+   "National Institute of Mental Health (NIMH)": {
+    "n": 5,
+    "reg": 5,
+    "pap": 2,
+    "none": 0,
+    "cls": "NIH"
+   },
+   "Merit E. Cudkowicz, MD": {
+    "n": 7,
+    "reg": 7,
+    "pap": 5,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Sinovac Life Sciences Co., Ltd.": {
+    "n": 6,
+    "reg": 0,
+    "pap": 2,
+    "none": 4,
+    "cls": "INDUSTRY"
+   },
+   "Johns Hopkins Bloomberg School of Public Health": {
+    "n": 6,
+    "reg": 3,
+    "pap": 2,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Otsuka Beijing Research Institute": {
+    "n": 8,
+    "reg": 0,
+    "pap": 1,
+    "none": 7,
+    "cls": "INDUSTRY"
+   },
+   "Centre Hospitalier Universitaire de Saint Etienne": {
+    "n": 11,
+    "reg": 0,
+    "pap": 1,
+    "none": 10,
+    "cls": "OTHER"
+   },
+   "National University of Malaysia": {
+    "n": 10,
+    "reg": 0,
+    "pap": 3,
+    "none": 7,
+    "cls": "OTHER"
+   },
+   "CMC Ambroise Paré": {
+    "n": 5,
+    "reg": 0,
+    "pap": 4,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Arrowhead Pharmaceuticals": {
+    "n": 8,
+    "reg": 8,
+    "pap": 8,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Minia University": {
+    "n": 6,
+    "reg": 0,
+    "pap": 0,
+    "none": 6,
+    "cls": "OTHER"
+   },
+   "Bavarian Nordic": {
+    "n": 11,
+    "reg": 10,
+    "pap": 7,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Ziauddin University": {
+    "n": 6,
+    "reg": 0,
+    "pap": 2,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Luye Pharma Group Ltd.": {
+    "n": 6,
+    "reg": 0,
+    "pap": 2,
+    "none": 4,
+    "cls": "INDUSTRY"
+   },
+   "Dong-A ST Co., Ltd.": {
+    "n": 10,
+    "reg": 1,
+    "pap": 3,
+    "none": 6,
+    "cls": "INDUSTRY"
+   },
+   "Andalusian Initiative for Advanced Therapies - Fundación Pública Andaluza Progreso y Salud": {
+    "n": 5,
+    "reg": 0,
+    "pap": 0,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "University Hospital, Tours": {
+    "n": 10,
+    "reg": 0,
+    "pap": 2,
+    "none": 8,
+    "cls": "OTHER"
+   },
+   "Shanghai Jiao Tong University School of Medicine": {
+    "n": 15,
+    "reg": 0,
+    "pap": 7,
+    "none": 8,
+    "cls": "OTHER"
+   },
+   "Thammasat University": {
+    "n": 5,
+    "reg": 0,
+    "pap": 0,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Gruppo Oncologico Italiano di Ricerca Clinica": {
+    "n": 5,
+    "reg": 0,
+    "pap": 0,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Promomed, LLC": {
+    "n": 9,
+    "reg": 1,
+    "pap": 0,
+    "none": 8,
+    "cls": "OTHER"
+   },
+   "Arbeitsgemeinschaft medikamentoese Tumortherapie": {
+    "n": 5,
+    "reg": 0,
+    "pap": 0,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Sixth Affiliated Hospital, Sun Yat-sen University": {
+    "n": 6,
+    "reg": 0,
+    "pap": 2,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Vastra Gotaland Region": {
+    "n": 5,
+    "reg": 1,
+    "pap": 4,
+    "none": 1,
+    "cls": "OTHER_GOV"
+   },
+   "Alnylam Pharmaceuticals": {
+    "n": 10,
+    "reg": 10,
+    "pap": 9,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Oregon Health and Science University": {
+    "n": 9,
+    "reg": 8,
+    "pap": 5,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Ankara City Hospital Bilkent": {
+    "n": 5,
+    "reg": 0,
+    "pap": 0,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "R-Pharm": {
+    "n": 6,
+    "reg": 0,
+    "pap": 0,
+    "none": 6,
+    "cls": "INDUSTRY"
+   },
+   "McGill University Health Centre/Research Institute of the McGill University Health Centre": {
+    "n": 10,
+    "reg": 1,
+    "pap": 5,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Cedars-Sinai Medical Center": {
+    "n": 17,
+    "reg": 14,
+    "pap": 6,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Academisch Medisch Centrum - Universiteit van Amsterdam (AMC-UvA)": {
+    "n": 10,
+    "reg": 0,
+    "pap": 1,
+    "none": 9,
+    "cls": "OTHER"
+   },
+   "AHS Cancer Control Alberta": {
+    "n": 6,
+    "reg": 1,
+    "pap": 1,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Department of Medical Services Ministry of Public Health of Thailand": {
+    "n": 10,
+    "reg": 0,
+    "pap": 1,
+    "none": 9,
+    "cls": "OTHER_GOV"
+   },
+   "Tel-Aviv Sourasky Medical Center": {
+    "n": 5,
+    "reg": 0,
+    "pap": 4,
+    "none": 1,
+    "cls": "OTHER_GOV"
+   },
+   "Annexon, Inc.": {
+    "n": 5,
+    "reg": 3,
+    "pap": 1,
+    "none": 2,
+    "cls": "INDUSTRY"
+   },
+   "Fayoum University Hospital": {
+    "n": 8,
+    "reg": 0,
+    "pap": 1,
+    "none": 7,
+    "cls": "OTHER"
+   },
+   "Karolinska Institutet": {
+    "n": 14,
+    "reg": 0,
+    "pap": 9,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "BioXcel Therapeutics Inc": {
+    "n": 7,
+    "reg": 7,
+    "pap": 4,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Medical University of Warsaw": {
+    "n": 12,
+    "reg": 0,
+    "pap": 6,
+    "none": 6,
+    "cls": "OTHER"
+   },
+   "United Therapeutics": {
+    "n": 6,
+    "reg": 6,
+    "pap": 4,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Anavex Life Sciences Corp.": {
+    "n": 8,
+    "reg": 0,
+    "pap": 2,
+    "none": 6,
+    "cls": "INDUSTRY"
+   },
+   "LG Chem": {
+    "n": 6,
+    "reg": 1,
+    "pap": 1,
+    "none": 4,
+    "cls": "INDUSTRY"
+   },
+   "Barts & The London NHS Trust": {
+    "n": 7,
+    "reg": 0,
+    "pap": 2,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Hutchmed": {
+    "n": 5,
+    "reg": 2,
+    "pap": 3,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "AIDS Malignancy Consortium": {
+    "n": 6,
+    "reg": 6,
+    "pap": 2,
+    "none": 0,
+    "cls": "NETWORK"
+   },
+   "St. Petersburg Research Institute of Vaccines and Sera": {
+    "n": 8,
+    "reg": 0,
+    "pap": 0,
+    "none": 8,
+    "cls": "OTHER_GOV"
+   },
+   "Johnson & Johnson Consumer Inc. (J&JCI)": {
+    "n": 12,
+    "reg": 2,
+    "pap": 2,
+    "none": 8,
+    "cls": "INDUSTRY"
+   },
+   "Shionogi": {
+    "n": 11,
+    "reg": 9,
+    "pap": 8,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "University Medical Centre Ljubljana": {
+    "n": 8,
+    "reg": 0,
+    "pap": 2,
+    "none": 6,
+    "cls": "OTHER"
+   },
+   "Rhode Island Hospital": {
+    "n": 6,
+    "reg": 2,
+    "pap": 3,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Peter MacCallum Cancer Centre, Australia": {
+    "n": 7,
+    "reg": 1,
+    "pap": 4,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Radiation Therapy Oncology Group": {
+    "n": 7,
+    "reg": 7,
+    "pap": 3,
+    "none": 0,
+    "cls": "NETWORK"
+   },
+   "Concert Pharmaceuticals": {
+    "n": 5,
+    "reg": 5,
+    "pap": 2,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Biohaven Pharmaceuticals, Inc.": {
+    "n": 5,
+    "reg": 5,
+    "pap": 3,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Centre Oscar Lambret": {
+    "n": 6,
+    "reg": 0,
+    "pap": 2,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Maimónides Biomedical Research Institute of Córdoba": {
+    "n": 5,
+    "reg": 0,
+    "pap": 2,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "NRG Oncology": {
+    "n": 6,
+    "reg": 6,
+    "pap": 5,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "National Taiwan University Hospital": {
+    "n": 18,
+    "reg": 2,
+    "pap": 11,
+    "none": 7,
+    "cls": "OTHER"
+   },
+   "Alvotech Swiss AG": {
+    "n": 8,
+    "reg": 1,
+    "pap": 7,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "University of Iowa": {
+    "n": 5,
+    "reg": 5,
+    "pap": 2,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Hospital Israelita Albert Einstein": {
+    "n": 7,
+    "reg": 0,
+    "pap": 5,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Poznan University of Medical Sciences": {
+    "n": 9,
+    "reg": 0,
+    "pap": 1,
+    "none": 8,
+    "cls": "OTHER"
+   },
+   "Tarsus Pharmaceuticals, Inc.": {
+    "n": 5,
+    "reg": 3,
+    "pap": 2,
+    "none": 2,
+    "cls": "INDUSTRY"
+   },
+   "European Organisation for Research and Treatment of Cancer - EORTC": {
+    "n": 12,
+    "reg": 2,
+    "pap": 4,
+    "none": 8,
+    "cls": "NETWORK"
+   },
+   "Universitas Sriwijaya": {
+    "n": 5,
+    "reg": 2,
+    "pap": 1,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Samsung Bioepis Co., Ltd.": {
+    "n": 6,
+    "reg": 5,
+    "pap": 3,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Jinnah Postgraduate Medical Centre": {
+    "n": 8,
+    "reg": 0,
+    "pap": 0,
+    "none": 8,
+    "cls": "OTHER_GOV"
+   },
+   "Tasly Pharmaceutical Group Co., Ltd": {
+    "n": 7,
+    "reg": 0,
+    "pap": 0,
+    "none": 7,
+    "cls": "INDUSTRY"
+   },
+   "Second Xiangya Hospital of Central South University": {
+    "n": 5,
+    "reg": 0,
+    "pap": 3,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Dexa Medica Group": {
+    "n": 5,
+    "reg": 0,
+    "pap": 0,
+    "none": 5,
+    "cls": "INDUSTRY"
+   },
+   "Biosplice Therapeutics, Inc.": {
+    "n": 5,
+    "reg": 5,
+    "pap": 2,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "NanOlogy, LLC (doing business as Intryx Therapeutics, LLC)": {
+    "n": 5,
+    "reg": 5,
+    "pap": 2,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Unity Health Toronto": {
+    "n": 10,
+    "reg": 2,
+    "pap": 5,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "LIB Therapeutics LLC": {
+    "n": 6,
+    "reg": 2,
+    "pap": 1,
+    "none": 3,
+    "cls": "INDUSTRY"
+   },
+   "Fundação de Medicina Tropical Dr. Heitor Vieira Dourado": {
+    "n": 6,
+    "reg": 0,
+    "pap": 5,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Swiss Cancer Institute": {
+    "n": 5,
+    "reg": 1,
+    "pap": 2,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Myovant Sciences GmbH": {
+    "n": 5,
+    "reg": 3,
+    "pap": 5,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Caliway Biopharmaceuticals Co., Ltd.": {
+    "n": 9,
+    "reg": 4,
+    "pap": 0,
+    "none": 5,
+    "cls": "INDUSTRY"
+   },
+   "Children's Oncology Group": {
+    "n": 9,
+    "reg": 9,
+    "pap": 4,
+    "none": 0,
+    "cls": "NETWORK"
+   },
+   "Endeavor Health": {
+    "n": 5,
+    "reg": 4,
+    "pap": 2,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "China National Biotec Group Company Limited": {
+    "n": 9,
+    "reg": 0,
+    "pap": 6,
+    "none": 3,
+    "cls": "INDUSTRY"
+   },
+   "Green Cross Corporation": {
+    "n": 6,
+    "reg": 0,
+    "pap": 0,
+    "none": 6,
+    "cls": "INDUSTRY"
+   },
+   "Norwegian University of Science and Technology": {
+    "n": 5,
+    "reg": 2,
+    "pap": 3,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "University of Erlangen-Nürnberg Medical School": {
+    "n": 7,
+    "reg": 0,
+    "pap": 5,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Idorsia Pharmaceuticals Ltd.": {
+    "n": 9,
+    "reg": 9,
+    "pap": 6,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Italian Sarcoma Group": {
+    "n": 7,
+    "reg": 0,
+    "pap": 3,
+    "none": 4,
+    "cls": "NETWORK"
+   },
+   "University Hospital, Angers": {
+    "n": 6,
+    "reg": 0,
+    "pap": 2,
+    "none": 4,
+    "cls": "OTHER_GOV"
+   },
+   "Cara Therapeutics, Inc.": {
+    "n": 5,
+    "reg": 3,
+    "pap": 4,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Sindh Institute of Urology and Transplantation": {
+    "n": 7,
+    "reg": 0,
+    "pap": 0,
+    "none": 7,
+    "cls": "OTHER"
+   },
+   "Taejoon Pharmaceutical Co., Ltd.": {
+    "n": 5,
+    "reg": 0,
+    "pap": 3,
+    "none": 2,
+    "cls": "INDUSTRY"
+   },
+   "Amsterdam UMC, location VUmc": {
+    "n": 12,
+    "reg": 1,
+    "pap": 5,
+    "none": 7,
+    "cls": "OTHER"
+   },
+   "Hawler Medical University": {
+    "n": 5,
+    "reg": 0,
+    "pap": 1,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Eisai Co., Ltd.": {
+    "n": 6,
+    "reg": 4,
+    "pap": 4,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "TJ Biopharma Co., Ltd.": {
+    "n": 5,
+    "reg": 0,
+    "pap": 1,
+    "none": 4,
+    "cls": "INDUSTRY"
+   },
+   "Stony Brook University": {
+    "n": 5,
+    "reg": 3,
+    "pap": 3,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "InventisBio Co., Ltd": {
+    "n": 5,
+    "reg": 0,
+    "pap": 3,
+    "none": 2,
+    "cls": "INDUSTRY"
+   },
+   "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)": {
+    "n": 9,
+    "reg": 9,
+    "pap": 6,
+    "none": 0,
+    "cls": "NIH"
+   },
+   "Reistone Biopharma Company Limited": {
+    "n": 6,
+    "reg": 2,
+    "pap": 3,
+    "none": 3,
+    "cls": "INDUSTRY"
+   },
+   "University of Louisville": {
+    "n": 7,
+    "reg": 3,
+    "pap": 1,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "West Virginia University": {
+    "n": 7,
+    "reg": 7,
+    "pap": 1,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Helsinki University Central Hospital": {
+    "n": 7,
+    "reg": 0,
+    "pap": 4,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Sunshine Lake Pharma Co., Ltd.": {
+    "n": 7,
+    "reg": 0,
+    "pap": 1,
+    "none": 6,
+    "cls": "INDUSTRY"
+   },
+   "EMS": {
+    "n": 5,
+    "reg": 0,
+    "pap": 0,
+    "none": 5,
+    "cls": "INDUSTRY"
+   },
+   "Insmed Incorporated": {
+    "n": 5,
+    "reg": 4,
+    "pap": 3,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Institut Bergonié": {
+    "n": 5,
+    "reg": 2,
+    "pap": 1,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Cambridge University Hospitals NHS Foundation Trust": {
+    "n": 7,
+    "reg": 1,
+    "pap": 2,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Nobelpharma": {
+    "n": 5,
+    "reg": 2,
+    "pap": 3,
+    "none": 2,
+    "cls": "INDUSTRY"
+   },
+   "University Hospital, Essen": {
+    "n": 6,
+    "reg": 0,
+    "pap": 3,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Ain Shams Maternity Hospital": {
+    "n": 6,
+    "reg": 0,
+    "pap": 2,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Tianjin Hemay Pharmaceutical Co., Ltd": {
+    "n": 5,
+    "reg": 0,
+    "pap": 0,
+    "none": 5,
+    "cls": "INDUSTRY"
+   },
+   "University Hospital, Toulouse": {
+    "n": 19,
+    "reg": 0,
+    "pap": 8,
+    "none": 11,
+    "cls": "OTHER"
+   },
+   "Glaukos Corporation": {
+    "n": 7,
+    "reg": 4,
+    "pap": 4,
+    "none": 3,
+    "cls": "INDUSTRY"
+   },
+   "Opus Genetics, Inc": {
+    "n": 7,
+    "reg": 7,
+    "pap": 4,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Menarini International Operations Luxembourg SA": {
+    "n": 5,
+    "reg": 5,
+    "pap": 1,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "University of South Florida": {
+    "n": 5,
+    "reg": 2,
+    "pap": 0,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Sumitomo Pharma America, Inc.": {
+    "n": 7,
+    "reg": 7,
+    "pap": 1,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Lundquist Institute for Biomedical Innovation at Harbor-UCLA Medical Center": {
+    "n": 6,
+    "reg": 2,
+    "pap": 1,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Michigan State University": {
+    "n": 5,
+    "reg": 3,
+    "pap": 2,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "University of Milan": {
+    "n": 5,
+    "reg": 0,
+    "pap": 3,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "The University of Queensland": {
+    "n": 9,
+    "reg": 0,
+    "pap": 4,
+    "none": 5,
+    "cls": "OTHER"
+   },
+   "Centre Hospitalier Universitaire de Nīmes": {
+    "n": 5,
+    "reg": 0,
+    "pap": 4,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Groupe Francophone des Myelodysplasies": {
+    "n": 5,
+    "reg": 0,
+    "pap": 5,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "Institut Paoli-Calmettes": {
+    "n": 5,
+    "reg": 0,
+    "pap": 1,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Kowa Company, Ltd.": {
+    "n": 8,
+    "reg": 0,
+    "pap": 7,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Institute of Biophysics and Cell Engineering of National Academy of Sciences of Belarus": {
+    "n": 11,
+    "reg": 0,
+    "pap": 0,
+    "none": 11,
+    "cls": "OTHER_GOV"
+   },
+   "NHS Greater Glasgow and Clyde": {
+    "n": 8,
+    "reg": 1,
+    "pap": 6,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Zydus Lifesciences Limited": {
+    "n": 7,
+    "reg": 0,
+    "pap": 3,
+    "none": 4,
+    "cls": "INDUSTRY"
+   },
+   "Ataturk University": {
+    "n": 5,
+    "reg": 0,
+    "pap": 2,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Karolinska University Hospital": {
+    "n": 5,
+    "reg": 1,
+    "pap": 5,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "University of Leicester": {
+    "n": 5,
+    "reg": 4,
+    "pap": 4,
+    "none": 0,
+    "cls": "OTHER"
+   },
+   "HALEON": {
+    "n": 5,
+    "reg": 5,
+    "pap": 1,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Basilea Pharmaceutica": {
+    "n": 8,
+    "reg": 8,
+    "pap": 7,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "UCB Biopharma S.P.R.L.": {
+    "n": 5,
+    "reg": 4,
+    "pap": 4,
+    "none": 1,
+    "cls": "INDUSTRY"
+   },
+   "Canadian Immunization Research Network": {
+    "n": 5,
+    "reg": 2,
+    "pap": 1,
+    "none": 3,
+    "cls": "NETWORK"
+   },
+   "MedImmune LLC": {
+    "n": 10,
+    "reg": 10,
+    "pap": 8,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "University Hospital, Akershus": {
+    "n": 5,
+    "reg": 1,
+    "pap": 2,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Changchun GeneScience Pharmaceutical Co., Ltd.": {
+    "n": 8,
+    "reg": 0,
+    "pap": 3,
+    "none": 5,
+    "cls": "INDUSTRY"
+   },
+   "Fundació Institut de Recerca de l'Hospital de la Santa Creu i Sant Pau": {
+    "n": 5,
+    "reg": 0,
+    "pap": 1,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Enanta Pharmaceuticals, Inc": {
+    "n": 5,
+    "reg": 5,
+    "pap": 0,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Hamilton Health Sciences Corporation": {
+    "n": 6,
+    "reg": 0,
+    "pap": 0,
+    "none": 6,
+    "cls": "OTHER"
+   },
+   "Gruppo Oncologico del Nord-Ovest": {
+    "n": 5,
+    "reg": 0,
+    "pap": 2,
+    "none": 3,
+    "cls": "OTHER"
+   },
+   "Korea University Guro Hospital": {
+    "n": 5,
+    "reg": 0,
+    "pap": 1,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Dr. Frank Behrens": {
+    "n": 5,
+    "reg": 0,
+    "pap": 1,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "Theodor Bilharz Research Institute": {
+    "n": 7,
+    "reg": 0,
+    "pap": 1,
+    "none": 6,
+    "cls": "OTHER"
+   },
+   "Erasmus Medical Center": {
+    "n": 5,
+    "reg": 0,
+    "pap": 1,
+    "none": 4,
+    "cls": "OTHER"
+   },
+   "PATH": {
+    "n": 6,
+    "reg": 4,
+    "pap": 5,
+    "none": 1,
+    "cls": "OTHER"
+   },
+   "Addpharma Inc.": {
+    "n": 8,
+    "reg": 0,
+    "pap": 2,
+    "none": 6,
+    "cls": "INDUSTRY"
+   },
+   "Centre Hospitalier Universitaire, Amiens": {
+    "n": 5,
+    "reg": 0,
+    "pap": 3,
+    "none": 2,
+    "cls": "OTHER"
+   },
+   "Jiangsu Alphamab Biopharmaceuticals Co., Ltd": {
+    "n": 5,
+    "reg": 0,
+    "pap": 2,
+    "none": 3,
+    "cls": "INDUSTRY"
+   },
+   "Kowa Research Institute, Inc.": {
+    "n": 5,
+    "reg": 5,
+    "pap": 0,
+    "none": 0,
+    "cls": "INDUSTRY"
+   },
+   "Sanotize Research and Development corp.": {
+    "n": 5,
+    "reg": 0,
+    "pap": 1,
+    "none": 4,
+    "cls": "INDUSTRY"
+   },
+   "Sunshine Guojian Pharmaceutical (Shanghai) Co., Ltd.": {
+    "n": 7,
+    "reg": 0,
+    "pap": 4,
+    "none": 3,
+    "cls": "INDUSTRY"
+   }
+  },
+  "classes": {
+   "INDUSTRY": {
+    "n": 7357,
+    "reg": 4602,
+    "pap": 3395,
+    "none": 1906
+   },
+   "OTHER": {
+    "n": 10435,
+    "reg": 3761,
+    "pap": 4059,
+    "none": 4111
+   },
+   "NETWORK": {
+    "n": 193,
+    "reg": 90,
+    "pap": 90,
+    "none": 70
+   },
+   "NIH": {
+    "n": 273,
+    "reg": 266,
+    "pap": 144,
+    "none": 4
+   },
+   "OTHER_GOV": {
+    "n": 382,
+    "reg": 20,
+    "pap": 113,
+    "none": 260
+   },
+   "FED": {
+    "n": 83,
+    "reg": 61,
+    "pap": 39,
+    "none": 12
+   },
+   "INDIV": {
+    "n": 17,
+    "reg": 8,
+    "pap": 4,
+    "none": 9
+   },
+   "UNKNOWN": {
+    "n": 2,
+    "reg": 1,
+    "pap": 0,
+    "none": 1
+   }
+  },
+  "phases": {
+   "PHASE2": {
+    "n": 7174,
+    "reg": 3830,
+    "pap": 2833,
+    "none": 2182
+   },
+   "PHASE3": {
+    "n": 4714,
+    "reg": 2392,
+    "pap": 2524,
+    "none": 1354
+   },
+   "PHASE4": {
+    "n": 4039,
+    "reg": 1358,
+    "pap": 1438,
+    "none": 1775
+   },
+   "PHASE1/PHASE2": {
+    "n": 1933,
+    "reg": 934,
+    "pap": 679,
+    "none": 684
+   },
+   "PHASE2/PHASE3": {
+    "n": 882,
+    "reg": 295,
+    "pap": 370,
+    "none": 378
+   }
+  },
+  "years": {
+   "2019": {
+    "n": 271,
+    "reg": 119,
+    "pap": 142,
+    "none": 80
+   },
+   "2020": {
+    "n": 3677,
+    "reg": 1890,
+    "pap": 1783,
+    "none": 1039
+   },
+   "2021": {
+    "n": 3768,
+    "reg": 1809,
+    "pap": 1761,
+    "none": 1175
+   },
+   "2022": {
+    "n": 3838,
+    "reg": 1848,
+    "pap": 1647,
+    "none": 1260
+   },
+   "2023": {
+    "n": 3792,
+    "reg": 1747,
+    "pap": 1497,
+    "none": 1321
+   },
+   "2024": {
+    "n": 3396,
+    "reg": 1396,
+    "pap": 1014,
+    "none": 1498
+   }
+  },
+  "countries": {
+   "US": {
+    "n": 5637,
+    "reg": 4690,
+    "pap": 1977,
+    "none": 742
+   },
+   "AR": {
+    "n": 32,
+    "reg": 3,
+    "pap": 14,
+    "none": 16
+   },
+   "BR": {
+    "n": 199,
+    "reg": 14,
+    "pap": 84,
+    "none": 109
+   },
+   "FX": {
+    "n": 553,
+    "reg": 29,
+    "pap": 268,
+    "none": 274
+   },
+   "CN": {
+    "n": 1939,
+    "reg": 192,
+    "pap": 765,
+    "none": 1067
+   },
+   "EG": {
+    "n": 884,
+    "reg": 8,
+    "pap": 193,
+    "none": 686
+   },
+   "AU": {
+    "n": 120,
+    "reg": 18,
+    "pap": 44,
+    "none": 65
+   },
+   "BE": {
+    "n": 118,
+    "reg": 16,
+    "pap": 52,
+    "none": 60
+   },
+   "IL": {
+    "n": 66,
+    "reg": 3,
+    "pap": 19,
+    "none": 45
+   },
+   "ES": {
+    "n": 284,
+    "reg": 34,
+    "pap": 105,
+    "none": 157
+   },
+   "CA": {
+    "n": 423,
+    "reg": 60,
+    "pap": 159,
+    "none": 239
+   },
+   "DK": {
+    "n": 201,
+    "reg": 18,
+    "pap": 119,
+    "none": 76
+   },
+   "MD": {
+    "n": 2,
+    "reg": 0,
+    "pap": 0,
+    "none": 2
+   },
+   "JP": {
+    "n": 260,
+    "reg": 137,
+    "pap": 126,
+    "none": 70
+   },
+   "MX": {
+    "n": 111,
+    "reg": 21,
+    "pap": 35,
+    "none": 64
+   },
+   "SA": {
+    "n": 38,
+    "reg": 2,
+    "pap": 12,
+    "none": 25
+   },
+   "CL": {
+    "n": 18,
+    "reg": 1,
+    "pap": 12,
+    "none": 5
+   },
+   "CH": {
+    "n": 107,
+    "reg": 7,
+    "pap": 62,
+    "none": 43
+   },
+   "KE": {
+    "n": 24,
+    "reg": 8,
+    "pap": 14,
+    "none": 9
+   },
+   "CD": {
+    "n": 10,
+    "reg": 4,
+    "pap": 6,
+    "none": 4
+   },
+   "DE": {
+    "n": 274,
+    "reg": 31,
+    "pap": 122,
+    "none": 137
+   },
+   "PL": {
+    "n": 68,
+    "reg": 8,
+    "pap": 28,
+    "none": 37
+   },
+   "TN": {
+    "n": 29,
+    "reg": 0,
+    "pap": 8,
+    "none": 21
+   },
+   "TR": {
+    "n": 165,
+    "reg": 4,
+    "pap": 43,
+    "none": 120
+   },
+   "KR": {
+    "n": 484,
+    "reg": 28,
+    "pap": 169,
+    "none": 305
+   },
+   "SU": {
+    "n": 167,
+    "reg": 31,
+    "pap": 32,
+    "none": 110
+   },
+   "IN": {
+    "n": 160,
+    "reg": 48,
+    "pap": 49,
+    "none": 75
+   },
+   "ID": {
+    "n": 131,
+    "reg": 8,
+    "pap": 17,
+    "none": 108
+   },
+   "JM": {
+    "n": 1,
+    "reg": 0,
+    "pap": 1,
+    "none": 0
+   },
+   "CO": {
+    "n": 16,
+    "reg": 2,
+    "pap": 9,
+    "none": 6
+   },
+   "UK": {
+    "n": 267,
+    "reg": 96,
+    "pap": 124,
+    "none": 95
+   },
+   "NL": {
+    "n": 151,
+    "reg": 11,
+    "pap": 60,
+    "none": 85
+   },
+   "SE": {
+    "n": 93,
+    "reg": 12,
+    "pap": 40,
+    "none": 47
+   },
+   "SG": {
+    "n": 32,
+    "reg": 2,
+    "pap": 10,
+    "none": 21
+   },
+   "NO": {
+    "n": 62,
+    "reg": 5,
+    "pap": 31,
+    "none": 31
+   },
+   "IT": {
+    "n": 246,
+    "reg": 14,
+    "pap": 98,
+    "none": 143
+   },
+   "IR": {
+    "n": 62,
+    "reg": 3,
+    "pap": 30,
+    "none": 31
+   },
+   "SV": {
+    "n": 3,
+    "reg": 1,
+    "pap": 0,
+    "none": 2
+   },
+   "TW": {
+    "n": 139,
+    "reg": 12,
+    "pap": 47,
+    "none": 85
+   },
+   "PE": {
+    "n": 7,
+    "reg": 3,
+    "pap": 3,
+    "none": 3
+   },
+   "AL": {
+    "n": 1,
+    "reg": 0,
+    "pap": 0,
+    "none": 1
+   },
+   "CM": {
+    "n": 6,
+    "reg": 2,
+    "pap": 3,
+    "none": 2
+   },
+   "ZA": {
+    "n": 53,
+    "reg": 24,
+    "pap": 33,
+    "none": 11
+   },
+   "SK": {
+    "n": 8,
+    "reg": 1,
+    "pap": 2,
+    "none": 6
+   },
+   "BO": {
+    "n": 3,
+    "reg": 0,
+    "pap": 1,
+    "none": 2
+   },
+   "GR": {
+    "n": 41,
+    "reg": 3,
+    "pap": 13,
+    "none": 27
+   },
+   "GH": {
+    "n": 3,
+    "reg": 3,
+    "pap": 3,
+    "none": 0
+   },
+   "PK": {
+    "n": 184,
+    "reg": 5,
+    "pap": 34,
+    "none": 146
+   },
+   "IE": {
+    "n": 11,
+    "reg": 2,
+    "pap": 8,
+    "none": 3
+   },
+   "RO": {
+    "n": 7,
+    "reg": 2,
+    "pap": 0,
+    "none": 5
+   },
+   "PT": {
+    "n": 13,
+    "reg": 1,
+    "pap": 5,
+    "none": 8
+   },
+   "FI": {
+    "n": 24,
+    "reg": 2,
+    "pap": 10,
+    "none": 13
+   },
+   "IQ": {
+    "n": 32,
+    "reg": 3,
+    "pap": 5,
+    "none": 24
+   },
+   "TH": {
+    "n": 93,
+    "reg": 5,
+    "pap": 31,
+    "none": 59
+   },
+   "NP": {
+    "n": 19,
+    "reg": 1,
+    "pap": 10,
+    "none": 9
+   },
+   "SY": {
+    "n": 17,
+    "reg": 0,
+    "pap": 5,
+    "none": 12
+   },
+   "NG": {
+    "n": 14,
+    "reg": 0,
+    "pap": 7,
+    "none": 7
+   },
+   "JO": {
+    "n": 12,
+    "reg": 2,
+    "pap": 4,
+    "none": 8
+   },
+   "YU": {
+    "n": 11,
+    "reg": 2,
+    "pap": 2,
+    "none": 7
+   },
+   "QA": {
+    "n": 6,
+    "reg": 0,
+    "pap": 5,
+    "none": 1
+   },
+   "HV": {
+    "n": 13,
+    "reg": 6,
+    "pap": 10,
+    "none": 3
+   },
+   "CI": {
+    "n": 3,
+    "reg": 2,
+    "pap": 3,
+    "none": 0
+   },
+   "GE": {
+    "n": 4,
+    "reg": 1,
+    "pap": 0,
+    "none": 3
+   },
+   "CZ": {
+    "n": 27,
+    "reg": 1,
+    "pap": 11,
+    "none": 15
+   },
+   "PH": {
+    "n": 11,
+    "reg": 0,
+    "pap": 6,
+    "none": 5
+   },
+   "AT": {
+    "n": 54,
+    "reg": 7,
+    "pap": 26,
+    "none": 23
+   },
+   "ML": {
+    "n": 14,
+    "reg": 7,
+    "pap": 8,
+    "none": 3
+   },
+   "HK": {
+    "n": 60,
+    "reg": 2,
+    "pap": 14,
+    "none": 45
+   },
+   "ZM": {
+    "n": 7,
+    "reg": 2,
+    "pap": 3,
+    "none": 4
+   },
+   "ET": {
+    "n": 5,
+    "reg": 1,
+    "pap": 2,
+    "none": 3
+   },
+   "GF": {
+    "n": 1,
+    "reg": 0,
+    "pap": 1,
+    "none": 0
+   },
+   "KZ": {
+    "n": 10,
+    "reg": 1,
+    "pap": 2,
+    "none": 7
+   },
+   "LB": {
+    "n": 16,
+    "reg": 0,
+    "pap": 4,
+    "none": 12
+   },
+   "HR": {
+    "n": 14,
+    "reg": 2,
+    "pap": 1,
+    "none": 11
+   },
+   "UG": {
+    "n": 27,
+    "reg": 11,
+    "pap": 16,
+    "none": 7
+   },
+   "GT": {
+    "n": 1,
+    "reg": 0,
+    "pap": 1,
+    "none": 0
+   },
+   "KG": {
+    "n": 1,
+    "reg": 0,
+    "pap": 0,
+    "none": 1
+   },
+   "MG": {
+    "n": 2,
+    "reg": 0,
+    "pap": 2,
+    "none": 0
+   },
+   "PY": {
+    "n": 3,
+    "reg": 0,
+    "pap": 0,
+    "none": 3
+   },
+   "VN": {
+    "n": 44,
+    "reg": 5,
+    "pap": 22,
+    "none": 21
+   },
+   "MY": {
+    "n": 41,
+    "reg": 1,
+    "pap": 14,
+    "none": 26
+   },
+   "AM": {
+    "n": 4,
+    "reg": 1,
+    "pap": 1,
+    "none": 3
+   },
+   "BY": {
+    "n": 14,
+    "reg": 1,
+    "pap": 2,
+    "none": 12
+   },
+   "BD": {
+    "n": 46,
+    "reg": 5,
+    "pap": 13,
+    "none": 30
+   },
+   "BG": {
+    "n": 8,
+    "reg": 2,
+    "pap": 1,
+    "none": 5
+   },
+   "LT": {
+    "n": 3,
+    "reg": 1,
+    "pap": 2,
+    "none": 1
+   },
+   "TZ": {
+    "n": 17,
+    "reg": 6,
+    "pap": 14,
+    "none": 2
+   },
+   "BW": {
+    "n": 3,
+    "reg": 1,
+    "pap": 2,
+    "none": 1
+   },
+   "LA": {
+    "n": 4,
+    "reg": 2,
+    "pap": 2,
+    "none": 1
+   },
+   "RW": {
+    "n": 5,
+    "reg": 0,
+    "pap": 2,
+    "none": 3
+   },
+   "GM": {
+    "n": 4,
+    "reg": 1,
+    "pap": 2,
+    "none": 2
+   },
+   "NI": {
+    "n": 4,
+    "reg": 0,
+    "pap": 1,
+    "none": 3
+   },
+   "GA": {
+    "n": 4,
+    "reg": 0,
+    "pap": 3,
+    "none": 1
+   },
+   "NZ": {
+    "n": 8,
+    "reg": 1,
+    "pap": 4,
+    "none": 4
+   },
+   "PR": {
+    "n": 4,
+    "reg": 2,
+    "pap": 0,
+    "none": 2
+   },
+   "CU": {
+    "n": 4,
+    "reg": 0,
+    "pap": 0,
+    "none": 4
+   },
+   "AE": {
+    "n": 8,
+    "reg": 0,
+    "pap": 3,
+    "none": 5
+   },
+   "UA": {
+    "n": 8,
+    "reg": 1,
+    "pap": 1,
+    "none": 6
+   },
+   "GW": {
+    "n": 4,
+    "reg": 1,
+    "pap": 3,
+    "none": 1
+   },
+   "PS": {
+    "n": 1,
+    "reg": 0,
+    "pap": 0,
+    "none": 1
+   },
+   "KW": {
+    "n": 5,
+    "reg": 0,
+    "pap": 1,
+    "none": 4
+   },
+   "SI": {
+    "n": 13,
+    "reg": 0,
+    "pap": 3,
+    "none": 10
+   },
+   "CG": {
+    "n": 1,
+    "reg": 0,
+    "pap": 1,
+    "none": 0
+   },
+   "PG": {
+    "n": 3,
+    "reg": 0,
+    "pap": 1,
+    "none": 2
+   },
+   "HU": {
+    "n": 9,
+    "reg": 2,
+    "pap": 0,
+    "none": 7
+   },
+   "PA": {
+    "n": 3,
+    "reg": 1,
+    "pap": 2,
+    "none": 1
+   },
+   "MQ": {
+    "n": 1,
+    "reg": 0,
+    "pap": 0,
+    "none": 1
+   },
+   "VE": {
+    "n": 6,
+    "reg": 0,
+    "pap": 0,
+    "none": 6
+   },
+   "SN": {
+    "n": 3,
+    "reg": 0,
+    "pap": 1,
+    "none": 2
+   },
+   "XK": {
+    "n": 1,
+    "reg": 0,
+    "pap": 1,
+    "none": 0
+   },
+   "HN": {
+    "n": 4,
+    "reg": 1,
+    "pap": 0,
+    "none": 3
+   },
+   "MW": {
+    "n": 8,
+    "reg": 4,
+    "pap": 4,
+    "none": 2
+   },
+   "DZ": {
+    "n": 1,
+    "reg": 0,
+    "pap": 0,
+    "none": 1
+   },
+   "KH": {
+    "n": 3,
+    "reg": 2,
+    "pap": 3,
+    "none": 0
+   },
+   "KM": {
+    "n": 1,
+    "reg": 1,
+    "pap": 1,
+    "none": 0
+   },
+   "UZ": {
+    "n": 2,
+    "reg": 0,
+    "pap": 1,
+    "none": 1
+   },
+   "CY": {
+    "n": 1,
+    "reg": 1,
+    "pap": 1,
+    "none": 0
+   },
+   "EE": {
+    "n": 4,
+    "reg": 2,
+    "pap": 2,
+    "none": 1
+   },
+   "MA": {
+    "n": 1,
+    "reg": 0,
+    "pap": 0,
+    "none": 1
+   },
+   "BH": {
+    "n": 2,
+    "reg": 0,
+    "pap": 1,
+    "none": 1
+   },
+   "HT": {
+    "n": 2,
+    "reg": 1,
+    "pap": 1,
+    "none": 1
+   },
+   "CR": {
+    "n": 4,
+    "reg": 1,
+    "pap": 1,
+    "none": 2
+   },
+   "MZ": {
+    "n": 2,
+    "reg": 0,
+    "pap": 1,
+    "none": 1
+   },
+   "UY": {
+    "n": 1,
+    "reg": 0,
+    "pap": 0,
+    "none": 1
+   },
+   "ZW": {
+    "n": 2,
+    "reg": 2,
+    "pap": 1,
+    "none": 0
+   },
+   "DO": {
+    "n": 2,
+    "reg": 1,
+    "pap": 1,
+    "none": 1
+   },
+   "MN": {
+    "n": 2,
+    "reg": 1,
+    "pap": 1,
+    "none": 1
+   },
+   "EC": {
+    "n": 1,
+    "reg": 0,
+    "pap": 0,
+    "none": 1
+   },
+   "GN": {
+    "n": 1,
+    "reg": 0,
+    "pap": 0,
+    "none": 1
+   },
+   "NE": {
+    "n": 4,
+    "reg": 2,
+    "pap": 4,
+    "none": 0
+   },
+   "SD": {
+    "n": 3,
+    "reg": 0,
+    "pap": 2,
+    "none": 1
+   },
+   "OM": {
+    "n": 3,
+    "reg": 0,
+    "pap": 1,
+    "none": 2
+   },
+   "LS": {
+    "n": 1,
+    "reg": 0,
+    "pap": 1,
+    "none": 0
+   },
+   "SS": {
+    "n": 1,
+    "reg": 0,
+    "pap": 0,
+    "none": 1
+   },
+   "SZ": {
+    "n": 2,
+    "reg": 1,
+    "pap": 1,
+    "none": 1
+   },
+   "MC": {
+    "n": 1,
+    "reg": 0,
+    "pap": 1,
+    "none": 0
+   },
+   "SL": {
+    "n": 2,
+    "reg": 1,
+    "pap": 1,
+    "none": 1
+   },
+   "LR": {
+    "n": 1,
+    "reg": 0,
+    "pap": 0,
+    "none": 1
+   },
+   "NA": {
+    "n": 1,
+    "reg": 0,
+    "pap": 1,
+    "none": 0
+   },
+   "FJ": {
+    "n": 1,
+    "reg": 0,
+    "pap": 1,
+    "none": 0
+   },
+   "LK": {
+    "n": 1,
+    "reg": 0,
+    "pap": 0,
+    "none": 1
+   },
+   "AZ": {
+    "n": 1,
+    "reg": 0,
+    "pap": 0,
+    "none": 1
+   },
+   "LV": {
+    "n": 1,
+    "reg": 0,
+    "pap": 0,
+    "none": 1
+   }
+  },
+  "multi": {
+   "n": 3901,
+   "reg": 3039,
+   "pap": 2396,
+   "none": 430
+  },
+  "noloc": {
+   "n": 63,
+   "reg": 27,
+   "pap": 30,
+   "none": 25
+  },
+  "unmapped": {
+   "Bosnia and Herzegovina": 9,
+   "United States Minor Outlying Islands": 1,
+   "Trinidad and Tobago": 3,
+   "Saint Kitts and Nevis": 1
+  }
+ }
+}
