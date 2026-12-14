@@ -28,8 +28,8 @@ export function hasPaper(refs, pcYear) {
 }
 
 // ClinicalTrials.gov の国名 → ISO2（Intl の英語名で引き、合わないものは別名表）
-const ALIAS = { 'burma': 'MM', 'myanmar': 'MM', 'democratic republic of the congo': 'CD', 'congo, the democratic republic of the': 'CD', 'republic of the congo': 'CG', 'congo': 'CG', 'hong kong': 'HK', 'macau': 'MO', 'macao': 'MO', 'the gambia': 'GM', 'gambia': 'GM', 'turkey (turkiye)': 'TR', 'turkey': 'TR', 'turkiye': 'TR', 'korea, republic of': 'KR', 'russian federation': 'RU', 'iran, islamic republic of': 'IR', 'viet nam': 'VN', 'czech republic': 'CZ', 'swaziland': 'SZ', 'palestinian territories': 'PS', 'palestinian territory, occupied': 'PS', 'taiwan': 'TW', 'reunion': 'RE', "cote d'ivoire": 'CI', 'laos': 'LA', 'syria': 'SY', 'kosovo': 'XK' };
-const norm = s => String(s).normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[’`]/g, "'").trim();
+const ALIAS = { 'burma': 'MM', 'myanmar': 'MM', 'democratic republic of the congo': 'CD', 'congo, the democratic republic of the': 'CD', 'republic of the congo': 'CG', 'congo': 'CG', 'hong kong': 'HK', 'macau': 'MO', 'macao': 'MO', 'the gambia': 'GM', 'gambia': 'GM', 'turkey (turkiye)': 'TR', 'turkey': 'TR', 'turkiye': 'TR', 'korea, republic of': 'KR', 'russian federation': 'RU', 'iran, islamic republic of': 'IR', 'viet nam': 'VN', 'czech republic': 'CZ', 'swaziland': 'SZ', 'palestinian territories': 'PS', 'palestinian territory, occupied': 'PS', 'taiwan': 'TW', 'reunion': 'RE', "cote d'ivoire": 'CI', 'laos': 'LA', 'syria': 'SY', 'kosovo': 'XK', 'united states minor outlying islands': 'UM' };
+const norm = s => String(s).normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[’`]/g, "'").replace(/&/g, ' and ').replace(/\bst\.\s/g, 'saint ').replace(/\s+/g, ' ').trim();
 let NAME2ISO = null;
 export function iso2(name) {
   if (!NAME2ISO) {
@@ -152,15 +152,15 @@ const pct = (a, b) => (b ? round(a / b * 100, 1) : null);
 const row = (key, o, extra) => ({ key, ...extra, n: o.n, none: pct(o.none, o.n), reg: pct(o.reg, o.n), pap: pct(o.pap, o.n) });
 
 export function build(raw) {
-  const cN = { key: 'n', type: 'num', noOutlier: true, label: L('完了した試験', 'Completed trials', '已完成试验', '완료된 시험', 'Ensayos completados') };
-  const cNone = { key: 'none', type: 'pct', bar: true, label: L('結果がどこにも見当たらない', 'No results anywhere', '哪里都找不到结果', '결과가 어디에도 없음', 'Sin resultados en ningún sitio') };
+  const cN = { key: 'n', type: 'num', noOutlier: true, label: L('試験数', 'Trials', '试验数', '시험 수', 'Ensayos') };
+  const cNone = { key: 'none', type: 'pct', bar: true, label: L('どこにも結果なし', 'No results anywhere', '无任何结果', '결과 없음', 'Sin resultados') };
   const cReg = { key: 'reg', type: 'pct', label: L('登録簿に結果あり', 'Results on registry', '登记库有结果', '등록부에 결과 있음', 'Resultados en el registro') };
   const cPap = { key: 'pap', type: 'pct', label: L('論文あり', 'Paper linked', '有关联论文', '논문 있음', 'Artículo vinculado') };
-  const cCountry = { key: 'country', type: 'country', label: L('国（施設がすべてこの国）', 'Country (all sites)', '国家（全部试验点）', '나라(모든 기관)', 'País (todos los centros)') };
+  const cCountry = { key: 'country', type: 'country', label: L('国', 'Country', '国家', '나라', 'País') };
   const cName = { key: 'name', type: 'text', label: L('実施者（lead sponsor）', 'Lead sponsor', '申办方', '책임 기관', 'Patrocinador') };
   const cGroup = { key: 'group', type: 'i18n', label: L('区分', 'Group', '分类', '구분', 'Grupo') };
   const cYear = { key: 'year', type: 'text', label: L('主要な評価の完了年', 'Primary completion year', '主要完成年份', '주요 평가 완료 연도', 'Año de finalización primaria') };
-  const tail = [cN, cNone, cReg, cPap];
+  const tail = [cNone, cN, cReg, cPap];  // スマホで一番大事な列が見えるよう名前のすぐ右に置く
 
   const A = raw.all, allNone = pct(A.none, A.n), allReg = pct(A.reg, A.n), allPap = pct(A.pap, A.n);
   const ctry = Object.entries(raw.countries).filter(([, o]) => o.n >= MIN_COUNTRY).map(([c, o]) => row(c, o, { country: c }));
@@ -226,7 +226,7 @@ export function headlines(out, cname) {
     h.ja.push(`国内だけで行われた試験で見ると、最も高い${n('ja')}は${hi.none}%、${u('ja')}は${us.none}%。`);
     h.en.push(`For single-country trials, the highest is ${n('en')} at ${hi.none}%; the ${u('en')} is at ${us.none}%.`);
     h.zh.push(`仅在一国进行的试验中，最高的${n('zh')}为${hi.none}%，${u('zh')}为${us.none}%。`);
-    h.ko.push(`한 나라에서만 한 시험 기준으로 가장 높은 ${n('ko')}은 ${hi.none}%, ${u('ko')}은 ${us.none}%.`);
+    h.ko.push(`한 나라에서만 한 시험 기준으로 가장 높은 곳은 ${n('ko')}(${hi.none}%), ${u('ko')}은 ${us.none}%.`);
     h.es.push(`En ensayos de un solo país, el más alto es ${n('es')} con ${hi.none}%; ${u('es')}, ${us.none}%.`);
   }
   if (jp) {
