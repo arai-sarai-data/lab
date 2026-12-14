@@ -1,6 +1,6 @@
 {
  "collectedAt": "2026-12-14T05:26:24.232Z",
- "builtAt": "2026-12-14T05:26:44.340Z",
+ "builtAt": "2026-12-14T05:30:16.267Z",
  "period": {
   "ja": "主要な評価の完了日 2019-12-14〜2024-12-14",
   "en": "Primary completion 2019-12-14 to 2024-12-14",
@@ -40,7 +40,7 @@
   ],
   "ko": [
    "ClinicalTrials.gov에서 완료된 임상시험 18,742건 중 34%는 등록부에도 연결된 논문에도 결과가 없다.",
-   "한 나라에서만 한 시험 기준으로 가장 높은 인도네시아은 82.4%, 미국은 13.2%.",
+   "한 나라에서만 한 시험 기준으로 가장 높은 곳은 인도네시아(82.4%), 미국은 13.2%.",
    "일본: 국내만의 시험 260건, 결과 없음 26.9%(41개국 중 높은 쪽에서 39번째).",
    "기업 시험 25.9%, 대학·병원 등 39.4%. 등록부 결과 게시 비율은 기업 62.6% 대 대학·병원 등 36%."
   ],
@@ -73,23 +73,11 @@
      "key": "country",
      "type": "country",
      "label": {
-      "ja": "国（施設がすべてこの国）",
-      "en": "Country (all sites)",
-      "zh": "国家（全部试验点）",
-      "ko": "나라(모든 기관)",
-      "es": "País (todos los centros)"
-     }
-    },
-    {
-     "key": "n",
-     "type": "num",
-     "noOutlier": true,
-     "label": {
-      "ja": "完了した試験",
-      "en": "Completed trials",
-      "zh": "已完成试验",
-      "ko": "완료된 시험",
-      "es": "Ensayos completados"
+      "ja": "国",
+      "en": "Country",
+      "zh": "国家",
+      "ko": "나라",
+      "es": "País"
      }
     },
     {
@@ -97,11 +85,23 @@
      "type": "pct",
      "bar": true,
      "label": {
-      "ja": "結果がどこにも見当たらない",
+      "ja": "どこにも結果なし",
       "en": "No results anywhere",
-      "zh": "哪里都找不到结果",
-      "ko": "결과가 어디에도 없음",
-      "es": "Sin resultados en ningún sitio"
+      "zh": "无任何结果",
+      "ko": "결과 없음",
+      "es": "Sin resultados"
+     }
+    },
+    {
+     "key": "n",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "試験数",
+      "en": "Trials",
+      "zh": "试验数",
+      "ko": "시험 수",
+      "es": "Ensayos"
      }
     },
     {
@@ -575,27 +575,27 @@
      }
     },
     {
-     "key": "n",
-     "type": "num",
-     "noOutlier": true,
-     "label": {
-      "ja": "完了した試験",
-      "en": "Completed trials",
-      "zh": "已完成试验",
-      "ko": "완료된 시험",
-      "es": "Ensayos completados"
-     }
-    },
-    {
      "key": "none",
      "type": "pct",
      "bar": true,
      "label": {
-      "ja": "結果がどこにも見当たらない",
+      "ja": "どこにも結果なし",
       "en": "No results anywhere",
-      "zh": "哪里都找不到结果",
-      "ko": "결과가 어디에도 없음",
-      "es": "Sin resultados en ningún sitio"
+      "zh": "无任何结果",
+      "ko": "결과 없음",
+      "es": "Sin resultados"
+     }
+    },
+    {
+     "key": "n",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "試験数",
+      "en": "Trials",
+      "zh": "试验数",
+      "ko": "시험 수",
+      "es": "Ensayos"
      }
     },
     {
@@ -1028,27 +1028,27 @@
      }
     },
     {
-     "key": "n",
-     "type": "num",
-     "noOutlier": true,
-     "label": {
-      "ja": "完了した試験",
-      "en": "Completed trials",
-      "zh": "已完成试验",
-      "ko": "완료된 시험",
-      "es": "Ensayos completados"
-     }
-    },
-    {
      "key": "none",
      "type": "pct",
      "bar": true,
      "label": {
-      "ja": "結果がどこにも見当たらない",
+      "ja": "どこにも結果なし",
       "en": "No results anywhere",
-      "zh": "哪里都找不到结果",
-      "ko": "결과가 어디에도 없음",
-      "es": "Sin resultados en ningún sitio"
+      "zh": "无任何结果",
+      "ko": "결과 없음",
+      "es": "Sin resultados"
+     }
+    },
+    {
+     "key": "n",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "試験数",
+      "en": "Trials",
+      "zh": "试验数",
+      "ko": "시험 수",
+      "es": "Ensayos"
      }
     },
     {
@@ -2041,27 +2041,27 @@
      }
     },
     {
-     "key": "n",
-     "type": "num",
-     "noOutlier": true,
-     "label": {
-      "ja": "完了した試験",
-      "en": "Completed trials",
-      "zh": "已完成试验",
-      "ko": "완료된 시험",
-      "es": "Ensayos completados"
-     }
-    },
-    {
      "key": "none",
      "type": "pct",
      "bar": true,
      "label": {
-      "ja": "結果がどこにも見当たらない",
+      "ja": "どこにも結果なし",
       "en": "No results anywhere",
-      "zh": "哪里都找不到结果",
-      "ko": "결과가 어디에도 없음",
-      "es": "Sin resultados en ningún sitio"
+      "zh": "无任何结果",
+      "ko": "결과 없음",
+      "es": "Sin resultados"
+     }
+    },
+    {
+     "key": "n",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "試験数",
+      "en": "Trials",
+      "zh": "试验数",
+      "ko": "시험 수",
+      "es": "Ensayos"
      }
     },
     {
@@ -2237,27 +2237,27 @@
      }
     },
     {
-     "key": "n",
-     "type": "num",
-     "noOutlier": true,
-     "label": {
-      "ja": "完了した試験",
-      "en": "Completed trials",
-      "zh": "已完成试验",
-      "ko": "완료된 시험",
-      "es": "Ensayos completados"
-     }
-    },
-    {
      "key": "none",
      "type": "pct",
      "bar": true,
      "label": {
-      "ja": "結果がどこにも見当たらない",
+      "ja": "どこにも結果なし",
       "en": "No results anywhere",
-      "zh": "哪里都找不到结果",
-      "ko": "결과가 어디에도 없음",
-      "es": "Sin resultados en ningún sitio"
+      "zh": "无任何结果",
+      "ko": "결과 없음",
+      "es": "Sin resultados"
+     }
+    },
+    {
+     "key": "n",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "試験数",
+      "en": "Trials",
+      "zh": "试验数",
+      "ko": "시험 수",
+      "es": "Ensayos"
      }
     },
     {
@@ -2401,27 +2401,27 @@
      }
     },
     {
-     "key": "n",
-     "type": "num",
-     "noOutlier": true,
-     "label": {
-      "ja": "完了した試験",
-      "en": "Completed trials",
-      "zh": "已完成试验",
-      "ko": "완료된 시험",
-      "es": "Ensayos completados"
-     }
-    },
-    {
      "key": "none",
      "type": "pct",
      "bar": true,
      "label": {
-      "ja": "結果がどこにも見当たらない",
+      "ja": "どこにも結果なし",
       "en": "No results anywhere",
-      "zh": "哪里都找不到结果",
-      "ko": "결과가 어디에도 없음",
-      "es": "Sin resultados en ningún sitio"
+      "zh": "无任何结果",
+      "ko": "결과 없음",
+      "es": "Sin resultados"
+     }
+    },
+    {
+     "key": "n",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "試験数",
+      "en": "Trials",
+      "zh": "试验数",
+      "ko": "시험 수",
+      "es": "Ensayos"
      }
     },
     {
