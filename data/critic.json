@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T16:20:59.794Z",
+ "at": "2026-12-15T16:54:09.541Z",
  "sites": {
   "research-trend": {
    "ok": true,
@@ -73,6 +73,14 @@
    "warns": 0,
    "findings": [],
    "collectedAt": "2026-12-14T02:16:38.214Z"
+  },
+  "industry-papers": {
+   "ok": true,
+   "score": 100,
+   "errors": 0,
+   "warns": 0,
+   "findings": [],
+   "collectedAt": "2026-12-15T16:53:52.232Z"
   },
   "stopped-for-business": {
    "ok": true,
