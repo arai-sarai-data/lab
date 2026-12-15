@@ -1,0 +1,11179 @@
+{
+ "collectedAt": "2026-12-15T16:20:54.789Z",
+ "dataVersion": 1,
+ "raw": {
+  "from": "2017-12-15",
+  "to": "2025-12-15",
+  "total": 4417,
+  "sponsors": {
+   "Kissei Pharmaceutical Co., Ltd.": {
+    "n": 2,
+    "c": {
+     "recruit": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "The New York Eye & Ear Infirmary": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Massachusetts General Hospital": {
+    "n": 32,
+    "c": {
+     "business": 7,
+     "other": 7,
+     "efficacy": 5,
+     "recruit": 13
+    },
+    "cls": "OTHER"
+   },
+   "InSightec": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "M.D. Anderson Cancer Center": {
+    "n": 102,
+    "c": {
+     "other": 43,
+     "recruit": 35,
+     "business": 14,
+     "efficacy": 5,
+     "none": 5
+    },
+    "cls": "OTHER"
+   },
+   "Puma Biotechnology, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "University of Pennsylvania": {
+    "n": 15,
+    "c": {
+     "other": 8,
+     "none": 2,
+     "business": 5
+    },
+    "cls": "OTHER"
+   },
+   "Bristol-Myers Squibb": {
+    "n": 35,
+    "c": {
+     "business": 18,
+     "efficacy": 3,
+     "other": 2,
+     "recruit": 9,
+     "none": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "Montefiore Medical Center": {
+    "n": 18,
+    "c": {
+     "recruit": 10,
+     "other": 5,
+     "efficacy": 1,
+     "business": 2
+    },
+    "cls": "OTHER"
+   },
+   "Enterome": {
+    "n": 3,
+    "c": {
+     "business": 1,
+     "safety": 1,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "University of Minnesota": {
+    "n": 10,
+    "c": {
+     "efficacy": 3,
+     "business": 3,
+     "none": 1,
+     "recruit": 3
+    },
+    "cls": "OTHER"
+   },
+   "AVROBIO": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Regeneron Pharmaceuticals": {
+    "n": 22,
+    "c": {
+     "other": 4,
+     "efficacy": 3,
+     "business": 12,
+     "recruit": 1,
+     "safety": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Janssen Research & Development, LLC": {
+    "n": 27,
+    "c": {
+     "business": 8,
+     "efficacy": 14,
+     "other": 3,
+     "recruit": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "NYU Langone Health": {
+    "n": 24,
+    "c": {
+     "recruit": 13,
+     "other": 7,
+     "safety": 1,
+     "efficacy": 2,
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Umar Farooq": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Ohio State University": {
+    "n": 9,
+    "c": {
+     "efficacy": 1,
+     "business": 1,
+     "other": 2,
+     "recruit": 5
+    },
+    "cls": "OTHER"
+   },
+   "Grifols Therapeutics LLC": {
+    "n": 2,
+    "c": {
+     "efficacy": 1,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Novartis Pharmaceuticals": {
+    "n": 81,
+    "c": {
+     "business": 41,
+     "other": 9,
+     "recruit": 9,
+     "efficacy": 11,
+     "safety": 6,
+     "none": 5
+    },
+    "cls": "INDUSTRY"
+   },
+   "Synlogic": {
+    "n": 2,
+    "c": {
+     "efficacy": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "University of Hawaii": {
+    "n": 4,
+    "c": {
+     "recruit": 3,
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Endogena Therapeutics, Inc": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Hackensack Meridian Health": {
+    "n": 8,
+    "c": {
+     "recruit": 5,
+     "other": 2,
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Boehringer Ingelheim": {
+    "n": 22,
+    "c": {
+     "recruit": 3,
+     "business": 9,
+     "other": 4,
+     "none": 6
+    },
+    "cls": "INDUSTRY"
+   },
+   "Johns Hopkins University": {
+    "n": 18,
+    "c": {
+     "business": 4,
+     "recruit": 9,
+     "efficacy": 2,
+     "other": 2,
+     "safety": 1
+    },
+    "cls": "OTHER"
+   },
+   "Indiana University": {
+    "n": 17,
+    "c": {
+     "business": 3,
+     "other": 4,
+     "recruit": 10
+    },
+    "cls": "OTHER"
+   },
+   "Weill Medical College of Cornell University": {
+    "n": 28,
+    "c": {
+     "recruit": 22,
+     "efficacy": 2,
+     "business": 3,
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Mayo Clinic": {
+    "n": 46,
+    "c": {
+     "recruit": 24,
+     "business": 11,
+     "other": 5,
+     "efficacy": 4,
+     "safety": 1,
+     "none": 1
+    },
+    "cls": "OTHER"
+   },
+   "Aptabio Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Hospital for Special Surgery, New York": {
+    "n": 4,
+    "c": {
+     "business": 1,
+     "other": 1,
+     "none": 1,
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Sanofi": {
+    "n": 44,
+    "c": {
+     "business": 27,
+     "recruit": 6,
+     "efficacy": 6,
+     "other": 2,
+     "safety": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "University of Missouri-Columbia": {
+    "n": 6,
+    "c": {
+     "recruit": 3,
+     "other": 2,
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Frank C Sciurba": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Quince Therapeutics S.p.A.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "National Cancer Institute (NCI)": {
+    "n": 73,
+    "c": {
+     "none": 5,
+     "recruit": 38,
+     "other": 19,
+     "efficacy": 3,
+     "business": 4,
+     "safety": 4
+    },
+    "cls": "NIH"
+   },
+   "Oculis": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "GlaxoSmithKline": {
+    "n": 26,
+    "c": {
+     "recruit": 5,
+     "other": 7,
+     "efficacy": 10,
+     "business": 4
+    },
+    "cls": "INDUSTRY"
+   },
+   "Steven Burton": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Chinook Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Jazz Pharmaceuticals": {
+    "n": 17,
+    "c": {
+     "recruit": 9,
+     "efficacy": 1,
+     "business": 7
+    },
+    "cls": "INDUSTRY"
+   },
+   "Xenikos": {
+    "n": 2,
+    "c": {
+     "other": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "AstraZeneca": {
+    "n": 28,
+    "c": {
+     "efficacy": 10,
+     "business": 6,
+     "other": 6,
+     "recruit": 5,
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "University of Alabama at Birmingham": {
+    "n": 23,
+    "c": {
+     "recruit": 13,
+     "other": 3,
+     "efficacy": 4,
+     "safety": 1,
+     "business": 2
+    },
+    "cls": "OTHER"
+   },
+   "NovoCure Ltd.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "James J. Irrgang": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Endeavor Health": {
+    "n": 4,
+    "c": {
+     "recruit": 2,
+     "other": 2
+    },
+    "cls": "OTHER"
+   },
+   "University of Kansas Medical Center": {
+    "n": 6,
+    "c": {
+     "recruit": 5,
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Sandeep Singh Dhindsa, M.D., F.A.C.E": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Children's Hospital Medical Center, Cincinnati": {
+    "n": 10,
+    "c": {
+     "recruit": 4,
+     "other": 5,
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Akcea Therapeutics": {
+    "n": 2,
+    "c": {
+     "other": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Sutro Biopharma, Inc.": {
+    "n": 2,
+    "c": {
+     "other": 1,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "AbbVie": {
+    "n": 30,
+    "c": {
+     "safety": 4,
+     "business": 14,
+     "efficacy": 6,
+     "recruit": 2,
+     "other": 4
+    },
+    "cls": "INDUSTRY"
+   },
+   "Roswell Park Cancer Institute": {
+    "n": 9,
+    "c": {
+     "business": 3,
+     "efficacy": 1,
+     "recruit": 5
+    },
+    "cls": "OTHER"
+   },
+   "Dana-Farber Cancer Institute": {
+    "n": 22,
+    "c": {
+     "recruit": 8,
+     "business": 4,
+     "other": 5,
+     "efficacy": 3,
+     "safety": 2
+    },
+    "cls": "OTHER"
+   },
+   "Neuraptive Therapeutics Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Columbia University": {
+    "n": 32,
+    "c": {
+     "business": 6,
+     "other": 15,
+     "recruit": 8,
+     "efficacy": 2,
+     "safety": 1
+    },
+    "cls": "OTHER"
+   },
+   "Wake Forest University Health Sciences": {
+    "n": 31,
+    "c": {
+     "recruit": 22,
+     "business": 2,
+     "other": 5,
+     "safety": 1,
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Boston Children's Hospital": {
+    "n": 6,
+    "c": {
+     "business": 2,
+     "recruit": 3,
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Eiger BioPharmaceuticals": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "University of California, San Francisco": {
+    "n": 34,
+    "c": {
+     "recruit": 13,
+     "business": 9,
+     "other": 8,
+     "efficacy": 4
+    },
+    "cls": "OTHER"
+   },
+   "Allena Pharmaceuticals": {
+    "n": 2,
+    "c": {
+     "business": 1,
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Monica Thakar": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "AlloVir": {
+    "n": 4,
+    "c": {
+     "efficacy": 3,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Icahn School of Medicine at Mount Sinai": {
+    "n": 18,
+    "c": {
+     "recruit": 8,
+     "efficacy": 4,
+     "other": 3,
+     "business": 2,
+     "safety": 1
+    },
+    "cls": "OTHER"
+   },
+   "Kyntra Bio": {
+    "n": 7,
+    "c": {
+     "business": 2,
+     "recruit": 1,
+     "efficacy": 4
+    },
+    "cls": "INDUSTRY"
+   },
+   "Maimonides Medical Center": {
+    "n": 4,
+    "c": {
+     "recruit": 2,
+     "other": 1,
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Otsuka Pharmaceutical Development & Commercialization, Inc.": {
+    "n": 10,
+    "c": {
+     "efficacy": 2,
+     "recruit": 6,
+     "other": 1,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Gyroscope Therapeutics Limited": {
+    "n": 3,
+    "c": {
+     "efficacy": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "Yale University": {
+    "n": 24,
+    "c": {
+     "recruit": 15,
+     "other": 5,
+     "efficacy": 2,
+     "business": 2
+    },
+    "cls": "OTHER"
+   },
+   "Vanderbilt University Medical Center": {
+    "n": 15,
+    "c": {
+     "business": 2,
+     "other": 5,
+     "recruit": 7,
+     "none": 1
+    },
+    "cls": "OTHER"
+   },
+   "Medical University of South Carolina": {
+    "n": 8,
+    "c": {
+     "recruit": 4,
+     "safety": 1,
+     "business": 1,
+     "other": 2
+    },
+    "cls": "OTHER"
+   },
+   "National Institute on Alcohol Abuse and Alcoholism (NIAAA)": {
+    "n": 3,
+    "c": {
+     "none": 1,
+     "other": 1,
+     "recruit": 1
+    },
+    "cls": "NIH"
+   },
+   "Duke University": {
+    "n": 23,
+    "c": {
+     "recruit": 13,
+     "other": 3,
+     "business": 4,
+     "efficacy": 3
+    },
+    "cls": "OTHER"
+   },
+   "University of Nebraska": {
+    "n": 11,
+    "c": {
+     "other": 4,
+     "recruit": 5,
+     "efficacy": 2
+    },
+    "cls": "OTHER"
+   },
+   "Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins": {
+    "n": 16,
+    "c": {
+     "recruit": 7,
+     "business": 5,
+     "efficacy": 2,
+     "other": 2
+    },
+    "cls": "OTHER"
+   },
+   "Takeda": {
+    "n": 17,
+    "c": {
+     "efficacy": 4,
+     "other": 3,
+     "business": 4,
+     "safety": 3,
+     "recruit": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "St. Joseph's Hospital and Medical Center, Phoenix": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "University of Colorado, Denver": {
+    "n": 10,
+    "c": {
+     "recruit": 4,
+     "other": 3,
+     "business": 2,
+     "safety": 1
+    },
+    "cls": "OTHER"
+   },
+   "University of Arizona": {
+    "n": 9,
+    "c": {
+     "recruit": 3,
+     "other": 3,
+     "business": 2,
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Milton S. Hershey Medical Center": {
+    "n": 20,
+    "c": {
+     "recruit": 9,
+     "business": 5,
+     "other": 5,
+     "none": 1
+    },
+    "cls": "OTHER"
+   },
+   "Rubius Therapeutics": {
+    "n": 2,
+    "c": {
+     "safety": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Eli Lilly and Company": {
+    "n": 29,
+    "c": {
+     "other": 7,
+     "business": 5,
+     "efficacy": 10,
+     "safety": 3,
+     "recruit": 4
+    },
+    "cls": "INDUSTRY"
+   },
+   "Celgene": {
+    "n": 15,
+    "c": {
+     "recruit": 1,
+     "business": 9,
+     "none": 1,
+     "safety": 1,
+     "other": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "The University of Texas Health Science Center at San Antonio": {
+    "n": 3,
+    "c": {
+     "other": 3
+    },
+    "cls": "OTHER"
+   },
+   "SCRI Development Innovations, LLC": {
+    "n": 4,
+    "c": {
+     "recruit": 4
+    },
+    "cls": "OTHER"
+   },
+   "University of South Alabama": {
+    "n": 4,
+    "c": {
+     "recruit": 2,
+     "other": 2
+    },
+    "cls": "OTHER"
+   },
+   "University of Wisconsin, Madison": {
+    "n": 23,
+    "c": {
+     "business": 4,
+     "other": 8,
+     "recruit": 11
+    },
+    "cls": "OTHER"
+   },
+   "ExcellaBio LLC": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Gilead Sciences": {
+    "n": 34,
+    "c": {
+     "efficacy": 6,
+     "business": 14,
+     "safety": 1,
+     "recruit": 2,
+     "none": 7,
+     "other": 4
+    },
+    "cls": "INDUSTRY"
+   },
+   "National Institute of Allergy and Infectious Diseases (NIAID)": {
+    "n": 31,
+    "c": {
+     "recruit": 15,
+     "efficacy": 5,
+     "other": 4,
+     "safety": 3,
+     "business": 3,
+     "none": 1
+    },
+    "cls": "NIH"
+   },
+   "Teva Branded Pharmaceutical Products R&D, Inc.": {
+    "n": 9,
+    "c": {
+     "efficacy": 8,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Boston Medical Center": {
+    "n": 7,
+    "c": {
+     "business": 1,
+     "other": 1,
+     "recruit": 5
+    },
+    "cls": "OTHER"
+   },
+   "Oramed, Ltd.": {
+    "n": 2,
+    "c": {
+     "other": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Aravive, Inc.": {
+    "n": 4,
+    "c": {
+     "other": 1,
+     "business": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "Forma Therapeutics, Inc.": {
+    "n": 2,
+    "c": {
+     "business": 1,
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Baptist Health South Florida": {
+    "n": 5,
+    "c": {
+     "recruit": 4,
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Emory University": {
+    "n": 33,
+    "c": {
+     "safety": 2,
+     "recruit": 13,
+     "business": 5,
+     "none": 2,
+     "other": 9,
+     "efficacy": 2
+    },
+    "cls": "OTHER"
+   },
+   "Web": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "PhaseBio Pharmaceuticals Inc.": {
+    "n": 3,
+    "c": {
+     "other": 2,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Allergan": {
+    "n": 8,
+    "c": {
+     "business": 6,
+     "none": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Spruce Biosciences": {
+    "n": 4,
+    "c": {
+     "efficacy": 3,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Calithera Biosciences, Inc": {
+    "n": 6,
+    "c": {
+     "recruit": 1,
+     "business": 2,
+     "other": 1,
+     "efficacy": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Vor Biopharma": {
+    "n": 3,
+    "c": {
+     "business": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "Avenge Bio, Inc": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Daiichi Sankyo": {
+    "n": 4,
+    "c": {
+     "other": 1,
+     "efficacy": 2,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "University of Chicago": {
+    "n": 19,
+    "c": {
+     "recruit": 12,
+     "other": 3,
+     "business": 2,
+     "safety": 1,
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Mishaela Rubin": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Enanta Pharmaceuticals, Inc": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "University of Utah": {
+    "n": 25,
+    "c": {
+     "other": 9,
+     "business": 3,
+     "recruit": 13
+    },
+    "cls": "OTHER"
+   },
+   "Pfizer": {
+    "n": 70,
+    "c": {
+     "recruit": 10,
+     "efficacy": 16,
+     "other": 9,
+     "business": 22,
+     "safety": 12,
+     "none": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "ViroXis Corporation": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Eunice Kennedy Shriver National Institute of Child Health and Human Development (NICHD)": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "NIH"
+   },
+   "University of Texas Southwestern Medical Center": {
+    "n": 27,
+    "c": {
+     "safety": 1,
+     "other": 9,
+     "business": 7,
+     "recruit": 8,
+     "efficacy": 2
+    },
+    "cls": "OTHER"
+   },
+   "University of Florida": {
+    "n": 19,
+    "c": {
+     "recruit": 11,
+     "business": 3,
+     "safety": 1,
+     "other": 4
+    },
+    "cls": "OTHER"
+   },
+   "Kodiak Sciences Inc": {
+    "n": 4,
+    "c": {
+     "efficacy": 4
+    },
+    "cls": "INDUSTRY"
+   },
+   "David Binion, MD": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Prisma Health-Midlands": {
+    "n": 2,
+    "c": {
+     "other": 1,
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Arsanis, Inc.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "IGF Oncology, LLC": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Fred Hutchinson Cancer Center": {
+    "n": 22,
+    "c": {
+     "business": 7,
+     "recruit": 9,
+     "other": 1,
+     "efficacy": 3,
+     "safety": 2
+    },
+    "cls": "OTHER"
+   },
+   "The Mind Research Network": {
+    "n": 3,
+    "c": {
+     "other": 2,
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Coalition for National Trauma Research": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Navidea Biopharmaceuticals": {
+    "n": 3,
+    "c": {
+     "business": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "Advaxis, Inc.": {
+    "n": 2,
+    "c": {
+     "none": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Joshua M Hare": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "3DBio Therapeutics": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Oneness Biotech Co., Ltd.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "UCB Biopharma SRL": {
+    "n": 10,
+    "c": {
+     "business": 5,
+     "other": 3,
+     "safety": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Cardurion Pharmaceuticals, Inc.": {
+    "n": 3,
+    "c": {
+     "safety": 1,
+     "other": 1,
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Prilenia": {
+    "n": 2,
+    "c": {
+     "other": 1,
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Aduro Biotech, Inc.": {
+    "n": 3,
+    "c": {
+     "recruit": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "Genzyme, a Sanofi Company": {
+    "n": 6,
+    "c": {
+     "other": 2,
+     "efficacy": 4
+    },
+    "cls": "INDUSTRY"
+   },
+   "NewLink Genetics Corporation": {
+    "n": 3,
+    "c": {
+     "safety": 1,
+     "business": 1,
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Actelion": {
+    "n": 10,
+    "c": {
+     "recruit": 3,
+     "efficacy": 5,
+     "other": 1,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Revimmune": {
+    "n": 4,
+    "c": {
+     "other": 2,
+     "recruit": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "University of North Carolina, Chapel Hill": {
+    "n": 12,
+    "c": {
+     "recruit": 2,
+     "other": 4,
+     "efficacy": 3,
+     "business": 3
+    },
+    "cls": "OTHER"
+   },
+   "H. Lee Moffitt Cancer Center and Research Institute": {
+    "n": 13,
+    "c": {
+     "business": 5,
+     "recruit": 1,
+     "other": 3,
+     "efficacy": 3,
+     "safety": 1
+    },
+    "cls": "OTHER"
+   },
+   "Hoffmann-La Roche": {
+    "n": 53,
+    "c": {
+     "efficacy": 20,
+     "business": 16,
+     "none": 3,
+     "safety": 8,
+     "other": 3,
+     "recruit": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "Millennium Pharmaceuticals, Inc.": {
+    "n": 3,
+    "c": {
+     "business": 1,
+     "efficacy": 1,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Brooke Army Medical Center": {
+    "n": 2,
+    "c": {
+     "business": 1,
+     "other": 1
+    },
+    "cls": "FED"
+   },
+   "caterina P minniti": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Galera Therapeutics, Inc.": {
+    "n": 4,
+    "c": {
+     "efficacy": 2,
+     "other": 1,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Thomas Hope": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Chengappa, K.N. Roy, MD": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Newron Pharmaceuticals SPA": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "SwanBio Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Masonic Cancer Center, University of Minnesota": {
+    "n": 5,
+    "c": {
+     "other": 3,
+     "recruit": 1,
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "University of California, Los Angeles": {
+    "n": 12,
+    "c": {
+     "efficacy": 2,
+     "recruit": 6,
+     "other": 2,
+     "business": 2
+    },
+    "cls": "OTHER"
+   },
+   "University of Washington": {
+    "n": 36,
+    "c": {
+     "business": 11,
+     "recruit": 18,
+     "efficacy": 4,
+     "other": 3
+    },
+    "cls": "OTHER"
+   },
+   "Albert Einstein College of Medicine": {
+    "n": 9,
+    "c": {
+     "business": 1,
+     "other": 2,
+     "recruit": 5,
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Asklepion Pharmaceuticals, LLC": {
+    "n": 2,
+    "c": {
+     "efficacy": 1,
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Cara Therapeutics, Inc.": {
+    "n": 5,
+    "c": {
+     "business": 3,
+     "safety": 1,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Marker Therapeutics, Inc.": {
+    "n": 2,
+    "c": {
+     "efficacy": 1,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "EpicentRx, Inc.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "MacroGenics": {
+    "n": 4,
+    "c": {
+     "business": 3,
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Greg Durm, MD": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Biogen": {
+    "n": 22,
+    "c": {
+     "business": 6,
+     "efficacy": 7,
+     "other": 5,
+     "recruit": 1,
+     "safety": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "Immunocore Ltd": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "TG Therapeutics, Inc.": {
+    "n": 9,
+    "c": {
+     "business": 9
+    },
+    "cls": "INDUSTRY"
+   },
+   "Bayer": {
+    "n": 15,
+    "c": {
+     "none": 1,
+     "business": 6,
+     "efficacy": 3,
+     "recruit": 2,
+     "other": 2,
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Frederick R. Ueland, M.D.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Center for International Blood and Marrow Transplant Research": {
+    "n": 1,
+    "c": {
+     "none": 1
+    },
+    "cls": "NETWORK"
+   },
+   "Steadman Philippon Research Institute": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Marshall University": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "InterveXion Therapeutics, LLC": {
+    "n": 2,
+    "c": {
+     "efficacy": 1,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Jacques E. Chelly": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Pardes Biosciences, Inc.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Artios Pharma Ltd": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Walter Reed National Military Medical Center": {
+    "n": 2,
+    "c": {
+     "recruit": 1,
+     "other": 1
+    },
+    "cls": "FED"
+   },
+   "Northwell Health": {
+    "n": 7,
+    "c": {
+     "efficacy": 1,
+     "other": 4,
+     "recruit": 1,
+     "none": 1
+    },
+    "cls": "OTHER"
+   },
+   "Spaulding Rehabilitation Hospital": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Washington University School of Medicine": {
+    "n": 44,
+    "c": {
+     "business": 17,
+     "recruit": 15,
+     "efficacy": 7,
+     "other": 5
+    },
+    "cls": "OTHER"
+   },
+   "Abramson Cancer Center at Penn Medicine": {
+    "n": 7,
+    "c": {
+     "efficacy": 1,
+     "other": 2,
+     "safety": 1,
+     "recruit": 2,
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Georgetown University": {
+    "n": 7,
+    "c": {
+     "recruit": 5,
+     "efficacy": 2
+    },
+    "cls": "OTHER"
+   },
+   "UroGen Pharma Ltd.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Genmab": {
+    "n": 11,
+    "c": {
+     "recruit": 1,
+     "business": 8,
+     "other": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "ModernaTX, Inc.": {
+    "n": 3,
+    "c": {
+     "safety": 1,
+     "other": 1,
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Rahul Aggarwal": {
+    "n": 2,
+    "c": {
+     "recruit": 1,
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Brown University": {
+    "n": 7,
+    "c": {
+     "recruit": 3,
+     "business": 1,
+     "efficacy": 1,
+     "other": 2
+    },
+    "cls": "OTHER"
+   },
+   "Amgen": {
+    "n": 26,
+    "c": {
+     "none": 3,
+     "business": 9,
+     "safety": 4,
+     "recruit": 2,
+     "other": 3,
+     "efficacy": 5
+    },
+    "cls": "INDUSTRY"
+   },
+   "OncoTherapy Science, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Mayne Pharma International Pty Ltd": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Opthea Limited": {
+    "n": 2,
+    "c": {
+     "efficacy": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Neurocrine Biosciences": {
+    "n": 8,
+    "c": {
+     "business": 5,
+     "efficacy": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "University of Illinois Chicago": {
+    "n": 8,
+    "c": {
+     "other": 4,
+     "efficacy": 1,
+     "recruit": 1,
+     "business": 1,
+     "none": 1
+    },
+    "cls": "OTHER"
+   },
+   "Healios K.K.": {
+    "n": 3,
+    "c": {
+     "business": 2,
+     "none": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "American Regent, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Ensoma": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Laboratoire français de Fractionnement et de Biotechnologies": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Merck Sharp & Dohme LLC": {
+    "n": 24,
+    "c": {
+     "other": 5,
+     "business": 14,
+     "efficacy": 4,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Shriners Hospitals for Children": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Northwestern University": {
+    "n": 23,
+    "c": {
+     "recruit": 15,
+     "efficacy": 1,
+     "business": 3,
+     "other": 4
+    },
+    "cls": "OTHER"
+   },
+   "Baylor College of Medicine": {
+    "n": 11,
+    "c": {
+     "none": 1,
+     "recruit": 8,
+     "other": 2
+    },
+    "cls": "OTHER"
+   },
+   "Cognition Therapeutics": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Alexion Pharmaceuticals, Inc.": {
+    "n": 17,
+    "c": {
+     "business": 6,
+     "efficacy": 5,
+     "other": 2,
+     "none": 2,
+     "recruit": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Nghi Nguyen": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "University of Maryland, Baltimore": {
+    "n": 20,
+    "c": {
+     "recruit": 12,
+     "business": 4,
+     "efficacy": 2,
+     "other": 2
+    },
+    "cls": "OTHER"
+   },
+   "Equilibre Biopharmaceuticals B.V.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Auregen Biotherapeutics, SA": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Roberto Pili": {
+    "n": 2,
+    "c": {
+     "other": 1,
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Effector Therapeutics": {
+    "n": 4,
+    "c": {
+     "efficacy": 1,
+     "business": 1,
+     "other": 1,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Sidney Kimmel Comprehensive Cancer Center at Thomas Jefferson University": {
+    "n": 6,
+    "c": {
+     "recruit": 4,
+     "efficacy": 1,
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "AGC Biologics S.p.A.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Oragenics, Inc.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Incyte Corporation": {
+    "n": 30,
+    "c": {
+     "business": 10,
+     "recruit": 9,
+     "safety": 1,
+     "other": 2,
+     "efficacy": 5,
+     "none": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "The University of Texas Health Science Center, Houston": {
+    "n": 19,
+    "c": {
+     "recruit": 15,
+     "other": 4
+    },
+    "cls": "OTHER"
+   },
+   "AltruBio Inc.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Lakefront Biotherapeutics NV": {
+    "n": 7,
+    "c": {
+     "business": 1,
+     "safety": 1,
+     "other": 4,
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "SyneuRx International (Taiwan) Corp": {
+    "n": 2,
+    "c": {
+     "none": 1,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Institut de Recherches Internationales Servier": {
+    "n": 3,
+    "c": {
+     "efficacy": 1,
+     "business": 2
+    },
+    "cls": "OTHER"
+   },
+   "Gladwin, Mark, MD": {
+    "n": 2,
+    "c": {
+     "other": 1,
+     "recruit": 1
+    },
+    "cls": "INDIV"
+   },
+   "University of Virginia": {
+    "n": 4,
+    "c": {
+     "recruit": 2,
+     "business": 2
+    },
+    "cls": "OTHER"
+   },
+   "DePuy Mitek": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Neurocentria, Inc.": {
+    "n": 2,
+    "c": {
+     "recruit": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Durect": {
+    "n": 2,
+    "c": {
+     "recruit": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "University of Miami": {
+    "n": 19,
+    "c": {
+     "other": 7,
+     "recruit": 9,
+     "safety": 1,
+     "efficacy": 1,
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "International CTEPH Association": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Hansa Biopharma AB": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Dart NeuroScience, LLC": {
+    "n": 2,
+    "c": {
+     "other": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Key-Whitman Eye Center": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Verastem, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Oxurion": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Octapharma": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "LCMC Health": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Cooper Norcross Health": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "USWM, LLC (dba US WorldMeds)": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Virginia Commonwealth University": {
+    "n": 11,
+    "c": {
+     "safety": 1,
+     "none": 1,
+     "recruit": 5,
+     "efficacy": 1,
+     "other": 3
+    },
+    "cls": "OTHER"
+   },
+   "Vanderbilt-Ingram Cancer Center": {
+    "n": 6,
+    "c": {
+     "business": 1,
+     "safety": 1,
+     "recruit": 3,
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "ACELYRIN Inc.": {
+    "n": 3,
+    "c": {
+     "other": 2,
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Genentech, Inc.": {
+    "n": 15,
+    "c": {
+     "recruit": 4,
+     "other": 3,
+     "efficacy": 5,
+     "business": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "Novoteris, LLC": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "VA Office of Research and Development": {
+    "n": 25,
+    "c": {
+     "recruit": 10,
+     "business": 6,
+     "efficacy": 2,
+     "other": 7
+    },
+    "cls": "FED"
+   },
+   "National Institute of Arthritis and Musculoskeletal and Skin Diseases (NIAMS)": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "NIH"
+   },
+   "Areteia Therapeutics": {
+    "n": 3,
+    "c": {
+     "other": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "Turning Point Therapeutics, Inc.": {
+    "n": 2,
+    "c": {
+     "safety": 1,
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Seelos Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Asana BioSciences": {
+    "n": 2,
+    "c": {
+     "other": 1,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Teva Branded Pharmaceutical Products R&D LLC": {
+    "n": 3,
+    "c": {
+     "efficacy": 1,
+     "recruit": 1,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Enrique Ginzburg": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Numab Therapeutics AG": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Nektar Therapeutics": {
+    "n": 7,
+    "c": {
+     "business": 5,
+     "other": 1,
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Vertex Pharmaceuticals Incorporated": {
+    "n": 5,
+    "c": {
+     "business": 4,
+     "none": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Pfizer's Upjohn has merged with Mylan to form Viatris Inc.": {
+    "n": 3,
+    "c": {
+     "recruit": 2,
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "MultiVir, Inc.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Altor BioScience": {
+    "n": 2,
+    "c": {
+     "recruit": 1,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Jonsson Comprehensive Cancer Center": {
+    "n": 6,
+    "c": {
+     "recruit": 6
+    },
+    "cls": "OTHER"
+   },
+   "ImmunityBio, Inc.": {
+    "n": 11,
+    "c": {
+     "recruit": 4,
+     "other": 6,
+     "none": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Invectys": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Case Comprehensive Cancer Center": {
+    "n": 6,
+    "c": {
+     "recruit": 3,
+     "other": 3
+    },
+    "cls": "OTHER"
+   },
+   "Supernus Pharmaceuticals, Inc.": {
+    "n": 5,
+    "c": {
+     "business": 3,
+     "efficacy": 1,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Mallinckrodt": {
+    "n": 3,
+    "c": {
+     "business": 1,
+     "other": 1,
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "EMD Serono Research & Development Institute, Inc.": {
+    "n": 12,
+    "c": {
+     "other": 5,
+     "efficacy": 4,
+     "recruit": 2,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Thomas Jefferson University": {
+    "n": 4,
+    "c": {
+     "business": 1,
+     "recruit": 2,
+     "safety": 1
+    },
+    "cls": "OTHER"
+   },
+   "The Cleveland Clinic": {
+    "n": 11,
+    "c": {
+     "recruit": 7,
+     "efficacy": 1,
+     "other": 3
+    },
+    "cls": "OTHER"
+   },
+   "KalVista Pharmaceuticals, Ltd.": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Aimmune Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "OPKO Health, Inc.": {
+    "n": 3,
+    "c": {
+     "business": 2,
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Anthony Lembo": {
+    "n": 4,
+    "c": {
+     "other": 4
+    },
+    "cls": "OTHER"
+   },
+   "Xiang Zhang": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Shionogi": {
+    "n": 4,
+    "c": {
+     "efficacy": 2,
+     "recruit": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Teon Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Radius Pharmaceuticals, Inc.": {
+    "n": 6,
+    "c": {
+     "safety": 1,
+     "other": 3,
+     "recruit": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Rainier Therapeutics": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Tremeau Pharmceuticals, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Seagen Inc.": {
+    "n": 5,
+    "c": {
+     "recruit": 1,
+     "business": 3,
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Lexicon Pharmaceuticals": {
+    "n": 4,
+    "c": {
+     "business": 3,
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Roberto S Kalil": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Austin V Stone": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "OTHER"
+   },
+   "Wex Pharmaceuticals Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "ECOG-ACRIN Cancer Research Group": {
+    "n": 3,
+    "c": {
+     "recruit": 3
+    },
+    "cls": "NETWORK"
+   },
+   "Chiesi Farmaceutici S.p.A.": {
+    "n": 6,
+    "c": {
+     "business": 3,
+     "recruit": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "Sage Therapeutics": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Novatek Pharmaceuticals": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "University of Arkansas": {
+    "n": 7,
+    "c": {
+     "business": 2,
+     "recruit": 4,
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Sirnaomics": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Margaret Ragni": {
+    "n": 3,
+    "c": {
+     "efficacy": 2,
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "MercyOne Des Moines Medical Center": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Angiocrine Bioscience": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Immune Design, a subsidiary of Merck & Co., Inc. (Rahway, New Jersey USA)": {
+    "n": 2,
+    "c": {
+     "business": 1,
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Connect Biopharm LLC": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Mirati Therapeutics Inc.": {
+    "n": 4,
+    "c": {
+     "business": 3,
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Complexa, Inc.": {
+    "n": 2,
+    "c": {
+     "other": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Okyo Pharma Ltd": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Faraday Pharmaceuticals, Inc.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Lumicell, Inc.": {
+    "n": 2,
+    "c": {
+     "business": 1,
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Advanced Accelerator Applications": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "ApcinteX Ltd": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "UNC Lineberger Comprehensive Cancer Center": {
+    "n": 4,
+    "c": {
+     "business": 3,
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Ferring Pharmaceuticals": {
+    "n": 3,
+    "c": {
+     "recruit": 2,
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "David Lunardini": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Spectrum Pharmaceuticals, Inc": {
+    "n": 4,
+    "c": {
+     "business": 3,
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Medical College of Wisconsin": {
+    "n": 9,
+    "c": {
+     "recruit": 6,
+     "efficacy": 1,
+     "business": 1,
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Kronos Bio": {
+    "n": 3,
+    "c": {
+     "recruit": 1,
+     "business": 1,
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Tracon Pharmaceuticals Inc.": {
+    "n": 2,
+    "c": {
+     "efficacy": 1,
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Goldfinch Bio, Inc.": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Hill Dermaceuticals, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Memorial Sloan Kettering Cancer Center": {
+    "n": 22,
+    "c": {
+     "recruit": 14,
+     "efficacy": 1,
+     "other": 5,
+     "business": 2
+    },
+    "cls": "OTHER"
+   },
+   "Oregon Health and Science University": {
+    "n": 5,
+    "c": {
+     "business": 3,
+     "other": 1,
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Biosplice Therapeutics, Inc.": {
+    "n": 3,
+    "c": {
+     "other": 1,
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Christian Fromm, MD": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "ACADIA Pharmaceuticals Inc.": {
+    "n": 8,
+    "c": {
+     "business": 5,
+     "none": 2,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Heron Therapeutics": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Kiniksa Pharmaceuticals International, plc": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Worldwide Innovative Network Association": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "MegaPro Biomedical Co. Ltd.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Erin McCreary": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Kadmon, a Sanofi Company": {
+    "n": 3,
+    "c": {
+     "recruit": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "Bausch Health Americas, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Spexis AG": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "University of Michigan Rogel Cancer Center": {
+    "n": 14,
+    "c": {
+     "business": 4,
+     "efficacy": 2,
+     "recruit": 2,
+     "other": 5,
+     "none": 1
+    },
+    "cls": "OTHER"
+   },
+   "Quark Pharmaceuticals": {
+    "n": 2,
+    "c": {
+     "efficacy": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Providence Health & Services": {
+    "n": 2,
+    "c": {
+     "other": 1,
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Scripps Poway Eyecare and Optometry": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Stanford University": {
+    "n": 18,
+    "c": {
+     "recruit": 7,
+     "efficacy": 3,
+     "business": 6,
+     "other": 2
+    },
+    "cls": "OTHER"
+   },
+   "Kanyos Bio, Inc., a wholly-owned subsidiary of Anokion SA": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Atlantic Health System": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Sanofi Pasteur, a Sanofi Company": {
+    "n": 7,
+    "c": {
+     "business": 5,
+     "other": 1,
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Allogene Therapeutics": {
+    "n": 2,
+    "c": {
+     "other": 1,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Karyopharm Therapeutics Inc": {
+    "n": 4,
+    "c": {
+     "business": 2,
+     "other": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Cardiol Therapeutics Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "University of California, Irvine": {
+    "n": 5,
+    "c": {
+     "recruit": 3,
+     "business": 2
+    },
+    "cls": "OTHER"
+   },
+   "Intermountain Health Care, Inc.": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "OTHER"
+   },
+   "ApoPharma": {
+    "n": 2,
+    "c": {
+     "efficacy": 1,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "NeoImmuneTech": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Beth Israel Deaconess Medical Center": {
+    "n": 13,
+    "c": {
+     "business": 5,
+     "recruit": 6,
+     "other": 1,
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Aultman Health Foundation": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Elorac, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "University of Michigan": {
+    "n": 14,
+    "c": {
+     "recruit": 6,
+     "other": 3,
+     "efficacy": 4,
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Oncopeptides AB": {
+    "n": 3,
+    "c": {
+     "business": 2,
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "David VanderWeele": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Yardley Dermatology Associates": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Finch Research and Development LLC.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "QED Therapeutics, a BridgeBio company": {
+    "n": 3,
+    "c": {
+     "efficacy": 1,
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Rochester General Hospital": {
+    "n": 2,
+    "c": {
+     "recruit": 2
+    },
+    "cls": "OTHER"
+   },
+   "Dance Biopharm Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Flex Pharma, Inc.": {
+    "n": 3,
+    "c": {
+     "business": 2,
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Genfit": {
+    "n": 4,
+    "c": {
+     "efficacy": 2,
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Laureate Institute for Brain Research, Inc.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Edge Therapeutics Inc": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Joseph M. Flynn, D.O., MPH": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "University of Massachusetts, Worcester": {
+    "n": 2,
+    "c": {
+     "other": 1,
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Pluristem Ltd.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Dompé Farmaceutici S.p.A": {
+    "n": 3,
+    "c": {
+     "recruit": 1,
+     "efficacy": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "TriGemX Bio, Inc.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "TaiRx, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Lahey Clinic": {
+    "n": 2,
+    "c": {
+     "recruit": 2
+    },
+    "cls": "OTHER"
+   },
+   "Owen Chan, PhD": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "University Hospitals Cleveland Medical Center": {
+    "n": 6,
+    "c": {
+     "recruit": 3,
+     "other": 2,
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Cardiff Oncology": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Brigham and Women's Hospital": {
+    "n": 12,
+    "c": {
+     "recruit": 8,
+     "efficacy": 1,
+     "other": 2,
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Bracco Diagnostics, Inc": {
+    "n": 5,
+    "c": {
+     "recruit": 4,
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Processa Pharmaceuticals": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Basilea Pharmaceutica": {
+    "n": 2,
+    "c": {
+     "business": 1,
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "GE Healthcare": {
+    "n": 3,
+    "c": {
+     "safety": 1,
+     "recruit": 1,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "St. Jude Children's Research Hospital": {
+    "n": 6,
+    "c": {
+     "recruit": 4,
+     "business": 1,
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Techfields Inc": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Addex Pharma S.A.": {
+    "n": 2,
+    "c": {
+     "recruit": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Polyphor Ltd.": {
+    "n": 2,
+    "c": {
+     "safety": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "9 Meters Biopharma, Inc.": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Vanda Pharmaceuticals": {
+    "n": 4,
+    "c": {
+     "other": 3,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Syros Pharmaceuticals": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Aiwu Ruth He, MD": {
+    "n": 2,
+    "c": {
+     "recruit": 1,
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "RAPT Therapeutics, Inc., a member of the GSK plc group of companies": {
+    "n": 3,
+    "c": {
+     "other": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "Merck Healthcare KGaA, Darmstadt, Germany, an affiliate of Merck KGaA, Darmstadt, Germany": {
+    "n": 2,
+    "c": {
+     "other": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "HonorHealth Research Institute": {
+    "n": 3,
+    "c": {
+     "recruit": 2,
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "SK Life Science, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Mercy Health Ohio": {
+    "n": 2,
+    "c": {
+     "other": 1,
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Aerovate Therapeutics": {
+    "n": 2,
+    "c": {
+     "other": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Tisento Therapeutics": {
+    "n": 2,
+    "c": {
+     "recruit": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Diffusion Pharmaceuticals Inc": {
+    "n": 3,
+    "c": {
+     "business": 2,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Alliance for Clinical Trials in Oncology": {
+    "n": 9,
+    "c": {
+     "recruit": 6,
+     "efficacy": 3
+    },
+    "cls": "OTHER"
+   },
+   "Innate Pharma": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Nirmish Shah": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Bolt Biotherapeutics, Inc.": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Viracta Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "NantPharma, LLC": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "The University of Texas Medical Branch, Galveston": {
+    "n": 13,
+    "c": {
+     "other": 6,
+     "efficacy": 3,
+     "recruit": 4
+    },
+    "cls": "OTHER"
+   },
+   "Translational Research in Oncology": {
+    "n": 2,
+    "c": {
+     "none": 1,
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Rain Oncology Inc": {
+    "n": 3,
+    "c": {
+     "business": 2,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Yvonne Efebera": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "OTHER"
+   },
+   "Hartford Hospital": {
+    "n": 2,
+    "c": {
+     "recruit": 2
+    },
+    "cls": "OTHER"
+   },
+   "Immedica Pharma AB": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Ultragenyx Pharmaceutical Inc": {
+    "n": 7,
+    "c": {
+     "none": 2,
+     "safety": 1,
+     "business": 2,
+     "efficacy": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "BioAge Labs, Inc.": {
+    "n": 2,
+    "c": {
+     "other": 1,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Loyola University": {
+    "n": 7,
+    "c": {
+     "other": 3,
+     "recruit": 4
+    },
+    "cls": "OTHER"
+   },
+   "Sumitomo Pharma America, Inc.": {
+    "n": 9,
+    "c": {
+     "recruit": 5,
+     "business": 4
+    },
+    "cls": "INDUSTRY"
+   },
+   "Cedars-Sinai Medical Center": {
+    "n": 13,
+    "c": {
+     "recruit": 9,
+     "other": 2,
+     "efficacy": 2
+    },
+    "cls": "OTHER"
+   },
+   "ReNeuron Limited": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "RECORDATI GROUP": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Castle Creek Biosciences, LLC.": {
+    "n": 2,
+    "c": {
+     "other": 1,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Sight Sciences, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "LuMind IDSC Foundation": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "SWOG Cancer Research Network": {
+    "n": 3,
+    "c": {
+     "recruit": 3
+    },
+    "cls": "NETWORK"
+   },
+   "PTC Therapeutics": {
+    "n": 6,
+    "c": {
+     "business": 5,
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Corewell Health East": {
+    "n": 8,
+    "c": {
+     "recruit": 7,
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Faron Pharmaceuticals Ltd": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "University of California, Davis": {
+    "n": 11,
+    "c": {
+     "recruit": 7,
+     "business": 2,
+     "safety": 1,
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Oncovir, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Geisinger Clinic": {
+    "n": 4,
+    "c": {
+     "recruit": 2,
+     "other": 2
+    },
+    "cls": "OTHER"
+   },
+   "Recursion Pharmaceuticals Inc.": {
+    "n": 3,
+    "c": {
+     "business": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "Acceleron Pharma, Inc., a wholly-owned subsidiary of Merck & Co., Inc., Rahway, NJ USA": {
+    "n": 4,
+    "c": {
+     "efficacy": 1,
+     "other": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "Invivyd, Inc.": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Aeglea Biotherapeutics": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Maggie's Pearl, LLC": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Xenon Pharmaceuticals Inc.": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Desiree Neville, MD": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "NRG Oncology": {
+    "n": 3,
+    "c": {
+     "none": 1,
+     "other": 1,
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Oncternal Therapeutics, Inc": {
+    "n": 3,
+    "c": {
+     "other": 1,
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "LYSOGENE": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Kite, A Gilead Company": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Elgan Pharma Ltd.": {
+    "n": 2,
+    "c": {
+     "recruit": 1,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Grünenthal GmbH": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "West Virginia University": {
+    "n": 3,
+    "c": {
+     "recruit": 2,
+     "safety": 1
+    },
+    "cls": "OTHER"
+   },
+   "City of Hope Medical Center": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "vTv Therapeutics": {
+    "n": 3,
+    "c": {
+     "other": 2,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "George Washington University": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "RyCarma Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Tyme, Inc": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "State University of New York at Buffalo": {
+    "n": 3,
+    "c": {
+     "recruit": 2,
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Shanghai Pharma Biotherapeutics USA Inc.": {
+    "n": 2,
+    "c": {
+     "efficacy": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "VectivBio AG": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Alumis Inc": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Xequel Bio, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Vir Biotechnology, Inc.": {
+    "n": 2,
+    "c": {
+     "efficacy": 1,
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Andrew Sharabi": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Chase Heaton, MD": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Cell Medica Ltd": {
+    "n": 2,
+    "c": {
+     "recruit": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Indiana Hand to Shoulder Center": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Eva Szigethy": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Fulcrum Therapeutics": {
+    "n": 3,
+    "c": {
+     "business": 2,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Prothena Biosciences Ltd.": {
+    "n": 4,
+    "c": {
+     "efficacy": 2,
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Peng Roc Chen, MD": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Henry Ford Health System": {
+    "n": 4,
+    "c": {
+     "recruit": 3,
+     "safety": 1
+    },
+    "cls": "OTHER"
+   },
+   "Ajay Wasan, MD, Msc": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Senju Pharmaceutical Co., Ltd.": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Population Health Research Institute": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "University of Rochester": {
+    "n": 4,
+    "c": {
+     "other": 2,
+     "recruit": 2
+    },
+    "cls": "OTHER"
+   },
+   "Jeremy Kearns": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "MANA RBM": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Taiho Oncology, Inc.": {
+    "n": 4,
+    "c": {
+     "business": 2,
+     "recruit": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Queen's Medical Center": {
+    "n": 2,
+    "c": {
+     "efficacy": 1,
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Revive Therapeutics, Ltd.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Rutgers, The State University of New Jersey": {
+    "n": 12,
+    "c": {
+     "other": 4,
+     "recruit": 5,
+     "business": 2,
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Gynuity Health Projects": {
+    "n": 2,
+    "c": {
+     "business": 1,
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Aclaris Therapeutics, Inc.": {
+    "n": 4,
+    "c": {
+     "efficacy": 1,
+     "business": 2,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "SynerGene Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "none": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "HemoShear Therapeutics": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Precirix": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "The Reading Hospital and Medical Center": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "The Guthrie Clinic": {
+    "n": 3,
+    "c": {
+     "recruit": 3
+    },
+    "cls": "OTHER"
+   },
+   "Vanderbilt University": {
+    "n": 2,
+    "c": {
+     "other": 1,
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Nebraska Methodist Health System": {
+    "n": 2,
+    "c": {
+     "safety": 1,
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Gwynn Long, M.D.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Palladio Biosciences": {
+    "n": 3,
+    "c": {
+     "business": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "Ventus Therapeutics U.S., Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "WellSpan Health": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "EyePoint Pharmaceuticals, Inc.": {
+    "n": 3,
+    "c": {
+     "recruit": 1,
+     "other": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Anwaar Saeed": {
+    "n": 2,
+    "c": {
+     "business": 1,
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Clovis Oncology, Inc.": {
+    "n": 3,
+    "c": {
+     "none": 1,
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Astellas Pharma Global Development, Inc.": {
+    "n": 4,
+    "c": {
+     "efficacy": 1,
+     "recruit": 2,
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Intercept Pharmaceuticals": {
+    "n": 4,
+    "c": {
+     "efficacy": 1,
+     "business": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "Suzanne Lentzsch, MD": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "NuCana plc": {
+    "n": 3,
+    "c": {
+     "efficacy": 2,
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Gates Medical Research Institute": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Aaron Ritter, MD": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "AsclepiX Therapeutics, Inc.": {
+    "n": 2,
+    "c": {
+     "safety": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Ochsner Health System": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Valerio Therapeutics": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Andrew Yee, MD": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Nisha Mohindra, MD": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "RTOG Foundation, Inc.": {
+    "n": 2,
+    "c": {
+     "business": 1,
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Pulmatrix Inc.": {
+    "n": 2,
+    "c": {
+     "other": 1,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Adaptimmune": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "LEO Pharma": {
+    "n": 2,
+    "c": {
+     "recruit": 1,
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Histogenics Corporation": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "DermBiont, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "New York State Psychiatric Institute": {
+    "n": 13,
+    "c": {
+     "recruit": 5,
+     "business": 5,
+     "other": 3
+    },
+    "cls": "OTHER"
+   },
+   "HealthPartners Institute": {
+    "n": 4,
+    "c": {
+     "other": 3,
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Srinivas Devarakonda": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Magnus Medical": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Texas Tech University": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Clene Nanomedicine": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "PCI Biotech AS": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Helix BioPharma Corporation": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "OrthoCarolina Research Institute, Inc.": {
+    "n": 2,
+    "c": {
+     "recruit": 1,
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Khaled Ziada, MD": {
+    "n": 1,
+    "c": {
+     "none": 1
+    },
+    "cls": "OTHER"
+   },
+   "BioMimetix JV, LLC": {
+    "n": 4,
+    "c": {
+     "recruit": 1,
+     "business": 2,
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Corcept Therapeutics": {
+    "n": 3,
+    "c": {
+     "business": 1,
+     "efficacy": 1,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Catalyst Biosciences": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "CARGO Therapeutics": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Ophirex, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Repurposed Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Chul Kim": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "USWM CT, LLC": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Ethan Weinberg": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Tceleron Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Arjun Balar, MD": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "MingSight Pharmaceuticals, Inc": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Titan Pharmaceuticals": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Jonathan A. Javitch, MD, PhD": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Pharming Technologies B.V.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Janssen Vaccines & Prevention B.V.": {
+    "n": 4,
+    "c": {
+     "business": 1,
+     "recruit": 1,
+     "safety": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Baylor Research Institute": {
+    "n": 4,
+    "c": {
+     "recruit": 1,
+     "other": 3
+    },
+    "cls": "OTHER"
+   },
+   "ZevraDenmark": {
+    "n": 2,
+    "c": {
+     "efficacy": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Travere Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "BrightPath Biotherapeutics": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Aleksandra Stark": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "CytoDyn, Inc.": {
+    "n": 4,
+    "c": {
+     "recruit": 3,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Day One Biopharmaceuticals, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Ronald Weigel": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Profact, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "CinDome Pharma, Inc.": {
+    "n": 2,
+    "c": {
+     "other": 1,
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Altimmune, Inc.": {
+    "n": 2,
+    "c": {
+     "efficacy": 1,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Helsinn Healthcare SA": {
+    "n": 2,
+    "c": {
+     "business": 1,
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Urigen": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Jennifer Amengual": {
+    "n": 2,
+    "c": {
+     "business": 1,
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Gregory Gilot": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Albany Medical College": {
+    "n": 5,
+    "c": {
+     "recruit": 5
+    },
+    "cls": "OTHER"
+   },
+   "CTI BioPharma": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "CicloMed LLC": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Evelo Biosciences, Inc.": {
+    "n": 2,
+    "c": {
+     "efficacy": 1,
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Rhode Island Hospital": {
+    "n": 2,
+    "c": {
+     "other": 1,
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Cellestia Biotech AG": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Fusion Pharmaceuticals Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "University of Alaska Fairbanks": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "SOTIO Biotech a.s.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Victor Tapson, MD": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Octimet Oncology N.V.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Shire": {
+    "n": 12,
+    "c": {
+     "business": 9,
+     "efficacy": 2,
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Aurinia Pharmaceuticals Inc.": {
+    "n": 3,
+    "c": {
+     "business": 2,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Meghan McCormick": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "X4 Pharmaceuticals": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Corbus Pharmaceuticals Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Uniformed Services University of the Health Sciences": {
+    "n": 2,
+    "c": {
+     "recruit": 1,
+     "business": 1
+    },
+    "cls": "FED"
+   },
+   "Steve N. Caritis, MD": {
+    "n": 2,
+    "c": {
+     "business": 1,
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Veru Inc.": {
+    "n": 5,
+    "c": {
+     "other": 3,
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "iRenix Medical, Inc.": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Cassava Sciences, Inc.": {
+    "n": 3,
+    "c": {
+     "business": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "Theravance Biopharma": {
+    "n": 5,
+    "c": {
+     "business": 2,
+     "efficacy": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "SQZ Biotechnologies": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Swedish Medical Center": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "NBE-Therapeutics AG": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "RemeGen Co., Ltd.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Michael Donnino": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "University of Southern California": {
+    "n": 11,
+    "c": {
+     "business": 2,
+     "other": 3,
+     "recruit": 5,
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Thryv Therapeutics": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Aristea Therapeutics, Inc.": {
+    "n": 2,
+    "c": {
+     "safety": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "CAMC Health System": {
+    "n": 2,
+    "c": {
+     "other": 1,
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Nitric Oxide Innovations LLC": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Stratatech, a Mallinckrodt Company": {
+    "n": 2,
+    "c": {
+     "recruit": 1,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Gemini Therapeutics, Inc.": {
+    "n": 2,
+    "c": {
+     "business": 1,
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Ascentage Pharma Group Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Boston University": {
+    "n": 4,
+    "c": {
+     "recruit": 2,
+     "business": 1,
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Gamida Cell ltd": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Eisai Inc.": {
+    "n": 9,
+    "c": {
+     "efficacy": 1,
+     "other": 2,
+     "safety": 2,
+     "recruit": 2,
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "United Therapeutics": {
+    "n": 7,
+    "c": {
+     "business": 7
+    },
+    "cls": "INDUSTRY"
+   },
+   "MEI Pharma, Inc.": {
+    "n": 2,
+    "c": {
+     "other": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "CSL Behring": {
+    "n": 5,
+    "c": {
+     "efficacy": 3,
+     "other": 1,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "University at Buffalo": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Astellas Pharma Inc": {
+    "n": 2,
+    "c": {
+     "business": 1,
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Akebia Therapeutics": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "ESSA Pharmaceuticals": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Elizabeth Carey": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Iovance Biotherapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Motric Bio": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Naurex, Inc, an affiliate of Allergan plc": {
+    "n": 5,
+    "c": {
+     "business": 4,
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "RedHill Biopharma Limited": {
+    "n": 3,
+    "c": {
+     "business": 2,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "DelMar Pharmaceuticals, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Xencor, Inc.": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "VBI Vaccines Inc.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Gloria Vega": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "FED"
+   },
+   "Regor Pharmaceuticals Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Lakewood-Amedex Inc": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Valleywise Health": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Currax Pharmaceuticals": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Elucida Oncology": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Jason J. Luke, MD": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Proximagen, LLC": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Ichnos Sciences SA": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Xoft, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Corewell Health South": {
+    "n": 2,
+    "c": {
+     "recruit": 2
+    },
+    "cls": "OTHER"
+   },
+   "Scioderm, Inc.": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Gregory Daniels": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Noxopharm Limited": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Loma Linda University": {
+    "n": 3,
+    "c": {
+     "other": 3
+    },
+    "cls": "OTHER"
+   },
+   "McGill University Health Centre/Research Institute of the McGill University Health Centre": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Laboratoires Thea": {
+    "n": 4,
+    "c": {
+     "business": 4
+    },
+    "cls": "INDUSTRY"
+   },
+   "Kiromic BioPharma Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Anchiano Therapeutics Israel Ltd.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Haihe Biopharma Co., Ltd.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "David Bender": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "invoX Pharma Limited": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Seres Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Western Regional Medical Center": {
+    "n": 2,
+    "c": {
+     "other": 2
+    },
+    "cls": "OTHER"
+   },
+   "CoImmune": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Summit Therapeutics": {
+    "n": 2,
+    "c": {
+     "business": 1,
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Chimagen Biosciences, Ltd": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "NEMA Research, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "University of Vermont Medical Center": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Y-mAbs Therapeutics": {
+    "n": 4,
+    "c": {
+     "business": 4
+    },
+    "cls": "INDUSTRY"
+   },
+   "Tulane University": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Massimo Raimondo, M.D.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Children's Hospital of Philadelphia": {
+    "n": 3,
+    "c": {
+     "recruit": 3
+    },
+    "cls": "OTHER"
+   },
+   "Adrian Hernandez": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Shlomo Melmed, MD": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Gordon Mills, MD, PhD": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Oral Defense, LLC": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Hamilton Health Sciences Corporation": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Psoriasis Treatment Center of Central New Jersey": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Ascendis Pharma Oncology Division A/S": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Helixmith Co., Ltd.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Barbara Ann Karmanos Cancer Institute": {
+    "n": 2,
+    "c": {
+     "safety": 1,
+     "none": 1
+    },
+    "cls": "OTHER"
+   },
+   "Steward St. Elizabeth's Medical Center of Boston, Inc.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Galvanize Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "University of Oklahoma": {
+    "n": 3,
+    "c": {
+     "business": 2,
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Oncotherapeutics": {
+    "n": 4,
+    "c": {
+     "recruit": 4
+    },
+    "cls": "INDUSTRY"
+   },
+   "Nohla Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Molecular Templates, Inc.": {
+    "n": 3,
+    "c": {
+     "business": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "SignalChem Lifesciences Corporation": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Vedanta Biosciences, Inc.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "La Jolla Pharmaceutical Company": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Elevation Oncology": {
+    "n": 3,
+    "c": {
+     "efficacy": 1,
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Tenet Medicines": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Stony Brook University": {
+    "n": 4,
+    "c": {
+     "recruit": 2,
+     "other": 1,
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "David Chi, MD": {
+    "n": 3,
+    "c": {
+     "recruit": 2,
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Chloe Atreya, MD, PhD": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "ROGER S KERESZTES MD": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Elios Therapeutics, LLC": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Scripps Health": {
+    "n": 2,
+    "c": {
+     "safety": 2
+    },
+    "cls": "OTHER"
+   },
+   "IBSA Institut Biochimique SA": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Criterium, Inc.": {
+    "n": 5,
+    "c": {
+     "recruit": 4,
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Pharmacotherapies for Alcohol and Substance Use Disorders Alliance": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Vantive Health LLC": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Millendo Therapeutics US, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Zachariah Michael DeFilipp": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Rexahn Pharmaceuticals, Inc.": {
+    "n": 2,
+    "c": {
+     "none": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "LeonaBio": {
+    "n": 2,
+    "c": {
+     "efficacy": 1,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Liza Villaruz, MD": {
+    "n": 2,
+    "c": {
+     "recruit": 1,
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "TCR2 Therapeutics": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Cumberland Pharmaceuticals": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Rare Disease Research, LLC": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Schmidhofer, Mark, MD": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDIV"
+   },
+   "National Heart, Lung, and Blood Institute (NHLBI)": {
+    "n": 6,
+    "c": {
+     "recruit": 4,
+     "safety": 1,
+     "other": 1
+    },
+    "cls": "NIH"
+   },
+   "CalciMedica, Inc.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "University of California, San Diego": {
+    "n": 10,
+    "c": {
+     "efficacy": 1,
+     "other": 5,
+     "business": 3,
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Merit Medical Systems, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Arena Pharmaceuticals": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "PolarityTE": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Madhukar H. Trivedi, MD": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "OTHER"
+   },
+   "Eagle Pharmaceuticals, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "InDex Pharmaceuticals": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Davidzon, Guido, M.D.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Tarix Pharmaceuticals": {
+    "n": 1,
+    "c": {
+     "none": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "AVEO Pharmaceuticals, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Medstar Health Research Institute": {
+    "n": 2,
+    "c": {
+     "recruit": 1,
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Deciphera Pharmaceuticals, LLC": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Midatech Pharma US Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "James Dowling": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "OTHER"
+   },
+   "Purdue Pharma LP": {
+    "n": 2,
+    "c": {
+     "other": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Sujana Dontukurthy": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Enterin Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Assuntina Sacco, M.D.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Amneal Ireland Limited": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Talaris Therapeutics Inc.": {
+    "n": 2,
+    "c": {
+     "recruit": 1,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Jodi Layton, MD": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Aurora Quaye": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Middle Tennessee Research Institute": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Brest, Norman A., M.D.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Pediatric Brain Tumor Consortium": {
+    "n": 2,
+    "c": {
+     "efficacy": 1,
+     "business": 1
+    },
+    "cls": "NETWORK"
+   },
+   "Sport and Spine Rehab Clinical Research Foundation": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Robert Ramirez": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Denver Health and Hospital Authority": {
+    "n": 2,
+    "c": {
+     "other": 1,
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Apellis Pharmaceuticals, Inc.": {
+    "n": 2,
+    "c": {
+     "other": 1,
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "ADC Therapeutics S.A.": {
+    "n": 3,
+    "c": {
+     "other": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "Xeris Pharmaceuticals": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "AEON Biopharma, Inc.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "NS Pharma, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "NICHD Neonatal Research Network": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "NETWORK"
+   },
+   "InflaRx GmbH": {
+    "n": 3,
+    "c": {
+     "recruit": 1,
+     "efficacy": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Tufts Medical Center": {
+    "n": 7,
+    "c": {
+     "other": 2,
+     "recruit": 3,
+     "efficacy": 2
+    },
+    "cls": "OTHER"
+   },
+   "Cale Jacobs, PhD": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "UConn Health": {
+    "n": 3,
+    "c": {
+     "other": 1,
+     "recruit": 2
+    },
+    "cls": "OTHER"
+   },
+   "David Levinthal": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Atossa Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Hoosier Cancer Research Network": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Donald Trump, MD": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "BioLineRx, Ltd.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Sarah Sammons, MD": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Sabyasachi Sen": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "BeiGene": {
+    "n": 3,
+    "c": {
+     "efficacy": 1,
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Theseus Pharmaceuticals": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Bridge Biotherapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Antonios Likourezos": {
+    "n": 2,
+    "c": {
+     "other": 1,
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Aston Sci. Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Squarex, LLC": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Kimberly S Jones": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "B. Braun Medical Inc.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Adaptive Phage Therapeutics, Inc.": {
+    "n": 2,
+    "c": {
+     "recruit": 1,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Massachusetts Eye and Ear Infirmary": {
+    "n": 2,
+    "c": {
+     "other": 1,
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "NextCure, Inc.": {
+    "n": 3,
+    "c": {
+     "business": 2,
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Xiaoduo Fan": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Academic and Community Cancer Research United": {
+    "n": 3,
+    "c": {
+     "business": 1,
+     "recruit": 2
+    },
+    "cls": "OTHER"
+   },
+   "Ashok Muthukrishnan": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Sarepta Therapeutics, Inc.": {
+    "n": 4,
+    "c": {
+     "safety": 2,
+     "recruit": 1,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Pacira Pharmaceuticals, Inc": {
+    "n": 4,
+    "c": {
+     "business": 2,
+     "recruit": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Orlando Health, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Helbert Rondon Berrios, MD, MS": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "ITB-Med LLC": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Sinocelltech Ltd.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Celularity Incorporated": {
+    "n": 3,
+    "c": {
+     "recruit": 1,
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "TesoRx Pharma, LLC": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Glenn-Milo Santos": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "OTHER"
+   },
+   "Leidos Life Sciences": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Phillip Levy": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Dynavax Technologies Corporation": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Baudax Bio": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "University of Manitoba": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Rose Research Center, LLC": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Thomas L Bradbury": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Retina Vitreous Associates of Florida": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Prescient Therapeutics, Ltd.": {
+    "n": 2,
+    "c": {
+     "recruit": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "OBI Pharma, Inc": {
+    "n": 3,
+    "c": {
+     "business": 1,
+     "recruit": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Lowell Anthony, MD": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Afimmune": {
+    "n": 2,
+    "c": {
+     "efficacy": 1,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Polynoma LLC": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "National Institute on Aging (NIA)": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "NIH"
+   },
+   "Ascendis Pharma A/S": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Symphogen A/S": {
+    "n": 2,
+    "c": {
+     "other": 1,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Norton Healthcare": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Invex Therapeutics Ltd.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Prisma Health-Upstate": {
+    "n": 3,
+    "c": {
+     "recruit": 1,
+     "other": 1,
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Hanmi Pharmaceutical Company Limited": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Vifor Pharma, Inc.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "BioNTech SE": {
+    "n": 5,
+    "c": {
+     "business": 5
+    },
+    "cls": "INDUSTRY"
+   },
+   "Biophytis": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "AB Science": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Axsome Therapeutics, Inc.": {
+    "n": 2,
+    "c": {
+     "other": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "H. Lundbeck A/S": {
+    "n": 4,
+    "c": {
+     "recruit": 1,
+     "efficacy": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "Iacta Pharmaceuticals": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Leap Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Mclean Hospital": {
+    "n": 4,
+    "c": {
+     "recruit": 2,
+     "business": 2
+    },
+    "cls": "OTHER"
+   },
+   "University of Central Florida": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "OTHER"
+   },
+   "Biotie Therapies Inc.": {
+    "n": 2,
+    "c": {
+     "safety": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Corewell Health West": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "NovoCure GmbH": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Hookipa Biotech GmbH": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Wave Life Sciences USA, Inc.": {
+    "n": 2,
+    "c": {
+     "efficacy": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Samus Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Ipsen": {
+    "n": 5,
+    "c": {
+     "recruit": 2,
+     "efficacy": 1,
+     "other": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "PapiVax Biotech, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Tulane University School of Medicine": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Timothy Hoffman": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "FED"
+   },
+   "Quantum Genomics SA": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "ContraFect": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Celldex Therapeutics": {
+    "n": 2,
+    "c": {
+     "business": 1,
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Mohit Khera": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Praxis Precision Medicines": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Faeth Therapeutics": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "University of Iowa": {
+    "n": 3,
+    "c": {
+     "recruit": 2,
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Kiadis Pharma": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Rush University Medical Center": {
+    "n": 4,
+    "c": {
+     "recruit": 2,
+     "safety": 1,
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Neovacs": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Ra Pharmaceuticals": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Immunovant Sciences GmbH": {
+    "n": 3,
+    "c": {
+     "business": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "Pulsar Vascular": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Nemours Children's Clinic": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "IGM Biosciences, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Anna Rose Childress, Ph.D.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "OHSU Knight Cancer Institute": {
+    "n": 8,
+    "c": {
+     "recruit": 4,
+     "efficacy": 1,
+     "other": 2,
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Wayne State University": {
+    "n": 3,
+    "c": {
+     "other": 2,
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Axcella Health, Inc": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Felipe Medeiros, MD": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Gwendolyn Sowa": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Tesaro, Inc.": {
+    "n": 3,
+    "c": {
+     "efficacy": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "Shadia Jalal, MD": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Shenyang Tonglian Group CO., Ltd": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Stemline Therapeutics, Inc.": {
+    "n": 2,
+    "c": {
+     "none": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Respivant Sciences GmbH": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Ohio State University Comprehensive Cancer Center": {
+    "n": 2,
+    "c": {
+     "business": 1,
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Istari Oncology, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Atea Pharmaceuticals, Inc.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Achilles Therapeutics UK Limited": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Jessica Harder": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Allison Williams": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Michael Burke": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Ventyx Biosciences, Inc": {
+    "n": 3,
+    "c": {
+     "business": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "Servier Bio-Innovation LLC": {
+    "n": 3,
+    "c": {
+     "business": 2,
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "MediMergent, LLC": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Incyte Biosciences International Sàrl": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Stephen E. Feinberg": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Coherus Oncology, Inc.": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Cameron Dezfulian": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Cyclomedica Australia PTY Limited": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Argos Therapeutics": {
+    "n": 2,
+    "c": {
+     "efficacy": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Triumvira Immunologics, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Eye Surgeons of Indiana": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "NETWORK"
+   },
+   "Brandon Huffman, MD": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "OTHER"
+   },
+   "JW Pharmaceutical": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Atox Bio Ltd": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Chinook Therapeutics, Inc. (formerly Aduro)": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "ImmuneSensor Therapeutics Inc.": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Hillel Grossman": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Alnylam Pharmaceuticals": {
+    "n": 2,
+    "c": {
+     "safety": 1,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "ISTO Technologies, Inc.": {
+    "n": 2,
+    "c": {
+     "business": 1,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Kura Oncology, Inc.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "New York Medical College": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Pharmacyclics LLC.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Ayala Pharmaceuticals, Inc,": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "HepQuant, LLC": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Anil K. Chandraker, MD": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Coherex Medical": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "MedDay Pharmaceuticals SA": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "23andMe, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Endocyte": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "SOTIO Biotech AG": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Santhera Pharmaceuticals": {
+    "n": 2,
+    "c": {
+     "efficacy": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Antonio Fojo": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Mundipharma-EDO GmbH": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "National Institute of Mental Health (NIMH)": {
+    "n": 2,
+    "c": {
+     "efficacy": 1,
+     "recruit": 1
+    },
+    "cls": "NIH"
+   },
+   "Tango Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Minneapolis Heart Institute Foundation": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Kinevant Sciences GmbH": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "University of Mississippi Medical Center": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Carelon Research": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Santen Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Stealth BioTherapeutics Inc.": {
+    "n": 2,
+    "c": {
+     "efficacy": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "argenx": {
+    "n": 3,
+    "c": {
+     "other": 1,
+     "business": 1,
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Solstice Neurosciences, LLC, a subsidiary of MDD US Operations, LLC": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Inmune Bio, Inc.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Arcutis Biotherapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Kevin W Hatton, MD, PhD": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Palatin Technologies, Inc": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "AdventHealth": {
+    "n": 2,
+    "c": {
+     "efficacy": 1,
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Ocugen": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Inova Health Care Services": {
+    "n": 5,
+    "c": {
+     "other": 2,
+     "recruit": 3
+    },
+    "cls": "OTHER"
+   },
+   "Johnny K. Lee": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Vascular Insights, LLC": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Kimberly Liang": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Alaunos Therapeutics": {
+    "n": 3,
+    "c": {
+     "recruit": 1,
+     "business": 1,
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Linda Fu": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Kala Pharmaceuticals, Inc.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Medical Enterprises Ltd.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Dr. Larry W. Moreland": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Matthew Neal MD": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "PureTech": {
+    "n": 2,
+    "c": {
+     "efficacy": 1,
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "MiMedx Group, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Medikine, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Jaeb Center for Health Research": {
+    "n": 3,
+    "c": {
+     "efficacy": 1,
+     "recruit": 2
+    },
+    "cls": "OTHER"
+   },
+   "Intellia Therapeutics": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Cyclerion Therapeutics": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Ashvattha Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Patrick Boland": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Harpoon Therapeutics, Inc., a subsidiary of Merck & Co., Inc. (Rahway, New Jersey USA)": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Mannkind Corporation": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Anu Sharma": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Le Bonheur Children's Hospital": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Rapa Therapeutics LLC": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Neurophth Therapeutics Inc": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Epizyme, Inc.": {
+    "n": 3,
+    "c": {
+     "recruit": 1,
+     "business": 1,
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Pharvaris Netherlands B.V.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "NanOlogy, LLC (doing business as Intryx Therapeutics, LLC)": {
+    "n": 2,
+    "c": {
+     "business": 1,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Phrixus Pharmaceuticals, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Adriana Rossi": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Zydus Therapeutics Inc.": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Principia Biopharma, a Sanofi Company": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "State University of New York - Downstate Medical Center": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Swedish Orphan Biovitrum": {
+    "n": 3,
+    "c": {
+     "recruit": 2,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Bicycle Health": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Canopy Growth Corporation": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Sirtex Medical": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Koning Corporation": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "ASTORA Women's Health": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "University of Tennessee": {
+    "n": 2,
+    "c": {
+     "recruit": 2
+    },
+    "cls": "OTHER"
+   },
+   "Bogachan Sahin": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Affimed GmbH": {
+    "n": 3,
+    "c": {
+     "business": 2,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Alliance Foundation Trials, LLC.": {
+    "n": 2,
+    "c": {
+     "recruit": 2
+    },
+    "cls": "OTHER"
+   },
+   "Tonix Pharmaceuticals, Inc.": {
+    "n": 4,
+    "c": {
+     "efficacy": 3,
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Kristin R Hoffman": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Sanjay Mohan": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "CytomX Therapeutics": {
+    "n": 3,
+    "c": {
+     "business": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "Rosemary Claire Roden": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Monika Joshi, MD": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Alkahest, Inc.": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "QOL Medical, LLC": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Zhen Wang, MD": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Samuel Achilefu": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Darcy Spicer": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Manal F Abdelmalek": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Aquinox Pharmaceuticals (Canada) Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Pliant Therapeutics, Inc.": {
+    "n": 2,
+    "c": {
+     "other": 1,
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Dicerna Pharmaceuticals, Inc., a Novo Nordisk company": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Exicure, Inc.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "375th Medical Group, Scott Air Force Base": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "FED"
+   },
+   "Gary L. Pierce": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "OTHER"
+   },
+   "Juan Celedon, MD": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Ironwood Pharmaceuticals, Inc.": {
+    "n": 3,
+    "c": {
+     "safety": 1,
+     "efficacy": 1,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Brian Anderson, MD": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "PolyPid Ltd.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Indiana Hemophilia &Thrombosis Center, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Craig L Slingluff, Jr": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Vivoryon Therapeutics N.V.": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Karuna Therapeutics, Inc., a Bristol Myers Squibb company": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Tobias Else": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Shaanxi Micot Pharmaceutical Technology Co., Ltd.": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Restorbio Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Alentis Therapeutics AG": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Teikoku Pharma USA, Inc.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Levomecor Inc.": {
+    "n": 2,
+    "c": {
+     "safety": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Venthera, Inc., a BridgeBio company": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Arcturus Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Assembly Biosciences": {
+    "n": 3,
+    "c": {
+     "business": 2,
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Alector Inc.": {
+    "n": 4,
+    "c": {
+     "efficacy": 3,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "ThromboGenics": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Ra Pharmaceuticals, Inc.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "PharmaMar": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Shasqi, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Vitae Pharmaceuticals, Inc.": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Marissa Jarosinski": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Resilient Pharmaceuticals": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Therakos, Inc., a Mallinckrodt Company": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Fox Chase Cancer Center": {
+    "n": 10,
+    "c": {
+     "other": 3,
+     "recruit": 5,
+     "safety": 1,
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Bellus Health Inc. - a GSK company": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Romark Laboratories L.C.": {
+    "n": 2,
+    "c": {
+     "recruit": 1,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Immunic AG": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Zogenix International Limited, Inc., a subsidiary of Zogenix, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "OxThera": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "NImmune Biopharma": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Intarcia Therapeutics": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Sumithira Vasu": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Instil Bio": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Clearside Biomedical, Inc.": {
+    "n": 2,
+    "c": {
+     "efficacy": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Mustang Bio": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "BerGenBio ASA": {
+    "n": 2,
+    "c": {
+     "efficacy": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "MaineHealth": {
+    "n": 2,
+    "c": {
+     "recruit": 2
+    },
+    "cls": "OTHER"
+   },
+   "Forest Laboratories": {
+    "n": 1,
+    "c": {
+     "none": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Foresee Pharmaceuticals Co., Ltd.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Bio-Pharm Solutions Co., Ltd.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Chengdu Kanghong Biotech Co., Ltd.": {
+    "n": 2,
+    "c": {
+     "efficacy": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Tempero Bio, Inc.": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Sensei Biotherapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Patrick Joseph Loehrer Sr.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Traws Pharma, Inc.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Deepa Jagadeesh": {
+    "n": 2,
+    "c": {
+     "recruit": 1,
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "LuZhe Sun": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Virtua Health, Inc.": {
+    "n": 3,
+    "c": {
+     "other": 3
+    },
+    "cls": "OTHER"
+   },
+   "Formation Biologics": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Direct Biologics, LLC": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Janssen Scientific Affairs, LLC": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)": {
+    "n": 3,
+    "c": {
+     "efficacy": 2,
+     "recruit": 1
+    },
+    "cls": "NIH"
+   },
+   "Johns Hopkins All Children's Hospital": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Brian Henick, MD": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "University of Texas at Austin": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "The University of Texas at Arlington": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Axolotl Biologix": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Theratechnologies": {
+    "n": 1,
+    "c": {
+     "none": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Nerviano Medical Sciences": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Edesa Biotech Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Elevar Therapeutics": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Bassett Healthcare": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Nicklaus Children's Hospital f/k/a Miami Children's Hospital": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Nasser Hanna": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "OTHER"
+   },
+   "Butler Hospital": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "AGA Clinical Research Associates, LLC": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Lisa Levine": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Sublimity Therapeutics Holdco Limited": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Reata, a wholly owned subsidiary of Biogen": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "OSE Immunotherapeutics": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Pearl Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "TerSera Therapeutics LLC": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Gradalis, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Inmagene LLC": {
+    "n": 2,
+    "c": {
+     "other": 1,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Omeros Corporation": {
+    "n": 3,
+    "c": {
+     "efficacy": 1,
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Harry T Whelan, MD": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Partner Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Louisiana State University Health Sciences Center in New Orleans": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "AOSpine North America Research Network": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "NETWORK"
+   },
+   "Validus Pharmaceuticals": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "National Institute of Dental and Craniofacial Research (NIDCR)": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "NIH"
+   },
+   "Entero Therapeutics": {
+    "n": 3,
+    "c": {
+     "efficacy": 1,
+     "recruit": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Peter Chang": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Alexza Pharmaceuticals, Inc.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "UNKNOWN"
+   },
+   "ImmunoVaccine Technologies, Inc. (IMV Inc.)": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "GlycoMimetics Incorporated": {
+    "n": 2,
+    "c": {
+     "efficacy": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "NKGen Biotech, Inc.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "SonALAsense, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Healx AI": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Giselle Guerra": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Ampio Pharmaceuticals. Inc.": {
+    "n": 4,
+    "c": {
+     "efficacy": 2,
+     "safety": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Jacob Soumerai, MD": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Genocea Biosciences, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Hospice of Henderson County, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Andrew J Long, PharmD": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "VistaGen Therapeutics, Inc.": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Reema Padia": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "BioMed Valley Discoveries, Inc": {
+    "n": 2,
+    "c": {
+     "recruit": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Anita Turk": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Brent Michael Kious, MD, PhD": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Kimberly Myer": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Mallinckrodt ARD LLC": {
+    "n": 2,
+    "c": {
+     "recruit": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Medivir": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Bellerophon Pulse Technologies": {
+    "n": 3,
+    "c": {
+     "efficacy": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "Edward Kim": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Abeona Therapeutics, Inc": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Entegrion, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Acerta Pharma BV": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Altavant Sciences GmbH": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Boston Scientific Corporation": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "AN2 Therapeutics, Inc": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "NiKang Therapeutics, Inc.": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Ryan Dackor": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Neurim Pharmaceuticals Ltd.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Ajai Chari": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Novo Nordisk A/S": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "The George Washington University Biostatistics Center": {
+    "n": 2,
+    "c": {
+     "efficacy": 1,
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Oncoimmune, Inc., a subsidiary of Merck & Co., Inc. (Rahway, New Jersey USA)": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "iOx Therapeutics": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Member Companies of the Opioid PMR Consortium": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Price Vision Group": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "NSABP Foundation Inc": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "NETWORK"
+   },
+   "ViiV Healthcare": {
+    "n": 3,
+    "c": {
+     "business": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "The New York Eye Surgery Center": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Eyenovia Inc.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Quantum Biopharma": {
+    "n": 2,
+    "c": {
+     "business": 1,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "University of Nevada, Las Vegas": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Bryan Schneider, MD": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Aspen Global Incorporated": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Lancaster General Hospital": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "WindMIL Therapeutics": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "GTO Pharmaceutical, LLC": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Vigil Neuroscience, Inc.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Amy Gelfand": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Mirum Pharmaceuticals, Inc.": {
+    "n": 2,
+    "c": {
+     "recruit": 1,
+     "none": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Madigan Army Medical Center": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "FED"
+   },
+   "Arkadiusz Z. Dudek, MD": {
+    "n": 2,
+    "c": {
+     "business": 1,
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Teclison Ltd.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Orion Corporation, Orion Pharma": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Lisa Flowers": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Azevan Pharmaceuticals": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "G1 Therapeutics, Inc.": {
+    "n": 5,
+    "c": {
+     "safety": 1,
+     "recruit": 1,
+     "other": 1,
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Joseph Butterfield": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "LogicBio Therapeutics, Inc": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Platelet and Thrombosis Research, LLC": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "DS Biopharma": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Ottawa Heart Institute Research Corporation": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Oppilan Pharma Ltd": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Comprehensive Research Associates": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Daniel Griffin": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Organon and Co": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Nicholas Schott": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Advicenne Pharma": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Syndax Pharmaceuticals": {
+    "n": 2,
+    "c": {
+     "efficacy": 1,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Innovent Biologics (Suzhou) Co. Ltd.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Kartos Therapeutics, Inc.": {
+    "n": 2,
+    "c": {
+     "safety": 1,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Exela Pharma Sciences, LLC.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "CRISPR Therapeutics AG": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Sarah E Taylor": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Philadelphia Urosurgical Associates": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "REGENXBIO Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Multiple Myeloma Research Consortium": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "NETWORK"
+   },
+   "Aviceda Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Asha Nayak": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Mercator MedSystems, Inc.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "University College, London": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Jasper Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Cullinan Therapeutics Inc.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Christiana Care Health Services": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Ravi Amaravadi, MD": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "San Antonio Uniformed Services Health Education Consortium": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "FED"
+   },
+   "Joseph Ma": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Kathy Miller": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Arrys Therapeutics": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Vincent Kan": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Dan Zandberg": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Second Genome": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "UnitedHealth Group": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Allakos Inc.": {
+    "n": 2,
+    "c": {
+     "other": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "St. Louis University": {
+    "n": 2,
+    "c": {
+     "recruit": 1,
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Famy Life Sciences, a Viatris Company": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Farin Amersi": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Cathleen McCabe MD": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Nathan Bahary, MD": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "OTHER"
+   },
+   "Cerenis Therapeutics, SA": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Bellicum Pharmaceuticals": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Radha Gopalan": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "J. Peter Rubin, MD": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Endo USA Inc., a Keenova Therapeutics Company": {
+    "n": 2,
+    "c": {
+     "other": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Temple University": {
+    "n": 3,
+    "c": {
+     "recruit": 1,
+     "business": 1,
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Alessandro D'Agnolo": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Rockefeller University": {
+    "n": 2,
+    "c": {
+     "other": 1,
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Sayantani B. Sindher": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Aprea Therapeutics": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Rita Assi": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Jeffrey A. Cohen, MD": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Frederick Health": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Nataliya Uboha": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "LaNova Medicines Limited": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Equillium": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Hennepin Healthcare Research Institute": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Imvax": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Mersana Therapeutics": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "AM-Pharma": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Women and Infants Hospital of Rhode Island": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "pharmaand GmbH": {
+    "n": 4,
+    "c": {
+     "business": 2,
+     "recruit": 1,
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Penn State University": {
+    "n": 3,
+    "c": {
+     "business": 2,
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Jocelyn Fitzgerald": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Kavita Sarin": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Children's Health System, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Sun Pharmaceutical Industries Limited": {
+    "n": 3,
+    "c": {
+     "business": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "Montreal Heart Institute": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Sharon Stein": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Check, Jerome H., M.D., Ph.D.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDIV"
+   },
+   "Centessa Pharmaceuticals (UK) Limited": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Nabil Adra": {
+    "n": 2,
+    "c": {
+     "business": 1,
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Veralox Therapeutics": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Adamis Pharmaceuticals Corporation": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "University of Louisville": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Artivion Inc.": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Donna Hammond, PhD": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Richard Dart, MD, PhD": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "University of Delaware": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Peter MacCallum Cancer Centre, Australia": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Olatec Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Opna Bio LLC": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Strata Oncology": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Nicholas Ah Mew": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Fondazione Michelangelo": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Jeffrey Jenks, MD, MPH": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Kansas City Heart Rhythm Institute": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Hope Pharmaceuticals": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Nina Bhardwaj": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Jeffrey Clarke": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Research Foundation for Mental Hygiene, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Axovant Sciences Ltd.": {
+    "n": 3,
+    "c": {
+     "efficacy": 2,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "PharmAbcine": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "John Kirkwood": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Tobira Therapeutics, Inc.": {
+    "n": 2,
+    "c": {
+     "efficacy": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Crinetics Pharmaceuticals Inc.": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Mark Stegall": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "John L. Villano, MD, PhD": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Mamta Parikh": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Changzheng-Cinkate": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Cornerstone Pharmaceuticals": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Dracen Pharmaceuticals, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Sangamo Therapeutics": {
+    "n": 2,
+    "c": {
+     "other": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Andrei Iagaru": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Jessie L. Alexander, MD": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "AZTherapies, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Momenta Pharmaceuticals, Inc.": {
+    "n": 2,
+    "c": {
+     "business": 1,
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Autolus Limited": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Sollis Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Context Therapeutics Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Abigail Nixon": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "ArQule, Inc., a subsidiary of Merck Sharp & Dohme LLC, a subsidiary of Merck & Co., Inc. (Rahway, NJ USA)": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Remedy Pharmaceuticals, Inc.": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Allegheny Singer Research Institute (also known as Allegheny Health Network Research Institute)": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Fresenius Kabi": {
+    "n": 2,
+    "c": {
+     "other": 1,
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Diamond Headache Clinic": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "ReGenTree, LLC": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Melinta Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "McMaster University": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Egetis Therapeutics AB (publ)": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Southampton Healthcare, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Nasser Hanna, M.D.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Zenith Epigenetics": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Sharon Nachman": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Laurent Pharmaceuticals Inc.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Aptinyx": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "EVIVE Biotechnology": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Mohammed Milhem, MBBS": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "TriHealth Inc.": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "OTHER"
+   },
+   "Morphotek": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "IntraBio Inc": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Astex Pharmaceuticals, Inc.": {
+    "n": 2,
+    "c": {
+     "other": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Replimune, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Shanghai EpimAb Biotherapeutics Co., Ltd.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Spur Therapeutics": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Cynthia McEvoy": {
+    "n": 1,
+    "c": {
+     "none": 1
+    },
+    "cls": "OTHER"
+   },
+   "Alkermes, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Joseph Paul Eder": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Imcyse SA": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Rachel G. Greenberg, MD, MB, MHS": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Craig Seaman": {
+    "n": 2,
+    "c": {
+     "recruit": 2
+    },
+    "cls": "OTHER"
+   },
+   "Snyder, Robert W., M.D., Ph.D., P.C.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDIV"
+   },
+   "CT Glaucoma Associates": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Alcon Research": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Meredith Hawkins": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "UCSF Benioff Children's Hospital Oakland": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Aquestive Therapeutics": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Tocagen Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Lawrence Fong": {
+    "n": 2,
+    "c": {
+     "recruit": 2
+    },
+    "cls": "OTHER"
+   },
+   "Xenetic Biosciences, Inc.": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "GB004, Inc.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Sansum Diabetes Research Institute": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "TriSalus Life Sciences, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Sun Pharma Advanced Research Company Limited": {
+    "n": 2,
+    "c": {
+     "other": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Scynexis, Inc.": {
+    "n": 2,
+    "c": {
+     "business": 1,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "BioXcel Therapeutics Inc": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "University of Missouri, Kansas City": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "HilleVax": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Bukwang Pharmaceutical": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Embera NeuroTherapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "The Hospital for Sick Children": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Suzhou Kintor Pharmaceutical Inc,": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Nanobiotix": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Amanda Stapleton": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Vaxart": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Kowa Research Institute, Inc.": {
+    "n": 2,
+    "c": {
+     "business": 1,
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Janssen Sciences Ireland UC": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "AMAG Pharmaceuticals, Inc.": {
+    "n": 2,
+    "c": {
+     "business": 1,
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Canadian Cancer Trials Group": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "NETWORK"
+   },
+   "EQRx International, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Clementia Pharmaceuticals Inc.": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Idera Pharmaceuticals, Inc.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "SecuraBio": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Spero Therapeutics": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Primus Pharmaceuticals": {
+    "n": 2,
+    "c": {
+     "other": 1,
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Mandos LLC": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Escient Pharmaceuticals, Inc": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "John Rieth": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Agenus Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Keros Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "DHR Health Institute for Research and Development": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Corvus Pharmaceuticals, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "James J. Peters Veterans Affairs Medical Center": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "FED"
+   },
+   "SpringWorks Therapeutics, Inc., a healthcare company of Merck KGaA, Darmstadt, Germany": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Brian Hill": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Meghan Spyres": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Dallas VA Medical Center": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "FED"
+   },
+   "National Institute on Drug Abuse (NIDA)": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "NIH"
+   },
+   "HiberCell, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Atom Therapeutics Co., Ltd": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Better Therapeutics": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Catabasis Pharmaceuticals": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Cellphire Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Eziafa Oduah, MD, PhD, MPH": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Eidos Therapeutics, a BridgeBio company": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Alopexx Pharmaceuticals, LLC": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Eric Hollander": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "National Eye Institute (NEI)": {
+    "n": 1,
+    "c": {
+     "none": 1
+    },
+    "cls": "NIH"
+   },
+   "Naval Medical Center Camp Lejeune": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "FED"
+   },
+   "Silverback Therapeutics": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Thomas M. Lietman": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Hutchmed": {
+    "n": 3,
+    "c": {
+     "business": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "Hannah Choe, MD": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "United States Naval Medical Center, San Diego": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "FED"
+   },
+   "Florida International University": {
+    "n": 1,
+    "c": {
+     "none": 1
+    },
+    "cls": "OTHER"
+   },
+   "Ranjana Advani": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Atara Biotherapeutics": {
+    "n": 2,
+    "c": {
+     "efficacy": 1,
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Rebecca Price": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Kaleido Biosciences": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Hope Biosciences Research Foundation": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Hugo W. Moser Research Institute at Kennedy Krieger, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Charles Drew University of Medicine and Science": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Taisho Pharmaceutical R&D Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Cybrexa Therapeutics": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Elijah W. Stommel": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Maria Pacella": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Vyne Therapeutics Inc.": {
+    "n": 2,
+    "c": {
+     "other": 1,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Sobi, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Impel Pharmaceuticals": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Mural Oncology, Inc": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Phoenix Children's Hospital": {
+    "n": 2,
+    "c": {
+     "recruit": 2
+    },
+    "cls": "OTHER"
+   },
+   "Tianhong Li": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Medicines360": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Barinthus Biotherapeutics": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Sol-Gel Technologies, Ltd.": {
+    "n": 3,
+    "c": {
+     "other": 2,
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Lane Strathearn, MBBS PhD": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Savara Inc.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "US Oncology Research": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "BHR Pharma, LLC": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "H Scott Boswell": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Protagonist Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Beth Israel Medical Center": {
+    "n": 1,
+    "c": {
+     "none": 1
+    },
+    "cls": "OTHER"
+   },
+   "Joanne Kurtzberg, MD": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "David Mooney": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Marvin McCreary, MD": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Clarity Pharmaceuticals Ltd": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Galectin Therapeutics Inc.": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "HRA Pharma": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Ian Elliott Brown": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Provectus Biopharmaceuticals, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "InCarda Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "CinPhloro Pharma, LLC": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Kezar Life Sciences, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "University of Cincinnati": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Auris Medical, Inc.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Forte Biosciences, Inc.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Zambon SpA": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Dent Neuroscience Research Center": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Pennington Biomedical Research Center": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Cytokinetics": {
+    "n": 2,
+    "c": {
+     "efficacy": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Kimford Jay Meador": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Mustafa Khasraw, MBChB, MD, FRCP, FRACP": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Hinova Pharmaceuticals USA, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Polaris Group": {
+    "n": 1,
+    "c": {
+     "none": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Ironshore Pharmaceuticals and Development, Inc": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "GT Biopharma, Inc.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Kelly Allison": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Robin E. Miller": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Catalyst Pharmaceuticals, Inc.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Prolacta Bioscience": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Herbert Lyerly": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Centers for Disease Control and Prevention": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "FED"
+   },
+   "Homology Medicines, Inc": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Brett D. Crist": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Asceneuron S.A.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Amy Beres": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "University of New Mexico": {
+    "n": 2,
+    "c": {
+     "safety": 1,
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Raymond Chung": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Hennepin County Medical Center, Minneapolis": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Hangzhou Zenshine Pharmaceuticals Co., Ltd.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Instituto Grifols, S.A.": {
+    "n": 2,
+    "c": {
+     "business": 2
+    },
+    "cls": "INDUSTRY"
+   },
+   "Bavarian Nordic": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Rachel Sanborn": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Sanford Health": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Mylin A. Torres, MD": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Poovendran Saththasivam": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Aminex Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Texas Tech University Health Sciences Center, El Paso": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Gillette Children's Specialty Healthcare": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Jewish Hospital, Cincinnati, Ohio": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Ralph Hauke": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "AnaptysBio, Inc.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Elizabeth Davis": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Prometheus Laboratories": {
+    "n": 2,
+    "c": {
+     "recruit": 1,
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Monopar Therapeutics": {
+    "n": 2,
+    "c": {
+     "efficacy": 1,
+     "none": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Texas Tech University Health Sciences Center": {
+    "n": 3,
+    "c": {
+     "other": 2,
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Mothaffar Rimawi": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "University of South Florida": {
+    "n": 2,
+    "c": {
+     "recruit": 2
+    },
+    "cls": "OTHER"
+   },
+   "Oui Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Odonate Therapeutics, Inc.": {
+    "n": 3,
+    "c": {
+     "business": 3
+    },
+    "cls": "INDUSTRY"
+   },
+   "Northside Hospital, Inc.": {
+    "n": 2,
+    "c": {
+     "other": 1,
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "miRagen Therapeutics, Inc.": {
+    "n": 2,
+    "c": {
+     "business": 1,
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Adrianna Vlachos, MD": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Tempus AI": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "GeneOne Life Science, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Lenus Therapeutics, LLC": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Guard Therapeutics AB": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "University of British Columbia": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Gulam Manji": {
+    "n": 2,
+    "c": {
+     "recruit": 1,
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Intra-Cellular Therapies, Inc.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Cartesian Therapeutics": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Combangio, Inc": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Paul Sorum, MD": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "SBI ALApharma Canada, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Donald B. Kohn, M.D.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Eric Bernicker, MD": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Tricida, Inc.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Halozyme Therapeutics": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "PrECOG, LLC.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "National Jewish Health": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Millendo Therapeutics SAS": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Noveome Biotherapeutics, formerly Stemnion": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Jason Sperry": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "J L Marsh": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Baxalta now part of Shire": {
+    "n": 3,
+    "c": {
+     "none": 1,
+     "business": 1,
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Cxlusa": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Alladapt Immunotherapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Avera McKennan Hospital & University Health Center": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "ViaCyte": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Valerion Therapeutics, LLC": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "DAS-MG, Inc": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Dartmouth-Hitchcock Medical Center": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "4D pharma plc": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Dr. B. Catharine. Craven": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "New York Presbyterian Brooklyn Methodist Hospital": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Glaukos Corporation": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Mylan Specialty, LP": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Oyster Point Pharma, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Insmed Incorporated": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Kymab Limited": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "BioVie Inc.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Repare Therapeutics": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Ascension Health": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "San Diego Sexual Medicine": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "HUYABIO International, LLC.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Artegraft, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Andrew Ko": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Neurological Associates of West Los Angeles": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Vital Therapies, Inc.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Wagner Macula & Retina Center": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Ono Pharmaceutical Co., Ltd.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Institute for Advanced Medical Research, Alpharetta, GA": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "US Biotest, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Eikon Therapeutics": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Midland Research Group, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Sarah Goldberg": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Keming Gao": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Novome Biotechnologies Inc": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Australian & New Zealand Children's Haematology/Oncology Group": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Jounce Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "APR Applied Pharma Research s.a.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Shuttle Pharmaceuticals, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "SC Liver Research Consortium, LLC": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "OTHER"
+   },
+   "Novavax": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "TrueBinding, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Protalex, Inc.": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Telix Pharmaceuticals (Innovations) Pty Ltd": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Provention Bio, a Sanofi Company": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Renibus Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Palisade Bio": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Clear Creek Bio, Inc.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Galderma R&D": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Susanne Arnold": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Arrowhead Pharmaceuticals": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Kaiser Permanente": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Lisata Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Kimberly Perez, MD": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Seattle Institute for Biomedical and Clinical Research": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Gynecologic Oncology Group": {
+    "n": 1,
+    "c": {
+     "none": 1
+    },
+    "cls": "NETWORK"
+   },
+   "Inovio Pharmaceuticals": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Castle Creek Pharmaceuticals, LLC": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Regenera Pharma Ltd": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "The Methodist Hospital Research Institute": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "VelosBio Inc., a subsidiary of Merck & Co., Inc. (Rahway, New Jersey USA)": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Wright State University": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Selecxine": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Milestone Pharmaceuticals Inc.": {
+    "n": 2,
+    "c": {
+     "other": 1,
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "AKARI Therapeutics": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Debiopharm International SA": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Legacy Health System": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Evans Fernandez Perez": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Mike O'Callaghan Military Hospital": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "FED"
+   },
+   "Vifor Fresenius Medical Care Renal Pharma": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Angela Bianco": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "CINJRegulatory": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Mediti Pharma Inc.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Prollenium Medical Technologies Inc.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "ViralClear Pharmaceuticals, Inc.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "National Institutes of Health Clinical Center (CC)": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "NIH"
+   },
+   "Case Western Reserve University": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "OTHER"
+   },
+   "K-Group Alpha, Inc., a wholly owned subsidiary of Zentalis Pharmaceuticals, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Eisai Co., Ltd.": {
+    "n": 1,
+    "c": {
+     "safety": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "STCube, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Oklahoma Medical Research Foundation": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Phoenicis Therapeutics": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Flamingo Therapeutics NV": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Michelle S Ludwig": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Marinus Pharmaceuticals": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Charles A. Czeisler, PhD, MD": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Michael McHale": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Southern Illinois University": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Ralph G Zinner": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Brittany Bissell": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "paresh Dandona": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "John Hays": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Akesobio Australia Pty Ltd": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Lung Biotechnology PBC": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Tolerion, Inc.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Kerecis Ltd.": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Aucta Pharmaceuticals, Inc": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Physeon GmbH": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Zhejiang DTRM Biopharma": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Albert Park": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "David J. Gagnon": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Virogen Biotechnology Inc.": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Arbor Center for Eye Care": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Children's Mercy Hospital Kansas City": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "EQRx, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Benjamin Izar": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Lycera Corp.": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "C. Liam Dwyer": {
+    "n": 1,
+    "c": {
+     "efficacy": 1
+    },
+    "cls": "OTHER"
+   },
+   "Biohaven Therapeutics Ltd.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Genoscience Pharma": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Iconic Therapeutics, Inc.": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Vical": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Thomas Nickolas, MD MS": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "OTHER"
+   },
+   "Midwest Eye Institute": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Santa Barbara Cottage Hospital": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Alfred Chung, MD": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Lena Napolitano, MD": {
+    "n": 1,
+    "c": {
+     "other": 1
+    },
+    "cls": "OTHER"
+   },
+   "Michael M. Pham": {
+    "n": 1,
+    "c": {
+     "recruit": 1
+    },
+    "cls": "OTHER"
+   },
+   "Sunesis Pharmaceuticals": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   },
+   "Omega Therapeutics": {
+    "n": 1,
+    "c": {
+     "business": 1
+    },
+    "cls": "INDUSTRY"
+   }
+  },
+  "classes": {
+   "INDUSTRY": {
+    "n": 2164,
+    "c": {
+     "recruit": 346,
+     "safety": 141,
+     "business": 865,
+     "other": 330,
+     "efficacy": 422,
+     "none": 60
+    }
+   },
+   "OTHER": {
+    "n": 2064,
+    "c": {
+     "other": 490,
+     "business": 367,
+     "recruit": 966,
+     "efficacy": 171,
+     "none": 26,
+     "safety": 44
+    }
+   },
+   "NIH": {
+    "n": 125,
+    "c": {
+     "none": 8,
+     "recruit": 64,
+     "efficacy": 11,
+     "other": 27,
+     "safety": 8,
+     "business": 7
+    }
+   },
+   "FED": {
+    "n": 42,
+    "c": {
+     "business": 9,
+     "recruit": 16,
+     "efficacy": 2,
+     "other": 15
+    }
+   },
+   "NETWORK": {
+    "n": 16,
+    "c": {
+     "none": 2,
+     "recruit": 9,
+     "efficacy": 3,
+     "business": 1,
+     "other": 1
+    }
+   },
+   "INDIV": {
+    "n": 5,
+    "c": {
+     "other": 1,
+     "recruit": 4
+    }
+   },
+   "UNKNOWN": {
+    "n": 1,
+    "c": {
+     "other": 1
+    }
+   }
+  },
+  "years": {
+   "2017": {
+    "n": 16,
+    "c": {
+     "other": 5,
+     "recruit": 7,
+     "none": 3,
+     "business": 1
+    }
+   },
+   "2018": {
+    "n": 457,
+    "c": {
+     "recruit": 148,
+     "none": 48,
+     "business": 78,
+     "other": 100,
+     "efficacy": 62,
+     "safety": 21
+    }
+   },
+   "2019": {
+    "n": 507,
+    "c": {
+     "business": 112,
+     "recruit": 186,
+     "efficacy": 74,
+     "other": 96,
+     "safety": 23,
+     "none": 16
+    }
+   },
+   "2020": {
+    "n": 575,
+    "c": {
+     "recruit": 199,
+     "business": 137,
+     "other": 124,
+     "efficacy": 82,
+     "none": 7,
+     "safety": 26
+    }
+   },
+   "2021": {
+    "n": 599,
+    "c": {
+     "recruit": 211,
+     "efficacy": 79,
+     "business": 146,
+     "other": 137,
+     "safety": 22,
+     "none": 4
+    }
+   },
+   "2022": {
+    "n": 634,
+    "c": {
+     "business": 183,
+     "other": 120,
+     "recruit": 218,
+     "efficacy": 79,
+     "none": 5,
+     "safety": 29
+    }
+   },
+   "2023": {
+    "n": 623,
+    "c": {
+     "business": 207,
+     "other": 117,
+     "efficacy": 87,
+     "recruit": 185,
+     "safety": 24,
+     "none": 3
+    }
+   },
+   "2024": {
+    "n": 594,
+    "c": {
+     "business": 221,
+     "other": 95,
+     "efficacy": 86,
+     "safety": 24,
+     "recruit": 166,
+     "none": 2
+    }
+   },
+   "2025": {
+    "n": 412,
+    "c": {
+     "safety": 24,
+     "other": 71,
+     "business": 164,
+     "recruit": 85,
+     "efficacy": 60,
+     "none": 8
+    }
+   }
+  },
+  "cats": {
+   "recruit": 1405,
+   "other": 865,
+   "business": 1249,
+   "safety": 193,
+   "efficacy": 609,
+   "none": 96
+  }
+ }
+}
