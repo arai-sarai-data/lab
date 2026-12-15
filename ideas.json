@@ -107,14 +107,15 @@
   },
   {
    "id": "industry-papers",
-   "status": "todo",
+   "status": "live",
    "score": 300,
    "title": "企業が書く論文の割合 国別ランキング（研究は大学か企業か）",
    "sources": [
     "OpenAlex（institutions.type:company）",
     "World Bank"
    ],
-   "angle": "各国の論文のうち企業の研究者が著者に入る割合。日本の企業研究の存在感と推移。"
+   "angle": "各国の論文のうち企業の研究者が著者に入る割合。日本の企業研究の存在感と推移。",
+   "note": "2026-12-16 公開。主要誌の論文で、企業所属の著者が1人以上いる論文の割合（81か国）。日本は9.2%で5位、2012年の9.7%からわずかに低下。"
   },
   {
    "id": "pandemic-afterlife",
@@ -250,6 +251,26 @@
     "ClinicalTrials.gov API v2（Condition と OverallStatus、キー不要）"
    ],
    "angle": "がん・認知症・感染症など分野ごとの打ち切り率と、止めた理由の違い。"
+  },
+  {
+   "id": "industry-top-firms",
+   "status": "todo",
+   "score": 250,
+   "title": "論文を最も出している企業ランキングと、日本企業の位置",
+   "sources": [
+    "OpenAlex（institutions.type:company、機関ごとの論文数）"
+   ],
+   "angle": "企業名ごとの論文数と被引用の多さ。親会社と子会社・研究所の名寄せの限界も明記。"
+  },
+  {
+   "id": "industry-by-field",
+   "status": "todo",
+   "score": 230,
+   "title": "分野別に見る、企業が論文に関わる度合い",
+   "sources": [
+    "OpenAlex（topics と institutions.type:company）"
+   ],
+   "angle": "コンピュータ科学・薬学・材料など、企業の著者が多い分野と、ほぼいない分野。"
   }
  ],
  "improvements": [
