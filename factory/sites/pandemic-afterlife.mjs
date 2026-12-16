@@ -84,7 +84,7 @@ export function build(raw) {
   const cK = { key: 'peak', type: 'num', noOutlier: true, label: L('ピークの年の論文数', 'Papers at peak', '峰值年论文数', '정점 연도 논문 수', 'Artículos en el máximo') };
   const cL = { key: 'last', type: 'num', noOutlier: true, label: L(`${last}年の論文数`, `Papers ${last}`, `${last}年论文数`, `${last}년 논문 수`, `Artículos ${last}`) };
   const cG = { key: 'growth', type: 'num', digits: 2, label: L(`増え方（ピーク÷${first}年）`, `Growth (peak ÷ ${first})`, `增长倍数（峰值÷${first}年）`, `증가 배수(정점÷${first}년)`, `Crecimiento (máx ÷ ${first})`) };
-  const cV = { key: 'vsPeak', type: 'pct', bar: true, label: L('ピークからの変化（最新年÷ピーク）', 'Latest vs peak', '较峰值（最新年÷峰值）', '정점 대비(최신÷정점)', 'Último año vs. máximo') };
+  const cV = { key: 'vsPeak', type: 'num', digits: 1, label: L('ピークからの変化（最新年÷ピーク、%）', 'Latest vs peak (%)', '较峰值（最新年÷峰值，%）', '정점 대비(최신÷정점, %)', 'Último año vs. máximo (%)') };
   const cols = [cT, cB, cY, cK, cL, cG, cV];
   const top = (arr, key, dir) => arr.slice().sort((a, b) => (a[key] - b[key]) * dir).slice(0, KEEP).map(r => ({ ...r }));
   return {
