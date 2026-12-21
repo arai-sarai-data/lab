@@ -1,6 +1,6 @@
 {
- "collectedAt": "2026-12-14T02:14:10.618Z",
- "builtAt": "2026-12-16T16:55:33.847Z",
+ "collectedAt": "2026-12-21T01:51:29.050Z",
+ "builtAt": "2026-12-21T01:55:45.141Z",
  "period": {
   "ja": "2025年と2024年の比較（主要誌の論文）",
   "en": "2025 vs 2024 (core-journal articles)",
@@ -9,33 +9,33 @@
   "es": "2025 frente a 2024 (artículos en revistas principales)"
  },
  "stats": {
-  "worldGrowth": 8.4,
+  "worldGrowth": 8.5,
   "jpAvgShare": 3.53,
-  "topics": 4396
+  "topics": 4395
  },
  "headlines": {
   "ja": [
-   "いちばん伸びた研究は「Software System Performance and Reliability」、1年で104.6%増。",
+   "いちばん伸びた研究は「Software System Performance and Reliability」、1年で102.6%増。",
    "いちばん減った研究は「COVID-19 Pandemic Impacts」、-46.9%。",
    "急成長中の「Big Data and Business Intelligence」で、日本の論文は0%しかない。"
   ],
   "en": [
-   "Fastest-rising topic: “Software System Performance and Reliability”, up 104.6% in a year.",
+   "Fastest-rising topic: “Software System Performance and Reliability”, up 102.6% in a year.",
    "Fastest-fading: “COVID-19 Pandemic Impacts”, -46.9%.",
    "In booming “Big Data and Business Intelligence”, Japan has only 0% of papers."
   ],
   "zh": [
-   "增长最快的研究是“Software System Performance and Reliability”，一年增长 104.6%。",
+   "增长最快的研究是“Software System Performance and Reliability”，一年增长 102.6%。",
    "下降最多的是“COVID-19 Pandemic Impacts”，-46.9%。",
    "在快速增长的“Big Data and Business Intelligence”中，日本论文只占 0%。"
   ],
   "ko": [
-   "가장 많이 늘어난 연구는 “Software System Performance and Reliability”, 1년 새 104.6% 증가.",
+   "가장 많이 늘어난 연구는 “Software System Performance and Reliability”, 1년 새 102.6% 증가.",
    "가장 많이 줄어든 연구는 “COVID-19 Pandemic Impacts”, -46.9%.",
    "급성장 중인 “Big Data and Business Intelligence”에서 일본 논문은 0%뿐."
   ],
   "es": [
-   "El tema que más crece: «Software System Performance and Reliability», +104.6% en un año.",
+   "El tema que más crece: «Software System Performance and Reliability», +102.6% en un año.",
    "El que más cae: «COVID-19 Pandemic Impacts», -46.9%.",
    "En el emergente «Big Data and Business Intelligence», Japón solo tiene el 0% de los artículos."
   ]
@@ -51,11 +51,11 @@
     "es": "Temas en mayor auge (top 100)"
    },
    "desc": {
-    "ja": "論文数がいちばん増えたテーマ。世界全体の伸びは 8.4%。",
-    "en": "Topics whose paper counts grew the most. All research grew 8.4%.",
-    "zh": "论文数增长最多的主题。全球整体增长 8.4%。",
-    "ko": "논문 수가 가장 많이 늘어난 주제. 전 세계 전체 증가율은 8.4%.",
-    "es": "Temas cuyo número de artículos más creció. El total mundial creció un 8.4%."
+    "ja": "論文数がいちばん増えたテーマ。世界全体の伸びは 8.5%。",
+    "en": "Topics whose paper counts grew the most. All research grew 8.5%.",
+    "zh": "论文数增长最多的主题。全球整体增长 8.5%。",
+    "ko": "논문 수가 가장 많이 늘어난 주제. 전 세계 전체 증가율은 8.5%.",
+    "es": "Temas cuyo número de artículos más creció. El total mundial creció un 8.5%."
    },
    "columns": [
     {
@@ -143,15 +143,15 @@
       "ko": "컴퓨터과학",
       "es": "Informática"
      },
-     "a": 569,
-     "b": 1164,
-     "growth": 104.6,
-     "diff": 595,
-     "jpShare": 0.6,
+     "a": 571,
+     "b": 1157,
+     "growth": 102.6,
+     "diff": 586,
+     "jpShare": 0.61,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12127",
      "_rank": 29,
-     "_prev": 26
+     "_prev": 29
     },
     {
      "key": "T10614",
@@ -183,15 +183,15 @@
       "ko": "사회과학",
       "es": "Ciencias sociales"
      },
-     "a": 3347,
-     "b": 5507,
-     "growth": 64.5,
-     "diff": 2160,
+     "a": 3348,
+     "b": 5505,
+     "growth": 64.4,
+     "diff": 2157,
      "jpShare": 0.45,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14414",
      "_rank": 14,
-     "_prev": 18
+     "_prev": 14
     },
     {
      "key": "T11714",
@@ -203,8 +203,8 @@
       "ko": "컴퓨터과학",
       "es": "Informática"
      },
-     "a": 1262,
-     "b": 2038,
+     "a": 1261,
+     "b": 2037,
      "growth": 61.5,
      "diff": 776,
      "jpShare": 2.99,
@@ -223,15 +223,15 @@
       "ko": "경영·회계",
       "es": "Negocios, gestión y contabilidad"
      },
-     "a": 1263,
+     "a": 1262,
      "b": 1952,
-     "growth": 54.6,
-     "diff": 689,
+     "growth": 54.7,
+     "diff": 690,
      "jpShare": 0.77,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12128",
      "_rank": 37,
-     "_prev": 42
+     "_prev": 37
     },
     {
      "key": "T10668",
@@ -263,11 +263,11 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 6088,
-     "b": 9002,
-     "growth": 47.9,
-     "diff": 2914,
-     "jpShare": 2.26,
+     "a": 6092,
+     "b": 9014,
+     "growth": 48,
+     "diff": 2922,
+     "jpShare": 2.25,
      "jpGrowth": 31,
      "url": "https://openalex.org/topics/T11636",
      "_rank": 7,
@@ -283,10 +283,10 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 832,
-     "b": 1227,
-     "growth": 47.5,
-     "diff": 395,
+     "a": 833,
+     "b": 1226,
+     "growth": 47.2,
+     "diff": 393,
      "jpShare": 1.63,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10694",
@@ -303,15 +303,15 @@
       "ko": "의사결정과학",
       "es": "Ciencias de la decisión"
      },
-     "a": 595,
-     "b": 866,
+     "a": 594,
+     "b": 864,
      "growth": 45.5,
-     "diff": 271,
+     "diff": 270,
      "jpShare": 0.35,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14260",
      "_rank": 10,
-     "_prev": 12
+     "_prev": 10
     },
     {
      "key": "T10009",
@@ -323,10 +323,10 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 7539,
+     "a": 7543,
      "b": 10961,
-     "growth": 45.4,
-     "diff": 3422,
+     "growth": 45.3,
+     "diff": 3418,
      "jpShare": 3.75,
      "jpGrowth": 22,
      "url": "https://openalex.org/topics/T10009",
@@ -343,35 +343,15 @@
       "ko": "경영·회계",
       "es": "Negocios, gestión y contabilidad"
      },
-     "a": 914,
+     "a": 911,
      "b": 1311,
-     "growth": 43.4,
-     "diff": 397,
+     "growth": 43.9,
+     "diff": 400,
      "jpShare": 0.38,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13812",
      "_rank": 11,
-     "_prev": 14
-    },
-    {
-     "key": "T13346",
-     "name": "Digital Transformation in Financial Services",
-     "field": {
-      "ja": "経済・金融",
-      "en": "Economics, Econometrics and Finance",
-      "zh": "经济学、计量经济学与金融",
-      "ko": "경제·금융",
-      "es": "Economía y finanzas"
-     },
-     "a": 667,
-     "b": 952,
-     "growth": 42.7,
-     "diff": 285,
-     "jpShare": 0,
-     "jpGrowth": null,
-     "url": "https://openalex.org/topics/T13346",
-     "_rank": 2,
-     "_prev": 4
+     "_prev": 11
     },
     {
      "key": "T12501",
@@ -384,14 +364,34 @@
       "es": "Ciencias sociales"
      },
      "a": 597,
-     "b": 851,
-     "growth": 42.5,
-     "diff": 254,
+     "b": 853,
+     "growth": 42.9,
+     "diff": 256,
      "jpShare": 0.47,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12501",
      "_rank": 16,
-     "_prev": 21
+     "_prev": 16
+    },
+    {
+     "key": "T13346",
+     "name": "Digital Transformation in Financial Services",
+     "field": {
+      "ja": "経済・金融",
+      "en": "Economics, Econometrics and Finance",
+      "zh": "经济学、计量经济学与金融",
+      "ko": "경제·금융",
+      "es": "Economía y finanzas"
+     },
+     "a": 668,
+     "b": 948,
+     "growth": 41.9,
+     "diff": 280,
+     "jpShare": 0,
+     "jpGrowth": null,
+     "url": "https://openalex.org/topics/T13346",
+     "_rank": 2,
+     "_prev": 2
     },
     {
      "key": "T12205",
@@ -424,14 +424,14 @@
       "es": "Medicina"
      },
      "a": 1598,
-     "b": 2246,
-     "growth": 40.6,
-     "diff": 648,
+     "b": 2248,
+     "growth": 40.7,
+     "diff": 650,
      "jpShare": 0.53,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12647",
      "_rank": 22,
-     "_prev": 13
+     "_prev": 22
     },
     {
      "key": "T12042",
@@ -443,10 +443,10 @@
       "ko": "공학",
       "es": "Ingeniería"
      },
-     "a": 867,
+     "a": 868,
      "b": 1206,
-     "growth": 39.1,
-     "diff": 339,
+     "growth": 38.9,
+     "diff": 338,
      "jpShare": 2.9,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12042",
@@ -463,10 +463,10 @@
       "ko": "컴퓨터과학",
       "es": "Informática"
      },
-     "a": 1017,
+     "a": 1016,
      "b": 1410,
-     "growth": 38.6,
-     "diff": 393,
+     "growth": 38.8,
+     "diff": 394,
      "jpShare": 1.28,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13702",
@@ -483,10 +483,10 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 1992,
+     "a": 1993,
      "b": 2759,
-     "growth": 38.5,
-     "diff": 767,
+     "growth": 38.4,
+     "diff": 766,
      "jpShare": 4.71,
      "jpGrowth": 49.4,
      "url": "https://openalex.org/topics/T10550",
@@ -503,10 +503,10 @@
       "ko": "치의학",
       "es": "Odontología"
      },
-     "a": 3053,
-     "b": 4187,
-     "growth": 37.1,
-     "diff": 1134,
+     "a": 3054,
+     "b": 4193,
+     "growth": 37.3,
+     "diff": 1139,
      "jpShare": 3.58,
      "jpGrowth": 14.5,
      "url": "https://openalex.org/topics/T10356",
@@ -523,15 +523,15 @@
       "ko": "컴퓨터과학",
       "es": "Informática"
      },
-     "a": 2749,
-     "b": 3753,
-     "growth": 36.5,
-     "diff": 1004,
+     "a": 2752,
+     "b": 3754,
+     "growth": 36.4,
+     "diff": 1002,
      "jpShare": 1.44,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10883",
      "_rank": 20,
-     "_prev": 21
+     "_prev": 20
     },
     {
      "key": "T12026",
@@ -551,7 +551,7 @@
      "jpGrowth": 56.8,
      "url": "https://openalex.org/topics/T12026",
      "_rank": 21,
-     "_prev": 20
+     "_prev": 21
     },
     {
      "key": "T10218",
@@ -563,10 +563,10 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 2825,
-     "b": 3828,
-     "growth": 35.5,
-     "diff": 1003,
+     "a": 2822,
+     "b": 3829,
+     "growth": 35.7,
+     "diff": 1007,
      "jpShare": 2.85,
      "jpGrowth": 21.1,
      "url": "https://openalex.org/topics/T10218",
@@ -591,7 +591,7 @@
      "jpGrowth": -7.7,
      "url": "https://openalex.org/topics/T11355",
      "_rank": 23,
-     "_prev": 24
+     "_prev": 23
     },
     {
      "key": "T11689",
@@ -611,7 +611,7 @@
      "jpGrowth": 8.3,
      "url": "https://openalex.org/topics/T11689",
      "_rank": 24,
-     "_prev": 26
+     "_prev": 24
     },
     {
      "key": "T10317",
@@ -631,7 +631,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10317",
      "_rank": 49,
-     "_prev": 55
+     "_prev": 49
     },
     {
      "key": "T10867",
@@ -643,15 +643,15 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 1216,
-     "b": 1627,
-     "growth": 33.8,
-     "diff": 411,
-     "jpShare": 7.19,
+     "a": 1217,
+     "b": 1630,
+     "growth": 33.9,
+     "diff": 413,
+     "jpShare": 7.18,
      "jpGrowth": 69.6,
      "url": "https://openalex.org/topics/T10867",
      "_rank": 26,
-     "_prev": 25
+     "_prev": 26
     },
     {
      "key": "T10665",
@@ -663,10 +663,10 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 1124,
+     "a": 1125,
      "b": 1500,
-     "growth": 33.5,
-     "diff": 376,
+     "growth": 33.3,
+     "diff": 375,
      "jpShare": 1.4,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10665",
@@ -691,7 +691,7 @@
      "jpGrowth": 6.7,
      "url": "https://openalex.org/topics/T10654",
      "_rank": 28,
-     "_prev": 29
+     "_prev": 28
     },
     {
      "key": "T12111",
@@ -711,7 +711,7 @@
      "jpGrowth": 34.8,
      "url": "https://openalex.org/topics/T12111",
      "_rank": 29,
-     "_prev": 31
+     "_prev": 29
     },
     {
      "key": "T10028",
@@ -723,15 +723,15 @@
       "ko": "컴퓨터과학",
       "es": "Informática"
      },
-     "a": 2445,
-     "b": 3249,
+     "a": 2443,
+     "b": 3246,
      "growth": 32.9,
-     "diff": 804,
+     "diff": 803,
      "jpShare": 2.4,
      "jpGrowth": 11.4,
      "url": "https://openalex.org/topics/T10028",
      "_rank": 30,
-     "_prev": 32
+     "_prev": 30
     },
     {
      "key": "T11948",
@@ -751,7 +751,7 @@
      "jpGrowth": 16.1,
      "url": "https://openalex.org/topics/T11948",
      "_rank": 31,
-     "_prev": 30
+     "_prev": 31
     },
     {
      "key": "T11302",
@@ -763,15 +763,15 @@
       "ko": "환경과학",
       "es": "Ciencias ambientales"
      },
-     "a": 1433,
-     "b": 1900,
+     "a": 1434,
+     "b": 1901,
      "growth": 32.6,
      "diff": 467,
      "jpShare": 2.47,
      "jpGrowth": 38.2,
      "url": "https://openalex.org/topics/T11302",
      "_rank": 32,
-     "_prev": 28
+     "_prev": 32
     },
     {
      "key": "T11400",
@@ -783,15 +783,15 @@
       "ko": "심리학",
       "es": "Psicología"
      },
-     "a": 530,
-     "b": 698,
-     "growth": 31.7,
-     "diff": 168,
-     "jpShare": 1.58,
+     "a": 529,
+     "b": 700,
+     "growth": 32.3,
+     "diff": 171,
+     "jpShare": 1.57,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11400",
      "_rank": 33,
-     "_prev": 34
+     "_prev": 33
     },
     {
      "key": "T11943",
@@ -803,15 +803,15 @@
       "ko": "약리학·독성학·약학",
       "es": "Farmacología y toxicología"
      },
-     "a": 1582,
-     "b": 2079,
-     "growth": 31.4,
-     "diff": 497,
-     "jpShare": 4.86,
+     "a": 1586,
+     "b": 2081,
+     "growth": 31.2,
+     "diff": 495,
+     "jpShare": 4.85,
      "jpGrowth": 16.1,
      "url": "https://openalex.org/topics/T11943",
      "_rank": 34,
-     "_prev": 35
+     "_prev": 34
     },
     {
      "key": "T12126",
@@ -831,7 +831,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12126",
      "_rank": 35,
-     "_prev": 38
+     "_prev": 35
     },
     {
      "key": "T11519",
@@ -843,54 +843,14 @@
       "ko": "심리학",
       "es": "Psicología"
      },
-     "a": 1166,
-     "b": 1529,
-     "growth": 31.1,
-     "diff": 363,
+     "a": 1168,
+     "b": 1530,
+     "growth": 31,
+     "diff": 362,
      "jpShare": 2.55,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11519",
      "_rank": 36,
-     "_prev": 39
-    },
-    {
-     "key": "T12246",
-     "name": "Chronic Disease Management Strategies",
-     "field": {
-      "ja": "医学",
-      "en": "Medicine",
-      "zh": "医学",
-      "ko": "의학",
-      "es": "Medicina"
-     },
-     "a": 578,
-     "b": 758,
-     "growth": 31.1,
-     "diff": 180,
-     "jpShare": 2.51,
-     "jpGrowth": null,
-     "url": "https://openalex.org/topics/T12246",
-     "_rank": 37,
-     "_prev": 33
-    },
-    {
-     "key": "T10556",
-     "name": "Global Cancer Incidence and Screening",
-     "field": {
-      "ja": "医学",
-      "en": "Medicine",
-      "zh": "医学",
-      "ko": "의학",
-      "es": "Medicina"
-     },
-     "a": 1574,
-     "b": 2060,
-     "growth": 30.9,
-     "diff": 486,
-     "jpShare": 2.09,
-     "jpGrowth": 7.5,
-     "url": "https://openalex.org/topics/T10556",
-     "_rank": 38,
      "_prev": 36
     },
     {
@@ -903,35 +863,35 @@
       "ko": "컴퓨터과학",
       "es": "Informática"
      },
-     "a": 4046,
-     "b": 5285,
-     "growth": 30.6,
-     "diff": 1239,
+     "a": 4029,
+     "b": 5274,
+     "growth": 30.9,
+     "diff": 1245,
      "jpShare": 0.72,
      "jpGrowth": 2.7,
      "url": "https://openalex.org/topics/T10400",
      "_rank": 33,
-     "_prev": 37
+     "_prev": 33
     },
     {
-     "key": "T10764",
-     "name": "Privacy-Preserving Technologies in Data",
+     "key": "T10556",
+     "name": "Global Cancer Incidence and Screening",
      "field": {
-      "ja": "計算機科学",
-      "en": "Computer Science",
-      "zh": "计算机科学",
-      "ko": "컴퓨터과학",
-      "es": "Informática"
+      "ja": "医学",
+      "en": "Medicine",
+      "zh": "医学",
+      "ko": "의학",
+      "es": "Medicina"
      },
-     "a": 3540,
-     "b": 4622,
-     "growth": 30.6,
-     "diff": 1082,
-     "jpShare": 2.4,
-     "jpGrowth": 8.8,
-     "url": "https://openalex.org/topics/T10764",
-     "_rank": 40,
-     "_prev": 37
+     "a": 1576,
+     "b": 2062,
+     "growth": 30.8,
+     "diff": 486,
+     "jpShare": 2.09,
+     "jpGrowth": 7.5,
+     "url": "https://openalex.org/topics/T10556",
+     "_rank": 38,
+     "_prev": 38
     },
     {
      "key": "T11011",
@@ -944,13 +904,33 @@
       "es": "Medicina"
      },
      "a": 1858,
-     "b": 2427,
-     "growth": 30.6,
-     "diff": 569,
-     "jpShare": 9.15,
+     "b": 2430,
+     "growth": 30.8,
+     "diff": 572,
+     "jpShare": 9.14,
      "jpGrowth": 22,
      "url": "https://openalex.org/topics/T11011",
-     "_rank": 41,
+     "_rank": 39,
+     "_prev": 41
+    },
+    {
+     "key": "T10764",
+     "name": "Privacy-Preserving Technologies in Data",
+     "field": {
+      "ja": "計算機科学",
+      "en": "Computer Science",
+      "zh": "计算机科学",
+      "ko": "컴퓨터과학",
+      "es": "Informática"
+     },
+     "a": 3537,
+     "b": 4622,
+     "growth": 30.7,
+     "diff": 1085,
+     "jpShare": 2.4,
+     "jpGrowth": 8.8,
+     "url": "https://openalex.org/topics/T10764",
+     "_rank": 40,
      "_prev": 40
     },
     {
@@ -971,7 +951,27 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11524",
      "_rank": 46,
-     "_prev": 51
+     "_prev": 46
+    },
+    {
+     "key": "T12246",
+     "name": "Chronic Disease Management Strategies",
+     "field": {
+      "ja": "医学",
+      "en": "Medicine",
+      "zh": "医学",
+      "ko": "의학",
+      "es": "Medicina"
+     },
+     "a": 580,
+     "b": 757,
+     "growth": 30.5,
+     "diff": 177,
+     "jpShare": 2.51,
+     "jpGrowth": null,
+     "url": "https://openalex.org/topics/T12246",
+     "_rank": 42,
+     "_prev": 37
     },
     {
      "key": "T11815",
@@ -983,35 +983,15 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 843,
+     "a": 844,
      "b": 1098,
-     "growth": 30.2,
-     "diff": 255,
+     "growth": 30.1,
+     "diff": 254,
      "jpShare": 3.37,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11815",
      "_rank": 43,
      "_prev": 43
-    },
-    {
-     "key": "T12020",
-     "name": "Enhanced Recovery After Surgery",
-     "field": {
-      "ja": "医学",
-      "en": "Medicine",
-      "zh": "医学",
-      "ko": "의학",
-      "es": "Medicina"
-     },
-     "a": 1025,
-     "b": 1333,
-     "growth": 30,
-     "diff": 308,
-     "jpShare": 1.95,
-     "jpGrowth": null,
-     "url": "https://openalex.org/topics/T12020",
-     "_rank": 44,
-     "_prev": 41
     },
     {
      "key": "T10027",
@@ -1023,13 +1003,33 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 2164,
-     "b": 2807,
-     "growth": 29.7,
-     "diff": 643,
-     "jpShare": 2.46,
+     "a": 2165,
+     "b": 2812,
+     "growth": 29.9,
+     "diff": 647,
+     "jpShare": 2.45,
      "jpGrowth": 7.8,
      "url": "https://openalex.org/topics/T10027",
+     "_rank": 44,
+     "_prev": 45
+    },
+    {
+     "key": "T12020",
+     "name": "Enhanced Recovery After Surgery",
+     "field": {
+      "ja": "医学",
+      "en": "Medicine",
+      "zh": "医学",
+      "ko": "의학",
+      "es": "Medicina"
+     },
+     "a": 1026,
+     "b": 1333,
+     "growth": 29.9,
+     "diff": 307,
+     "jpShare": 1.95,
+     "jpGrowth": null,
+     "url": "https://openalex.org/topics/T12020",
      "_rank": 45,
      "_prev": 44
     },
@@ -1054,46 +1054,6 @@
      "_prev": 46
     },
     {
-     "key": "T11562",
-     "name": "Facial Trauma and Fracture Management",
-     "field": {
-      "ja": "医学",
-      "en": "Medicine",
-      "zh": "医学",
-      "ko": "의학",
-      "es": "Medicina"
-     },
-     "a": 680,
-     "b": 879,
-     "growth": 29.3,
-     "diff": 199,
-     "jpShare": 4.1,
-     "jpGrowth": 16.1,
-     "url": "https://openalex.org/topics/T11562",
-     "_rank": 47,
-     "_prev": 47
-    },
-    {
-     "key": "T12131",
-     "name": "Wireless Signal Modulation Classification",
-     "field": {
-      "ja": "計算機科学",
-      "en": "Computer Science",
-      "zh": "计算机科学",
-      "ko": "컴퓨터과학",
-      "es": "Informática"
-     },
-     "a": 506,
-     "b": 654,
-     "growth": 29.2,
-     "diff": 148,
-     "jpShare": 1.68,
-     "jpGrowth": null,
-     "url": "https://openalex.org/topics/T12131",
-     "_rank": 48,
-     "_prev": 48
-    },
-    {
      "key": "T11327",
      "name": "Acupuncture Treatment Research Studies",
      "field": {
@@ -1110,8 +1070,28 @@
      "jpShare": 1.22,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11327",
-     "_rank": 49,
-     "_prev": 53
+     "_rank": 47,
+     "_prev": 49
+    },
+    {
+     "key": "T11562",
+     "name": "Facial Trauma and Fracture Management",
+     "field": {
+      "ja": "医学",
+      "en": "Medicine",
+      "zh": "医学",
+      "ko": "의학",
+      "es": "Medicina"
+     },
+     "a": 681,
+     "b": 879,
+     "growth": 29.1,
+     "diff": 198,
+     "jpShare": 4.1,
+     "jpGrowth": 16.1,
+     "url": "https://openalex.org/topics/T11562",
+     "_rank": 48,
+     "_prev": 47
     },
     {
      "key": "T11869",
@@ -1130,28 +1110,8 @@
      "jpShare": 2.6,
      "jpGrowth": 39.5,
      "url": "https://openalex.org/topics/T11869",
-     "_rank": 50,
+     "_rank": 49,
      "_prev": 50
-    },
-    {
-     "key": "T11864",
-     "name": "Supply Chain Resilience and Risk Management",
-     "field": {
-      "ja": "経営・会計",
-      "en": "Business, Management and Accounting",
-      "zh": "商业、管理与会计",
-      "ko": "경영·회계",
-      "es": "Negocios, gestión y contabilidad"
-     },
-     "a": 1040,
-     "b": 1333,
-     "growth": 28.2,
-     "diff": 293,
-     "jpShare": 0.6,
-     "jpGrowth": null,
-     "url": "https://openalex.org/topics/T11864",
-     "_rank": 28,
-     "_prev": 32
     },
     {
      "key": "T10743",
@@ -1163,35 +1123,55 @@
       "ko": "컴퓨터과학",
       "es": "Informática"
      },
-     "a": 864,
-     "b": 1107,
-     "growth": 28.1,
+     "a": 863,
+     "b": 1106,
+     "growth": 28.2,
      "diff": 243,
      "jpShare": 2.26,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10743",
-     "_rank": 52,
-     "_prev": 49
+     "_rank": 50,
+     "_prev": 52
     },
     {
-     "key": "T11999",
-     "name": "Empathy and Medical Education",
+     "key": "T12131",
+     "name": "Wireless Signal Modulation Classification",
      "field": {
-      "ja": "医学",
-      "en": "Medicine",
-      "zh": "医学",
-      "ko": "의학",
-      "es": "Medicina"
+      "ja": "計算機科学",
+      "en": "Computer Science",
+      "zh": "计算机科学",
+      "ko": "컴퓨터과학",
+      "es": "Informática"
      },
-     "a": 661,
-     "b": 847,
-     "growth": 28.1,
-     "diff": 186,
-     "jpShare": 1.3,
+     "a": 510,
+     "b": 654,
+     "growth": 28.2,
+     "diff": 144,
+     "jpShare": 1.68,
      "jpGrowth": null,
-     "url": "https://openalex.org/topics/T11999",
-     "_rank": 53,
-     "_prev": 55
+     "url": "https://openalex.org/topics/T12131",
+     "_rank": 51,
+     "_prev": 48
+    },
+    {
+     "key": "T11864",
+     "name": "Supply Chain Resilience and Risk Management",
+     "field": {
+      "ja": "経営・会計",
+      "en": "Business, Management and Accounting",
+      "zh": "商业、管理与会计",
+      "ko": "경영·회계",
+      "es": "Negocios, gestión y contabilidad"
+     },
+     "a": 1041,
+     "b": 1334,
+     "growth": 28.1,
+     "diff": 293,
+     "jpShare": 0.6,
+     "jpGrowth": null,
+     "url": "https://openalex.org/topics/T11864",
+     "_rank": 28,
+     "_prev": 28
     },
     {
      "key": "T12325",
@@ -1210,8 +1190,8 @@
      "jpShare": 5.57,
      "jpGrowth": 28.2,
      "url": "https://openalex.org/topics/T12325",
-     "_rank": 54,
-     "_prev": 58
+     "_rank": 53,
+     "_prev": 54
     },
     {
      "key": "T13146",
@@ -1230,8 +1210,8 @@
      "jpShare": 1.46,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13146",
-     "_rank": 55,
-     "_prev": 57
+     "_rank": 54,
+     "_prev": 55
     },
     {
      "key": "T11606",
@@ -1243,35 +1223,15 @@
       "ko": "공학",
       "es": "Ingeniería"
      },
-     "a": 1760,
+     "a": 1759,
      "b": 2249,
-     "growth": 27.8,
-     "diff": 489,
+     "growth": 27.9,
+     "diff": 490,
      "jpShare": 2.53,
      "jpGrowth": 35.7,
      "url": "https://openalex.org/topics/T11606",
-     "_rank": 56,
+     "_rank": 55,
      "_prev": 56
-    },
-    {
-     "key": "T11206",
-     "name": "Model Reduction and Neural Networks",
-     "field": {
-      "ja": "物理学・天文学",
-      "en": "Physics and Astronomy",
-      "zh": "物理学与天文学",
-      "ko": "물리학·천문학",
-      "es": "Física y astronomía"
-     },
-     "a": 2724,
-     "b": 3478,
-     "growth": 27.7,
-     "diff": 754,
-     "jpShare": 2.1,
-     "jpGrowth": -1.4,
-     "url": "https://openalex.org/topics/T11206",
-     "_rank": 57,
-     "_prev": 59
     },
     {
      "key": "T12091",
@@ -1283,35 +1243,55 @@
       "ko": "환경과학",
       "es": "Ciencias ambientales"
      },
-     "a": 587,
-     "b": 748,
-     "growth": 27.4,
-     "diff": 161,
+     "a": 586,
+     "b": 749,
+     "growth": 27.8,
+     "diff": 163,
      "jpShare": 2.67,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12091",
-     "_rank": 58,
-     "_prev": 63
+     "_rank": 56,
+     "_prev": 58
     },
     {
-     "key": "T12553",
-     "name": "Psychedelics and Drug Studies",
+     "key": "T11206",
+     "name": "Model Reduction and Neural Networks",
      "field": {
-      "ja": "心理学",
-      "en": "Psychology",
-      "zh": "心理学",
-      "ko": "심리학",
-      "es": "Psicología"
+      "ja": "物理学・天文学",
+      "en": "Physics and Astronomy",
+      "zh": "物理学与天文学",
+      "ko": "물리학·천문학",
+      "es": "Física y astronomía"
      },
-     "a": 666,
-     "b": 848,
-     "growth": 27.3,
+     "a": 2725,
+     "b": 3480,
+     "growth": 27.7,
+     "diff": 755,
+     "jpShare": 2.1,
+     "jpGrowth": -1.4,
+     "url": "https://openalex.org/topics/T11206",
+     "_rank": 57,
+     "_prev": 57
+    },
+    {
+     "key": "T11999",
+     "name": "Empathy and Medical Education",
+     "field": {
+      "ja": "医学",
+      "en": "Medicine",
+      "zh": "医学",
+      "ko": "의학",
+      "es": "Medicina"
+     },
+     "a": 663,
+     "b": 845,
+     "growth": 27.5,
      "diff": 182,
-     "jpShare": 1.06,
+     "jpShare": 1.3,
      "jpGrowth": null,
-     "url": "https://openalex.org/topics/T12553",
-     "_rank": 51,
-     "_prev": 56
+     "url": "https://openalex.org/topics/T11999",
+     "_rank": 58,
+     "_prev": 53
     },
     {
      "key": "T11535",
@@ -1324,34 +1304,34 @@
       "es": "Medicina"
      },
      "a": 850,
-     "b": 1081,
-     "growth": 27.2,
-     "diff": 231,
-     "jpShare": 3.98,
+     "b": 1083,
+     "growth": 27.4,
+     "diff": 233,
+     "jpShare": 3.97,
      "jpGrowth": 4.9,
      "url": "https://openalex.org/topics/T11535",
-     "_rank": 60,
-     "_prev": 62
+     "_rank": 59,
+     "_prev": 60
     },
     {
-     "key": "T11807",
-     "name": "Infrastructure Resilience and Vulnerability Analysis",
+     "key": "T12553",
+     "name": "Psychedelics and Drug Studies",
      "field": {
-      "ja": "工学",
-      "en": "Engineering",
-      "zh": "工程学",
-      "ko": "공학",
-      "es": "Ingeniería"
+      "ja": "心理学",
+      "en": "Psychology",
+      "zh": "心理学",
+      "ko": "심리학",
+      "es": "Psicología"
      },
-     "a": 654,
-     "b": 832,
-     "growth": 27.2,
-     "diff": 178,
-     "jpShare": 1.44,
+     "a": 667,
+     "b": 849,
+     "growth": 27.3,
+     "diff": 182,
+     "jpShare": 1.06,
      "jpGrowth": null,
-     "url": "https://openalex.org/topics/T11807",
-     "_rank": 61,
-     "_prev": 73
+     "url": "https://openalex.org/topics/T12553",
+     "_rank": 51,
+     "_prev": 51
     },
     {
      "key": "T12640",
@@ -1370,8 +1350,28 @@
      "jpShare": 7.37,
      "jpGrowth": 14.5,
      "url": "https://openalex.org/topics/T12640",
+     "_rank": 61,
+     "_prev": 62
+    },
+    {
+     "key": "T11807",
+     "name": "Infrastructure Resilience and Vulnerability Analysis",
+     "field": {
+      "ja": "工学",
+      "en": "Engineering",
+      "zh": "工程学",
+      "ko": "공학",
+      "es": "Ingeniería"
+     },
+     "a": 654,
+     "b": 830,
+     "growth": 26.9,
+     "diff": 176,
+     "jpShare": 1.45,
+     "jpGrowth": null,
+     "url": "https://openalex.org/topics/T11807",
      "_rank": 62,
-     "_prev": 60
+     "_prev": 61
     },
     {
      "key": "T13772",
@@ -1383,95 +1383,15 @@
       "ko": "공학",
       "es": "Ingeniería"
      },
-     "a": 1265,
-     "b": 1608,
-     "growth": 27.1,
-     "diff": 343,
+     "a": 1266,
+     "b": 1607,
+     "growth": 26.9,
+     "diff": 341,
      "jpShare": 0.93,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13772",
      "_rank": 43,
-     "_prev": 50
-    },
-    {
-     "key": "T10953",
-     "name": "E-Government and Public Services",
-     "field": {
-      "ja": "社会科学",
-      "en": "Social Sciences",
-      "zh": "社会科学",
-      "ko": "사회과학",
-      "es": "Ciencias sociales"
-     },
-     "a": 1016,
-     "b": 1290,
-     "growth": 27,
-     "diff": 274,
-     "jpShare": 0.54,
-     "jpGrowth": null,
-     "url": "https://openalex.org/topics/T10953",
-     "_rank": 23,
-     "_prev": 27
-    },
-    {
-     "key": "T10260",
-     "name": "Software Engineering Research",
-     "field": {
-      "ja": "計算機科学",
-      "en": "Computer Science",
-      "zh": "计算机科学",
-      "ko": "컴퓨터과학",
-      "es": "Informática"
-     },
-     "a": 1252,
-     "b": 1583,
-     "growth": 26.4,
-     "diff": 331,
-     "jpShare": 1.45,
-     "jpGrowth": -30.3,
-     "url": "https://openalex.org/topics/T10260",
-     "_rank": 65,
-     "_prev": 66
-    },
-    {
-     "key": "T10663",
-     "name": "Battery Modeling and Management",
-     "field": {
-      "ja": "工学",
-      "en": "Engineering",
-      "zh": "工程学",
-      "ko": "공학",
-      "es": "Ingeniería"
-     },
-     "a": 4074,
-     "b": 5150,
-     "growth": 26.4,
-     "diff": 1076,
-     "jpShare": 1.03,
-     "jpGrowth": 32.5,
-     "url": "https://openalex.org/topics/T10663",
-     "_rank": 50,
-     "_prev": 53
-    },
-    {
-     "key": "T11243",
-     "name": "Respiratory viral infections research",
-     "field": {
-      "ja": "医学",
-      "en": "Medicine",
-      "zh": "医学",
-      "ko": "의학",
-      "es": "Medicina"
-     },
-     "a": 1374,
-     "b": 1737,
-     "growth": 26.4,
-     "diff": 363,
-     "jpShare": 4.09,
-     "jpGrowth": 10.9,
-     "url": "https://openalex.org/topics/T11243",
-     "_rank": 67,
-     "_prev": 64
+     "_prev": 43
     },
     {
      "key": "T11374",
@@ -1484,13 +1404,13 @@
       "es": "Odontología"
      },
      "a": 916,
-     "b": 1158,
-     "growth": 26.4,
-     "diff": 242,
-     "jpShare": 5.79,
+     "b": 1160,
+     "growth": 26.6,
+     "diff": 244,
+     "jpShare": 5.78,
      "jpGrowth": 116.1,
      "url": "https://openalex.org/topics/T11374",
-     "_rank": 68,
+     "_rank": 64,
      "_prev": 68
     },
     {
@@ -1504,14 +1424,74 @@
       "es": "Medicina"
      },
      "a": 519,
-     "b": 656,
-     "growth": 26.4,
-     "diff": 137,
-     "jpShare": 5.95,
+     "b": 657,
+     "growth": 26.6,
+     "diff": 138,
+     "jpShare": 5.94,
      "jpGrowth": 25.8,
      "url": "https://openalex.org/topics/T11811",
-     "_rank": 69,
+     "_rank": 65,
+     "_prev": 69
+    },
+    {
+     "key": "T10260",
+     "name": "Software Engineering Research",
+     "field": {
+      "ja": "計算機科学",
+      "en": "Computer Science",
+      "zh": "计算机科学",
+      "ko": "컴퓨터과학",
+      "es": "Informática"
+     },
+     "a": 1251,
+     "b": 1582,
+     "growth": 26.5,
+     "diff": 331,
+     "jpShare": 1.45,
+     "jpGrowth": -30.3,
+     "url": "https://openalex.org/topics/T10260",
+     "_rank": 66,
      "_prev": 65
+    },
+    {
+     "key": "T10663",
+     "name": "Battery Modeling and Management",
+     "field": {
+      "ja": "工学",
+      "en": "Engineering",
+      "zh": "工程学",
+      "ko": "공학",
+      "es": "Ingeniería"
+     },
+     "a": 4073,
+     "b": 5150,
+     "growth": 26.4,
+     "diff": 1077,
+     "jpShare": 1.03,
+     "jpGrowth": 32.5,
+     "url": "https://openalex.org/topics/T10663",
+     "_rank": 50,
+     "_prev": 50
+    },
+    {
+     "key": "T10953",
+     "name": "E-Government and Public Services",
+     "field": {
+      "ja": "社会科学",
+      "en": "Social Sciences",
+      "zh": "社会科学",
+      "ko": "사회과학",
+      "es": "Ciencias sociales"
+     },
+     "a": 1018,
+     "b": 1287,
+     "growth": 26.4,
+     "diff": 269,
+     "jpShare": 0.54,
+     "jpGrowth": null,
+     "url": "https://openalex.org/topics/T10953",
+     "_rank": 23,
+     "_prev": 23
     },
     {
      "key": "T11080",
@@ -1523,55 +1503,35 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 872,
-     "b": 1101,
-     "growth": 26.3,
-     "diff": 229,
-     "jpShare": 5.9,
+     "a": 870,
+     "b": 1100,
+     "growth": 26.4,
+     "diff": 230,
+     "jpShare": 5.91,
      "jpGrowth": 44.4,
      "url": "https://openalex.org/topics/T11080",
-     "_rank": 70,
-     "_prev": 61
+     "_rank": 69,
+     "_prev": 70
     },
     {
-     "key": "T12338",
-     "name": "Digital literacy in education",
+     "key": "T11243",
+     "name": "Respiratory viral infections research",
      "field": {
-      "ja": "社会科学",
-      "en": "Social Sciences",
-      "zh": "社会科学",
-      "ko": "사회과학",
-      "es": "Ciencias sociales"
+      "ja": "医学",
+      "en": "Medicine",
+      "zh": "医学",
+      "ko": "의학",
+      "es": "Medicina"
      },
-     "a": 711,
-     "b": 898,
+     "a": 1375,
+     "b": 1737,
      "growth": 26.3,
-     "diff": 187,
-     "jpShare": 0.11,
-     "jpGrowth": null,
-     "url": "https://openalex.org/topics/T12338",
-     "_rank": 4,
-     "_prev": 7
-    },
-    {
-     "key": "T11284",
-     "name": "Coal Properties and Utilization",
-     "field": {
-      "ja": "エネルギー",
-      "en": "Energy",
-      "zh": "能源",
-      "ko": "에너지",
-      "es": "Energía"
-     },
-     "a": 1285,
-     "b": 1622,
-     "growth": 26.2,
-     "diff": 337,
-     "jpShare": 0.18,
-     "jpGrowth": null,
-     "url": "https://openalex.org/topics/T11284",
-     "_rank": 6,
-     "_prev": 8
+     "diff": 362,
+     "jpShare": 4.09,
+     "jpGrowth": 10.9,
+     "url": "https://openalex.org/topics/T11243",
+     "_rank": 70,
+     "_prev": 67
     },
     {
      "key": "T10862",
@@ -1583,55 +1543,55 @@
       "ko": "컴퓨터과학",
       "es": "Informática"
      },
-     "a": 3590,
-     "b": 4523,
-     "growth": 26,
-     "diff": 933,
+     "a": 3585,
+     "b": 4520,
+     "growth": 26.1,
+     "diff": 935,
      "jpShare": 2.65,
      "jpGrowth": -8.4,
      "url": "https://openalex.org/topics/T10862",
-     "_rank": 73,
-     "_prev": 74
+     "_rank": 71,
+     "_prev": 73
     },
     {
-     "key": "T10146",
-     "name": "Cervical Cancer and HPV Research",
+     "key": "T11284",
+     "name": "Coal Properties and Utilization",
      "field": {
-      "ja": "医学",
-      "en": "Medicine",
-      "zh": "医学",
-      "ko": "의학",
-      "es": "Medicina"
+      "ja": "エネルギー",
+      "en": "Energy",
+      "zh": "能源",
+      "ko": "에너지",
+      "es": "Energía"
      },
-     "a": 2485,
-     "b": 3125,
-     "growth": 25.8,
-     "diff": 640,
-     "jpShare": 1.98,
-     "jpGrowth": 1.6,
-     "url": "https://openalex.org/topics/T10146",
-     "_rank": 74,
-     "_prev": 71
+     "a": 1288,
+     "b": 1624,
+     "growth": 26.1,
+     "diff": 336,
+     "jpShare": 0.18,
+     "jpGrowth": null,
+     "url": "https://openalex.org/topics/T11284",
+     "_rank": 6,
+     "_prev": 6
     },
     {
-     "key": "T10172",
-     "name": "Cardiac Valve Diseases and Treatments",
+     "key": "T12338",
+     "name": "Digital literacy in education",
      "field": {
-      "ja": "医学",
-      "en": "Medicine",
-      "zh": "医学",
-      "ko": "의학",
-      "es": "Medicina"
+      "ja": "社会科学",
+      "en": "Social Sciences",
+      "zh": "社会科学",
+      "ko": "사회과학",
+      "es": "Ciencias sociales"
      },
-     "a": 4017,
-     "b": 5054,
-     "growth": 25.8,
-     "diff": 1037,
-     "jpShare": 8.55,
-     "jpGrowth": 17.7,
-     "url": "https://openalex.org/topics/T10172",
-     "_rank": 75,
-     "_prev": 77
+     "a": 713,
+     "b": 899,
+     "growth": 26.1,
+     "diff": 186,
+     "jpShare": 0.11,
+     "jpGrowth": null,
+     "url": "https://openalex.org/topics/T12338",
+     "_rank": 4,
+     "_prev": 4
     },
     {
      "key": "T10766",
@@ -1644,14 +1604,34 @@
       "es": "Ciencias ambientales"
      },
      "a": 2210,
-     "b": 2780,
-     "growth": 25.8,
-     "diff": 570,
+     "b": 2782,
+     "growth": 25.9,
+     "diff": 572,
      "jpShare": 3.06,
      "jpGrowth": -9.6,
      "url": "https://openalex.org/topics/T10766",
-     "_rank": 76,
-     "_prev": 78
+     "_rank": 74,
+     "_prev": 76
+    },
+    {
+     "key": "T10172",
+     "name": "Cardiac Valve Diseases and Treatments",
+     "field": {
+      "ja": "医学",
+      "en": "Medicine",
+      "zh": "医学",
+      "ko": "의학",
+      "es": "Medicina"
+     },
+     "a": 4017,
+     "b": 5055,
+     "growth": 25.8,
+     "diff": 1038,
+     "jpShare": 8.55,
+     "jpGrowth": 17.7,
+     "url": "https://openalex.org/topics/T10172",
+     "_rank": 75,
+     "_prev": 75
     },
     {
      "key": "T11073",
@@ -1670,8 +1650,28 @@
      "jpShare": 1.95,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11073",
+     "_rank": 76,
+     "_prev": 77
+    },
+    {
+     "key": "T12838",
+     "name": "Photovoltaic Systems and Sustainability",
+     "field": {
+      "ja": "エネルギー",
+      "en": "Energy",
+      "zh": "能源",
+      "ko": "에너지",
+      "es": "Energía"
+     },
+     "a": 759,
+     "b": 955,
+     "growth": 25.8,
+     "diff": 196,
+     "jpShare": 1.99,
+     "jpGrowth": null,
+     "url": "https://openalex.org/topics/T12838",
      "_rank": 77,
-     "_prev": 70
+     "_prev": 81
     },
     {
      "key": "T10616",
@@ -1683,15 +1683,15 @@
       "ko": "농업·생물학",
       "es": "Ciencias agrícolas y biológicas"
      },
-     "a": 6668,
-     "b": 8379,
+     "a": 6670,
+     "b": 8387,
      "growth": 25.7,
-     "diff": 1711,
+     "diff": 1717,
      "jpShare": 1.85,
      "jpGrowth": 27,
      "url": "https://openalex.org/topics/T10616",
      "_rank": 78,
-     "_prev": 76
+     "_prev": 78
     },
     {
      "key": "T11763",
@@ -1714,44 +1714,24 @@
      "_prev": 79
     },
     {
-     "key": "T12885",
-     "name": "Digital Innovation in Industries",
+     "key": "T10146",
+     "name": "Cervical Cancer and HPV Research",
      "field": {
-      "ja": "経営・会計",
-      "en": "Business, Management and Accounting",
-      "zh": "商业、管理与会计",
-      "ko": "경영·회계",
-      "es": "Negocios, gestión y contabilidad"
+      "ja": "医学",
+      "en": "Medicine",
+      "zh": "医学",
+      "ko": "의학",
+      "es": "Medicina"
      },
-     "a": 604,
-     "b": 759,
-     "growth": 25.7,
-     "diff": 155,
-     "jpShare": 0.26,
-     "jpGrowth": null,
-     "url": "https://openalex.org/topics/T12885",
-     "_rank": 7,
-     "_prev": 9
-    },
-    {
-     "key": "T12838",
-     "name": "Photovoltaic Systems and Sustainability",
-     "field": {
-      "ja": "エネルギー",
-      "en": "Energy",
-      "zh": "能源",
-      "ko": "에너지",
-      "es": "Energía"
-     },
-     "a": 759,
-     "b": 953,
+     "a": 2487,
+     "b": 3124,
      "growth": 25.6,
-     "diff": 194,
-     "jpShare": 1.99,
-     "jpGrowth": null,
-     "url": "https://openalex.org/topics/T12838",
-     "_rank": 81,
-     "_prev": 84
+     "diff": 637,
+     "jpShare": 1.98,
+     "jpGrowth": 1.6,
+     "url": "https://openalex.org/topics/T10146",
+     "_rank": 80,
+     "_prev": 74
     },
     {
      "key": "T10719",
@@ -1763,35 +1743,15 @@
       "ko": "컴퓨터과학",
       "es": "Informática"
      },
-     "a": 1713,
+     "a": 1711,
      "b": 2149,
-     "growth": 25.5,
-     "diff": 436,
+     "growth": 25.6,
+     "diff": 438,
      "jpShare": 2.37,
      "jpGrowth": 45.7,
      "url": "https://openalex.org/topics/T10719",
-     "_rank": 82,
-     "_prev": 85
-    },
-    {
-     "key": "T10775",
-     "name": "Generative Adversarial Networks and Image Synthesis",
-     "field": {
-      "ja": "計算機科学",
-      "en": "Computer Science",
-      "zh": "计算机科学",
-      "ko": "컴퓨터과학",
-      "es": "Informática"
-     },
-     "a": 1784,
-     "b": 2239,
-     "growth": 25.5,
-     "diff": 455,
-     "jpShare": 2.72,
-     "jpGrowth": 0,
-     "url": "https://openalex.org/topics/T10775",
-     "_rank": 83,
-     "_prev": 81
+     "_rank": 81,
+     "_prev": 82
     },
     {
      "key": "T10237",
@@ -1803,15 +1763,35 @@
       "ko": "컴퓨터과학",
       "es": "Informática"
      },
-     "a": 1657,
-     "b": 2078,
-     "growth": 25.4,
+     "a": 1654,
+     "b": 2075,
+     "growth": 25.5,
      "diff": 421,
-     "jpShare": 4.33,
+     "jpShare": 4.34,
      "jpGrowth": 80,
      "url": "https://openalex.org/topics/T10237",
-     "_rank": 84,
-     "_prev": 88
+     "_rank": 82,
+     "_prev": 84
+    },
+    {
+     "key": "T10775",
+     "name": "Generative Adversarial Networks and Image Synthesis",
+     "field": {
+      "ja": "計算機科学",
+      "en": "Computer Science",
+      "zh": "计算机科学",
+      "ko": "컴퓨터과학",
+      "es": "Informática"
+     },
+     "a": 1782,
+     "b": 2237,
+     "growth": 25.5,
+     "diff": 455,
+     "jpShare": 2.73,
+     "jpGrowth": 0,
+     "url": "https://openalex.org/topics/T10775",
+     "_rank": 83,
+     "_prev": 83
     },
     {
      "key": "T10852",
@@ -1824,78 +1804,18 @@
       "es": "Odontología"
      },
      "a": 1100,
-     "b": 1374,
-     "growth": 24.9,
-     "diff": 274,
-     "jpShare": 5.09,
+     "b": 1377,
+     "growth": 25.2,
+     "diff": 277,
+     "jpShare": 5.08,
      "jpGrowth": 27.3,
      "url": "https://openalex.org/topics/T10852",
-     "_rank": 85,
-     "_prev": 82
+     "_rank": 84,
+     "_prev": 85
     },
     {
-     "key": "T11492",
-     "name": "Academic integrity and plagiarism",
-     "field": {
-      "ja": "社会科学",
-      "en": "Social Sciences",
-      "zh": "社会科学",
-      "ko": "사회과학",
-      "es": "Ciencias sociales"
-     },
-     "a": 867,
-     "b": 1083,
-     "growth": 24.9,
-     "diff": 216,
-     "jpShare": 1.57,
-     "jpGrowth": null,
-     "url": "https://openalex.org/topics/T11492",
-     "_rank": 86,
-     "_prev": 38
-    },
-    {
-     "key": "T12422",
-     "name": "Radiomics and Machine Learning in Medical Imaging",
-     "field": {
-      "ja": "医学",
-      "en": "Medicine",
-      "zh": "医学",
-      "ko": "의학",
-      "es": "Medicina"
-     },
-     "a": 2733,
-     "b": 3412,
-     "growth": 24.8,
-     "diff": 679,
-     "jpShare": 2.52,
-     "jpGrowth": 7.5,
-     "url": "https://openalex.org/topics/T12422",
-     "_rank": 87,
-     "_prev": 89
-    },
-    {
-     "key": "T13557",
-     "name": "Environmental and sustainability education",
-     "field": {
-      "ja": "社会科学",
-      "en": "Social Sciences",
-      "zh": "社会科学",
-      "ko": "사회과학",
-      "es": "Ciencias sociales"
-     },
-     "a": 730,
-     "b": 911,
-     "growth": 24.8,
-     "diff": 181,
-     "jpShare": 1.32,
-     "jpGrowth": null,
-     "url": "https://openalex.org/topics/T13557",
-     "_rank": 88,
-     "_prev": 80
-    },
-    {
-     "key": "T10880",
-     "name": "Environmental Sustainability in Business",
+     "key": "T12885",
+     "name": "Digital Innovation in Industries",
      "field": {
       "ja": "経営・会計",
       "en": "Business, Management and Accounting",
@@ -1903,55 +1823,15 @@
       "ko": "경영·회계",
       "es": "Negocios, gestión y contabilidad"
      },
-     "a": 3382,
-     "b": 4217,
-     "growth": 24.7,
-     "diff": 835,
-     "jpShare": 0.57,
+     "a": 605,
+     "b": 757,
+     "growth": 25.1,
+     "diff": 152,
+     "jpShare": 0.26,
      "jpGrowth": null,
-     "url": "https://openalex.org/topics/T10880",
-     "_rank": 26,
-     "_prev": 30
-    },
-    {
-     "key": "T11491",
-     "name": "CAR-T cell therapy research",
-     "field": {
-      "ja": "医学",
-      "en": "Medicine",
-      "zh": "医学",
-      "ko": "의학",
-      "es": "Medicina"
-     },
-     "a": 1666,
-     "b": 2077,
-     "growth": 24.7,
-     "diff": 411,
-     "jpShare": 4.19,
-     "jpGrowth": 61.1,
-     "url": "https://openalex.org/topics/T11491",
-     "_rank": 90,
-     "_prev": 92
-    },
-    {
-     "key": "T11622",
-     "name": "Maritime Navigation and Safety",
-     "field": {
-      "ja": "工学",
-      "en": "Engineering",
-      "zh": "工程学",
-      "ko": "공학",
-      "es": "Ingeniería"
-     },
-     "a": 857,
-     "b": 1069,
-     "growth": 24.7,
-     "diff": 212,
-     "jpShare": 2.06,
-     "jpGrowth": null,
-     "url": "https://openalex.org/topics/T11622",
-     "_rank": 91,
-     "_prev": 90
+     "url": "https://openalex.org/topics/T12885",
+     "_rank": 7,
+     "_prev": 7
     },
     {
      "key": "T11961",
@@ -1963,14 +1843,54 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 612,
-     "b": 763,
-     "growth": 24.7,
-     "diff": 151,
-     "jpShare": 1.97,
+     "a": 611,
+     "b": 764,
+     "growth": 25,
+     "diff": 153,
+     "jpShare": 1.96,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11961",
-     "_rank": 92,
+     "_rank": 86,
+     "_prev": 92
+    },
+    {
+     "key": "T11492",
+     "name": "Academic integrity and plagiarism",
+     "field": {
+      "ja": "社会科学",
+      "en": "Social Sciences",
+      "zh": "社会科学",
+      "ko": "사회과학",
+      "es": "Ciencias sociales"
+     },
+     "a": 868,
+     "b": 1084,
+     "growth": 24.9,
+     "diff": 216,
+     "jpShare": 1.57,
+     "jpGrowth": null,
+     "url": "https://openalex.org/topics/T11492",
+     "_rank": 87,
+     "_prev": 86
+    },
+    {
+     "key": "T12422",
+     "name": "Radiomics and Machine Learning in Medical Imaging",
+     "field": {
+      "ja": "医学",
+      "en": "Medicine",
+      "zh": "医学",
+      "ko": "의학",
+      "es": "Medicina"
+     },
+     "a": 2732,
+     "b": 3411,
+     "growth": 24.9,
+     "diff": 679,
+     "jpShare": 2.52,
+     "jpGrowth": 7.5,
+     "url": "https://openalex.org/topics/T12422",
+     "_rank": 88,
      "_prev": 87
     },
     {
@@ -1984,14 +1904,94 @@
       "es": "Medicina"
      },
      "a": 535,
-     "b": 667,
-     "growth": 24.7,
-     "diff": 132,
+     "b": 668,
+     "growth": 24.9,
+     "diff": 133,
      "jpShare": 0.9,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12492",
      "_rank": 41,
-     "_prev": 39
+     "_prev": 41
+    },
+    {
+     "key": "T13557",
+     "name": "Environmental and sustainability education",
+     "field": {
+      "ja": "社会科学",
+      "en": "Social Sciences",
+      "zh": "社会科学",
+      "ko": "사회과학",
+      "es": "Ciencias sociales"
+     },
+     "a": 730,
+     "b": 912,
+     "growth": 24.9,
+     "diff": 182,
+     "jpShare": 1.32,
+     "jpGrowth": null,
+     "url": "https://openalex.org/topics/T13557",
+     "_rank": 90,
+     "_prev": 88
+    },
+    {
+     "key": "T10880",
+     "name": "Environmental Sustainability in Business",
+     "field": {
+      "ja": "経営・会計",
+      "en": "Business, Management and Accounting",
+      "zh": "商业、管理与会计",
+      "ko": "경영·회계",
+      "es": "Negocios, gestión y contabilidad"
+     },
+     "a": 3381,
+     "b": 4219,
+     "growth": 24.8,
+     "diff": 838,
+     "jpShare": 0.57,
+     "jpGrowth": null,
+     "url": "https://openalex.org/topics/T10880",
+     "_rank": 27,
+     "_prev": 26
+    },
+    {
+     "key": "T11491",
+     "name": "CAR-T cell therapy research",
+     "field": {
+      "ja": "医学",
+      "en": "Medicine",
+      "zh": "医学",
+      "ko": "의학",
+      "es": "Medicina"
+     },
+     "a": 1667,
+     "b": 2079,
+     "growth": 24.7,
+     "diff": 412,
+     "jpShare": 4.18,
+     "jpGrowth": 61.1,
+     "url": "https://openalex.org/topics/T11491",
+     "_rank": 92,
+     "_prev": 90
+    },
+    {
+     "key": "T11768",
+     "name": "Music Therapy and Health",
+     "field": {
+      "ja": "医学",
+      "en": "Medicine",
+      "zh": "医学",
+      "ko": "의학",
+      "es": "Medicina"
+     },
+     "a": 790,
+     "b": 985,
+     "growth": 24.7,
+     "diff": 195,
+     "jpShare": 1.42,
+     "jpGrowth": null,
+     "url": "https://openalex.org/topics/T11768",
+     "_rank": 93,
+     "_prev": 99
     },
     {
      "key": "T10308",
@@ -2011,7 +2011,27 @@
      "jpGrowth": 28.3,
      "url": "https://openalex.org/topics/T10308",
      "_rank": 94,
-     "_prev": null
+     "_prev": 94
+    },
+    {
+     "key": "T10586",
+     "name": "Robotic Path Planning Algorithms",
+     "field": {
+      "ja": "工学",
+      "en": "Engineering",
+      "zh": "工程学",
+      "ko": "공학",
+      "es": "Ingeniería"
+     },
+     "a": 1794,
+     "b": 2235,
+     "growth": 24.6,
+     "diff": 441,
+     "jpShare": 2.06,
+     "jpGrowth": -2.1,
+     "url": "https://openalex.org/topics/T10586",
+     "_rank": 95,
+     "_prev": 98
     },
     {
      "key": "T10653",
@@ -2030,8 +2050,8 @@
      "jpShare": 7.95,
      "jpGrowth": 51.1,
      "url": "https://openalex.org/topics/T10653",
-     "_rank": 95,
-     "_prev": 93
+     "_rank": 96,
+     "_prev": 95
     },
     {
      "key": "T11207",
@@ -2050,8 +2070,28 @@
      "jpShare": 4.55,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11207",
-     "_rank": 96,
-     "_prev": null
+     "_rank": 97,
+     "_prev": 96
+    },
+    {
+     "key": "T11622",
+     "name": "Maritime Navigation and Safety",
+     "field": {
+      "ja": "工学",
+      "en": "Engineering",
+      "zh": "工程学",
+      "ko": "공학",
+      "es": "Ingeniería"
+     },
+     "a": 857,
+     "b": 1068,
+     "growth": 24.6,
+     "diff": 211,
+     "jpShare": 2.06,
+     "jpGrowth": null,
+     "url": "https://openalex.org/topics/T11622",
+     "_rank": 98,
+     "_prev": 91
     },
     {
      "key": "T13364",
@@ -2071,47 +2111,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13364",
      "_rank": 25,
-     "_prev": 29
-    },
-    {
-     "key": "T10586",
-     "name": "Robotic Path Planning Algorithms",
-     "field": {
-      "ja": "工学",
-      "en": "Engineering",
-      "zh": "工程学",
-      "ko": "공학",
-      "es": "Ingeniería"
-     },
-     "a": 1797,
-     "b": 2236,
-     "growth": 24.4,
-     "diff": 439,
-     "jpShare": 2.06,
-     "jpGrowth": -2.1,
-     "url": "https://openalex.org/topics/T10586",
-     "_rank": 98,
-     "_prev": 98
-    },
-    {
-     "key": "T11768",
-     "name": "Music Therapy and Health",
-     "field": {
-      "ja": "医学",
-      "en": "Medicine",
-      "zh": "医学",
-      "ko": "의학",
-      "es": "Medicina"
-     },
-     "a": 790,
-     "b": 983,
-     "growth": 24.4,
-     "diff": 193,
-     "jpShare": 1.42,
-     "jpGrowth": null,
-     "url": "https://openalex.org/topics/T11768",
-     "_rank": 99,
-     "_prev": 94
+     "_prev": 25
     },
     {
      "key": "T12611",
@@ -2250,7 +2250,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11711",
      "_rank": 1,
-     "_prev": 2
+     "_prev": 1
     },
     {
      "key": "T13084",
@@ -2263,14 +2263,14 @@
       "es": "Ciencias sociales"
      },
      "a": 1322,
-     "b": 703,
-     "growth": -46.8,
-     "diff": -619,
-     "jpShare": 1,
+     "b": 705,
+     "growth": -46.7,
+     "diff": -617,
+     "jpShare": 0.99,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13084",
      "_rank": 2,
-     "_prev": 1
+     "_prev": 2
     },
     {
      "key": "T10041",
@@ -2282,11 +2282,11 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 4156,
-     "b": 2454,
-     "growth": -41,
-     "diff": -1702,
-     "jpShare": 4.73,
+     "a": 4157,
+     "b": 2456,
+     "growth": -40.9,
+     "diff": -1701,
+     "jpShare": 4.72,
      "jpGrowth": -44.2,
      "url": "https://openalex.org/topics/T10041",
      "_rank": 3,
@@ -2302,11 +2302,11 @@
       "ko": "사회과학",
       "es": "Ciencias sociales"
      },
-     "a": 532,
-     "b": 320,
-     "growth": -39.8,
-     "diff": -212,
-     "jpShare": 2.5,
+     "a": 533,
+     "b": 319,
+     "growth": -40.2,
+     "diff": -214,
+     "jpShare": 2.51,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13979",
      "_rank": 4,
@@ -2322,12 +2322,12 @@
       "ko": "심리학",
       "es": "Psicología"
      },
-     "a": 3503,
-     "b": 2186,
+     "a": 3505,
+     "b": 2188,
      "growth": -37.6,
      "diff": -1317,
      "jpShare": 2.47,
-     "jpGrowth": -40,
+     "jpGrowth": -40.7,
      "url": "https://openalex.org/topics/T10168",
      "_rank": 5,
      "_prev": 5
@@ -2343,10 +2343,10 @@
       "es": "Medicina"
      },
      "a": 542,
-     "b": 344,
-     "growth": -36.5,
-     "diff": -198,
-     "jpShare": 2.33,
+     "b": 345,
+     "growth": -36.3,
+     "diff": -197,
+     "jpShare": 2.32,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11987",
      "_rank": 6,
@@ -2382,10 +2382,10 @@
       "ko": "수학",
       "es": "Matemáticas"
      },
-     "a": 1868,
+     "a": 1867,
      "b": 1256,
-     "growth": -32.8,
-     "diff": -612,
+     "growth": -32.7,
+     "diff": -611,
      "jpShare": 4.54,
      "jpGrowth": -13.6,
      "url": "https://openalex.org/topics/T10410",
@@ -2402,10 +2402,10 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 1087,
+     "a": 1086,
      "b": 741,
      "growth": -31.8,
-     "diff": -346,
+     "diff": -345,
      "jpShare": 5.94,
      "jpGrowth": -32.3,
      "url": "https://openalex.org/topics/T11296",
@@ -2422,12 +2422,12 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 5190,
+     "a": 5192,
      "b": 3680,
      "growth": -29.1,
-     "diff": -1510,
-     "jpShare": 5.03,
-     "jpGrowth": -37.9,
+     "diff": -1512,
+     "jpShare": 5,
+     "jpGrowth": -38.3,
      "url": "https://openalex.org/topics/T10118",
      "_rank": 10,
      "_prev": 10
@@ -2442,10 +2442,10 @@
       "ko": "사회과학",
       "es": "Ciencias sociales"
      },
-     "a": 1407,
-     "b": 1045,
+     "a": 1384,
+     "b": 1028,
      "growth": -25.7,
-     "diff": -362,
+     "diff": -356,
      "jpShare": 0,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12260",
@@ -2462,9 +2462,9 @@
       "ko": "사회과학",
       "es": "Ciencias sociales"
      },
-     "a": 1153,
-     "b": 862,
-     "growth": -25.2,
+     "a": 1152,
+     "b": 861,
+     "growth": -25.3,
      "diff": -291,
      "jpShare": 0,
      "jpGrowth": null,
@@ -2482,10 +2482,10 @@
       "ko": "경영·회계",
       "es": "Negocios, gestión y contabilidad"
      },
-     "a": 606,
-     "b": 458,
-     "growth": -24.4,
-     "diff": -148,
+     "a": 607,
+     "b": 457,
+     "growth": -24.7,
+     "diff": -150,
      "jpShare": 0.22,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12123",
@@ -2502,11 +2502,11 @@
       "ko": "컴퓨터과학",
       "es": "Informática"
      },
-     "a": 572,
-     "b": 434,
-     "growth": -24.1,
-     "diff": -138,
-     "jpShare": 0.92,
+     "a": 570,
+     "b": 431,
+     "growth": -24.4,
+     "diff": -139,
+     "jpShare": 0.7,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14254",
      "_rank": 14,
@@ -2522,34 +2522,14 @@
       "ko": "사회과학",
       "es": "Ciencias sociales"
      },
-     "a": 1917,
-     "b": 1475,
+     "a": 1918,
+     "b": 1474,
      "growth": -23.1,
-     "diff": -442,
+     "diff": -444,
      "jpShare": 0.81,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10162",
      "_rank": 15,
-     "_prev": 16
-    },
-    {
-     "key": "T13373",
-     "name": "Data Mining and Machine Learning Applications",
-     "field": {
-      "ja": "計算機科学",
-      "en": "Computer Science",
-      "zh": "计算机科学",
-      "ko": "컴퓨터과학",
-      "es": "Informática"
-     },
-     "a": 563,
-     "b": 441,
-     "growth": -21.7,
-     "diff": -122,
-     "jpShare": 0.45,
-     "jpGrowth": null,
-     "url": "https://openalex.org/topics/T13373",
-     "_rank": 16,
      "_prev": 15
     },
     {
@@ -2562,15 +2542,35 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 949,
-     "b": 752,
+     "a": 951,
+     "b": 753,
      "growth": -20.8,
-     "diff": -197,
-     "jpShare": 8.78,
+     "diff": -198,
+     "jpShare": 8.76,
      "jpGrowth": 8.2,
      "url": "https://openalex.org/topics/T11669",
-     "_rank": 17,
+     "_rank": 16,
      "_prev": 17
+    },
+    {
+     "key": "T13373",
+     "name": "Data Mining and Machine Learning Applications",
+     "field": {
+      "ja": "計算機科学",
+      "en": "Computer Science",
+      "zh": "计算机科学",
+      "ko": "컴퓨터과학",
+      "es": "Informática"
+     },
+     "a": 558,
+     "b": 442,
+     "growth": -20.8,
+     "diff": -116,
+     "jpShare": 0.45,
+     "jpGrowth": null,
+     "url": "https://openalex.org/topics/T13373",
+     "_rank": 17,
+     "_prev": 16
     },
     {
      "key": "T11775",
@@ -2582,10 +2582,10 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 1113,
-     "b": 899,
-     "growth": -19.2,
-     "diff": -214,
+     "a": 1110,
+     "b": 900,
+     "growth": -18.9,
+     "diff": -210,
      "jpShare": 1.89,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11775",
@@ -2603,10 +2603,10 @@
       "es": "Bioquímica, genética y biología molecular"
      },
      "a": 920,
-     "b": 748,
-     "growth": -18.7,
-     "diff": -172,
-     "jpShare": 6.15,
+     "b": 747,
+     "growth": -18.8,
+     "diff": -173,
+     "jpShare": 6.16,
      "jpGrowth": 4.5,
      "url": "https://openalex.org/topics/T10493",
      "_rank": 19,
@@ -2623,14 +2623,14 @@
       "es": "Ciencias de la decisión"
      },
      "a": 574,
-     "b": 475,
-     "growth": -17.2,
-     "diff": -99,
+     "b": 476,
+     "growth": -17.1,
+     "diff": -98,
      "jpShare": 1.68,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10974",
      "_rank": 20,
-     "_prev": 21
+     "_prev": 20
     },
     {
      "key": "T11368",
@@ -2642,15 +2642,15 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 2510,
+     "a": 2511,
      "b": 2082,
      "growth": -17.1,
-     "diff": -428,
+     "diff": -429,
      "jpShare": 3.07,
      "jpGrowth": 1.6,
      "url": "https://openalex.org/topics/T11368",
      "_rank": 21,
-     "_prev": 20
+     "_prev": 21
     },
     {
      "key": "T13500",
@@ -2663,14 +2663,14 @@
       "es": "Matemáticas"
      },
      "a": 747,
-     "b": 631,
-     "growth": -15.5,
-     "diff": -116,
+     "b": 632,
+     "growth": -15.4,
+     "diff": -115,
      "jpShare": 3.96,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13500",
      "_rank": 22,
-     "_prev": 24
+     "_prev": 22
     },
     {
      "key": "T10990",
@@ -2682,10 +2682,10 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 751,
+     "a": 750,
      "b": 636,
-     "growth": -15.3,
-     "diff": -115,
+     "growth": -15.2,
+     "diff": -114,
      "jpShare": 6.45,
      "jpGrowth": 2.5,
      "url": "https://openalex.org/topics/T10990",
@@ -2710,7 +2710,7 @@
      "jpGrowth": 10.8,
      "url": "https://openalex.org/topics/T10710",
      "_rank": 24,
-     "_prev": 25
+     "_prev": 24
     },
     {
      "key": "T11633",
@@ -2722,15 +2722,15 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 598,
+     "a": 597,
      "b": 510,
-     "growth": -14.7,
-     "diff": -88,
+     "growth": -14.6,
+     "diff": -87,
      "jpShare": 1.76,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11633",
      "_rank": 25,
-     "_prev": 22
+     "_prev": 25
     },
     {
      "key": "T10735",
@@ -2753,26 +2753,6 @@
      "_prev": 26
     },
     {
-     "key": "T11526",
-     "name": "Innovative Teaching Methods",
-     "field": {
-      "ja": "社会科学",
-      "en": "Social Sciences",
-      "zh": "社会科学",
-      "ko": "사회과학",
-      "es": "Ciencias sociales"
-     },
-     "a": 762,
-     "b": 658,
-     "growth": -13.6,
-     "diff": -104,
-     "jpShare": 0.15,
-     "jpGrowth": null,
-     "url": "https://openalex.org/topics/T11526",
-     "_rank": 27,
-     "_prev": 30
-    },
-    {
      "key": "T11765",
      "name": "Circular RNAs in diseases",
      "field": {
@@ -2783,14 +2763,14 @@
       "es": "Bioquímica, genética y biología molecular"
      },
      "a": 1455,
-     "b": 1257,
-     "growth": -13.6,
-     "diff": -198,
+     "b": 1256,
+     "growth": -13.7,
+     "diff": -199,
      "jpShare": 0.32,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11765",
-     "_rank": 28,
-     "_prev": 27
+     "_rank": 27,
+     "_prev": 28
     },
     {
      "key": "T12271",
@@ -2809,8 +2789,8 @@
      "jpShare": 1.27,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12271",
-     "_rank": 29,
-     "_prev": 31
+     "_rank": 28,
+     "_prev": 29
     },
     {
      "key": "T11853",
@@ -2829,8 +2809,28 @@
      "jpShare": 8.75,
      "jpGrowth": -8.2,
      "url": "https://openalex.org/topics/T11853",
+     "_rank": 29,
+     "_prev": 30
+    },
+    {
+     "key": "T11526",
+     "name": "Innovative Teaching Methods",
+     "field": {
+      "ja": "社会科学",
+      "en": "Social Sciences",
+      "zh": "社会科学",
+      "ko": "사회과학",
+      "es": "Ciencias sociales"
+     },
+     "a": 760,
+     "b": 660,
+     "growth": -13.2,
+     "diff": -100,
+     "jpShare": 0.15,
+     "jpGrowth": null,
+     "url": "https://openalex.org/topics/T11526",
      "_rank": 30,
-     "_prev": 29
+     "_prev": 27
     },
     {
      "key": "T12183",
@@ -2850,7 +2850,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12183",
      "_rank": 31,
-     "_prev": 34
+     "_prev": 31
     },
     {
      "key": "T11808",
@@ -2870,7 +2870,7 @@
      "jpGrowth": 2.5,
      "url": "https://openalex.org/topics/T11808",
      "_rank": 55,
-     "_prev": 47
+     "_prev": 55
     },
     {
      "key": "T13355",
@@ -2910,7 +2910,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11558",
      "_rank": 34,
-     "_prev": 32
+     "_prev": 34
     },
     {
      "key": "T10573",
@@ -2930,7 +2930,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10573",
      "_rank": 35,
-     "_prev": 28
+     "_prev": 35
     },
     {
      "key": "T11407",
@@ -2950,7 +2950,7 @@
      "jpGrowth": -25,
      "url": "https://openalex.org/topics/T11407",
      "_rank": 36,
-     "_prev": 37
+     "_prev": 36
     },
     {
      "key": "T11162",
@@ -2973,26 +2973,6 @@
      "_prev": 19
     },
     {
-     "key": "T10151",
-     "name": "Hepatitis C virus research",
-     "field": {
-      "ja": "医学",
-      "en": "Medicine",
-      "zh": "医学",
-      "ko": "의학",
-      "es": "Medicina"
-     },
-     "a": 969,
-     "b": 856,
-     "growth": -11.7,
-     "diff": -113,
-     "jpShare": 4.79,
-     "jpGrowth": 20.6,
-     "url": "https://openalex.org/topics/T10151",
-     "_rank": 38,
-     "_prev": 45
-    },
-    {
      "key": "T11989",
      "name": "Oxidative Organic Chemistry Reactions",
      "field": {
@@ -3009,8 +2989,48 @@
      "jpShare": 8.72,
      "jpGrowth": -7.8,
      "url": "https://openalex.org/topics/T11989",
+     "_rank": 38,
+     "_prev": 39
+    },
+    {
+     "key": "T13625",
+     "name": "Journalism and Media Studies",
+     "field": {
+      "ja": "社会科学",
+      "en": "Social Sciences",
+      "zh": "社会科学",
+      "ko": "사회과학",
+      "es": "Ciencias sociales"
+     },
+     "a": 577,
+     "b": 510,
+     "growth": -11.6,
+     "diff": -67,
+     "jpShare": 0.2,
+     "jpGrowth": null,
+     "url": "https://openalex.org/topics/T13625",
      "_rank": 39,
-     "_prev": 42
+     "_prev": 47
+    },
+    {
+     "key": "T10151",
+     "name": "Hepatitis C virus research",
+     "field": {
+      "ja": "医学",
+      "en": "Medicine",
+      "zh": "医学",
+      "ko": "의학",
+      "es": "Medicina"
+     },
+     "a": 970,
+     "b": 858,
+     "growth": -11.5,
+     "diff": -112,
+     "jpShare": 4.78,
+     "jpGrowth": 20.6,
+     "url": "https://openalex.org/topics/T10151",
+     "_rank": 40,
+     "_prev": 38
     },
     {
      "key": "T11251",
@@ -3023,14 +3043,14 @@
       "es": "Medicina"
      },
      "a": 1051,
-     "b": 931,
-     "growth": -11.4,
-     "diff": -120,
-     "jpShare": 7.73,
+     "b": 930,
+     "growth": -11.5,
+     "diff": -121,
+     "jpShare": 7.74,
      "jpGrowth": 16.1,
      "url": "https://openalex.org/topics/T11251",
-     "_rank": 40,
-     "_prev": 39
+     "_rank": 41,
+     "_prev": 40
     },
     {
      "key": "T10628",
@@ -3049,28 +3069,8 @@
      "jpShare": 2.14,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10628",
-     "_rank": 41,
-     "_prev": 43
-    },
-    {
-     "key": "T10923",
-     "name": "Force Microscopy Techniques and Applications",
-     "field": {
-      "ja": "物理学・天文学",
-      "en": "Physics and Astronomy",
-      "zh": "物理学与天文学",
-      "ko": "물리학·천문학",
-      "es": "Física y astronomía"
-     },
-     "a": 591,
-     "b": 525,
-     "growth": -11.2,
-     "diff": -66,
-     "jpShare": 9.9,
-     "jpGrowth": -13.3,
-     "url": "https://openalex.org/topics/T10923",
      "_rank": 42,
-     "_prev": 46
+     "_prev": 41
     },
     {
      "key": "T11801",
@@ -3082,15 +3082,15 @@
       "ko": "에너지",
       "es": "Energía"
      },
-     "a": 536,
-     "b": 476,
-     "growth": -11.2,
-     "diff": -60,
-     "jpShare": 0.84,
+     "a": 541,
+     "b": 480,
+     "growth": -11.3,
+     "diff": -61,
+     "jpShare": 0.83,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11801",
      "_rank": 43,
-     "_prev": 44
+     "_prev": 43
     },
     {
      "key": "T11908",
@@ -3110,7 +3110,27 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11908",
      "_rank": 44,
-     "_prev": 47
+     "_prev": 44
+    },
+    {
+     "key": "T10923",
+     "name": "Force Microscopy Techniques and Applications",
+     "field": {
+      "ja": "物理学・天文学",
+      "en": "Physics and Astronomy",
+      "zh": "物理学与天文学",
+      "ko": "물리학·천문학",
+      "es": "Física y astronomía"
+     },
+     "a": 590,
+     "b": 525,
+     "growth": -11,
+     "diff": -65,
+     "jpShare": 9.9,
+     "jpGrowth": -13.3,
+     "url": "https://openalex.org/topics/T10923",
+     "_rank": 45,
+     "_prev": 42
     },
     {
      "key": "T10934",
@@ -3122,15 +3142,15 @@
       "ko": "생화학·유전학·분자생물학",
       "es": "Bioquímica, genética y biología molecular"
      },
-     "a": 576,
+     "a": 575,
      "b": 512,
-     "growth": -11.1,
-     "diff": -64,
+     "growth": -11,
+     "diff": -63,
      "jpShare": 3.32,
      "jpGrowth": -56.4,
      "url": "https://openalex.org/topics/T10934",
-     "_rank": 45,
-     "_prev": 40
+     "_rank": 46,
+     "_prev": 45
     },
     {
      "key": "T13607",
@@ -3143,34 +3163,14 @@
       "es": "Ciencias sociales"
      },
      "a": 747,
-     "b": 664,
-     "growth": -11.1,
-     "diff": -83,
-     "jpShare": 1.36,
+     "b": 665,
+     "growth": -11,
+     "diff": -82,
+     "jpShare": 1.35,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13607",
-     "_rank": 46,
-     "_prev": 38
-    },
-    {
-     "key": "T13625",
-     "name": "Journalism and Media Studies",
-     "field": {
-      "ja": "社会科学",
-      "en": "Social Sciences",
-      "zh": "社会科学",
-      "ko": "사회과학",
-      "es": "Ciencias sociales"
-     },
-     "a": 578,
-     "b": 514,
-     "growth": -11.1,
-     "diff": -64,
-     "jpShare": 0.19,
-     "jpGrowth": null,
-     "url": "https://openalex.org/topics/T13625",
      "_rank": 47,
-     "_prev": 51
+     "_prev": 46
     },
     {
      "key": "T10407",
@@ -3193,46 +3193,6 @@
      "_prev": 48
     },
     {
-     "key": "T11413",
-     "name": "Risk and Portfolio Optimization",
-     "field": {
-      "ja": "意思決定科学",
-      "en": "Decision Sciences",
-      "zh": "决策科学",
-      "ko": "의사결정과학",
-      "es": "Ciencias de la decisión"
-     },
-     "a": 788,
-     "b": 704,
-     "growth": -10.7,
-     "diff": -84,
-     "jpShare": 0.43,
-     "jpGrowth": null,
-     "url": "https://openalex.org/topics/T11413",
-     "_rank": 49,
-     "_prev": 41
-    },
-    {
-     "key": "T11163",
-     "name": "Organ Donation and Transplantation",
-     "field": {
-      "ja": "医学",
-      "en": "Medicine",
-      "zh": "医学",
-      "ko": "의학",
-      "es": "Medicina"
-     },
-     "a": 1143,
-     "b": 1022,
-     "growth": -10.6,
-     "diff": -121,
-     "jpShare": 3.33,
-     "jpGrowth": -2.9,
-     "url": "https://openalex.org/topics/T11163",
-     "_rank": 50,
-     "_prev": 68
-    },
-    {
      "key": "T10248",
      "name": "Nonlinear Waves and Solitons",
      "field": {
@@ -3249,6 +3209,46 @@
      "jpShare": 1.57,
      "jpGrowth": -25.4,
      "url": "https://openalex.org/topics/T10248",
+     "_rank": 49,
+     "_prev": 51
+    },
+    {
+     "key": "T11163",
+     "name": "Organ Donation and Transplantation",
+     "field": {
+      "ja": "医学",
+      "en": "Medicine",
+      "zh": "医学",
+      "ko": "의학",
+      "es": "Medicina"
+     },
+     "a": 1142,
+     "b": 1022,
+     "growth": -10.5,
+     "diff": -120,
+     "jpShare": 3.33,
+     "jpGrowth": -2.9,
+     "url": "https://openalex.org/topics/T11163",
+     "_rank": 50,
+     "_prev": 50
+    },
+    {
+     "key": "T11413",
+     "name": "Risk and Portfolio Optimization",
+     "field": {
+      "ja": "意思決定科学",
+      "en": "Decision Sciences",
+      "zh": "决策科学",
+      "ko": "의사결정과학",
+      "es": "Ciencias de la decisión"
+     },
+     "a": 786,
+     "b": 704,
+     "growth": -10.4,
+     "diff": -82,
+     "jpShare": 0.43,
+     "jpGrowth": null,
+     "url": "https://openalex.org/topics/T11413",
      "_rank": 51,
      "_prev": 49
     },
@@ -3262,15 +3262,15 @@
       "ko": "화학",
       "es": "Química"
      },
-     "a": 555,
+     "a": 554,
      "b": 497,
-     "growth": -10.5,
-     "diff": -58,
+     "growth": -10.3,
+     "diff": -57,
      "jpShare": 9.26,
      "jpGrowth": 43.8,
      "url": "https://openalex.org/topics/T12274",
      "_rank": 52,
-     "_prev": 55
+     "_prev": 52
     },
     {
      "key": "T10515",
@@ -3282,15 +3282,15 @@
       "ko": "생화학·유전학·분자생물학",
       "es": "Bioquímica, genética y biología molecular"
      },
-     "a": 1865,
-     "b": 1674,
+     "a": 1866,
+     "b": 1675,
      "growth": -10.2,
      "diff": -191,
      "jpShare": 1.25,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10515",
      "_rank": 53,
-     "_prev": 50
+     "_prev": 53
     },
     {
      "key": "T10617",
@@ -3310,7 +3310,7 @@
      "jpGrowth": -12.2,
      "url": "https://openalex.org/topics/T10617",
      "_rank": 54,
-     "_prev": 53
+     "_prev": 54
     },
     {
      "key": "T11500",
@@ -3330,7 +3330,7 @@
      "jpGrowth": -32.7,
      "url": "https://openalex.org/topics/T11500",
      "_rank": 55,
-     "_prev": 60
+     "_prev": 55
     },
     {
      "key": "T10544",
@@ -3350,7 +3350,7 @@
      "jpGrowth": -7.1,
      "url": "https://openalex.org/topics/T10544",
      "_rank": 56,
-     "_prev": 54
+     "_prev": 56
     },
     {
      "key": "T10505",
@@ -3362,15 +3362,35 @@
       "ko": "생화학·유전학·분자생물학",
       "es": "Bioquímica, genética y biología molecular"
      },
-     "a": 1323,
+     "a": 1324,
      "b": 1196,
-     "growth": -9.6,
-     "diff": -127,
+     "growth": -9.7,
+     "diff": -128,
      "jpShare": 11.2,
      "jpGrowth": -5,
      "url": "https://openalex.org/topics/T10505",
      "_rank": 47,
-     "_prev": 53
+     "_prev": 47
+    },
+    {
+     "key": "T11764",
+     "name": "Evolution and Genetic Dynamics",
+     "field": {
+      "ja": "生化学・遺伝学・分子生物学",
+      "en": "Biochemistry, Genetics and Molecular Biology",
+      "zh": "生物化学、遗传学与分子生物学",
+      "ko": "생화학·유전학·분자생물학",
+      "es": "Bioquímica, genética y biología molecular"
+     },
+     "a": 826,
+     "b": 747,
+     "growth": -9.6,
+     "diff": -79,
+     "jpShare": 3.61,
+     "jpGrowth": null,
+     "url": "https://openalex.org/topics/T11764",
+     "_rank": 58,
+     "_prev": 60
     },
     {
      "key": "T10062",
@@ -3382,15 +3402,15 @@
       "ko": "생화학·유전학·분자생물학",
       "es": "Bioquímica, genética y biología molecular"
      },
-     "a": 2038,
-     "b": 1844,
+     "a": 2039,
+     "b": 1846,
      "growth": -9.5,
-     "diff": -194,
+     "diff": -193,
      "jpShare": 2.55,
      "jpGrowth": -29.9,
      "url": "https://openalex.org/topics/T10062",
-     "_rank": 58,
-     "_prev": 56
+     "_rank": 59,
+     "_prev": 58
     },
     {
      "key": "T10215",
@@ -3409,28 +3429,8 @@
      "jpShare": 1.58,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10215",
-     "_rank": 59,
-     "_prev": 57
-    },
-    {
-     "key": "T11764",
-     "name": "Evolution and Genetic Dynamics",
-     "field": {
-      "ja": "生化学・遺伝学・分子生物学",
-      "en": "Biochemistry, Genetics and Molecular Biology",
-      "zh": "生物化学、遗传学与分子生物学",
-      "ko": "생화학·유전학·분자생물학",
-      "es": "Bioquímica, genética y biología molecular"
-     },
-     "a": 824,
-     "b": 747,
-     "growth": -9.3,
-     "diff": -77,
-     "jpShare": 3.61,
-     "jpGrowth": null,
-     "url": "https://openalex.org/topics/T11764",
      "_rank": 60,
-     "_prev": 65
+     "_prev": 59
     },
     {
      "key": "T13116",
@@ -3450,7 +3450,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13116",
      "_rank": 61,
-     "_prev": 52
+     "_prev": 61
     },
     {
      "key": "T13263",
@@ -3470,7 +3470,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13263",
      "_rank": 62,
-     "_prev": 63
+     "_prev": 62
     },
     {
      "key": "T10044",
@@ -3482,15 +3482,15 @@
       "ko": "생화학·유전학·분자생물학",
       "es": "Bioquímica, genética y biología molecular"
      },
-     "a": 2438,
+     "a": 2439,
      "b": 2216,
      "growth": -9.1,
-     "diff": -222,
+     "diff": -223,
      "jpShare": 4.56,
      "jpGrowth": 5.2,
      "url": "https://openalex.org/topics/T10044",
      "_rank": 63,
-     "_prev": 62
+     "_prev": 63
     },
     {
      "key": "T10083",
@@ -3502,15 +3502,35 @@
       "ko": "재료과학",
       "es": "Ciencia de materiales"
      },
-     "a": 2185,
-     "b": 1989,
+     "a": 2184,
+     "b": 1988,
      "growth": -9,
      "diff": -196,
-     "jpShare": 9.75,
+     "jpShare": 9.76,
      "jpGrowth": -4,
      "url": "https://openalex.org/topics/T10083",
      "_rank": 64,
      "_prev": 64
+    },
+    {
+     "key": "T10306",
+     "name": "Liquid Crystal Research Advancements",
+     "field": {
+      "ja": "材料科学",
+      "en": "Materials Science",
+      "zh": "材料科学",
+      "ko": "재료과학",
+      "es": "Ciencia de materiales"
+     },
+     "a": 1406,
+     "b": 1282,
+     "growth": -8.8,
+     "diff": -124,
+     "jpShare": 11.31,
+     "jpGrowth": -2,
+     "url": "https://openalex.org/topics/T10306",
+     "_rank": 43,
+     "_prev": 43
     },
     {
      "key": "T10357",
@@ -3523,54 +3543,14 @@
       "es": "Ciencias de la decisión"
      },
      "a": 1791,
-     "b": 1630,
-     "growth": -9,
-     "diff": -161,
-     "jpShare": 1.35,
+     "b": 1638,
+     "growth": -8.5,
+     "diff": -153,
+     "jpShare": 1.34,
      "jpGrowth": -31.2,
      "url": "https://openalex.org/topics/T10357",
-     "_rank": 65,
-     "_prev": 69
-    },
-    {
-     "key": "T12265",
-     "name": "Gun Ownership and Violence Research",
-     "field": {
-      "ja": "社会科学",
-      "en": "Social Sciences",
-      "zh": "社会科学",
-      "ko": "사회과학",
-      "es": "Ciencias sociales"
-     },
-     "a": 677,
-     "b": 616,
-     "growth": -9,
-     "diff": -61,
-     "jpShare": 0.16,
-     "jpGrowth": null,
-     "url": "https://openalex.org/topics/T12265",
      "_rank": 66,
-     "_prev": 61
-    },
-    {
-     "key": "T10306",
-     "name": "Liquid Crystal Research Advancements",
-     "field": {
-      "ja": "材料科学",
-      "en": "Materials Science",
-      "zh": "材料科学",
-      "ko": "재료과학",
-      "es": "Ciencia de materiales"
-     },
-     "a": 1407,
-     "b": 1282,
-     "growth": -8.9,
-     "diff": -125,
-     "jpShare": 11.31,
-     "jpGrowth": -2,
-     "url": "https://openalex.org/topics/T10306",
-     "_rank": 43,
-     "_prev": 44
+     "_prev": 65
     },
     {
      "key": "T10024",
@@ -3589,8 +3569,8 @@
      "jpShare": 4.17,
      "jpGrowth": -9.6,
      "url": "https://openalex.org/topics/T10024",
-     "_rank": 68,
-     "_prev": 72
+     "_rank": 67,
+     "_prev": 68
     },
     {
      "key": "T11582",
@@ -3609,28 +3589,48 @@
      "jpShare": 4.72,
      "jpGrowth": 10.5,
      "url": "https://openalex.org/topics/T11582",
-     "_rank": 69,
-     "_prev": 71
+     "_rank": 68,
+     "_prev": 69
     },
     {
-     "key": "T10503",
-     "name": "Global Financial Crisis and Policies",
+     "key": "T12265",
+     "name": "Gun Ownership and Violence Research",
      "field": {
-      "ja": "経済・金融",
-      "en": "Economics, Econometrics and Finance",
-      "zh": "经济学、计量经济学与金融",
-      "ko": "경제·금융",
-      "es": "Economía y finanzas"
+      "ja": "社会科学",
+      "en": "Social Sciences",
+      "zh": "社会科学",
+      "ko": "사회과학",
+      "es": "Ciencias sociales"
      },
-     "a": 686,
-     "b": 629,
-     "growth": -8.3,
+     "a": 676,
+     "b": 619,
+     "growth": -8.4,
      "diff": -57,
-     "jpShare": 2.86,
+     "jpShare": 0.16,
      "jpGrowth": null,
-     "url": "https://openalex.org/topics/T10503",
+     "url": "https://openalex.org/topics/T12265",
+     "_rank": 69,
+     "_prev": 66
+    },
+    {
+     "key": "T14309",
+     "name": "Employee Performance and Management",
+     "field": {
+      "ja": "経営・会計",
+      "en": "Business, Management and Accounting",
+      "zh": "商业、管理与会计",
+      "ko": "경영·회계",
+      "es": "Negocios, gestión y contabilidad"
+     },
+     "a": 1328,
+     "b": 1216,
+     "growth": -8.4,
+     "diff": -112,
+     "jpShare": 0.08,
+     "jpGrowth": null,
+     "url": "https://openalex.org/topics/T14309",
      "_rank": 70,
-     "_prev": 78
+     "_prev": 73
     },
     {
      "key": "T10871",
@@ -3650,7 +3650,7 @@
      "jpGrowth": 13.5,
      "url": "https://openalex.org/topics/T10871",
      "_rank": 71,
-     "_prev": 70
+     "_prev": 71
     },
     {
      "key": "T10228",
@@ -3663,54 +3663,54 @@
       "es": "Ingeniería"
      },
      "a": 1546,
-     "b": 1420,
+     "b": 1419,
      "growth": -8.2,
-     "diff": -126,
+     "diff": -127,
      "jpShare": 1.2,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10228",
      "_rank": 72,
-     "_prev": 58
+     "_prev": 72
     },
     {
-     "key": "T14309",
-     "name": "Employee Performance and Management",
+     "key": "T10503",
+     "name": "Global Financial Crisis and Policies",
      "field": {
-      "ja": "経営・会計",
-      "en": "Business, Management and Accounting",
-      "zh": "商业、管理与会计",
-      "ko": "경영·회계",
-      "es": "Negocios, gestión y contabilidad"
+      "ja": "経済・金融",
+      "en": "Economics, Econometrics and Finance",
+      "zh": "经济学、计量经济学与金融",
+      "ko": "경제·금융",
+      "es": "Economía y finanzas"
      },
-     "a": 1326,
-     "b": 1217,
+     "a": 686,
+     "b": 630,
      "growth": -8.2,
-     "diff": -109,
-     "jpShare": 0.08,
+     "diff": -56,
+     "jpShare": 2.86,
      "jpGrowth": null,
-     "url": "https://openalex.org/topics/T14309",
+     "url": "https://openalex.org/topics/T10503",
      "_rank": 73,
-     "_prev": 94
+     "_prev": 70
     },
     {
-     "key": "T10090",
-     "name": "ZnO doping and properties",
+     "key": "T10371",
+     "name": "Immune Response and Inflammation",
      "field": {
-      "ja": "材料科学",
-      "en": "Materials Science",
-      "zh": "材料科学",
-      "ko": "재료과학",
-      "es": "Ciencia de materiales"
+      "ja": "免疫学・微生物学",
+      "en": "Immunology and Microbiology",
+      "zh": "免疫学与微生物学",
+      "ko": "면역학·미생물학",
+      "es": "Inmunología y microbiología"
      },
-     "a": 1615,
-     "b": 1484,
+     "a": 506,
+     "b": 465,
      "growth": -8.1,
-     "diff": -131,
-     "jpShare": 3.03,
+     "diff": -41,
+     "jpShare": 6.45,
      "jpGrowth": -40,
-     "url": "https://openalex.org/topics/T10090",
+     "url": "https://openalex.org/topics/T10371",
      "_rank": 74,
-     "_prev": 74
+     "_prev": 79
     },
     {
      "key": "T11025",
@@ -3730,7 +3730,27 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11025",
      "_rank": 75,
-     "_prev": 76
+     "_prev": 75
+    },
+    {
+     "key": "T10090",
+     "name": "ZnO doping and properties",
+     "field": {
+      "ja": "材料科学",
+      "en": "Materials Science",
+      "zh": "材料科学",
+      "ko": "재료과학",
+      "es": "Ciencia de materiales"
+     },
+     "a": 1614,
+     "b": 1485,
+     "growth": -8,
+     "diff": -129,
+     "jpShare": 3.03,
+     "jpGrowth": -40,
+     "url": "https://openalex.org/topics/T10090",
+     "_rank": 76,
+     "_prev": 74
     },
     {
      "key": "T10123",
@@ -3749,8 +3769,8 @@
      "jpShare": 7.37,
      "jpGrowth": -13.3,
      "url": "https://openalex.org/topics/T10123",
-     "_rank": 76,
-     "_prev": 73
+     "_rank": 77,
+     "_prev": 76
     },
     {
      "key": "T10373",
@@ -3762,55 +3782,15 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 1855,
-     "b": 1706,
+     "a": 1856,
+     "b": 1708,
      "growth": -8,
-     "diff": -149,
-     "jpShare": 3.99,
+     "diff": -148,
+     "jpShare": 3.98,
      "jpGrowth": -2.9,
      "url": "https://openalex.org/topics/T10373",
-     "_rank": 77,
-     "_prev": 88
-    },
-    {
-     "key": "T12394",
-     "name": "Insurance and Financial Risk Management",
-     "field": {
-      "ja": "経済・金融",
-      "en": "Economics, Econometrics and Finance",
-      "zh": "经济学、计量经济学与金融",
-      "ko": "경제·금융",
-      "es": "Economía y finanzas"
-     },
-     "a": 577,
-     "b": 531,
-     "growth": -8,
-     "diff": -46,
-     "jpShare": 1.69,
-     "jpGrowth": null,
-     "url": "https://openalex.org/topics/T12394",
      "_rank": 78,
-     "_prev": 81
-    },
-    {
-     "key": "T10371",
-     "name": "Immune Response and Inflammation",
-     "field": {
-      "ja": "免疫学・微生物学",
-      "en": "Immunology and Microbiology",
-      "zh": "免疫学与微生物学",
-      "ko": "면역학·미생물학",
-      "es": "Inmunología y microbiología"
-     },
-     "a": 505,
-     "b": 465,
-     "growth": -7.9,
-     "diff": -40,
-     "jpShare": 6.45,
-     "jpGrowth": -40,
-     "url": "https://openalex.org/topics/T10371",
-     "_rank": 79,
-     "_prev": 75
+     "_prev": 77
     },
     {
      "key": "T11177",
@@ -3829,8 +3809,8 @@
      "jpShare": 9.66,
      "jpGrowth": 8.1,
      "url": "https://openalex.org/topics/T11177",
-     "_rank": 80,
-     "_prev": 77
+     "_rank": 79,
+     "_prev": 80
     },
     {
      "key": "T11281",
@@ -3849,8 +3829,8 @@
      "jpShare": 4.37,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11281",
-     "_rank": 81,
-     "_prev": 83
+     "_rank": 80,
+     "_prev": 81
     },
     {
      "key": "T11694",
@@ -3869,8 +3849,28 @@
      "jpShare": 6.56,
      "jpGrowth": 17.1,
      "url": "https://openalex.org/topics/T11694",
+     "_rank": 81,
+     "_prev": 82
+    },
+    {
+     "key": "T12394",
+     "name": "Insurance and Financial Risk Management",
+     "field": {
+      "ja": "経済・金融",
+      "en": "Economics, Econometrics and Finance",
+      "zh": "经济学、计量经济学与金融",
+      "ko": "경제·금융",
+      "es": "Economía y finanzas"
+     },
+     "a": 576,
+     "b": 531,
+     "growth": -7.8,
+     "diff": -45,
+     "jpShare": 1.69,
+     "jpGrowth": null,
+     "url": "https://openalex.org/topics/T12394",
      "_rank": 82,
-     "_prev": 84
+     "_prev": 78
     },
     {
      "key": "T10947",
@@ -3890,47 +3890,7 @@
      "jpGrowth": -3.6,
      "url": "https://openalex.org/topics/T10947",
      "_rank": 83,
-     "_prev": 79
-    },
-    {
-     "key": "T14516",
-     "name": "English Language Learning and Teaching",
-     "field": {
-      "ja": "社会科学",
-      "en": "Social Sciences",
-      "zh": "社会科学",
-      "ko": "사회과학",
-      "es": "Ciencias sociales"
-     },
-     "a": 831,
-     "b": 768,
-     "growth": -7.6,
-     "diff": -63,
-     "jpShare": 1.17,
-     "jpGrowth": null,
-     "url": "https://openalex.org/topics/T14516",
-     "_rank": 84,
-     "_prev": 82
-    },
-    {
-     "key": "T10007",
-     "name": "Monetary Policy and Economic Impact",
-     "field": {
-      "ja": "経済・金融",
-      "en": "Economics, Econometrics and Finance",
-      "zh": "经济学、计量经济学与金融",
-      "ko": "경제·금융",
-      "es": "Economía y finanzas"
-     },
-     "a": 2385,
-     "b": 2209,
-     "growth": -7.4,
-     "diff": -176,
-     "jpShare": 1.77,
-     "jpGrowth": -11.4,
-     "url": "https://openalex.org/topics/T10007",
-     "_rank": 85,
-     "_prev": 86
+     "_prev": 83
     },
     {
      "key": "T11081",
@@ -3943,34 +3903,74 @@
       "es": "Ingeniería"
      },
      "a": 847,
-     "b": 784,
-     "growth": -7.4,
-     "diff": -63,
+     "b": 783,
+     "growth": -7.6,
+     "diff": -64,
      "jpShare": 2.81,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11081",
-     "_rank": 86,
-     "_prev": 80
+     "_rank": 84,
+     "_prev": 86
     },
     {
-     "key": "T11945",
-     "name": "Heat Transfer Mechanisms",
+     "key": "T14516",
+     "name": "English Language Learning and Teaching",
      "field": {
-      "ja": "工学",
-      "en": "Engineering",
-      "zh": "工程学",
-      "ko": "공학",
-      "es": "Ingeniería"
+      "ja": "社会科学",
+      "en": "Social Sciences",
+      "zh": "社会科学",
+      "ko": "사회과학",
+      "es": "Ciencias sociales"
      },
-     "a": 827,
-     "b": 766,
-     "growth": -7.4,
-     "diff": -61,
-     "jpShare": 1.83,
+     "a": 830,
+     "b": 768,
+     "growth": -7.5,
+     "diff": -62,
+     "jpShare": 1.17,
      "jpGrowth": null,
-     "url": "https://openalex.org/topics/T11945",
+     "url": "https://openalex.org/topics/T14516",
+     "_rank": 85,
+     "_prev": 84
+    },
+    {
+     "key": "T11929",
+     "name": "Cerebral Venous Sinus Thrombosis",
+     "field": {
+      "ja": "医学",
+      "en": "Medicine",
+      "zh": "医学",
+      "ko": "의학",
+      "es": "Medicina"
+     },
+     "a": 689,
+     "b": 638,
+     "growth": -7.4,
+     "diff": -51,
+     "jpShare": 2.51,
+     "jpGrowth": null,
+     "url": "https://openalex.org/topics/T11929",
+     "_rank": 86,
+     "_prev": 90
+    },
+    {
+     "key": "T10007",
+     "name": "Monetary Policy and Economic Impact",
+     "field": {
+      "ja": "経済・金融",
+      "en": "Economics, Econometrics and Finance",
+      "zh": "经济学、计量经济学与金融",
+      "ko": "경제·금융",
+      "es": "Economía y finanzas"
+     },
+     "a": 2383,
+     "b": 2208,
+     "growth": -7.3,
+     "diff": -175,
+     "jpShare": 1.77,
+     "jpGrowth": -11.4,
+     "url": "https://openalex.org/topics/T10007",
      "_rank": 87,
-     "_prev": 66
+     "_prev": 85
     },
     {
      "key": "T10885",
@@ -3990,7 +3990,27 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10885",
      "_rank": 88,
-     "_prev": 85
+     "_prev": 88
+    },
+    {
+     "key": "T11945",
+     "name": "Heat Transfer Mechanisms",
+     "field": {
+      "ja": "工学",
+      "en": "Engineering",
+      "zh": "工程学",
+      "ko": "공학",
+      "es": "Ingeniería"
+     },
+     "a": 827,
+     "b": 767,
+     "growth": -7.3,
+     "diff": -60,
+     "jpShare": 1.83,
+     "jpGrowth": null,
+     "url": "https://openalex.org/topics/T11945",
+     "_rank": 89,
+     "_prev": 87
     },
     {
      "key": "T10860",
@@ -4009,88 +4029,8 @@
      "jpShare": 7.13,
      "jpGrowth": 1.9,
      "url": "https://openalex.org/topics/T10860",
-     "_rank": 89,
-     "_prev": 89
-    },
-    {
-     "key": "T11929",
-     "name": "Cerebral Venous Sinus Thrombosis",
-     "field": {
-      "ja": "医学",
-      "en": "Medicine",
-      "zh": "医学",
-      "ko": "의학",
-      "es": "Medicina"
-     },
-     "a": 688,
-     "b": 639,
-     "growth": -7.1,
-     "diff": -49,
-     "jpShare": 2.5,
-     "jpGrowth": null,
-     "url": "https://openalex.org/topics/T11929",
      "_rank": 90,
-     "_prev": 87
-    },
-    {
-     "key": "T10074",
-     "name": "Carbon Nanotubes in Composites",
-     "field": {
-      "ja": "材料科学",
-      "en": "Materials Science",
-      "zh": "材料科学",
-      "ko": "재료과학",
-      "es": "Ciencia de materiales"
-     },
-     "a": 946,
-     "b": 882,
-     "growth": -6.8,
-     "diff": -64,
-     "jpShare": 7.71,
-     "jpGrowth": 23.6,
-     "url": "https://openalex.org/topics/T10074",
-     "_rank": 91,
-     "_prev": 91
-    },
-    {
-     "key": "T10610",
-     "name": "Advanced Cellulose Research Studies",
-     "field": {
-      "ja": "材料科学",
-      "en": "Materials Science",
-      "zh": "材料科学",
-      "ko": "재료과학",
-      "es": "Ciencia de materiales"
-     },
-     "a": 2248,
-     "b": 2095,
-     "growth": -6.8,
-     "diff": -153,
-     "jpShare": 6.49,
-     "jpGrowth": 1.5,
-     "url": "https://openalex.org/topics/T10610",
-     "_rank": 92,
-     "_prev": 97
-    },
-    {
-     "key": "T10632",
-     "name": "Housing Market and Economics",
-     "field": {
-      "ja": "経済・金融",
-      "en": "Economics, Econometrics and Finance",
-      "zh": "经济学、计量经济学与金融",
-      "ko": "경제·금융",
-      "es": "Economía y finanzas"
-     },
-     "a": 1495,
-     "b": 1394,
-     "growth": -6.8,
-     "diff": -101,
-     "jpShare": 1.58,
-     "jpGrowth": null,
-     "url": "https://openalex.org/topics/T10632",
-     "_rank": 93,
-     "_prev": 90
+     "_prev": 89
     },
     {
      "key": "T10833",
@@ -4102,15 +4042,35 @@
       "ko": "사회과학",
       "es": "Ciencias sociales"
      },
-     "a": 3132,
+     "a": 3137,
      "b": 2918,
-     "growth": -6.8,
-     "diff": -214,
+     "growth": -7,
+     "diff": -219,
      "jpShare": 1.71,
      "jpGrowth": -18,
      "url": "https://openalex.org/topics/T10833",
-     "_rank": 94,
-     "_prev": 95
+     "_rank": 91,
+     "_prev": 94
+    },
+    {
+     "key": "T10610",
+     "name": "Advanced Cellulose Research Studies",
+     "field": {
+      "ja": "材料科学",
+      "en": "Materials Science",
+      "zh": "材料科学",
+      "ko": "재료과학",
+      "es": "Ciencia de materiales"
+     },
+     "a": 2247,
+     "b": 2095,
+     "growth": -6.8,
+     "diff": -152,
+     "jpShare": 6.49,
+     "jpGrowth": 1.5,
+     "url": "https://openalex.org/topics/T10610",
+     "_rank": 92,
+     "_prev": 92
     },
     {
      "key": "T11254",
@@ -4123,14 +4083,54 @@
       "es": "Ingeniería"
      },
      "a": 1156,
-     "b": 1077,
-     "growth": -6.8,
-     "diff": -79,
+     "b": 1078,
+     "growth": -6.7,
+     "diff": -78,
      "jpShare": 2.41,
      "jpGrowth": -31.6,
      "url": "https://openalex.org/topics/T11254",
+     "_rank": 93,
+     "_prev": 95
+    },
+    {
+     "key": "T10632",
+     "name": "Housing Market and Economics",
+     "field": {
+      "ja": "経済・金融",
+      "en": "Economics, Econometrics and Finance",
+      "zh": "经济学、计量经济学与金融",
+      "ko": "경제·금융",
+      "es": "Economía y finanzas"
+     },
+     "a": 1492,
+     "b": 1393,
+     "growth": -6.6,
+     "diff": -99,
+     "jpShare": 1.58,
+     "jpGrowth": null,
+     "url": "https://openalex.org/topics/T10632",
+     "_rank": 94,
+     "_prev": 93
+    },
+    {
+     "key": "T10074",
+     "name": "Carbon Nanotubes in Composites",
+     "field": {
+      "ja": "材料科学",
+      "en": "Materials Science",
+      "zh": "材料科学",
+      "ko": "재료과학",
+      "es": "Ciencia de materiales"
+     },
+     "a": 944,
+     "b": 883,
+     "growth": -6.5,
+     "diff": -61,
+     "jpShare": 7.7,
+     "jpGrowth": 23.6,
+     "url": "https://openalex.org/topics/T10074",
      "_rank": 95,
-     "_prev": 99
+     "_prev": 91
     },
     {
      "key": "T10148",
@@ -4142,15 +4142,15 @@
       "ko": "공학",
       "es": "Ingeniería"
      },
-     "a": 765,
+     "a": 764,
      "b": 714,
-     "growth": -6.7,
-     "diff": -51,
+     "growth": -6.5,
+     "diff": -50,
      "jpShare": 3.08,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10148",
      "_rank": 96,
-     "_prev": 92
+     "_prev": 96
     },
     {
      "key": "T11870",
@@ -4163,14 +4163,14 @@
       "es": "Ingeniería"
      },
      "a": 583,
-     "b": 544,
-     "growth": -6.7,
-     "diff": -39,
+     "b": 545,
+     "growth": -6.5,
+     "diff": -38,
      "jpShare": 4.04,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11870",
      "_rank": 97,
-     "_prev": null
+     "_prev": 97
     },
     {
      "key": "T13842",
@@ -4190,7 +4190,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13842",
      "_rank": 98,
-     "_prev": null
+     "_prev": 98
     },
     {
      "key": "T10835",
@@ -4210,27 +4210,27 @@
      "jpGrowth": -5.1,
      "url": "https://openalex.org/topics/T10835",
      "_rank": 99,
-     "_prev": null
+     "_prev": 99
     },
     {
-     "key": "T12940",
-     "name": "Structural Engineering and Materials Analysis",
+     "key": "T11545",
+     "name": "Advanced Banach Space Theory",
      "field": {
-      "ja": "工学",
-      "en": "Engineering",
-      "zh": "工程学",
-      "ko": "공학",
-      "es": "Ingeniería"
+      "ja": "数学",
+      "en": "Mathematics",
+      "zh": "数学",
+      "ko": "수학",
+      "es": "Matemáticas"
      },
-     "a": 809,
-     "b": 760,
-     "growth": -6.1,
-     "diff": -49,
-     "jpShare": 2.76,
+     "a": 739,
+     "b": 692,
+     "growth": -6.4,
+     "diff": -47,
+     "jpShare": 2.31,
      "jpGrowth": null,
-     "url": "https://openalex.org/topics/T12940",
+     "url": "https://openalex.org/topics/T11545",
      "_rank": 100,
-     "_prev": 100
+     "_prev": null
     }
    ],
    "sort": {
@@ -4329,15 +4329,15 @@
       "ko": "경영·회계",
       "es": "Negocios, gestión y contabilidad"
      },
-     "a": 872,
+     "a": 874,
      "b": 1026,
-     "growth": 17.7,
-     "diff": 154,
+     "growth": 17.4,
+     "diff": 152,
      "jpShare": 0,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11891",
      "_rank": 1,
-     "_prev": 2
+     "_prev": 1
     },
     {
      "key": "T13346",
@@ -4349,15 +4349,15 @@
       "ko": "경제·금융",
       "es": "Economía y finanzas"
      },
-     "a": 667,
-     "b": 952,
-     "growth": 42.7,
-     "diff": 285,
+     "a": 668,
+     "b": 948,
+     "growth": 41.9,
+     "diff": 280,
      "jpShare": 0,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13346",
      "_rank": 2,
-     "_prev": 4
+     "_prev": 2
     },
     {
      "key": "T13442",
@@ -4377,7 +4377,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13442",
      "_rank": 3,
-     "_prev": 5
+     "_prev": 3
     },
     {
      "key": "T12338",
@@ -4389,15 +4389,15 @@
       "ko": "사회과학",
       "es": "Ciencias sociales"
      },
-     "a": 711,
-     "b": 898,
-     "growth": 26.3,
-     "diff": 187,
+     "a": 713,
+     "b": 899,
+     "growth": 26.1,
+     "diff": 186,
      "jpShare": 0.11,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12338",
      "_rank": 4,
-     "_prev": 7
+     "_prev": 4
     },
     {
      "key": "T12952",
@@ -4409,15 +4409,15 @@
       "ko": "사회과학",
       "es": "Ciencias sociales"
      },
-     "a": 651,
+     "a": 650,
      "b": 795,
-     "growth": 22.1,
-     "diff": 144,
+     "growth": 22.3,
+     "diff": 145,
      "jpShare": 0.13,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12952",
      "_rank": 5,
-     "_prev": 3
+     "_prev": 5
     },
     {
      "key": "T11284",
@@ -4429,15 +4429,15 @@
       "ko": "에너지",
       "es": "Energía"
      },
-     "a": 1285,
-     "b": 1622,
-     "growth": 26.2,
-     "diff": 337,
+     "a": 1288,
+     "b": 1624,
+     "growth": 26.1,
+     "diff": 336,
      "jpShare": 0.18,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11284",
      "_rank": 6,
-     "_prev": 8
+     "_prev": 6
     },
     {
      "key": "T12885",
@@ -4449,15 +4449,15 @@
       "ko": "경영·회계",
       "es": "Negocios, gestión y contabilidad"
      },
-     "a": 604,
-     "b": 759,
-     "growth": 25.7,
-     "diff": 155,
+     "a": 605,
+     "b": 757,
+     "growth": 25.1,
+     "diff": 152,
      "jpShare": 0.26,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12885",
      "_rank": 7,
-     "_prev": 9
+     "_prev": 7
     },
     {
      "key": "T13291",
@@ -4469,15 +4469,15 @@
       "ko": "사회과학",
       "es": "Ciencias sociales"
      },
-     "a": 563,
-     "b": 665,
-     "growth": 18.1,
-     "diff": 102,
+     "a": 557,
+     "b": 666,
+     "growth": 19.6,
+     "diff": 109,
      "jpShare": 0.3,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13291",
      "_rank": 8,
-     "_prev": 10
+     "_prev": 8
     },
     {
      "key": "T11433",
@@ -4489,15 +4489,15 @@
       "ko": "심리학",
       "es": "Psicología"
      },
-     "a": 514,
-     "b": 635,
-     "growth": 23.5,
+     "a": 513,
+     "b": 634,
+     "growth": 23.6,
      "diff": 121,
-     "jpShare": 0.31,
+     "jpShare": 0.32,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11433",
      "_rank": 9,
-     "_prev": 11
+     "_prev": 9
     },
     {
      "key": "T14260",
@@ -4509,15 +4509,15 @@
       "ko": "의사결정과학",
       "es": "Ciencias de la decisión"
      },
-     "a": 595,
-     "b": 866,
+     "a": 594,
+     "b": 864,
      "growth": 45.5,
-     "diff": 271,
+     "diff": 270,
      "jpShare": 0.35,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14260",
      "_rank": 10,
-     "_prev": 12
+     "_prev": 10
     },
     {
      "key": "T13812",
@@ -4529,15 +4529,15 @@
       "ko": "경영·회계",
       "es": "Negocios, gestión y contabilidad"
      },
-     "a": 914,
+     "a": 911,
      "b": 1311,
-     "growth": 43.4,
-     "diff": 397,
+     "growth": 43.9,
+     "diff": 400,
      "jpShare": 0.38,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13812",
      "_rank": 11,
-     "_prev": 14
+     "_prev": 11
     },
     {
      "key": "T10589",
@@ -4549,15 +4549,15 @@
       "ko": "사회과학",
       "es": "Ciencias sociales"
      },
-     "a": 1306,
-     "b": 1544,
+     "a": 1307,
+     "b": 1545,
      "growth": 18.2,
      "diff": 238,
      "jpShare": 0.39,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10589",
      "_rank": 12,
-     "_prev": 15
+     "_prev": 12
     },
     {
      "key": "T12302",
@@ -4577,7 +4577,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12302",
      "_rank": 13,
-     "_prev": 17
+     "_prev": 13
     },
     {
      "key": "T14414",
@@ -4589,15 +4589,15 @@
       "ko": "사회과학",
       "es": "Ciencias sociales"
      },
-     "a": 3347,
-     "b": 5507,
-     "growth": 64.5,
-     "diff": 2160,
+     "a": 3348,
+     "b": 5505,
+     "growth": 64.4,
+     "diff": 2157,
      "jpShare": 0.45,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T14414",
      "_rank": 14,
-     "_prev": 18
+     "_prev": 14
     },
     {
      "key": "T10734",
@@ -4609,15 +4609,15 @@
       "ko": "컴퓨터과학",
       "es": "Informática"
      },
-     "a": 1437,
-     "b": 1689,
-     "growth": 17.5,
-     "diff": 252,
+     "a": 1440,
+     "b": 1687,
+     "growth": 17.2,
+     "diff": 247,
      "jpShare": 0.47,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10734",
      "_rank": 15,
-     "_prev": 20
+     "_prev": 15
     },
     {
      "key": "T12501",
@@ -4630,14 +4630,14 @@
       "es": "Ciencias sociales"
      },
      "a": 597,
-     "b": 851,
-     "growth": 42.5,
-     "diff": 254,
+     "b": 853,
+     "growth": 42.9,
+     "diff": 256,
      "jpShare": 0.47,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12501",
      "_rank": 16,
-     "_prev": 21
+     "_prev": 16
     },
     {
      "key": "T11397",
@@ -4649,15 +4649,15 @@
       "ko": "사회과학",
       "es": "Ciencias sociales"
      },
-     "a": 883,
-     "b": 1043,
-     "growth": 18.1,
-     "diff": 160,
+     "a": 880,
+     "b": 1044,
+     "growth": 18.6,
+     "diff": 164,
      "jpShare": 0.48,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11397",
      "_rank": 17,
-     "_prev": 23
+     "_prev": 17
     },
     {
      "key": "T11652",
@@ -4669,15 +4669,15 @@
       "ko": "컴퓨터과학",
       "es": "Informática"
      },
-     "a": 1015,
-     "b": 1240,
-     "growth": 22.2,
-     "diff": 225,
+     "a": 1016,
+     "b": 1238,
+     "growth": 21.9,
+     "diff": 222,
      "jpShare": 0.48,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11652",
      "_rank": 18,
-     "_prev": 24
+     "_prev": 18
     },
     {
      "key": "T10987",
@@ -4690,14 +4690,14 @@
       "es": "Economía y finanzas"
      },
      "a": 1197,
-     "b": 1441,
-     "growth": 20.4,
-     "diff": 244,
+     "b": 1442,
+     "growth": 20.5,
+     "diff": 245,
      "jpShare": 0.49,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10987",
      "_rank": 19,
-     "_prev": 22
+     "_prev": 19
     },
     {
      "key": "T12102",
@@ -4717,7 +4717,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12102",
      "_rank": 20,
-     "_prev": 25
+     "_prev": 20
     },
     {
      "key": "T11777",
@@ -4737,7 +4737,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11777",
      "_rank": 21,
-     "_prev": 16
+     "_prev": 21
     },
     {
      "key": "T12647",
@@ -4750,14 +4750,14 @@
       "es": "Medicina"
      },
      "a": 1598,
-     "b": 2246,
-     "growth": 40.6,
-     "diff": 648,
+     "b": 2248,
+     "growth": 40.7,
+     "diff": 650,
      "jpShare": 0.53,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12647",
      "_rank": 22,
-     "_prev": 13
+     "_prev": 22
     },
     {
      "key": "T10953",
@@ -4769,15 +4769,15 @@
       "ko": "사회과학",
       "es": "Ciencias sociales"
      },
-     "a": 1016,
-     "b": 1290,
-     "growth": 27,
-     "diff": 274,
+     "a": 1018,
+     "b": 1287,
+     "growth": 26.4,
+     "diff": 269,
      "jpShare": 0.54,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10953",
      "_rank": 23,
-     "_prev": 27
+     "_prev": 23
     },
     {
      "key": "T12958",
@@ -4789,15 +4789,15 @@
       "ko": "경영·회계",
       "es": "Negocios, gestión y contabilidad"
      },
-     "a": 1518,
-     "b": 1792,
+     "a": 1517,
+     "b": 1791,
      "growth": 18.1,
      "diff": 274,
      "jpShare": 0.56,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12958",
      "_rank": 24,
-     "_prev": 28
+     "_prev": 24
     },
     {
      "key": "T13364",
@@ -4817,27 +4817,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13364",
      "_rank": 25,
-     "_prev": 29
-    },
-    {
-     "key": "T10880",
-     "name": "Environmental Sustainability in Business",
-     "field": {
-      "ja": "経営・会計",
-      "en": "Business, Management and Accounting",
-      "zh": "商业、管理与会计",
-      "ko": "경영·회계",
-      "es": "Negocios, gestión y contabilidad"
-     },
-     "a": 3382,
-     "b": 4217,
-     "growth": 24.7,
-     "diff": 835,
-     "jpShare": 0.57,
-     "jpGrowth": null,
-     "url": "https://openalex.org/topics/T10880",
-     "_rank": 26,
-     "_prev": 30
+     "_prev": 25
     },
     {
      "key": "T10609",
@@ -4849,15 +4829,35 @@
       "ko": "경영·회계",
       "es": "Negocios, gestión y contabilidad"
      },
-     "a": 3405,
-     "b": 4008,
-     "growth": 17.7,
-     "diff": 603,
-     "jpShare": 0.6,
+     "a": 3407,
+     "b": 4000,
+     "growth": 17.4,
+     "diff": 593,
+     "jpShare": 0.57,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10609",
+     "_rank": 26,
+     "_prev": 27
+    },
+    {
+     "key": "T10880",
+     "name": "Environmental Sustainability in Business",
+     "field": {
+      "ja": "経営・会計",
+      "en": "Business, Management and Accounting",
+      "zh": "商业、管理与会计",
+      "ko": "경영·회계",
+      "es": "Negocios, gestión y contabilidad"
+     },
+     "a": 3381,
+     "b": 4219,
+     "growth": 24.8,
+     "diff": 838,
+     "jpShare": 0.57,
+     "jpGrowth": null,
+     "url": "https://openalex.org/topics/T10880",
      "_rank": 27,
-     "_prev": 31
+     "_prev": 26
     },
     {
      "key": "T11864",
@@ -4869,15 +4869,15 @@
       "ko": "경영·회계",
       "es": "Negocios, gestión y contabilidad"
      },
-     "a": 1040,
-     "b": 1333,
-     "growth": 28.2,
+     "a": 1041,
+     "b": 1334,
+     "growth": 28.1,
      "diff": 293,
      "jpShare": 0.6,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11864",
      "_rank": 28,
-     "_prev": 32
+     "_prev": 28
     },
     {
      "key": "T12127",
@@ -4889,15 +4889,15 @@
       "ko": "컴퓨터과학",
       "es": "Informática"
      },
-     "a": 569,
-     "b": 1164,
-     "growth": 104.6,
-     "diff": 595,
-     "jpShare": 0.6,
+     "a": 571,
+     "b": 1157,
+     "growth": 102.6,
+     "diff": 586,
+     "jpShare": 0.61,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12127",
      "_rank": 29,
-     "_prev": 26
+     "_prev": 29
     },
     {
      "key": "T10220",
@@ -4909,15 +4909,15 @@
       "ko": "공학",
       "es": "Ingeniería"
      },
-     "a": 4960,
-     "b": 5931,
+     "a": 4956,
+     "b": 5929,
      "growth": 19.6,
-     "diff": 971,
+     "diff": 973,
      "jpShare": 0.62,
      "jpGrowth": 19.4,
      "url": "https://openalex.org/topics/T10220",
      "_rank": 30,
-     "_prev": 33
+     "_prev": 30
     },
     {
      "key": "T11380",
@@ -4929,15 +4929,15 @@
       "ko": "사회과학",
       "es": "Ciencias sociales"
      },
-     "a": 961,
-     "b": 1128,
-     "growth": 17.4,
-     "diff": 167,
+     "a": 960,
+     "b": 1133,
+     "growth": 18,
+     "diff": 173,
      "jpShare": 0.62,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11380",
      "_rank": 31,
-     "_prev": 34
+     "_prev": 31
     },
     {
      "key": "T10115",
@@ -4949,15 +4949,15 @@
       "ko": "경영·회계",
       "es": "Negocios, gestión y contabilidad"
      },
-     "a": 4424,
+     "a": 4422,
      "b": 5373,
      "growth": 21.5,
-     "diff": 949,
+     "diff": 951,
      "jpShare": 0.65,
      "jpGrowth": -5.4,
      "url": "https://openalex.org/topics/T10115",
      "_rank": 32,
-     "_prev": 36
+     "_prev": 32
     },
     {
      "key": "T10400",
@@ -4969,15 +4969,15 @@
       "ko": "컴퓨터과학",
       "es": "Informática"
      },
-     "a": 4046,
-     "b": 5285,
-     "growth": 30.6,
-     "diff": 1239,
+     "a": 4029,
+     "b": 5274,
+     "growth": 30.9,
+     "diff": 1245,
      "jpShare": 0.72,
      "jpGrowth": 2.7,
      "url": "https://openalex.org/topics/T10400",
      "_rank": 33,
-     "_prev": 37
+     "_prev": 33
     },
     {
      "key": "T10101",
@@ -4989,15 +4989,15 @@
       "ko": "컴퓨터과학",
       "es": "Informática"
      },
-     "a": 2089,
-     "b": 2539,
-     "growth": 21.5,
+     "a": 2081,
+     "b": 2531,
+     "growth": 21.6,
      "diff": 450,
      "jpShare": 0.75,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10101",
      "_rank": 34,
-     "_prev": 35
+     "_prev": 34
     },
     {
      "key": "T10554",
@@ -5009,15 +5009,15 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 1659,
-     "b": 1981,
-     "growth": 19.4,
-     "diff": 322,
+     "a": 1660,
+     "b": 1985,
+     "growth": 19.6,
+     "diff": 325,
      "jpShare": 0.76,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10554",
      "_rank": 35,
-     "_prev": 40
+     "_prev": 35
     },
     {
      "key": "T10509",
@@ -5029,15 +5029,15 @@
       "ko": "사회과학",
       "es": "Ciencias sociales"
      },
-     "a": 1285,
-     "b": 1564,
-     "growth": 21.7,
-     "diff": 279,
+     "a": 1281,
+     "b": 1562,
+     "growth": 21.9,
+     "diff": 281,
      "jpShare": 0.77,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10509",
      "_rank": 36,
-     "_prev": 41
+     "_prev": 36
     },
     {
      "key": "T12128",
@@ -5049,15 +5049,15 @@
       "ko": "경영·회계",
       "es": "Negocios, gestión y contabilidad"
      },
-     "a": 1263,
+     "a": 1262,
      "b": 1952,
-     "growth": 54.6,
-     "diff": 689,
+     "growth": 54.7,
+     "diff": 690,
      "jpShare": 0.77,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12128",
      "_rank": 37,
-     "_prev": 42
+     "_prev": 37
     },
     {
      "key": "T11773",
@@ -5069,15 +5069,15 @@
       "ko": "의사결정과학",
       "es": "Ciencias de la decisión"
      },
-     "a": 666,
-     "b": 799,
-     "growth": 20,
+     "a": 669,
+     "b": 802,
+     "growth": 19.9,
      "diff": 133,
-     "jpShare": 0.88,
+     "jpShare": 0.87,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11773",
      "_rank": 38,
-     "_prev": 45
+     "_prev": 38
     },
     {
      "key": "T11095",
@@ -5089,15 +5089,15 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 1194,
-     "b": 1467,
-     "growth": 22.9,
-     "diff": 273,
+     "a": 1195,
+     "b": 1466,
+     "growth": 22.7,
+     "diff": 271,
      "jpShare": 0.89,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11095",
      "_rank": 39,
-     "_prev": 46
+     "_prev": 39
     },
     {
      "key": "T11644",
@@ -5109,15 +5109,15 @@
       "ko": "컴퓨터과학",
       "es": "Informática"
      },
-     "a": 852,
-     "b": 1012,
+     "a": 853,
+     "b": 1013,
      "growth": 18.8,
      "diff": 160,
      "jpShare": 0.89,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11644",
      "_rank": 40,
-     "_prev": 43
+     "_prev": 40
     },
     {
      "key": "T12492",
@@ -5130,14 +5130,14 @@
       "es": "Medicina"
      },
      "a": 535,
-     "b": 667,
-     "growth": 24.7,
-     "diff": 132,
+     "b": 668,
+     "growth": 24.9,
+     "diff": 133,
      "jpShare": 0.9,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12492",
      "_rank": 41,
-     "_prev": 39
+     "_prev": 41
     },
     {
      "key": "T10082",
@@ -5149,15 +5149,15 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 3368,
+     "a": 3366,
      "b": 3976,
      "growth": 18.1,
-     "diff": 608,
+     "diff": 610,
      "jpShare": 0.91,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10082",
      "_rank": 42,
-     "_prev": 47
+     "_prev": 42
     },
     {
      "key": "T13772",
@@ -5169,15 +5169,15 @@
       "ko": "공학",
       "es": "Ingeniería"
      },
-     "a": 1265,
-     "b": 1608,
-     "growth": 27.1,
-     "diff": 343,
+     "a": 1266,
+     "b": 1607,
+     "growth": 26.9,
+     "diff": 341,
      "jpShare": 0.93,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T13772",
      "_rank": 43,
-     "_prev": 50
+     "_prev": 43
     },
     {
      "key": "T11488",
@@ -5190,14 +5190,14 @@
       "es": "Ciencias sociales"
      },
      "a": 993,
-     "b": 1172,
-     "growth": 18,
-     "diff": 179,
+     "b": 1171,
+     "growth": 17.9,
+     "diff": 178,
      "jpShare": 0.94,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11488",
      "_rank": 44,
-     "_prev": 48
+     "_prev": 44
     },
     {
      "key": "T12702",
@@ -5209,15 +5209,15 @@
       "ko": "컴퓨터과학",
       "es": "Informática"
      },
-     "a": 1173,
-     "b": 1378,
-     "growth": 17.5,
-     "diff": 205,
+     "a": 1169,
+     "b": 1377,
+     "growth": 17.8,
+     "diff": 208,
      "jpShare": 0.94,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12702",
      "_rank": 45,
-     "_prev": 49
+     "_prev": 45
     },
     {
      "key": "T11524",
@@ -5237,7 +5237,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11524",
      "_rank": 46,
-     "_prev": 51
+     "_prev": 46
     },
     {
      "key": "T11121",
@@ -5249,15 +5249,15 @@
       "ko": "사회과학",
       "es": "Ciencias sociales"
      },
-     "a": 751,
-     "b": 931,
+     "a": 750,
+     "b": 930,
      "growth": 24,
      "diff": 180,
      "jpShare": 0.97,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11121",
      "_rank": 47,
-     "_prev": 58
+     "_prev": 47
     },
     {
      "key": "T10209",
@@ -5269,15 +5269,15 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 1401,
-     "b": 1673,
-     "growth": 19.4,
-     "diff": 272,
+     "a": 1400,
+     "b": 1674,
+     "growth": 19.6,
+     "diff": 274,
      "jpShare": 1.02,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10209",
      "_rank": 48,
-     "_prev": 54
+     "_prev": 48
     },
     {
      "key": "T10317",
@@ -5297,7 +5297,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10317",
      "_rank": 49,
-     "_prev": 55
+     "_prev": 49
     },
     {
      "key": "T10663",
@@ -5309,15 +5309,15 @@
       "ko": "공학",
       "es": "Ingeniería"
      },
-     "a": 4074,
+     "a": 4073,
      "b": 5150,
      "growth": 26.4,
-     "diff": 1076,
+     "diff": 1077,
      "jpShare": 1.03,
      "jpGrowth": 32.5,
      "url": "https://openalex.org/topics/T10663",
      "_rank": 50,
-     "_prev": 53
+     "_prev": 50
     },
     {
      "key": "T12553",
@@ -5329,15 +5329,15 @@
       "ko": "심리학",
       "es": "Psicología"
      },
-     "a": 666,
-     "b": 848,
+     "a": 667,
+     "b": 849,
      "growth": 27.3,
      "diff": 182,
      "jpShare": 1.06,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12553",
      "_rank": 51,
-     "_prev": 56
+     "_prev": 51
     },
     {
      "key": "T10809",
@@ -5349,15 +5349,15 @@
       "ko": "사회과학",
       "es": "Ciencias sociales"
      },
-     "a": 1021,
-     "b": 1195,
-     "growth": 17,
+     "a": 1020,
+     "b": 1194,
+     "growth": 17.1,
      "diff": 174,
      "jpShare": 1.09,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10809",
      "_rank": 52,
-     "_prev": 59
+     "_prev": 52
     },
     {
      "key": "T11273",
@@ -5370,14 +5370,14 @@
       "es": "Informática"
      },
      "a": 1546,
-     "b": 1820,
-     "growth": 17.7,
-     "diff": 274,
+     "b": 1822,
+     "growth": 17.9,
+     "diff": 276,
      "jpShare": 1.1,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11273",
      "_rank": 53,
-     "_prev": 60
+     "_prev": 53
     },
     {
      "key": "T10636",
@@ -5389,15 +5389,15 @@
       "ko": "심리학",
       "es": "Psicología"
      },
-     "a": 586,
-     "b": 720,
-     "growth": 22.9,
-     "diff": 134,
+     "a": 589,
+     "b": 719,
+     "growth": 22.1,
+     "diff": 130,
      "jpShare": 1.11,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10636",
      "_rank": 54,
-     "_prev": null
+     "_prev": 54
     },
     {
      "key": "T11325",
@@ -5417,7 +5417,7 @@
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11325",
      "_rank": 55,
-     "_prev": null
+     "_prev": 55
     },
     {
      "key": "T10968",
@@ -5430,34 +5430,14 @@
       "es": "Matemáticas"
      },
      "a": 1583,
-     "b": 1869,
-     "growth": 18.1,
-     "diff": 286,
+     "b": 1868,
+     "growth": 18,
+     "diff": 285,
      "jpShare": 1.12,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T10968",
      "_rank": 56,
-     "_prev": 57
-    },
-    {
-     "key": "T13904",
-     "name": "Artificial Intelligence Applications",
-     "field": {
-      "ja": "計算機科学",
-      "en": "Computer Science",
-      "zh": "计算机科学",
-      "ko": "컴퓨터과학",
-      "es": "Informática"
-     },
-     "a": 1141,
-     "b": 1410,
-     "growth": 23.6,
-     "diff": 269,
-     "jpShare": 1.13,
-     "jpGrowth": null,
-     "url": "https://openalex.org/topics/T13904",
-     "_rank": 57,
-     "_prev": null
+     "_prev": 56
     },
     {
      "key": "T11405",
@@ -5476,8 +5456,28 @@
      "jpShare": 1.14,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T11405",
+     "_rank": 57,
+     "_prev": 58
+    },
+    {
+     "key": "T13904",
+     "name": "Artificial Intelligence Applications",
+     "field": {
+      "ja": "計算機科学",
+      "en": "Computer Science",
+      "zh": "计算机科学",
+      "ko": "컴퓨터과학",
+      "es": "Informática"
+     },
+     "a": 1143,
+     "b": 1409,
+     "growth": 23.3,
+     "diff": 266,
+     "jpShare": 1.14,
+     "jpGrowth": null,
+     "url": "https://openalex.org/topics/T13904",
      "_rank": 58,
-     "_prev": null
+     "_prev": 57
     },
     {
      "key": "T12357",
@@ -5490,14 +5490,14 @@
       "es": "Informática"
      },
      "a": 852,
-     "b": 1036,
-     "growth": 21.6,
-     "diff": 184,
+     "b": 1037,
+     "growth": 21.7,
+     "diff": 185,
      "jpShare": 1.16,
      "jpGrowth": null,
      "url": "https://openalex.org/topics/T12357",
      "_rank": 59,
-     "_prev": null
+     "_prev": 59
     },
     {
      "key": "T11052",
@@ -5509,15 +5509,15 @@
       "ko": "공학",
       "es": "Ingeniería"
      },
-     "a": 1778,
-     "b": 2208,
+     "a": 1777,
+     "b": 2207,
      "growth": 24.2,
      "diff": 430,
      "jpShare": 1.18,
      "jpGrowth": -18.7,
      "url": "https://openalex.org/topics/T11052",
      "_rank": 60,
-     "_prev": null
+     "_prev": 60
     }
    ],
    "minRows": 3,
@@ -5657,7 +5657,7 @@
      "jpGrowth": 34.3,
      "url": "https://openalex.org/topics/T11733",
      "_rank": 2,
-     "_prev": 3
+     "_prev": 2
     },
     {
      "key": "T11358",
@@ -5669,15 +5669,15 @@
       "ko": "보건의료",
       "es": "Profesiones sanitarias"
      },
-     "a": 1048,
-     "b": 1167,
-     "growth": 11.4,
+     "a": 1049,
+     "b": 1168,
+     "growth": 11.3,
      "diff": 119,
-     "jpShare": 17.4,
+     "jpShare": 17.38,
      "jpGrowth": 16.7,
      "url": "https://openalex.org/topics/T11358",
      "_rank": 3,
-     "_prev": 4
+     "_prev": 3
     },
     {
      "key": "T11576",
@@ -5697,7 +5697,7 @@
      "jpGrowth": -15.1,
      "url": "https://openalex.org/topics/T11576",
      "_rank": 4,
-     "_prev": 2
+     "_prev": 4
     },
     {
      "key": "T10518",
@@ -5710,9 +5710,9 @@
       "es": "Medicina"
      },
      "a": 2427,
-     "b": 2493,
+     "b": 2492,
      "growth": 2.7,
-     "diff": 66,
+     "diff": 65,
      "jpShare": 17.13,
      "jpGrowth": 14.2,
      "url": "https://openalex.org/topics/T10518",
@@ -5750,10 +5750,10 @@
       "es": "Medicina"
      },
      "a": 1379,
-     "b": 1546,
-     "growth": 12.1,
-     "diff": 167,
-     "jpShare": 16.43,
+     "b": 1547,
+     "growth": 12.2,
+     "diff": 168,
+     "jpShare": 16.42,
      "jpGrowth": 25.1,
      "url": "https://openalex.org/topics/T11364",
      "_rank": 7,
@@ -5789,15 +5789,15 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 2325,
-     "b": 2438,
-     "growth": 4.9,
-     "diff": 113,
+     "a": 2327,
+     "b": 2439,
+     "growth": 4.8,
+     "diff": 112,
      "jpShare": 15.91,
      "jpGrowth": -13,
      "url": "https://openalex.org/topics/T10696",
      "_rank": 9,
-     "_prev": 10
+     "_prev": 9
     },
     {
      "key": "T11682",
@@ -5817,7 +5817,7 @@
      "jpGrowth": -7.7,
      "url": "https://openalex.org/topics/T11682",
      "_rank": 10,
-     "_prev": 9
+     "_prev": 10
     },
     {
      "key": "T10477",
@@ -5849,15 +5849,15 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 1278,
-     "b": 1551,
-     "growth": 21.4,
-     "diff": 273,
-     "jpShare": 15.47,
+     "a": 1277,
+     "b": 1553,
+     "growth": 21.6,
+     "diff": 276,
+     "jpShare": 15.45,
      "jpGrowth": 11.1,
      "url": "https://openalex.org/topics/T11217",
      "_rank": 12,
-     "_prev": 13
+     "_prev": 12
     },
     {
      "key": "T10037",
@@ -5877,7 +5877,7 @@
      "jpGrowth": 32,
      "url": "https://openalex.org/topics/T10037",
      "_rank": 13,
-     "_prev": 12
+     "_prev": 13
     },
     {
      "key": "T10619",
@@ -5889,10 +5889,10 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 1846,
+     "a": 1845,
      "b": 2094,
-     "growth": 13.4,
-     "diff": 248,
+     "growth": 13.5,
+     "diff": 249,
      "jpShare": 14.71,
      "jpGrowth": 10,
      "url": "https://openalex.org/topics/T10619",
@@ -5910,10 +5910,10 @@
       "es": "Medicina"
      },
      "a": 3075,
-     "b": 3294,
-     "growth": 7.1,
-     "diff": 219,
-     "jpShare": 14.48,
+     "b": 3297,
+     "growth": 7.2,
+     "diff": 222,
+     "jpShare": 14.47,
      "jpGrowth": 3.9,
      "url": "https://openalex.org/topics/T10231",
      "_rank": 15,
@@ -5949,10 +5949,10 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 2116,
+     "a": 2117,
      "b": 2222,
      "growth": 5,
-     "diff": 106,
+     "diff": 105,
      "jpShare": 13.64,
      "jpGrowth": 8.2,
      "url": "https://openalex.org/topics/T10417",
@@ -5969,11 +5969,11 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 1890,
-     "b": 2014,
-     "growth": 6.6,
-     "diff": 124,
-     "jpShare": 13.16,
+     "a": 1889,
+     "b": 2015,
+     "growth": 6.7,
+     "diff": 126,
+     "jpShare": 13.15,
      "jpGrowth": 15.7,
      "url": "https://openalex.org/topics/T10420",
      "_rank": 18,
@@ -6037,7 +6037,7 @@
      "jpGrowth": 12.8,
      "url": "https://openalex.org/topics/T10921",
      "_rank": 21,
-     "_prev": 22
+     "_prev": 21
     },
     {
      "key": "T11571",
@@ -6057,7 +6057,7 @@
      "jpGrowth": 70.6,
      "url": "https://openalex.org/topics/T11571",
      "_rank": 22,
-     "_prev": 24
+     "_prev": 22
     },
     {
      "key": "T10303",
@@ -6069,10 +6069,10 @@
       "ko": "생화학·유전학·분자생물학",
       "es": "Bioquímica, genética y biología molecular"
      },
-     "a": 950,
+     "a": 951,
      "b": 947,
-     "growth": -0.3,
-     "diff": -3,
+     "growth": -0.4,
+     "diff": -4,
      "jpShare": 12.35,
      "jpGrowth": 3.5,
      "url": "https://openalex.org/topics/T10303",
@@ -6089,15 +6089,15 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 835,
+     "a": 834,
      "b": 814,
-     "growth": -2.5,
-     "diff": -21,
+     "growth": -2.4,
+     "diff": -20,
      "jpShare": 12.29,
      "jpGrowth": 26.6,
      "url": "https://openalex.org/topics/T11402",
      "_rank": 24,
-     "_prev": 21
+     "_prev": 24
     },
     {
      "key": "T11316",
@@ -6137,7 +6137,7 @@
      "jpGrowth": -18.5,
      "url": "https://openalex.org/topics/T10602",
      "_rank": 26,
-     "_prev": 28
+     "_prev": 26
     },
     {
      "key": "T10382",
@@ -6157,7 +6157,7 @@
      "jpGrowth": 10.5,
      "url": "https://openalex.org/topics/T10382",
      "_rank": 27,
-     "_prev": 26
+     "_prev": 27
     },
     {
      "key": "T10432",
@@ -6177,7 +6177,7 @@
      "jpGrowth": 66.7,
      "url": "https://openalex.org/topics/T10432",
      "_rank": 28,
-     "_prev": 27
+     "_prev": 28
     },
     {
      "key": "T10458",
@@ -6189,15 +6189,15 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 2182,
+     "a": 2180,
      "b": 2421,
-     "growth": 11,
-     "diff": 239,
+     "growth": 11.1,
+     "diff": 241,
      "jpShare": 11.9,
      "jpGrowth": 31.5,
      "url": "https://openalex.org/topics/T10458",
      "_rank": 29,
-     "_prev": 36
+     "_prev": 29
     },
     {
      "key": "T10093",
@@ -6210,14 +6210,14 @@
       "es": "Física y astronomía"
      },
      "a": 2073,
-     "b": 2213,
-     "growth": 6.8,
-     "diff": 140,
-     "jpShare": 11.88,
+     "b": 2212,
+     "growth": 6.7,
+     "diff": 139,
+     "jpShare": 11.89,
      "jpGrowth": 2.3,
      "url": "https://openalex.org/topics/T10093",
      "_rank": 30,
-     "_prev": 32
+     "_prev": 30
     },
     {
      "key": "T10193",
@@ -6230,14 +6230,14 @@
       "es": "Medicina"
      },
      "a": 2306,
-     "b": 2765,
+     "b": 2764,
      "growth": 19.9,
-     "diff": 459,
-     "jpShare": 11.86,
+     "diff": 458,
+     "jpShare": 11.87,
      "jpGrowth": 27.1,
      "url": "https://openalex.org/topics/T10193",
      "_rank": 31,
-     "_prev": 45
+     "_prev": 31
     },
     {
      "key": "T10870",
@@ -6249,15 +6249,15 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 1730,
-     "b": 1968,
-     "growth": 13.8,
-     "diff": 238,
-     "jpShare": 11.84,
+     "a": 1733,
+     "b": 1970,
+     "growth": 13.7,
+     "diff": 237,
+     "jpShare": 11.83,
      "jpGrowth": 23.3,
      "url": "https://openalex.org/topics/T10870",
      "_rank": 32,
-     "_prev": 29
+     "_prev": 32
     },
     {
      "key": "T10478",
@@ -6270,14 +6270,14 @@
       "es": "Ciencia de materiales"
      },
      "a": 1001,
-     "b": 1127,
-     "growth": 12.6,
-     "diff": 126,
-     "jpShare": 11.62,
+     "b": 1126,
+     "growth": 12.5,
+     "diff": 125,
+     "jpShare": 11.63,
      "jpGrowth": 12.9,
      "url": "https://openalex.org/topics/T10478",
      "_rank": 33,
-     "_prev": 31
+     "_prev": 33
     },
     {
      "key": "T10926",
@@ -6289,15 +6289,15 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 1430,
-     "b": 1467,
+     "a": 1429,
+     "b": 1466,
      "growth": 2.6,
      "diff": 37,
-     "jpShare": 11.59,
+     "jpShare": 11.6,
      "jpGrowth": 4.9,
      "url": "https://openalex.org/topics/T10926",
      "_rank": 34,
-     "_prev": 38
+     "_prev": 34
     },
     {
      "key": "T10346",
@@ -6317,7 +6317,7 @@
      "jpGrowth": 5.5,
      "url": "https://openalex.org/topics/T10346",
      "_rank": 35,
-     "_prev": 37
+     "_prev": 35
     },
     {
      "key": "T10405",
@@ -6337,27 +6337,7 @@
      "jpGrowth": 18.5,
      "url": "https://openalex.org/topics/T10405",
      "_rank": 36,
-     "_prev": 33
-    },
-    {
-     "key": "T10914",
-     "name": "Tactile and Sensory Interactions",
-     "field": {
-      "ja": "神経科学",
-      "en": "Neuroscience",
-      "zh": "神经科学",
-      "ko": "신경과학",
-      "es": "Neurociencia"
-     },
-     "a": 596,
-     "b": 633,
-     "growth": 6.2,
-     "diff": 37,
-     "jpShare": 11.53,
-     "jpGrowth": 5.8,
-     "url": "https://openalex.org/topics/T10914",
-     "_rank": 37,
-     "_prev": 30
+     "_prev": 36
     },
     {
      "key": "T11625",
@@ -6376,8 +6356,28 @@
      "jpShare": 11.53,
      "jpGrowth": -4.6,
      "url": "https://openalex.org/topics/T11625",
+     "_rank": 37,
+     "_prev": 38
+    },
+    {
+     "key": "T10914",
+     "name": "Tactile and Sensory Interactions",
+     "field": {
+      "ja": "神経科学",
+      "en": "Neuroscience",
+      "zh": "神经科学",
+      "ko": "신경과학",
+      "es": "Neurociencia"
+     },
+     "a": 596,
+     "b": 634,
+     "growth": 6.4,
+     "diff": 38,
+     "jpShare": 11.51,
+     "jpGrowth": 5.8,
+     "url": "https://openalex.org/topics/T10914",
      "_rank": 38,
-     "_prev": 35
+     "_prev": 37
     },
     {
      "key": "T11067",
@@ -6389,15 +6389,15 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 1072,
+     "a": 1073,
      "b": 1157,
-     "growth": 7.9,
-     "diff": 85,
+     "growth": 7.8,
+     "diff": 84,
      "jpShare": 11.5,
      "jpGrowth": 7.3,
      "url": "https://openalex.org/topics/T11067",
      "_rank": 39,
-     "_prev": 42
+     "_prev": 39
     },
     {
      "key": "T10335",
@@ -6409,11 +6409,11 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 2418,
-     "b": 2455,
+     "a": 2417,
+     "b": 2453,
      "growth": 1.5,
-     "diff": 37,
-     "jpShare": 11.45,
+     "diff": 36,
+     "jpShare": 11.46,
      "jpGrowth": 4.9,
      "url": "https://openalex.org/topics/T10335",
      "_rank": 40,
@@ -6437,7 +6437,7 @@
      "jpGrowth": 40.4,
      "url": "https://openalex.org/topics/T11305",
      "_rank": 41,
-     "_prev": 34
+     "_prev": 41
     },
     {
      "key": "T10026",
@@ -6457,7 +6457,7 @@
      "jpGrowth": 18.1,
      "url": "https://openalex.org/topics/T10026",
      "_rank": 42,
-     "_prev": 55
+     "_prev": 42
     },
     {
      "key": "T10306",
@@ -6469,15 +6469,15 @@
       "ko": "재료과학",
       "es": "Ciencia de materiales"
      },
-     "a": 1407,
+     "a": 1406,
      "b": 1282,
-     "growth": -8.9,
-     "diff": -125,
+     "growth": -8.8,
+     "diff": -124,
      "jpShare": 11.31,
      "jpGrowth": -2,
      "url": "https://openalex.org/topics/T10306",
      "_rank": 43,
-     "_prev": 44
+     "_prev": 43
     },
     {
      "key": "T11724",
@@ -6497,7 +6497,7 @@
      "jpGrowth": -3.6,
      "url": "https://openalex.org/topics/T11724",
      "_rank": 44,
-     "_prev": 39
+     "_prev": 44
     },
     {
      "key": "T10413",
@@ -6510,14 +6510,14 @@
       "es": "Ciencias de la Tierra y planetarias"
      },
      "a": 1396,
-     "b": 1351,
+     "b": 1352,
      "growth": -3.2,
-     "diff": -45,
-     "jpShare": 11.25,
+     "diff": -44,
+     "jpShare": 11.24,
      "jpGrowth": -11.1,
      "url": "https://openalex.org/topics/T10413",
      "_rank": 45,
-     "_prev": 41
+     "_prev": 45
     },
     {
      "key": "T10110",
@@ -6537,7 +6537,7 @@
      "jpGrowth": 1.7,
      "url": "https://openalex.org/topics/T10110",
      "_rank": 46,
-     "_prev": 43
+     "_prev": 46
     },
     {
      "key": "T10505",
@@ -6549,15 +6549,15 @@
       "ko": "생화학·유전학·분자생물학",
       "es": "Bioquímica, genética y biología molecular"
      },
-     "a": 1323,
+     "a": 1324,
      "b": 1196,
-     "growth": -9.6,
-     "diff": -127,
+     "growth": -9.7,
+     "diff": -128,
      "jpShare": 11.2,
      "jpGrowth": -5,
      "url": "https://openalex.org/topics/T10505",
      "_rank": 47,
-     "_prev": 53
+     "_prev": 47
     },
     {
      "key": "T11485",
@@ -6569,15 +6569,15 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 652,
+     "a": 653,
      "b": 662,
-     "growth": 1.5,
-     "diff": 10,
+     "growth": 1.4,
+     "diff": 9,
      "jpShare": 11.18,
      "jpGrowth": 15.6,
      "url": "https://openalex.org/topics/T11485",
      "_rank": 48,
-     "_prev": 46
+     "_prev": 48
     },
     {
      "key": "T11356",
@@ -6589,15 +6589,15 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 827,
-     "b": 904,
-     "growth": 9.3,
-     "diff": 77,
-     "jpShare": 11.17,
+     "a": 826,
+     "b": 905,
+     "growth": 9.6,
+     "diff": 79,
+     "jpShare": 11.16,
      "jpGrowth": 6.3,
      "url": "https://openalex.org/topics/T11356",
      "_rank": 49,
-     "_prev": 51
+     "_prev": 49
     },
     {
      "key": "T11879",
@@ -6610,14 +6610,14 @@
       "es": "Ciencias agrícolas y biológicas"
      },
      "a": 573,
-     "b": 637,
-     "growth": 11.2,
-     "diff": 64,
-     "jpShare": 11.15,
+     "b": 638,
+     "growth": 11.3,
+     "diff": 65,
+     "jpShare": 11.13,
      "jpGrowth": 31.5,
      "url": "https://openalex.org/topics/T11879",
      "_rank": 50,
-     "_prev": 57
+     "_prev": 50
     },
     {
      "key": "T10397",
@@ -6629,15 +6629,15 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 2802,
-     "b": 3188,
-     "growth": 13.8,
-     "diff": 386,
+     "a": 2797,
+     "b": 3189,
+     "growth": 14,
+     "diff": 392,
      "jpShare": 11.1,
      "jpGrowth": 2.3,
      "url": "https://openalex.org/topics/T10397",
      "_rank": 51,
-     "_prev": 49
+     "_prev": 51
     },
     {
      "key": "T10818",
@@ -6657,7 +6657,7 @@
      "jpGrowth": -11,
      "url": "https://openalex.org/topics/T10818",
      "_rank": 52,
-     "_prev": 58
+     "_prev": 52
     },
     {
      "key": "T10474",
@@ -6669,15 +6669,15 @@
       "ko": "재료과학",
       "es": "Ciencia de materiales"
      },
-     "a": 773,
-     "b": 788,
-     "growth": 1.9,
-     "diff": 15,
-     "jpShare": 11.04,
+     "a": 774,
+     "b": 787,
+     "growth": 1.7,
+     "diff": 13,
+     "jpShare": 11.05,
      "jpGrowth": 20.8,
      "url": "https://openalex.org/topics/T10474",
      "_rank": 53,
-     "_prev": 50
+     "_prev": 53
     },
     {
      "key": "T11892",
@@ -6689,15 +6689,15 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 504,
-     "b": 589,
-     "growth": 16.9,
-     "diff": 85,
-     "jpShare": 11.04,
+     "a": 505,
+     "b": 588,
+     "growth": 16.4,
+     "diff": 83,
+     "jpShare": 11.05,
      "jpGrowth": 20.4,
      "url": "https://openalex.org/topics/T11892",
      "_rank": 54,
-     "_prev": 48
+     "_prev": 54
     },
     {
      "key": "T11808",
@@ -6717,27 +6717,7 @@
      "jpGrowth": 2.5,
      "url": "https://openalex.org/topics/T11808",
      "_rank": 55,
-     "_prev": 47
-    },
-    {
-     "key": "T11176",
-     "name": "Radiation Therapy and Dosimetry",
-     "field": {
-      "ja": "物理学・天文学",
-      "en": "Physics and Astronomy",
-      "zh": "物理学与天文学",
-      "ko": "물리학·천문학",
-      "es": "Física y astronomía"
-     },
-     "a": 1190,
-     "b": 1337,
-     "growth": 12.4,
-     "diff": 147,
-     "jpShare": 10.99,
-     "jpGrowth": 26.7,
-     "url": "https://openalex.org/topics/T11176",
-     "_rank": 56,
-     "_prev": null
+     "_prev": 55
     },
     {
      "key": "T11216",
@@ -6749,15 +6729,35 @@
       "ko": "물리학·천문학",
       "es": "Física y astronomía"
      },
-     "a": 1704,
+     "a": 1705,
      "b": 1858,
      "growth": 9,
-     "diff": 154,
+     "diff": 153,
      "jpShare": 10.98,
      "jpGrowth": -1,
      "url": "https://openalex.org/topics/T11216",
+     "_rank": 56,
+     "_prev": 57
+    },
+    {
+     "key": "T11176",
+     "name": "Radiation Therapy and Dosimetry",
+     "field": {
+      "ja": "物理学・天文学",
+      "en": "Physics and Astronomy",
+      "zh": "物理学与天文学",
+      "ko": "물리학·천문학",
+      "es": "Física y astronomía"
+     },
+     "a": 1186,
+     "b": 1342,
+     "growth": 13.2,
+     "diff": 156,
+     "jpShare": 10.95,
+     "jpGrowth": 26.7,
+     "url": "https://openalex.org/topics/T11176",
      "_rank": 57,
-     "_prev": 52
+     "_prev": 56
     },
     {
      "key": "T12992",
@@ -6777,7 +6777,7 @@
      "jpGrowth": 20,
      "url": "https://openalex.org/topics/T12992",
      "_rank": 58,
-     "_prev": 56
+     "_prev": 58
     },
     {
      "key": "T10598",
@@ -6789,15 +6789,15 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 1509,
-     "b": 1634,
+     "a": 1510,
+     "b": 1635,
      "growth": 8.3,
      "diff": 125,
      "jpShare": 10.89,
      "jpGrowth": 14.8,
      "url": "https://openalex.org/topics/T10598",
      "_rank": 59,
-     "_prev": 54
+     "_prev": 59
     },
     {
      "key": "T11271",
@@ -6810,10 +6810,10 @@
       "es": "Medicina"
      },
      "a": 904,
-     "b": 1038,
-     "growth": 14.8,
-     "diff": 134,
-     "jpShare": 10.89,
+     "b": 1039,
+     "growth": 14.9,
+     "diff": 135,
+     "jpShare": 10.88,
      "jpGrowth": 7.6,
      "url": "https://openalex.org/topics/T11271",
      "_rank": 60,
@@ -6927,10 +6927,10 @@
       "ko": "치의학",
       "es": "Odontología"
      },
-     "a": 27543,
-     "b": 31428,
+     "a": 27586,
+     "b": 31480,
      "growth": 14.1,
-     "jpShare": 3.82,
+     "jpShare": 3.81,
      "jpGrowth": 12.7,
      "_rank": 1,
      "_prev": 1
@@ -6944,9 +6944,9 @@
       "ko": "컴퓨터과학",
       "es": "Informática"
      },
-     "a": 169502,
-     "b": 192634,
-     "growth": 13.6,
+     "a": 169297,
+     "b": 192542,
+     "growth": 13.7,
      "jpShare": 2.3,
      "jpGrowth": 10.3,
      "_rank": 2,
@@ -6961,11 +6961,11 @@
       "ko": "신경과학",
       "es": "Neurociencia"
      },
-     "a": 47067,
-     "b": 53005,
-     "growth": 12.6,
+     "a": 47073,
+     "b": 53031,
+     "growth": 12.7,
      "jpShare": 5.19,
-     "jpGrowth": 17.2,
+     "jpGrowth": 17.3,
      "_rank": 3,
      "_prev": 3
     },
@@ -6978,10 +6978,10 @@
       "ko": "약리학·독성학·약학",
       "es": "Farmacología y toxicología"
      },
-     "a": 24573,
-     "b": 27490,
-     "growth": 11.9,
-     "jpShare": 3.02,
+     "a": 24597,
+     "b": 27499,
+     "growth": 11.8,
+     "jpShare": 3.01,
      "jpGrowth": 9.5,
      "_rank": 4,
      "_prev": 4
@@ -6995,8 +6995,8 @@
       "ko": "의학",
       "es": "Medicina"
      },
-     "a": 703885,
-     "b": 781647,
+     "a": 704172,
+     "b": 781899,
      "growth": 11,
      "jpShare": 5.11,
      "jpGrowth": 9.4,
@@ -7012,30 +7012,13 @@
       "ko": "보건의료",
       "es": "Profesiones sanitarias"
      },
-     "a": 39770,
-     "b": 44029,
-     "growth": 10.7,
+     "a": 39774,
+     "b": 44100,
+     "growth": 10.9,
      "jpShare": 2.75,
      "jpGrowth": 11.6,
      "_rank": 6,
      "_prev": 6
-    },
-    {
-     "key": "Business, Management and Accounting",
-     "field": {
-      "ja": "経営・会計",
-      "en": "Business, Management and Accounting",
-      "zh": "商业、管理与会计",
-      "ko": "경영·회계",
-      "es": "Negocios, gestión y contabilidad"
-     },
-     "a": 75780,
-     "b": 83383,
-     "growth": 10,
-     "jpShare": 0.92,
-     "jpGrowth": 11.2,
-     "_rank": 7,
-     "_prev": 8
     },
     {
      "key": "Agricultural and Biological Sciences",
@@ -7046,11 +7029,28 @@
       "ko": "농업·생물학",
       "es": "Ciencias agrícolas y biológicas"
      },
-     "a": 181717,
-     "b": 199604,
-     "growth": 9.8,
+     "a": 181502,
+     "b": 199778,
+     "growth": 10.1,
      "jpShare": 2.32,
      "jpGrowth": 9.5,
+     "_rank": 7,
+     "_prev": 8
+    },
+    {
+     "key": "Business, Management and Accounting",
+     "field": {
+      "ja": "経営・会計",
+      "en": "Business, Management and Accounting",
+      "zh": "商业、管理与会计",
+      "ko": "경영·회계",
+      "es": "Negocios, gestión y contabilidad"
+     },
+     "a": 75760,
+     "b": 83362,
+     "growth": 10,
+     "jpShare": 0.92,
+     "jpGrowth": 11.1,
      "_rank": 8,
      "_prev": 7
     },
@@ -7063,11 +7063,11 @@
       "ko": "심리학",
       "es": "Psicología"
      },
-     "a": 74429,
-     "b": 81524,
+     "a": 74506,
+     "b": 81557,
      "growth": 9.5,
-     "jpShare": 2.16,
-     "jpGrowth": 14.9,
+     "jpShare": 2.15,
+     "jpGrowth": 14.7,
      "_rank": 9,
      "_prev": 9
     },
@@ -7080,13 +7080,13 @@
       "ko": "공학",
       "es": "Ingeniería"
      },
-     "a": 432979,
-     "b": 469212,
+     "a": 432924,
+     "b": 469234,
      "growth": 8.4,
      "jpShare": 2.74,
-     "jpGrowth": 3.3,
+     "jpGrowth": 3.4,
      "_rank": 10,
-     "_prev": 11
+     "_prev": 10
     },
     {
      "key": "Environmental Science",
@@ -7097,13 +7097,13 @@
       "ko": "환경과학",
       "es": "Ciencias ambientales"
      },
-     "a": 159447,
-     "b": 172764,
+     "a": 159433,
+     "b": 172884,
      "growth": 8.4,
-     "jpShare": 2.52,
-     "jpGrowth": 6.9,
+     "jpShare": 2.53,
+     "jpGrowth": 7,
      "_rank": 11,
-     "_prev": 10
+     "_prev": 11
     },
     {
      "key": "Nursing",
@@ -7114,10 +7114,10 @@
       "ko": "간호학",
       "es": "Enfermería"
      },
-     "a": 21409,
-     "b": 23105,
-     "growth": 7.9,
-     "jpShare": 3.15,
+     "a": 21417,
+     "b": 23122,
+     "growth": 8,
+     "jpShare": 3.14,
      "jpGrowth": 11.7,
      "_rank": 12,
      "_prev": 12
@@ -7131,11 +7131,11 @@
       "ko": "면역학·미생물학",
       "es": "Inmunología y microbiología"
      },
-     "a": 42284,
-     "b": 45544,
+     "a": 42306,
+     "b": 45561,
      "growth": 7.7,
      "jpShare": 4.41,
-     "jpGrowth": 6.6,
+     "jpGrowth": 6.4,
      "_rank": 13,
      "_prev": 13
     },
@@ -7148,13 +7148,13 @@
       "ko": "사회과학",
       "es": "Ciencias sociales"
      },
-     "a": 224809,
-     "b": 241810,
-     "growth": 7.6,
+     "a": 224516,
+     "b": 241770,
+     "growth": 7.7,
      "jpShare": 1.4,
-     "jpGrowth": 11.4,
+     "jpGrowth": 11.1,
      "_rank": 14,
-     "_prev": 15
+     "_prev": 14
     },
     {
      "key": "Veterinary",
@@ -7165,13 +7165,13 @@
       "ko": "수의학",
       "es": "Veterinaria"
      },
-     "a": 5477,
+     "a": 5476,
      "b": 5892,
      "growth": 7.6,
      "jpShare": 4.21,
-     "jpGrowth": 23.4,
+     "jpGrowth": 22.8,
      "_rank": 15,
-     "_prev": 14
+     "_prev": 15
     },
     {
      "key": "Energy",
@@ -7182,9 +7182,9 @@
       "ko": "에너지",
       "es": "Energía"
      },
-     "a": 67547,
-     "b": 72088,
-     "growth": 6.7,
+     "a": 67574,
+     "b": 72137,
+     "growth": 6.8,
      "jpShare": 2.46,
      "jpGrowth": 1.7,
      "_rank": 16,
@@ -7199,10 +7199,10 @@
       "ko": "지구·행성과학",
       "es": "Ciencias de la Tierra y planetarias"
      },
-     "a": 63485,
-     "b": 67367,
-     "growth": 6.1,
-     "jpShare": 4.22,
+     "a": 63522,
+     "b": 67435,
+     "growth": 6.2,
+     "jpShare": 4.21,
      "jpGrowth": 6.6,
      "_rank": 17,
      "_prev": 17
@@ -7216,10 +7216,10 @@
       "ko": "물리학·천문학",
       "es": "Física y astronomía"
      },
-     "a": 118281,
-     "b": 125347,
+     "a": 118291,
+     "b": 125367,
      "growth": 6,
-     "jpShare": 6.94,
+     "jpShare": 6.95,
      "jpGrowth": 6.9,
      "_rank": 18,
      "_prev": 18
@@ -7233,13 +7233,13 @@
       "ko": "경제·금융",
       "es": "Economía y finanzas"
      },
-     "a": 58226,
-     "b": 61192,
-     "growth": 5.1,
+     "a": 58200,
+     "b": 61199,
+     "growth": 5.2,
      "jpShare": 1.85,
-     "jpGrowth": 3.5,
+     "jpGrowth": 3.4,
      "_rank": 19,
-     "_prev": 20
+     "_prev": 19
     },
     {
      "key": "Chemical Engineering",
@@ -7250,13 +7250,13 @@
       "ko": "화학공학",
       "es": "Ingeniería química"
      },
-     "a": 29349,
-     "b": 30816,
+     "a": 29352,
+     "b": 30826,
      "growth": 5,
      "jpShare": 3.29,
-     "jpGrowth": 4.5,
+     "jpGrowth": 4.4,
      "_rank": 20,
-     "_prev": 19
+     "_prev": 20
     },
     {
      "key": "Decision Sciences",
@@ -7267,13 +7267,13 @@
       "ko": "의사결정과학",
       "es": "Ciencias de la decisión"
      },
-     "a": 30626,
-     "b": 32081,
+     "a": 30599,
+     "b": 32073,
      "growth": 4.8,
      "jpShare": 1.26,
      "jpGrowth": 16.4,
      "_rank": 21,
-     "_prev": 22
+     "_prev": 21
     },
     {
      "key": "Materials Science",
@@ -7284,13 +7284,13 @@
       "ko": "재료과학",
       "es": "Ciencia de materiales"
      },
-     "a": 167557,
-     "b": 175305,
+     "a": 167561,
+     "b": 175329,
      "growth": 4.6,
      "jpShare": 4.3,
      "jpGrowth": 3.3,
      "_rank": 22,
-     "_prev": 21
+     "_prev": 22
     },
     {
      "key": "Mathematics",
@@ -7301,11 +7301,11 @@
       "ko": "수학",
       "es": "Matemáticas"
      },
-     "a": 64936,
-     "b": 67887,
+     "a": 64926,
+     "b": 67868,
      "growth": 4.5,
-     "jpShare": 3.45,
-     "jpGrowth": 8.9,
+     "jpShare": 3.46,
+     "jpGrowth": 9,
      "_rank": 23,
      "_prev": 23
     },
@@ -7318,8 +7318,8 @@
       "ko": "생화학·유전학·분자생물학",
       "es": "Bioquímica, genética y biología molecular"
      },
-     "a": 150671,
-     "b": 155672,
+     "a": 150701,
+     "b": 155702,
      "growth": 3.3,
      "jpShare": 4.85,
      "jpGrowth": 2.7,
@@ -7335,11 +7335,11 @@
       "ko": "예술·인문학",
       "es": "Artes y humanidades"
      },
-     "a": 46859,
-     "b": 48169,
+     "a": 46818,
+     "b": 48110,
      "growth": 2.8,
-     "jpShare": 1.51,
-     "jpGrowth": 4.8,
+     "jpShare": 1.49,
+     "jpGrowth": 4.4,
      "_rank": 25,
      "_prev": 25
     },
@@ -7352,8 +7352,8 @@
       "ko": "화학",
       "es": "Química"
      },
-     "a": 84481,
-     "b": 85720,
+     "a": 84476,
+     "b": 85748,
      "growth": 1.5,
      "jpShare": 4.61,
      "jpGrowth": 0.5,

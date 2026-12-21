@@ -1,0 +1,1811 @@
+{
+ "collectedAt": "2026-12-15T16:53:52.232Z",
+ "builtAt": "2026-12-16T16:55:33.937Z",
+ "period": {
+  "ja": "2024年の論文",
+  "en": "Papers from 2024",
+  "zh": "2024年的论文",
+  "ko": "2024년 논문",
+  "es": "Artículos de 2024"
+ },
+ "stats": {
+  "countries": 81,
+  "world": 3.5,
+  "Y": 2024
+ },
+ "headlines": {
+  "ja": [
+   "企業の著者がいる論文の割合：日本は9.2%で81か国中5位（1位はベルギー）。世界全体は3.5%。"
+  ],
+  "en": [
+   "Papers with a company author: Japan 9.2%, ranked 5 of 81 (No. 1: Belgium). World: 3.5%."
+  ],
+  "zh": [
+   "含企业作者的论文比例：日本为9.2%，在81个国家中排第5（第1名：比利时）。全球为3.5%。"
+  ],
+  "ko": [
+   "기업 저자 포함 논문 비율: 일본 9.2%로 81개국 중 5위(1위 벨기에). 세계 전체 3.5%."
+  ],
+  "es": [
+   "Artículos con autor de empresa: Japón 9.2%, puesto 5 de 81 (n.º 1: Bélgica). Mundo: 3.5%."
+  ]
+ },
+ "views": [
+  {
+   "id": "share",
+   "title": {
+    "ja": "企業の著者がいる論文の割合",
+    "en": "Share of papers with a company author",
+    "zh": "含企业作者的论文比例",
+    "ko": "기업 저자 포함 논문 비율",
+    "es": "Proporción con autor de empresa"
+   },
+   "desc": {
+    "ja": "その国の論文のうち、企業所属の著者が1人以上いる論文の割合。世界全体では 3.5%。",
+    "en": "Share of a country's papers with at least one company-affiliated author. World: 3.5%.",
+    "zh": "该国论文中至少有一位企业所属作者的比例。全球为 3.5%。",
+    "ko": "그 나라 논문 중 기업 소속 저자가 1명 이상인 논문의 비율. 세계 전체는 3.5%.",
+    "es": "Proporción de artículos del país con al menos un autor de empresa. Mundo: 3.5%."
+   },
+   "columns": [
+    {
+     "key": "country",
+     "type": "country",
+     "label": {
+      "ja": "国・地域",
+      "en": "Country",
+      "zh": "国家/地区",
+      "ko": "국가·지역",
+      "es": "País"
+     }
+    },
+    {
+     "key": "share",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "企業の著者がいる論文の割合",
+      "en": "Share with a company author",
+      "zh": "含企业作者的论文比例",
+      "ko": "기업 저자 포함 논문 비율",
+      "es": "Con autor de empresa"
+     }
+    },
+    {
+     "key": "company",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "企業の著者がいる論文数（2024年）",
+      "en": "Papers with a company author (2024)",
+      "zh": "含企业作者的论文数（2024年）",
+      "ko": "기업 저자 포함 논문 수(2024년)",
+      "es": "Artículos con autor de empresa (2024)"
+     }
+    },
+    {
+     "key": "papers",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "論文数",
+      "en": "All papers",
+      "zh": "论文总数",
+      "ko": "논문 수",
+      "es": "Total de artículos"
+     }
+    }
+   ],
+   "rows": [
+    {
+     "key": "BE",
+     "country": "BE",
+     "papers": 31677,
+     "company": 3562,
+     "share": 11.2,
+     "_rank": 1,
+     "_prev": null
+    },
+    {
+     "key": "CH",
+     "country": "CH",
+     "papers": 43985,
+     "company": 4836,
+     "share": 11,
+     "_rank": 2,
+     "_prev": null
+    },
+    {
+     "key": "AT",
+     "country": "AT",
+     "papers": 24969,
+     "company": 2668,
+     "share": 10.7,
+     "_rank": 3,
+     "_prev": null
+    },
+    {
+     "key": "DK",
+     "country": "DK",
+     "papers": 27345,
+     "company": 2632,
+     "share": 9.6,
+     "_rank": 4,
+     "_prev": null
+    },
+    {
+     "key": "JP",
+     "country": "JP",
+     "papers": 111075,
+     "company": 10178,
+     "share": 9.2,
+     "_rank": 5,
+     "_prev": null
+    },
+    {
+     "key": "NL",
+     "country": "NL",
+     "papers": 54883,
+     "company": 4988,
+     "share": 9.1,
+     "_rank": 6,
+     "_prev": null
+    },
+    {
+     "key": "SE",
+     "country": "SE",
+     "papers": 38748,
+     "company": 3380,
+     "share": 8.7,
+     "_rank": 7,
+     "_prev": null
+    },
+    {
+     "key": "FR",
+     "country": "FR",
+     "papers": 92195,
+     "company": 7853,
+     "share": 8.5,
+     "_rank": 8,
+     "_prev": null
+    },
+    {
+     "key": "DE",
+     "country": "DE",
+     "papers": 143277,
+     "company": 11420,
+     "share": 8,
+     "_rank": 9,
+     "_prev": null
+    },
+    {
+     "key": "NO",
+     "country": "NO",
+     "papers": 22343,
+     "company": 1757,
+     "share": 7.9,
+     "_rank": 10,
+     "_prev": null
+    },
+    {
+     "key": "GB",
+     "country": "GB",
+     "papers": 179101,
+     "company": 12664,
+     "share": 7.1,
+     "_rank": 11,
+     "_prev": null
+    },
+    {
+     "key": "EE",
+     "country": "EE",
+     "papers": 3014,
+     "company": 210,
+     "share": 7,
+     "_rank": 12,
+     "_prev": null
+    },
+    {
+     "key": "FI",
+     "country": "FI",
+     "papers": 19576,
+     "company": 1361,
+     "share": 7,
+     "_rank": 13,
+     "_prev": null
+    },
+    {
+     "key": "US",
+     "country": "US",
+     "papers": 547791,
+     "company": 37104,
+     "share": 6.8,
+     "_rank": 14,
+     "_prev": null
+    },
+    {
+     "key": "IE",
+     "country": "IE",
+     "papers": 15344,
+     "company": 1003,
+     "share": 6.5,
+     "_rank": 15,
+     "_prev": null
+    },
+    {
+     "key": "CZ",
+     "country": "CZ",
+     "papers": 18556,
+     "company": 1186,
+     "share": 6.4,
+     "_rank": 16,
+     "_prev": null
+    },
+    {
+     "key": "CA",
+     "country": "CA",
+     "papers": 96906,
+     "company": 6011,
+     "share": 6.2,
+     "_rank": 17,
+     "_prev": null
+    },
+    {
+     "key": "SG",
+     "country": "SG",
+     "papers": 22199,
+     "company": 1356,
+     "share": 6.1,
+     "_rank": 18,
+     "_prev": null
+    },
+    {
+     "key": "SI",
+     "country": "SI",
+     "papers": 5857,
+     "company": 354,
+     "share": 6,
+     "_rank": 19,
+     "_prev": null
+    },
+    {
+     "key": "HU",
+     "country": "HU",
+     "papers": 11862,
+     "company": 691,
+     "share": 5.8,
+     "_rank": 20,
+     "_prev": null
+    },
+    {
+     "key": "ES",
+     "country": "ES",
+     "papers": 91196,
+     "company": 4914,
+     "share": 5.4,
+     "_rank": 21,
+     "_prev": null
+    },
+    {
+     "key": "IT",
+     "country": "IT",
+     "papers": 106659,
+     "company": 5548,
+     "share": 5.2,
+     "_rank": 22,
+     "_prev": null
+    },
+    {
+     "key": "NZ",
+     "country": "NZ",
+     "papers": 13015,
+     "company": 642,
+     "share": 4.9,
+     "_rank": 23,
+     "_prev": null
+    },
+    {
+     "key": "GR",
+     "country": "GR",
+     "papers": 18878,
+     "company": 899,
+     "share": 4.8,
+     "_rank": 24,
+     "_prev": null
+    },
+    {
+     "key": "KR",
+     "country": "KR",
+     "papers": 85928,
+     "company": 4048,
+     "share": 4.7,
+     "_rank": 25,
+     "_prev": null
+    },
+    {
+     "key": "IL",
+     "country": "IL",
+     "papers": 19660,
+     "company": 893,
+     "share": 4.5,
+     "_rank": 26,
+     "_prev": null
+    },
+    {
+     "key": "AU",
+     "country": "AU",
+     "papers": 90226,
+     "company": 3857,
+     "share": 4.3,
+     "_rank": 27,
+     "_prev": null
+    },
+    {
+     "key": "BG",
+     "country": "BG",
+     "papers": 4402,
+     "company": 185,
+     "share": 4.2,
+     "_rank": 28,
+     "_prev": null
+    },
+    {
+     "key": "HK",
+     "country": "HK",
+     "papers": 32165,
+     "company": 1307,
+     "share": 4.1,
+     "_rank": 29,
+     "_prev": null
+    },
+    {
+     "key": "PT",
+     "country": "PT",
+     "papers": 26295,
+     "company": 1083,
+     "share": 4.1,
+     "_rank": 30,
+     "_prev": null
+    },
+    {
+     "key": "CN",
+     "country": "CN",
+     "papers": 902087,
+     "company": 36361,
+     "share": 4,
+     "_rank": 31,
+     "_prev": null
+    },
+    {
+     "key": "UA",
+     "country": "UA",
+     "papers": 8169,
+     "company": 327,
+     "share": 4,
+     "_rank": 32,
+     "_prev": null
+    },
+    {
+     "key": "SK",
+     "country": "SK",
+     "papers": 5965,
+     "company": 216,
+     "share": 3.6,
+     "_rank": 33,
+     "_prev": null
+    },
+    {
+     "key": "CY",
+     "country": "CY",
+     "papers": 5038,
+     "company": 178,
+     "share": 3.5,
+     "_rank": 34,
+     "_prev": null
+    },
+    {
+     "key": "AR",
+     "country": "AR",
+     "papers": 12045,
+     "company": 412,
+     "share": 3.4,
+     "_rank": 35,
+     "_prev": null
+    },
+    {
+     "key": "HR",
+     "country": "HR",
+     "papers": 6338,
+     "company": 217,
+     "share": 3.4,
+     "_rank": 36,
+     "_prev": null
+    },
+    {
+     "key": "PL",
+     "country": "PL",
+     "papers": 42970,
+     "company": 1429,
+     "share": 3.3,
+     "_rank": 37,
+     "_prev": null
+    },
+    {
+     "key": "TW",
+     "country": "TW",
+     "papers": 34095,
+     "company": 1076,
+     "share": 3.2,
+     "_rank": 38,
+     "_prev": null
+    },
+    {
+     "key": "AE",
+     "country": "AE",
+     "papers": 14449,
+     "company": 452,
+     "share": 3.1,
+     "_rank": 39,
+     "_prev": null
+    },
+    {
+     "key": "LT",
+     "country": "LT",
+     "papers": 4226,
+     "company": 122,
+     "share": 2.9,
+     "_rank": 40,
+     "_prev": null
+    },
+    {
+     "key": "RS",
+     "country": "RS",
+     "papers": 7541,
+     "company": 220,
+     "share": 2.9,
+     "_rank": 41,
+     "_prev": null
+    },
+    {
+     "key": "BR",
+     "country": "BR",
+     "papers": 72367,
+     "company": 1988,
+     "share": 2.7,
+     "_rank": 42,
+     "_prev": null
+    },
+    {
+     "key": "KE",
+     "country": "KE",
+     "papers": 6122,
+     "company": 166,
+     "share": 2.7,
+     "_rank": 43,
+     "_prev": null
+    },
+    {
+     "key": "UG",
+     "country": "UG",
+     "papers": 3631,
+     "company": 99,
+     "share": 2.7,
+     "_rank": 44,
+     "_prev": null
+    },
+    {
+     "key": "ZA",
+     "country": "ZA",
+     "papers": 24643,
+     "company": 668,
+     "share": 2.7,
+     "_rank": 45,
+     "_prev": null
+    },
+    {
+     "key": "QA",
+     "country": "QA",
+     "papers": 4961,
+     "company": 121,
+     "share": 2.4,
+     "_rank": 46,
+     "_prev": null
+    },
+    {
+     "key": "RO",
+     "country": "RO",
+     "papers": 12744,
+     "company": 304,
+     "share": 2.4,
+     "_rank": 47,
+     "_prev": null
+    },
+    {
+     "key": "CO",
+     "country": "CO",
+     "papers": 12277,
+     "company": 276,
+     "share": 2.2,
+     "_rank": 48,
+     "_prev": null
+    },
+    {
+     "key": "MO",
+     "country": "MO",
+     "papers": 6769,
+     "company": 152,
+     "share": 2.2,
+     "_rank": 49,
+     "_prev": null
+    },
+    {
+     "key": "CL",
+     "country": "CL",
+     "papers": 15115,
+     "company": 314,
+     "share": 2.1,
+     "_rank": 50,
+     "_prev": null
+    },
+    {
+     "key": "KW",
+     "country": "KW",
+     "papers": 3733,
+     "company": 80,
+     "share": 2.1,
+     "_rank": 51,
+     "_prev": null
+    },
+    {
+     "key": "PE",
+     "country": "PE",
+     "papers": 5619,
+     "company": 118,
+     "share": 2.1,
+     "_rank": 52,
+     "_prev": null
+    },
+    {
+     "key": "TZ",
+     "country": "TZ",
+     "papers": 3564,
+     "company": 71,
+     "share": 2,
+     "_rank": 53,
+     "_prev": null
+    },
+    {
+     "key": "VN",
+     "country": "VN",
+     "papers": 15130,
+     "company": 292,
+     "share": 1.9,
+     "_rank": 54,
+     "_prev": null
+    },
+    {
+     "key": "CM",
+     "country": "CM",
+     "papers": 3674,
+     "company": 65,
+     "share": 1.8,
+     "_rank": 55,
+     "_prev": null
+    },
+    {
+     "key": "KZ",
+     "country": "KZ",
+     "papers": 4924,
+     "company": 91,
+     "share": 1.8,
+     "_rank": 56,
+     "_prev": null
+    },
+    {
+     "key": "LB",
+     "country": "LB",
+     "papers": 6014,
+     "company": 109,
+     "share": 1.8,
+     "_rank": 57,
+     "_prev": null
+    },
+    {
+     "key": "MX",
+     "country": "MX",
+     "papers": 25545,
+     "company": 460,
+     "share": 1.8,
+     "_rank": 58,
+     "_prev": null
+    },
+    {
+     "key": "NG",
+     "country": "NG",
+     "papers": 19534,
+     "company": 344,
+     "share": 1.8,
+     "_rank": 59,
+     "_prev": null
+    },
+    {
+     "key": "OM",
+     "country": "OM",
+     "papers": 4090,
+     "company": 75,
+     "share": 1.8,
+     "_rank": 60,
+     "_prev": null
+    },
+    {
+     "key": "RU",
+     "country": "RU",
+     "papers": 38085,
+     "company": 698,
+     "share": 1.8,
+     "_rank": 61,
+     "_prev": null
+    },
+    {
+     "key": "EC",
+     "country": "EC",
+     "papers": 4811,
+     "company": 82,
+     "share": 1.7,
+     "_rank": 62,
+     "_prev": null
+    },
+    {
+     "key": "MY",
+     "country": "MY",
+     "papers": 30895,
+     "company": 527,
+     "share": 1.7,
+     "_rank": 63,
+     "_prev": null
+    },
+    {
+     "key": "SA",
+     "country": "SA",
+     "papers": 63334,
+     "company": 1077,
+     "share": 1.7,
+     "_rank": 64,
+     "_prev": null
+    },
+    {
+     "key": "NP",
+     "country": "NP",
+     "papers": 3891,
+     "company": 64,
+     "share": 1.6,
+     "_rank": 65,
+     "_prev": null
+    },
+    {
+     "key": "PH",
+     "country": "PH",
+     "papers": 7764,
+     "company": 126,
+     "share": 1.6,
+     "_rank": 66,
+     "_prev": null
+    },
+    {
+     "key": "TH",
+     "country": "TH",
+     "papers": 22278,
+     "company": 362,
+     "share": 1.6,
+     "_rank": 67,
+     "_prev": null
+    },
+    {
+     "key": "TR",
+     "country": "TR",
+     "papers": 61283,
+     "company": 940,
+     "share": 1.5,
+     "_rank": 68,
+     "_prev": null
+    },
+    {
+     "key": "GH",
+     "country": "GH",
+     "papers": 6841,
+     "company": 97,
+     "share": 1.4,
+     "_rank": 69,
+     "_prev": null
+    },
+    {
+     "key": "IN",
+     "country": "IN",
+     "papers": 252367,
+     "company": 3400,
+     "share": 1.3,
+     "_rank": 70,
+     "_prev": null
+    },
+    {
+     "key": "BD",
+     "country": "BD",
+     "papers": 13557,
+     "company": 160,
+     "share": 1.2,
+     "_rank": 71,
+     "_prev": null
+    },
+    {
+     "key": "EG",
+     "country": "EG",
+     "papers": 35037,
+     "company": 426,
+     "share": 1.2,
+     "_rank": 72,
+     "_prev": null
+    },
+    {
+     "key": "DZ",
+     "country": "DZ",
+     "papers": 9225,
+     "company": 93,
+     "share": 1,
+     "_rank": 73,
+     "_prev": null
+    },
+    {
+     "key": "MA",
+     "country": "MA",
+     "papers": 13026,
+     "company": 134,
+     "share": 1,
+     "_rank": 74,
+     "_prev": null
+    },
+    {
+     "key": "ID",
+     "country": "ID",
+     "papers": 30150,
+     "company": 270,
+     "share": 0.9,
+     "_rank": 75,
+     "_prev": null
+    },
+    {
+     "key": "JO",
+     "country": "JO",
+     "papers": 10125,
+     "company": 94,
+     "share": 0.9,
+     "_rank": 76,
+     "_prev": null
+    },
+    {
+     "key": "PK",
+     "country": "PK",
+     "papers": 34732,
+     "company": 308,
+     "share": 0.9,
+     "_rank": 77,
+     "_prev": null
+    },
+    {
+     "key": "TN",
+     "country": "TN",
+     "papers": 8535,
+     "company": 80,
+     "share": 0.9,
+     "_rank": 78,
+     "_prev": null
+    },
+    {
+     "key": "IR",
+     "country": "IR",
+     "papers": 53875,
+     "company": 403,
+     "share": 0.7,
+     "_rank": 79,
+     "_prev": null
+    },
+    {
+     "key": "ET",
+     "country": "ET",
+     "papers": 11403,
+     "company": 71,
+     "share": 0.6,
+     "_rank": 80,
+     "_prev": null
+    },
+    {
+     "key": "IQ",
+     "country": "IQ",
+     "papers": 15267,
+     "company": 82,
+     "share": 0.5,
+     "_rank": 81,
+     "_prev": null
+    }
+   ],
+   "sort": {
+    "key": "share",
+    "dir": -1
+   },
+   "highlight": "JP",
+   "hasPrev": false
+  },
+  {
+   "id": "count",
+   "title": {
+    "ja": "企業の著者がいる論文の数",
+    "en": "Papers with a company author",
+    "zh": "含企业作者的论文数",
+    "ko": "기업 저자 포함 논문 수",
+    "es": "Artículos con autor de empresa"
+   },
+   "desc": {
+    "ja": "企業所属の著者が入っている論文の数。",
+    "en": "Number of papers with a company-affiliated author.",
+    "zh": "有企业所属作者的论文数量。",
+    "ko": "기업 소속 저자가 들어간 논문 수.",
+    "es": "Número de artículos con un autor de empresa."
+   },
+   "columns": [
+    {
+     "key": "country",
+     "type": "country",
+     "label": {
+      "ja": "国・地域",
+      "en": "Country",
+      "zh": "国家/地区",
+      "ko": "국가·지역",
+      "es": "País"
+     }
+    },
+    {
+     "key": "share",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "企業の著者がいる論文の割合",
+      "en": "Share with a company author",
+      "zh": "含企业作者的论文比例",
+      "ko": "기업 저자 포함 논문 비율",
+      "es": "Con autor de empresa"
+     }
+    },
+    {
+     "key": "company",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "企業の著者がいる論文数（2024年）",
+      "en": "Papers with a company author (2024)",
+      "zh": "含企业作者的论文数（2024年）",
+      "ko": "기업 저자 포함 논문 수(2024년)",
+      "es": "Artículos con autor de empresa (2024)"
+     }
+    },
+    {
+     "key": "papers",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "論文数",
+      "en": "All papers",
+      "zh": "论文总数",
+      "ko": "논문 수",
+      "es": "Total de artículos"
+     }
+    }
+   ],
+   "rows": [
+    {
+     "key": "US",
+     "country": "US",
+     "papers": 547791,
+     "company": 37104,
+     "share": 6.8,
+     "_rank": 1,
+     "_prev": null
+    },
+    {
+     "key": "CN",
+     "country": "CN",
+     "papers": 902087,
+     "company": 36361,
+     "share": 4,
+     "_rank": 2,
+     "_prev": null
+    },
+    {
+     "key": "GB",
+     "country": "GB",
+     "papers": 179101,
+     "company": 12664,
+     "share": 7.1,
+     "_rank": 3,
+     "_prev": null
+    },
+    {
+     "key": "DE",
+     "country": "DE",
+     "papers": 143277,
+     "company": 11420,
+     "share": 8,
+     "_rank": 4,
+     "_prev": null
+    },
+    {
+     "key": "JP",
+     "country": "JP",
+     "papers": 111075,
+     "company": 10178,
+     "share": 9.2,
+     "_rank": 5,
+     "_prev": null
+    },
+    {
+     "key": "FR",
+     "country": "FR",
+     "papers": 92195,
+     "company": 7853,
+     "share": 8.5,
+     "_rank": 6,
+     "_prev": null
+    },
+    {
+     "key": "CA",
+     "country": "CA",
+     "papers": 96906,
+     "company": 6011,
+     "share": 6.2,
+     "_rank": 7,
+     "_prev": null
+    },
+    {
+     "key": "IT",
+     "country": "IT",
+     "papers": 106659,
+     "company": 5548,
+     "share": 5.2,
+     "_rank": 8,
+     "_prev": null
+    },
+    {
+     "key": "NL",
+     "country": "NL",
+     "papers": 54883,
+     "company": 4988,
+     "share": 9.1,
+     "_rank": 9,
+     "_prev": null
+    },
+    {
+     "key": "ES",
+     "country": "ES",
+     "papers": 91196,
+     "company": 4914,
+     "share": 5.4,
+     "_rank": 10,
+     "_prev": null
+    },
+    {
+     "key": "CH",
+     "country": "CH",
+     "papers": 43985,
+     "company": 4836,
+     "share": 11,
+     "_rank": 11,
+     "_prev": null
+    },
+    {
+     "key": "KR",
+     "country": "KR",
+     "papers": 85928,
+     "company": 4048,
+     "share": 4.7,
+     "_rank": 12,
+     "_prev": null
+    },
+    {
+     "key": "AU",
+     "country": "AU",
+     "papers": 90226,
+     "company": 3857,
+     "share": 4.3,
+     "_rank": 13,
+     "_prev": null
+    },
+    {
+     "key": "BE",
+     "country": "BE",
+     "papers": 31677,
+     "company": 3562,
+     "share": 11.2,
+     "_rank": 14,
+     "_prev": null
+    },
+    {
+     "key": "IN",
+     "country": "IN",
+     "papers": 252367,
+     "company": 3400,
+     "share": 1.3,
+     "_rank": 15,
+     "_prev": null
+    },
+    {
+     "key": "SE",
+     "country": "SE",
+     "papers": 38748,
+     "company": 3380,
+     "share": 8.7,
+     "_rank": 16,
+     "_prev": null
+    },
+    {
+     "key": "AT",
+     "country": "AT",
+     "papers": 24969,
+     "company": 2668,
+     "share": 10.7,
+     "_rank": 17,
+     "_prev": null
+    },
+    {
+     "key": "DK",
+     "country": "DK",
+     "papers": 27345,
+     "company": 2632,
+     "share": 9.6,
+     "_rank": 18,
+     "_prev": null
+    },
+    {
+     "key": "BR",
+     "country": "BR",
+     "papers": 72367,
+     "company": 1988,
+     "share": 2.7,
+     "_rank": 19,
+     "_prev": null
+    },
+    {
+     "key": "NO",
+     "country": "NO",
+     "papers": 22343,
+     "company": 1757,
+     "share": 7.9,
+     "_rank": 20,
+     "_prev": null
+    },
+    {
+     "key": "PL",
+     "country": "PL",
+     "papers": 42970,
+     "company": 1429,
+     "share": 3.3,
+     "_rank": 21,
+     "_prev": null
+    },
+    {
+     "key": "FI",
+     "country": "FI",
+     "papers": 19576,
+     "company": 1361,
+     "share": 7,
+     "_rank": 22,
+     "_prev": null
+    },
+    {
+     "key": "SG",
+     "country": "SG",
+     "papers": 22199,
+     "company": 1356,
+     "share": 6.1,
+     "_rank": 23,
+     "_prev": null
+    },
+    {
+     "key": "HK",
+     "country": "HK",
+     "papers": 32165,
+     "company": 1307,
+     "share": 4.1,
+     "_rank": 24,
+     "_prev": null
+    },
+    {
+     "key": "CZ",
+     "country": "CZ",
+     "papers": 18556,
+     "company": 1186,
+     "share": 6.4,
+     "_rank": 25,
+     "_prev": null
+    },
+    {
+     "key": "PT",
+     "country": "PT",
+     "papers": 26295,
+     "company": 1083,
+     "share": 4.1,
+     "_rank": 26,
+     "_prev": null
+    },
+    {
+     "key": "SA",
+     "country": "SA",
+     "papers": 63334,
+     "company": 1077,
+     "share": 1.7,
+     "_rank": 27,
+     "_prev": null
+    },
+    {
+     "key": "TW",
+     "country": "TW",
+     "papers": 34095,
+     "company": 1076,
+     "share": 3.2,
+     "_rank": 28,
+     "_prev": null
+    },
+    {
+     "key": "IE",
+     "country": "IE",
+     "papers": 15344,
+     "company": 1003,
+     "share": 6.5,
+     "_rank": 29,
+     "_prev": null
+    },
+    {
+     "key": "TR",
+     "country": "TR",
+     "papers": 61283,
+     "company": 940,
+     "share": 1.5,
+     "_rank": 30,
+     "_prev": null
+    },
+    {
+     "key": "GR",
+     "country": "GR",
+     "papers": 18878,
+     "company": 899,
+     "share": 4.8,
+     "_rank": 31,
+     "_prev": null
+    },
+    {
+     "key": "IL",
+     "country": "IL",
+     "papers": 19660,
+     "company": 893,
+     "share": 4.5,
+     "_rank": 32,
+     "_prev": null
+    },
+    {
+     "key": "RU",
+     "country": "RU",
+     "papers": 38085,
+     "company": 698,
+     "share": 1.8,
+     "_rank": 33,
+     "_prev": null
+    },
+    {
+     "key": "HU",
+     "country": "HU",
+     "papers": 11862,
+     "company": 691,
+     "share": 5.8,
+     "_rank": 34,
+     "_prev": null
+    },
+    {
+     "key": "ZA",
+     "country": "ZA",
+     "papers": 24643,
+     "company": 668,
+     "share": 2.7,
+     "_rank": 35,
+     "_prev": null
+    },
+    {
+     "key": "NZ",
+     "country": "NZ",
+     "papers": 13015,
+     "company": 642,
+     "share": 4.9,
+     "_rank": 36,
+     "_prev": null
+    },
+    {
+     "key": "MY",
+     "country": "MY",
+     "papers": 30895,
+     "company": 527,
+     "share": 1.7,
+     "_rank": 37,
+     "_prev": null
+    },
+    {
+     "key": "MX",
+     "country": "MX",
+     "papers": 25545,
+     "company": 460,
+     "share": 1.8,
+     "_rank": 38,
+     "_prev": null
+    },
+    {
+     "key": "AE",
+     "country": "AE",
+     "papers": 14449,
+     "company": 452,
+     "share": 3.1,
+     "_rank": 39,
+     "_prev": null
+    },
+    {
+     "key": "EG",
+     "country": "EG",
+     "papers": 35037,
+     "company": 426,
+     "share": 1.2,
+     "_rank": 40,
+     "_prev": null
+    },
+    {
+     "key": "AR",
+     "country": "AR",
+     "papers": 12045,
+     "company": 412,
+     "share": 3.4,
+     "_rank": 41,
+     "_prev": null
+    },
+    {
+     "key": "IR",
+     "country": "IR",
+     "papers": 53875,
+     "company": 403,
+     "share": 0.7,
+     "_rank": 42,
+     "_prev": null
+    },
+    {
+     "key": "TH",
+     "country": "TH",
+     "papers": 22278,
+     "company": 362,
+     "share": 1.6,
+     "_rank": 43,
+     "_prev": null
+    },
+    {
+     "key": "SI",
+     "country": "SI",
+     "papers": 5857,
+     "company": 354,
+     "share": 6,
+     "_rank": 44,
+     "_prev": null
+    },
+    {
+     "key": "NG",
+     "country": "NG",
+     "papers": 19534,
+     "company": 344,
+     "share": 1.8,
+     "_rank": 45,
+     "_prev": null
+    },
+    {
+     "key": "UA",
+     "country": "UA",
+     "papers": 8169,
+     "company": 327,
+     "share": 4,
+     "_rank": 46,
+     "_prev": null
+    },
+    {
+     "key": "CL",
+     "country": "CL",
+     "papers": 15115,
+     "company": 314,
+     "share": 2.1,
+     "_rank": 47,
+     "_prev": null
+    },
+    {
+     "key": "PK",
+     "country": "PK",
+     "papers": 34732,
+     "company": 308,
+     "share": 0.9,
+     "_rank": 48,
+     "_prev": null
+    },
+    {
+     "key": "RO",
+     "country": "RO",
+     "papers": 12744,
+     "company": 304,
+     "share": 2.4,
+     "_rank": 49,
+     "_prev": null
+    },
+    {
+     "key": "VN",
+     "country": "VN",
+     "papers": 15130,
+     "company": 292,
+     "share": 1.9,
+     "_rank": 50,
+     "_prev": null
+    },
+    {
+     "key": "CO",
+     "country": "CO",
+     "papers": 12277,
+     "company": 276,
+     "share": 2.2,
+     "_rank": 51,
+     "_prev": null
+    },
+    {
+     "key": "ID",
+     "country": "ID",
+     "papers": 30150,
+     "company": 270,
+     "share": 0.9,
+     "_rank": 52,
+     "_prev": null
+    },
+    {
+     "key": "RS",
+     "country": "RS",
+     "papers": 7541,
+     "company": 220,
+     "share": 2.9,
+     "_rank": 53,
+     "_prev": null
+    },
+    {
+     "key": "HR",
+     "country": "HR",
+     "papers": 6338,
+     "company": 217,
+     "share": 3.4,
+     "_rank": 54,
+     "_prev": null
+    },
+    {
+     "key": "SK",
+     "country": "SK",
+     "papers": 5965,
+     "company": 216,
+     "share": 3.6,
+     "_rank": 55,
+     "_prev": null
+    },
+    {
+     "key": "EE",
+     "country": "EE",
+     "papers": 3014,
+     "company": 210,
+     "share": 7,
+     "_rank": 56,
+     "_prev": null
+    },
+    {
+     "key": "BG",
+     "country": "BG",
+     "papers": 4402,
+     "company": 185,
+     "share": 4.2,
+     "_rank": 57,
+     "_prev": null
+    },
+    {
+     "key": "CY",
+     "country": "CY",
+     "papers": 5038,
+     "company": 178,
+     "share": 3.5,
+     "_rank": 58,
+     "_prev": null
+    },
+    {
+     "key": "KE",
+     "country": "KE",
+     "papers": 6122,
+     "company": 166,
+     "share": 2.7,
+     "_rank": 59,
+     "_prev": null
+    },
+    {
+     "key": "BD",
+     "country": "BD",
+     "papers": 13557,
+     "company": 160,
+     "share": 1.2,
+     "_rank": 60,
+     "_prev": null
+    },
+    {
+     "key": "MO",
+     "country": "MO",
+     "papers": 6769,
+     "company": 152,
+     "share": 2.2,
+     "_rank": 61,
+     "_prev": null
+    },
+    {
+     "key": "MA",
+     "country": "MA",
+     "papers": 13026,
+     "company": 134,
+     "share": 1,
+     "_rank": 62,
+     "_prev": null
+    },
+    {
+     "key": "PH",
+     "country": "PH",
+     "papers": 7764,
+     "company": 126,
+     "share": 1.6,
+     "_rank": 63,
+     "_prev": null
+    },
+    {
+     "key": "LT",
+     "country": "LT",
+     "papers": 4226,
+     "company": 122,
+     "share": 2.9,
+     "_rank": 64,
+     "_prev": null
+    },
+    {
+     "key": "QA",
+     "country": "QA",
+     "papers": 4961,
+     "company": 121,
+     "share": 2.4,
+     "_rank": 65,
+     "_prev": null
+    },
+    {
+     "key": "PE",
+     "country": "PE",
+     "papers": 5619,
+     "company": 118,
+     "share": 2.1,
+     "_rank": 66,
+     "_prev": null
+    },
+    {
+     "key": "LB",
+     "country": "LB",
+     "papers": 6014,
+     "company": 109,
+     "share": 1.8,
+     "_rank": 67,
+     "_prev": null
+    },
+    {
+     "key": "UG",
+     "country": "UG",
+     "papers": 3631,
+     "company": 99,
+     "share": 2.7,
+     "_rank": 68,
+     "_prev": null
+    },
+    {
+     "key": "GH",
+     "country": "GH",
+     "papers": 6841,
+     "company": 97,
+     "share": 1.4,
+     "_rank": 69,
+     "_prev": null
+    },
+    {
+     "key": "JO",
+     "country": "JO",
+     "papers": 10125,
+     "company": 94,
+     "share": 0.9,
+     "_rank": 70,
+     "_prev": null
+    },
+    {
+     "key": "DZ",
+     "country": "DZ",
+     "papers": 9225,
+     "company": 93,
+     "share": 1,
+     "_rank": 71,
+     "_prev": null
+    },
+    {
+     "key": "KZ",
+     "country": "KZ",
+     "papers": 4924,
+     "company": 91,
+     "share": 1.8,
+     "_rank": 72,
+     "_prev": null
+    },
+    {
+     "key": "EC",
+     "country": "EC",
+     "papers": 4811,
+     "company": 82,
+     "share": 1.7,
+     "_rank": 73,
+     "_prev": null
+    },
+    {
+     "key": "IQ",
+     "country": "IQ",
+     "papers": 15267,
+     "company": 82,
+     "share": 0.5,
+     "_rank": 74,
+     "_prev": null
+    },
+    {
+     "key": "KW",
+     "country": "KW",
+     "papers": 3733,
+     "company": 80,
+     "share": 2.1,
+     "_rank": 75,
+     "_prev": null
+    },
+    {
+     "key": "TN",
+     "country": "TN",
+     "papers": 8535,
+     "company": 80,
+     "share": 0.9,
+     "_rank": 76,
+     "_prev": null
+    },
+    {
+     "key": "OM",
+     "country": "OM",
+     "papers": 4090,
+     "company": 75,
+     "share": 1.8,
+     "_rank": 77,
+     "_prev": null
+    },
+    {
+     "key": "ET",
+     "country": "ET",
+     "papers": 11403,
+     "company": 71,
+     "share": 0.6,
+     "_rank": 78,
+     "_prev": null
+    },
+    {
+     "key": "TZ",
+     "country": "TZ",
+     "papers": 3564,
+     "company": 71,
+     "share": 2,
+     "_rank": 79,
+     "_prev": null
+    },
+    {
+     "key": "CM",
+     "country": "CM",
+     "papers": 3674,
+     "company": 65,
+     "share": 1.8,
+     "_rank": 80,
+     "_prev": null
+    },
+    {
+     "key": "NP",
+     "country": "NP",
+     "papers": 3891,
+     "company": 64,
+     "share": 1.6,
+     "_rank": 81,
+     "_prev": null
+    }
+   ],
+   "sort": {
+    "key": "company",
+    "dir": -1
+   },
+   "highlight": "JP",
+   "hasPrev": false
+  },
+  {
+   "id": "years",
+   "title": {
+    "ja": "年ごとの変化",
+    "en": "Change over the years",
+    "zh": "历年变化",
+    "ko": "연도별 변화",
+    "es": "Evolución por años"
+   },
+   "desc": {
+    "ja": "主な国の、企業の著者がいる論文の割合の推移。",
+    "en": "Share of papers with a company author in selected countries.",
+    "zh": "主要国家含企业作者论文比例的变化。",
+    "ko": "주요 국가의 기업 저자 포함 논문 비율 추이.",
+    "es": "Evolución de la proporción en países seleccionados."
+   },
+   "columns": [
+    {
+     "key": "year",
+     "type": "text",
+     "label": {
+      "ja": "年",
+      "en": "Year",
+      "zh": "年份",
+      "ko": "연도",
+      "es": "Año"
+     }
+    },
+    {
+     "key": "JP",
+     "type": "pct",
+     "digits": 1,
+     "label": {
+      "ja": "日本",
+      "en": "Japan",
+      "zh": "日本",
+      "ko": "일본",
+      "es": "Japón"
+     }
+    },
+    {
+     "key": "US",
+     "type": "pct",
+     "digits": 1,
+     "label": {
+      "ja": "米国",
+      "en": "United States",
+      "zh": "美国",
+      "ko": "미국",
+      "es": "EE. UU."
+     }
+    },
+    {
+     "key": "CN",
+     "type": "pct",
+     "digits": 1,
+     "label": {
+      "ja": "中国",
+      "en": "China",
+      "zh": "中国",
+      "ko": "중국",
+      "es": "China"
+     }
+    },
+    {
+     "key": "DE",
+     "type": "pct",
+     "digits": 1,
+     "label": {
+      "ja": "ドイツ",
+      "en": "Germany",
+      "zh": "德国",
+      "ko": "독일",
+      "es": "Alemania"
+     }
+    },
+    {
+     "key": "GB",
+     "type": "pct",
+     "digits": 1,
+     "label": {
+      "ja": "英国",
+      "en": "United Kingdom",
+      "zh": "英国",
+      "ko": "영국",
+      "es": "Reino Unido"
+     }
+    },
+    {
+     "key": "KR",
+     "type": "pct",
+     "digits": 1,
+     "label": {
+      "ja": "韓国",
+      "en": "South Korea",
+      "zh": "韩国",
+      "ko": "한국",
+      "es": "Corea del Sur"
+     }
+    }
+   ],
+   "rows": [
+    {
+     "key": "2024",
+     "year": "2024",
+     "JP": 9.2,
+     "US": 6.8,
+     "CN": 4,
+     "DE": 8,
+     "GB": 7.1,
+     "KR": 4.7,
+     "_rank": 1,
+     "_prev": null
+    },
+    {
+     "key": "2021",
+     "year": "2021",
+     "JP": 9,
+     "US": 6.6,
+     "CN": 3.6,
+     "DE": 7.8,
+     "GB": 7,
+     "KR": 4.5,
+     "_rank": 2,
+     "_prev": null
+    },
+    {
+     "key": "2018",
+     "year": "2018",
+     "JP": 9.2,
+     "US": 6.4,
+     "CN": 2.9,
+     "DE": 7.7,
+     "GB": 6.9,
+     "KR": 4.5,
+     "_rank": 3,
+     "_prev": null
+    },
+    {
+     "key": "2015",
+     "year": "2015",
+     "JP": 9.5,
+     "US": 6.6,
+     "CN": 2.7,
+     "DE": 7.4,
+     "GB": 6.6,
+     "KR": 4.7,
+     "_rank": 4,
+     "_prev": null
+    },
+    {
+     "key": "2012",
+     "year": "2012",
+     "JP": 9.7,
+     "US": 6.4,
+     "CN": 2.4,
+     "DE": 6.8,
+     "GB": 6,
+     "KR": 5.1,
+     "_rank": 5,
+     "_prev": null
+    }
+   ],
+   "sort": {
+    "key": "year",
+    "dir": -1
+   },
+   "minRows": 5,
+   "hasPrev": false
+  }
+ ]
+}

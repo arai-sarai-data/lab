@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-14T02:16:38.214Z",
+ "collectedAt": "2026-12-21T01:53:50.708Z",
  "dataVersion": 2,
  "raw": {
   "Y": 2024,
@@ -8,547 +8,537 @@
    {
     "key": "F4320321001",
     "name": "National Natural Science Foundation of China",
-    "count": 474726
+    "count": 475502
    },
    {
     "key": "F4320335777",
     "name": "National Key Research and Development Program of China",
-    "count": 106235
+    "count": 106605
    },
    {
     "key": "F4320332161",
     "name": "National Institutes of Health",
-    "count": 79547
+    "count": 79616
    },
    {
     "key": "F4320320300",
     "name": "European Commission",
-    "count": 73131
+    "count": 73564
    },
    {
     "key": "F4320306076",
     "name": "National Science Foundation",
-    "count": 67186
+    "count": 63824
    },
    {
     "key": "F4320335787",
     "name": "Fundamental Research Funds for the Central Universities",
-    "count": 53358
+    "count": 53523
    },
    {
     "key": "F4320334764",
     "name": "Japan Society for the Promotion of Science",
-    "count": 52905
+    "count": 52924
    },
    {
     "key": "F4320320879",
     "name": "Deutsche Forschungsgemeinschaft",
-    "count": 34775
+    "count": 34840
    },
    {
     "key": "F4320322120",
     "name": "National Research Foundation of Korea",
-    "count": 33048
+    "count": 33116
    },
    {
     "key": "F4320321543",
     "name": "China Postdoctoral Science Foundation",
-    "count": 30927
+    "count": 31697
    },
    {
     "key": "F4320322025",
     "name": "Conselho Nacional de Desenvolvimento Científico e Tecnológico",
-    "count": 27372
+    "count": 27443
    },
    {
     "key": "F4320321091",
     "name": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior",
-    "count": 24035
-   },
-   {
-    "key": "F4320306084",
-    "name": "U.S. Department of Energy",
-    "count": 22537
-   },
-   {
-    "key": "F4320337351",
-    "name": "National Cancer Institute",
-    "count": 22513
-   },
-   {
-    "key": "F4320320671",
-    "name": "National Research Foundation",
-    "count": 21313
-   },
-   {
-    "key": "F4320324174",
-    "name": "Natural Science Foundation of Shandong Province",
-    "count": 20120
-   },
-   {
-    "key": "F4320334593",
-    "name": "Natural Sciences and Engineering Research Council of Canada",
-    "count": 20028
-   },
-   {
-    "key": "F4320328359",
-    "name": "Ministry of Science and ICT, South Korea",
-    "count": 19960
-   },
-   {
-    "key": "F4320321133",
-    "name": "Chinese Academy of Sciences",
-    "count": 19752
+    "count": 24119
    },
    {
     "key": "F4320335598",
     "name": "Agencia Estatal de Investigación",
-    "count": 18918
+    "count": 22913
    },
    {
-    "key": "F4320321605",
-    "name": "Government of Jiangsu Province",
-    "count": 18692
+    "key": "F4320306084",
+    "name": "U.S. Department of Energy",
+    "count": 22580
    },
    {
-    "key": "F4320337354",
-    "name": "National Institute of General Medical Sciences",
-    "count": 18399
+    "key": "F4320337351",
+    "name": "National Cancer Institute",
+    "count": 22501
    },
    {
-    "key": "F4320335322",
-    "name": "European Regional Development Fund",
-    "count": 18049
-   },
-   {
-    "key": "F4320320883",
-    "name": "Agence Nationale de la Recherche",
-    "count": 17545
-   },
-   {
-    "key": "F4320337111",
-    "name": "Basic and Applied Basic Research Foundation of Guangdong Province",
-    "count": 17234
-   },
-   {
-    "key": "F4320338335",
-    "name": "H2020 European Research Council",
-    "count": 17060
-   },
-   {
-    "key": "F4320332999",
-    "name": "Horizon 2020 Framework Programme",
-    "count": 16432
-   },
-   {
-    "key": "F4320320719",
-    "name": "Department of Science and Technology, Ministry of Science and Technology, India",
-    "count": 16319
+    "key": "F4320328359",
+    "name": "Ministry of Science and ICT, South Korea",
+    "count": 21751
    },
    {
     "key": "F4320322930",
     "name": "Ministerio de Ciencia e Innovación",
-    "count": 15761
+    "count": 20222
    },
    {
-    "key": "F4320334771",
-    "name": "Science and Engineering Research Board",
-    "count": 14860
+    "key": "F4320324174",
+    "name": "Natural Science Foundation of Shandong Province",
+    "count": 20155
    },
    {
-    "key": "F4320337338",
-    "name": "National Heart, Lung, and Blood Institute",
-    "count": 14561
+    "key": "F4320334593",
+    "name": "Natural Sciences and Engineering Research Council of Canada",
+    "count": 20098
    },
    {
-    "key": "F4320334627",
-    "name": "Engineering and Physical Sciences Research Council",
-    "count": 14446
+    "key": "F4320321133",
+    "name": "Chinese Academy of Sciences",
+    "count": 19864
    },
    {
-    "key": "F7311471023",
-    "name": "NextGenerationEU",
-    "count": 14389
+    "key": "F4320321605",
+    "name": "Government of Jiangsu Province",
+    "count": 18797
    },
    {
-    "key": "F4320322769",
-    "name": "Natural Science Foundation of Jiangsu Province",
-    "count": 14222
+    "key": "F4320337354",
+    "name": "National Institute of General Medical Sciences",
+    "count": 18404
    },
    {
-    "key": "F4320322725",
-    "name": "China Scholarship Council",
-    "count": 14089
+    "key": "F4320335322",
+    "name": "European Regional Development Fund",
+    "count": 18206
    },
    {
-    "key": "F4320334626",
-    "name": "Medical Research Council",
-    "count": 13961
+    "key": "F4320320883",
+    "name": "Agence Nationale de la Recherche",
+    "count": 17553
    },
    {
-    "key": "F4320338464",
-    "name": "Natural Science Foundation of Zhejiang Province",
-    "count": 13528
+    "key": "F4320337111",
+    "name": "Basic and Applied Basic Research Foundation of Guangdong Province",
+    "count": 17296
    },
    {
-    "key": "F4320306101",
-    "name": "National Aeronautics and Space Administration",
-    "count": 13183
+    "key": "F4320338335",
+    "name": "H2020 European Research Council",
+    "count": 17144
    },
    {
-    "key": "F4320337337",
-    "name": "National Institute on Aging",
-    "count": 13067
+    "key": "F4320332999",
+    "name": "Horizon 2020 Framework Programme",
+    "count": 16553
    },
    {
-    "key": "F4320334779",
-    "name": "Fundação para a Ciência e a Tecnologia",
-    "count": 12799
-   },
-   {
-    "key": "F4320321145",
-    "name": "King Saud University",
-    "count": 12685
-   },
-   {
-    "key": "F4320337355",
-    "name": "National Institute of Allergy and Infectious Diseases",
-    "count": 12281
-   },
-   {
-    "key": "F4320321114",
-    "name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
-    "count": 11774
+    "key": "F4320320719",
+    "name": "Department of Science and Technology, Ministry of Science and Technology, India",
+    "count": 16355
    },
    {
     "key": "F2461203286",
     "name": "National Science and Technology Council",
-    "count": 11707
+    "count": 15124
+   },
+   {
+    "key": "F4320334771",
+    "name": "Science and Engineering Research Board",
+    "count": 14883
+   },
+   {
+    "key": "F7311471023",
+    "name": "NextGenerationEU",
+    "count": 14623
+   },
+   {
+    "key": "F4320337338",
+    "name": "National Heart, Lung, and Blood Institute",
+    "count": 14569
+   },
+   {
+    "key": "F4320334627",
+    "name": "Engineering and Physical Sciences Research Council",
+    "count": 14462
+   },
+   {
+    "key": "F4320322769",
+    "name": "Natural Science Foundation of Jiangsu Province",
+    "count": 14256
+   },
+   {
+    "key": "F4320322725",
+    "name": "China Scholarship Council",
+    "count": 14138
+   },
+   {
+    "key": "F4320338464",
+    "name": "Natural Science Foundation of Zhejiang Province",
+    "count": 13558
+   },
+   {
+    "key": "F4320306101",
+    "name": "National Aeronautics and Space Administration",
+    "count": 13213
+   },
+   {
+    "key": "F4320337337",
+    "name": "National Institute on Aging",
+    "count": 13076
+   },
+   {
+    "key": "F4320334779",
+    "name": "Fundação para a Ciência e a Tecnologia",
+    "count": 12977
+   },
+   {
+    "key": "F4320321145",
+    "name": "King Saud University",
+    "count": 12698
+   },
+   {
+    "key": "F4320337355",
+    "name": "National Institute of Allergy and Infectious Diseases",
+    "count": 12290
+   },
+   {
+    "key": "F4320321114",
+    "name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
+    "count": 11823
+   },
+   {
+    "key": "F4320334626",
+    "name": "Medical Research Council",
+    "count": 11326
    },
    {
     "key": "F4320324099",
     "name": "Russian Science Foundation",
-    "count": 11313
+    "count": 11317
    },
    {
     "key": "F4320334704",
     "name": "Australian Research Council",
-    "count": 10630
+    "count": 10681
    },
    {
     "key": "F4320337472",
     "name": "National Center for Advancing Translational Sciences",
-    "count": 10615
+    "count": 10622
    },
    {
     "key": "F4320337357",
     "name": "National Institute of Diabetes and Digestive and Kidney Diseases",
-    "count": 10579
+    "count": 10595
    },
    {
     "key": "F4320320997",
     "name": "Fundação de Amparo à Pesquisa do Estado de São Paulo",
-    "count": 10576
+    "count": 10592
    },
    {
     "key": "F4320319990",
     "name": "National Institute for Health and Care Research",
-    "count": 10559
+    "count": 10588
    },
    {
     "key": "F4320332359",
     "name": "Office of Science",
-    "count": 10494
+    "count": 10501
    },
    {
     "key": "F4320320924",
     "name": "Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung",
-    "count": 10299
+    "count": 10310
+   },
+   {
+    "key": "F4320320671",
+    "name": "National Research Foundation",
+    "count": 10181
    },
    {
     "key": "F4320306114",
     "name": "U.S. Department of Agriculture",
-    "count": 9723
+    "count": 9802
    },
    {
     "key": "F4320321921",
     "name": "Natural Science Foundation of Guangdong Province",
-    "count": 9453
+    "count": 9481
    },
    {
     "key": "F4320322581",
     "name": "Vetenskapsrådet",
-    "count": 9379
+    "count": 9402
    },
    {
     "key": "F4320321540",
     "name": "Ministry of Science and Technology of the People's Republic of China",
-    "count": 9306
+    "count": 9371
    },
    {
     "key": "F4320337346",
     "name": "National Institute of Mental Health",
-    "count": 9197
+    "count": 9199
    },
    {
     "key": "F4320320912",
     "name": "Ministry of Education, Culture, Sports, Science and Technology",
-    "count": 9158
+    "count": 9180
    },
    {
     "key": "F4320311904",
     "name": "Wellcome Trust",
-    "count": 8962
+    "count": 8966
    },
    {
     "key": "F4320337359",
     "name": "National Institute of Neurological Disorders and Stroke",
-    "count": 8902
+    "count": 8915
    },
    {
     "key": "F4320337611",
     "name": "Eunice Kennedy Shriver National Institute of Child Health and Human Development",
-    "count": 8719
+    "count": 8725
    },
    {
     "key": "F4320321885",
     "name": "Science and Technology Commission of Shanghai Municipality",
-    "count": 8577
+    "count": 8618
    },
    {
     "key": "F4320322843",
     "name": "Natural Science Foundation of Hunan Province",
-    "count": 8538
+    "count": 8578
    },
    {
     "key": "F4320334322",
     "name": "HORIZON EUROPE Framework Programme",
-    "count": 8491
+    "count": 8552
    },
    {
     "key": "F4320334506",
     "name": "Canadian Institutes of Health Research",
-    "count": 8413
+    "count": 8442
    },
    {
     "key": "F4320321800",
     "name": "Nederlandse Organisatie voor Wetenschappelijk Onderzoek",
-    "count": 7853
+    "count": 7882
    },
    {
     "key": "F4320322626",
     "name": "Türkiye Bilimsel ve Teknolojik Araştırma Kurumu",
-    "count": 7609
-   },
-   {
-    "key": "F4320315062",
-    "name": "Ministerio de Ciencia, Innovación y Universidades",
-    "count": 7485
+    "count": 7621
    },
    {
     "key": "F4320335869",
     "name": "National Social Science Fund of China",
-    "count": 7477
+    "count": 7532
    },
    {
     "key": "F4320306085",
     "name": "U.S. Department of Health and Human Services",
-    "count": 7465
+    "count": 7474
    },
    {
     "key": "F4320322724",
     "name": "Ministry of Education, India",
-    "count": 7411
-   },
-   {
-    "key": "F4320322892",
-    "name": "Centre National de la Recherche Scientifique",
-    "count": 7249
+    "count": 7415
    },
    {
     "key": "F4320315885",
     "name": "Australian Government",
-    "count": 7233
+    "count": 7348
+   },
+   {
+    "key": "F4320322892",
+    "name": "Centre National de la Recherche Scientifique",
+    "count": 7272
    },
    {
     "key": "F4320314731",
     "name": "UK Research and Innovation",
-    "count": 7149
+    "count": 7179
    },
    {
     "key": "F4320334678",
     "name": "European Research Council",
-    "count": 7109
+    "count": 7140
    },
    {
     "key": "F4320307765",
     "name": "Pfizer",
-    "count": 7011
+    "count": 7050
    },
    {
     "key": "F4320322511",
     "name": "Narodowe Centrum Nauki",
-    "count": 6880
+    "count": 6952
    },
    {
     "key": "F4320321878",
     "name": "Natural Science Foundation of Fujian Province",
-    "count": 6779
-   },
-   {
-    "key": "F4320337367",
-    "name": "Division of Materials Research",
-    "count": 6735
+    "count": 6799
    },
    {
     "key": "F4320322919",
     "name": "Natural Science Foundation of Beijing Municipality",
-    "count": 6700
+    "count": 6703
+   },
+   {
+    "key": "F4320337367",
+    "name": "Division of Materials Research",
+    "count": 6678
    },
    {
     "key": "F4320334705",
     "name": "National Health and Medical Research Council",
-    "count": 6633
+    "count": 6655
    },
    {
     "key": "F4320320721",
     "name": "Council of Scientific and Industrial Research, India",
-    "count": 6440
+    "count": 6470
    },
    {
     "key": "F4320321681",
     "name": "Ministry of Trade, Industry and Energy",
-    "count": 6156
+    "count": 6186
    },
    {
     "key": "F4320306078",
     "name": "U.S. Department of Defense",
-    "count": 6144
-   },
-   {
-    "key": "F4320337347",
-    "name": "National Institute on Drug Abuse",
-    "count": 6050
-   },
-   {
-    "key": "F4320323172",
-    "name": "Natural Science Foundation of Chongqing",
-    "count": 6033
-   },
-   {
-    "key": "F4320323299",
-    "name": "Norges Forskningsråd",
-    "count": 6013
-   },
-   {
-    "key": "F4320322163",
-    "name": "Natural Science Foundation of Hebei Province",
-    "count": 5966
-   },
-   {
-    "key": "F4320332299",
-    "name": "National Institute of Food and Agriculture",
-    "count": 5917
-   },
-   {
-    "key": "F4320322186",
-    "name": "Natural Science Foundation of Hubei Province",
-    "count": 5897
-   },
-   {
-    "key": "F4320332162",
-    "name": "Centers for Disease Control and Prevention",
-    "count": 5819
-   },
-   {
-    "key": "F4320337480",
-    "name": "Basic Energy Sciences",
-    "count": 5803
-   },
-   {
-    "key": "F4320327494",
-    "name": "Ministry of Science and Higher Education of the Russian Federation",
-    "count": 5793
-   },
-   {
-    "key": "F4320327557",
-    "name": "National Office for Philosophy and Social Sciences",
-    "count": 5667
-   },
-   {
-    "key": "F4320327912",
-    "name": "Higher Education Discipline Innovation Project",
-    "count": 5664
-   },
-   {
-    "key": "F4320331146",
-    "name": "Agencia Nacional de Investigación y Desarrollo",
-    "count": 5657
-   },
-   {
-    "key": "F4320321106",
-    "name": "Ministry of Education of the People's Republic of China",
-    "count": 5619
-   },
-   {
-    "key": "F4320320767",
-    "name": "University Grants Commission",
-    "count": 5583
+    "count": 6153
    },
    {
     "key": "F4320334789",
     "name": "Japan Science and Technology Agency",
-    "count": 5502
+    "count": 6076
+   },
+   {
+    "key": "F4320337347",
+    "name": "National Institute on Drug Abuse",
+    "count": 6051
+   },
+   {
+    "key": "F4320323172",
+    "name": "Natural Science Foundation of Chongqing",
+    "count": 6049
+   },
+   {
+    "key": "F4320322163",
+    "name": "Natural Science Foundation of Hebei Province",
+    "count": 5982
+   },
+   {
+    "key": "F4320332299",
+    "name": "National Institute of Food and Agriculture",
+    "count": 5956
+   },
+   {
+    "key": "F4320323299",
+    "name": "Norges Forskningsråd",
+    "count": 5936
+   },
+   {
+    "key": "F4320322186",
+    "name": "Natural Science Foundation of Hubei Province",
+    "count": 5918
+   },
+   {
+    "key": "F4320327494",
+    "name": "Ministry of Science and Higher Education of the Russian Federation",
+    "count": 5820
+   },
+   {
+    "key": "F4320337480",
+    "name": "Basic Energy Sciences",
+    "count": 5805
+   },
+   {
+    "key": "F4320332162",
+    "name": "Centers for Disease Control and Prevention",
+    "count": 5737
+   },
+   {
+    "key": "F4320327557",
+    "name": "National Office for Philosophy and Social Sciences",
+    "count": 5680
+   },
+   {
+    "key": "F4320327912",
+    "name": "Higher Education Discipline Innovation Project",
+    "count": 5680
+   },
+   {
+    "key": "F4320321106",
+    "name": "Ministry of Education of the People's Republic of China",
+    "count": 5676
+   },
+   {
+    "key": "F4320331146",
+    "name": "Agencia Nacional de Investigación y Desarrollo",
+    "count": 5668
+   },
+   {
+    "key": "F4320320767",
+    "name": "University Grants Commission",
+    "count": 5577
    },
    {
     "key": "F4320338453",
     "name": "HORIZON EUROPE European Research Council",
-    "count": 5405
+    "count": 5409
    },
    {
     "key": "F4320307770",
     "name": "AstraZeneca",
-    "count": 5347
+    "count": 5385
    },
    {
     "key": "F4320329861",
     "name": "Natural Science Foundation of Sichuan Province",
-    "count": 5345
+    "count": 5359
    },
    {
     "key": "F4320321730",
     "name": "Fonds Wetenschappelijk Onderzoek",
-    "count": 5330
+    "count": 5329
    },
    {
     "key": "F4320322174",
     "name": "People's Government of Jilin Province",
-    "count": 5213
+    "count": 5235
    },
    {
     "key": "F4320321739",
     "name": "Secretaría de Ciencia, Humanidades, Tecnología e Innovación",
-    "count": 5165
+    "count": 5203
    },
    {
     "key": "F4320321873",
     "name": "Ministero dell’Istruzione, dell’Università e della Ricerca",
-    "count": 5147
+    "count": 5174
    },
    {
     "key": "F4320309612",
     "name": "Natural Science Foundation of Shanghai",
-    "count": 5141
+    "count": 5154
    },
    {
-    "key": "F4320322795",
-    "name": "Ministry of Science and Technology, Taiwan",
-    "count": 5079
-   },
-   {
-    "key": "F4320322030",
-    "name": "Ministry of Science, ICT and Future Planning",
-    "count": 5078
+    "key": "F4320334897",
+    "name": "Natural Science Foundation of Anhui Province",
+    "count": 5007
    },
    {
     "key": "F4320328119",
@@ -556,641 +546,651 @@
     "count": 5002
    },
    {
-    "key": "F4320334897",
-    "name": "Natural Science Foundation of Anhui Province",
-    "count": 4995
-   },
-   {
     "key": "F4320306127",
     "name": "U.S. Department of Veterans Affairs",
-    "count": 4942
+    "count": 4945
    },
    {
     "key": "F4320334632",
     "name": "Science and Technology Facilities Council",
-    "count": 4773
+    "count": 4775
    },
    {
     "key": "F4320338337",
     "name": "H2020 Marie Skłodowska-Curie Actions",
-    "count": 4728
+    "count": 4740
    },
    {
     "key": "F4320321181",
     "name": "Austrian Science Fund",
-    "count": 4677
+    "count": 4684
    },
    {
     "key": "F4320334923",
     "name": "Instituto de Salud Carlos III",
-    "count": 4651
-   },
-   {
-    "key": "F4320337345",
-    "name": "Office of Naval Research",
-    "count": 4644
+    "count": 4666
    },
    {
     "key": "F4320322847",
     "name": "Youth Innovation Promotion Association of the Chinese Academy of Sciences",
-    "count": 4642
+    "count": 4657
+   },
+   {
+    "key": "F4320337345",
+    "name": "Office of Naval Research",
+    "count": 4651
    },
    {
     "key": "F4320311405",
     "name": "Japan Agency for Medical Research and Development",
-    "count": 4638
+    "count": 4643
    },
    {
     "key": "F4320334629",
     "name": "Biotechnology and Biological Sciences Research Council",
-    "count": 4585
+    "count": 4586
    },
    {
     "key": "F4320327518",
     "name": "Priority Academic Program Development of Jiangsu Higher Education Institutions",
-    "count": 4517
+    "count": 4532
    },
    {
     "key": "F4320307758",
     "name": "Eli Lilly and Company",
-    "count": 4411
+    "count": 4441
    },
    {
     "key": "F4320321108",
     "name": "Research Council of Finland",
-    "count": 4384
+    "count": 4419
    },
    {
     "key": "F4320321505",
     "name": "Generalitat de Catalunya",
-    "count": 4347
+    "count": 4361
    },
    {
     "key": "F4320324433",
     "name": "King Khalid University",
-    "count": 4323
+    "count": 4353
    },
    {
     "key": "F4320334631",
     "name": "Natural Environment Research Council",
-    "count": 4313
+    "count": 4316
    },
    {
     "key": "F4320322665",
     "name": "Natural Science Foundation of Jiangxi Province",
-    "count": 4295
-   },
-   {
-    "key": "F4320337361",
-    "name": "National Institute of Environmental Health Sciences",
-    "count": 4272
+    "count": 4307
    },
    {
     "key": "F4320307781",
     "name": "Sanofi",
-    "count": 4269
+    "count": 4301
+   },
+   {
+    "key": "F4320337361",
+    "name": "National Institute of Environmental Health Sciences",
+    "count": 4274
    },
    {
     "key": "F4320321655",
     "name": "Science and Technology Development Fund",
-    "count": 4259
+    "count": 4261
    },
    {
     "key": "F4320320006",
     "name": "Royal Society",
-    "count": 4222
+    "count": 4232
    },
    {
     "key": "F4320333335",
     "name": "Sichuan Province Science and Technology Support Program",
-    "count": 4193
+    "count": 4201
    },
    {
     "key": "F4320327336",
     "name": "Vlaamse regering",
-    "count": 4187
+    "count": 4191
    },
    {
     "key": "F4320321006",
     "name": "Grantová Agentura České Republiky",
-    "count": 4183
+    "count": 4187
    },
    {
     "key": "F4320335774",
     "name": "Key Technologies Research and Development Program",
-    "count": 4137
-   },
-   {
-    "key": "F4320322436",
-    "name": "Novo Nordisk",
-    "count": 4088
+    "count": 4142
    },
    {
     "key": "F4320321408",
     "name": "Ministry of Education",
-    "count": 4073
+    "count": 4111
+   },
+   {
+    "key": "F4320322436",
+    "name": "Novo Nordisk",
+    "count": 4101
    },
    {
     "key": "F4320322990",
     "name": "Sichuan University",
-    "count": 4021
+    "count": 4029
    },
    {
     "key": "F4320338279",
     "name": "Air Force Office of Scientific Research",
-    "count": 4001
-   },
-   {
-    "key": "F4320321594",
-    "name": "Consejo Nacional de Investigaciones Científicas y Técnicas",
-    "count": 3983
-   },
-   {
-    "key": "F4320321781",
-    "name": "Ministero della Salute",
-    "count": 3975
+    "count": 4005
    },
    {
     "key": "F4320336350",
     "name": "Key Research and Development Projects of Shaanxi Province",
-    "count": 3962
+    "count": 3992
    },
    {
-    "key": "F4320319994",
-    "name": "Department of Health and Social Care",
-    "count": 3956
+    "key": "F4320321594",
+    "name": "Consejo Nacional de Investigaciones Científicas y Técnicas",
+    "count": 3987
    },
    {
-    "key": "F4320336567",
-    "name": "Natural Science Basic Research Program of Shaanxi Province",
-    "count": 3939
-   },
-   {
-    "key": "F4320323085",
-    "name": "Natural Science Foundation of Heilongjiang Province",
-    "count": 3938
-   },
-   {
-    "key": "F4320338080",
-    "name": "European Social Fund",
-    "count": 3921
-   },
-   {
-    "key": "F4320306137",
-    "name": "Bill and Melinda Gates Foundation",
-    "count": 3914
-   },
-   {
-    "key": "F4320322999",
-    "name": "Shanghai Jiao Tong University",
-    "count": 3897
-   },
-   {
-    "key": "F4320334630",
-    "name": "Economic and Social Research Council",
-    "count": 3869
-   },
-   {
-    "key": "F4320337393",
-    "name": "Division of Chemistry",
-    "count": 3783
-   },
-   {
-    "key": "F4320324787",
-    "name": "Peking University",
-    "count": 3782
-   },
-   {
-    "key": "F4320320717",
-    "name": "Department of Biotechnology, Ministry of Science and Technology, India",
-    "count": 3746
-   },
-   {
-    "key": "F4320307115",
-    "name": "Bristol-Myers Squibb",
-    "count": 3739
-   },
-   {
-    "key": "F4320322927",
-    "name": "Zhejiang University",
-    "count": 3725
-   },
-   {
-    "key": "F4320322252",
-    "name": "Israel Science Foundation",
-    "count": 3697
-   },
-   {
-    "key": "F4320337363",
-    "name": "National Institute of Biomedical Imaging and Bioengineering",
-    "count": 3684
-   },
-   {
-    "key": "F4320325957",
-    "name": "Novo Nordisk Fonden",
-    "count": 3674
-   },
-   {
-    "key": "F4320332167",
-    "name": "Directorate for Biological Sciences",
-    "count": 3667
-   },
-   {
-    "key": "F4320310145",
-    "name": "Johns Hopkins University",
-    "count": 3646
-   },
-   {
-    "key": "F4320326705",
-    "name": "Science, Technology and Innovation Commission of Shenzhen Municipality",
-    "count": 3609
-   },
-   {
-    "key": "F4320337364",
-    "name": "National Institute of Child Health and Human Development",
-    "count": 3605
-   },
-   {
-    "key": "F4320338438",
-    "name": "HORIZON EUROPE Marie Sklodowska-Curie Actions",
-    "count": 3599
-   },
-   {
-    "key": "F4320322980",
-    "name": "Fundação de Amparo à Pesquisa do Estado de Minas Gerais",
-    "count": 3514
-   },
-   {
-    "key": "F4320322749",
-    "name": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro",
-    "count": 3511
-   },
-   {
-    "key": "F4320308269",
-    "name": "Alexander von Humboldt-Stiftung",
-    "count": 3507
-   },
-   {
-    "key": "F4320331528",
-    "name": "Ministero dell'Università e della Ricerca",
-    "count": 3460
-   },
-   {
-    "key": "F4320322434",
-    "name": "Max-Planck-Gesellschaft",
-    "count": 3459
-   },
-   {
-    "key": "F4320322768",
-    "name": "Natural Science Foundation of Guangxi Province",
-    "count": 3434
-   },
-   {
-    "key": "F4320334617",
-    "name": "Social Sciences and Humanities Research Council of Canada",
-    "count": 3427
-   },
-   {
-    "key": "F4320337362",
-    "name": "National Institute of Arthritis and Musculoskeletal and Skin Diseases",
-    "count": 3368
-   },
-   {
-    "key": "F4320320720",
-    "name": "Indian Council of Medical Research",
-    "count": 3357
-   },
-   {
-    "key": "F4320322484",
-    "name": "Princess Nourah Bint Abdulrahman University",
-    "count": 3333
-   },
-   {
-    "key": "F4320320769",
-    "name": "Indian Council of Agricultural Research",
-    "count": 3307
-   },
-   {
-    "key": "F4320323845",
-    "name": "Natural Science Foundation of Henan Province",
-    "count": 3305
-   },
-   {
-    "key": "F4320332181",
-    "name": "National Oceanic and Atmospheric Administration",
-    "count": 3267
-   },
-   {
-    "key": "F4320320290",
-    "name": "University of Oxford",
-    "count": 3265
-   },
-   {
-    "key": "F8142712028",
-    "name": "Key Research and Development Program of Zhejiang Province",
-    "count": 3264
-   },
-   {
-    "key": "F4320334801",
-    "name": "Russian Academy of Sciences",
-    "count": 3251
-   },
-   {
-    "key": "F4320321005",
-    "name": "Ministerstvo Školství, Mládeže a Tělovýchovy",
-    "count": 3249
+    "key": "F4320321781",
+    "name": "Ministero della Salute",
+    "count": 3984
    },
    {
     "key": "F4320329860",
     "name": "National Science and Technology Major Project",
-    "count": 3236
+    "count": 3983
+   },
+   {
+    "key": "F4320319994",
+    "name": "Department of Health and Social Care",
+    "count": 3971
+   },
+   {
+    "key": "F4320336567",
+    "name": "Natural Science Basic Research Program of Shaanxi Province",
+    "count": 3963
+   },
+   {
+    "key": "F4320338080",
+    "name": "European Social Fund",
+    "count": 3947
+   },
+   {
+    "key": "F4320323085",
+    "name": "Natural Science Foundation of Heilongjiang Province",
+    "count": 3945
+   },
+   {
+    "key": "F4320306137",
+    "name": "Bill and Melinda Gates Foundation",
+    "count": 3920
+   },
+   {
+    "key": "F4320322999",
+    "name": "Shanghai Jiao Tong University",
+    "count": 3911
+   },
+   {
+    "key": "F4320334630",
+    "name": "Economic and Social Research Council",
+    "count": 3876
+   },
+   {
+    "key": "F4320324787",
+    "name": "Peking University",
+    "count": 3797
+   },
+   {
+    "key": "F4320337393",
+    "name": "Division of Chemistry",
+    "count": 3789
+   },
+   {
+    "key": "F4320307115",
+    "name": "Bristol-Myers Squibb",
+    "count": 3760
+   },
+   {
+    "key": "F4320320717",
+    "name": "Department of Biotechnology, Ministry of Science and Technology, India",
+    "count": 3757
+   },
+   {
+    "key": "F4320322927",
+    "name": "Zhejiang University",
+    "count": 3748
+   },
+   {
+    "key": "F4320322252",
+    "name": "Israel Science Foundation",
+    "count": 3699
+   },
+   {
+    "key": "F4320325957",
+    "name": "Novo Nordisk Fonden",
+    "count": 3690
+   },
+   {
+    "key": "F4320337363",
+    "name": "National Institute of Biomedical Imaging and Bioengineering",
+    "count": 3687
+   },
+   {
+    "key": "F4320331528",
+    "name": "Ministero dell'Università e della Ricerca",
+    "count": 3665
+   },
+   {
+    "key": "F4320310145",
+    "name": "Johns Hopkins University",
+    "count": 3654
+   },
+   {
+    "key": "F4320326705",
+    "name": "Science, Technology and Innovation Commission of Shenzhen Municipality",
+    "count": 3622
+   },
+   {
+    "key": "F4320338438",
+    "name": "HORIZON EUROPE Marie Sklodowska-Curie Actions",
+    "count": 3614
+   },
+   {
+    "key": "F4320337364",
+    "name": "National Institute of Child Health and Human Development",
+    "count": 3610
+   },
+   {
+    "key": "F4320332167",
+    "name": "Directorate for Biological Sciences",
+    "count": 3589
+   },
+   {
+    "key": "F4320322980",
+    "name": "Fundação de Amparo à Pesquisa do Estado de Minas Gerais",
+    "count": 3524
+   },
+   {
+    "key": "F4320322749",
+    "name": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro",
+    "count": 3523
+   },
+   {
+    "key": "F4320308269",
+    "name": "Alexander von Humboldt-Stiftung",
+    "count": 3513
+   },
+   {
+    "key": "F4320322434",
+    "name": "Max-Planck-Gesellschaft",
+    "count": 3469
+   },
+   {
+    "key": "F4320322768",
+    "name": "Natural Science Foundation of Guangxi Province",
+    "count": 3445
+   },
+   {
+    "key": "F4320334617",
+    "name": "Social Sciences and Humanities Research Council of Canada",
+    "count": 3437
+   },
+   {
+    "key": "F4320337362",
+    "name": "National Institute of Arthritis and Musculoskeletal and Skin Diseases",
+    "count": 3370
+   },
+   {
+    "key": "F4320320720",
+    "name": "Indian Council of Medical Research",
+    "count": 3365
+   },
+   {
+    "key": "F4320322484",
+    "name": "Princess Nourah Bint Abdulrahman University",
+    "count": 3335
+   },
+   {
+    "key": "F4320320769",
+    "name": "Indian Council of Agricultural Research",
+    "count": 3322
+   },
+   {
+    "key": "F4320323845",
+    "name": "Natural Science Foundation of Henan Province",
+    "count": 3319
+   },
+   {
+    "key": "F4320320290",
+    "name": "University of Oxford",
+    "count": 3288
+   },
+   {
+    "key": "F4320332181",
+    "name": "National Oceanic and Atmospheric Administration",
+    "count": 3283
+   },
+   {
+    "key": "F8142712028",
+    "name": "Key Research and Development Program of Zhejiang Province",
+    "count": 3278
+   },
+   {
+    "key": "F4320321005",
+    "name": "Ministerstvo Školství, Mládeže a Tělovýchovy",
+    "count": 3258
+   },
+   {
+    "key": "F4320334801",
+    "name": "Russian Academy of Sciences",
+    "count": 3256
    },
    {
     "key": "F4320337368",
     "name": "Division of Graduate Education",
-    "count": 3224
+    "count": 3233
    },
    {
     "key": "F4320323086",
     "name": "Natural Science Foundation of Liaoning Province",
-    "count": 3206
+    "count": 3214
    },
    {
     "key": "F4320321514",
     "name": "Central South University",
-    "count": 3180
+    "count": 3190
    },
    {
     "key": "F4320309370",
     "name": "University of Pennsylvania",
-    "count": 3171
+    "count": 3177
    },
    {
     "key": "F4320306164",
     "name": "Simons Foundation",
-    "count": 3158
+    "count": 3166
    },
    {
     "key": "F4320324173",
     "name": "Natural Science Foundation of Shaanxi Province",
-    "count": 3146
+    "count": 3157
    },
    {
     "key": "F4320337534",
     "name": "National Institute on Minority Health and Health Disparities",
-    "count": 3090
+    "count": 3095
    },
    {
     "key": "F4320337350",
     "name": "National Eye Institute",
-    "count": 3073
+    "count": 3075
    },
    {
     "key": "F4320322922",
     "name": "Science and Technology Department of Sichuan Province",
-    "count": 2996
+    "count": 3040
    },
    {
     "key": "F4320318240",
     "name": "European Space Agency",
-    "count": 2994
+    "count": 3003
    },
    {
     "key": "F4320319993",
     "name": "Leverhulme Trust",
-    "count": 2967
-   },
-   {
-    "key": "F4320322037",
-    "name": "Nuclear Safety and Security Commission",
-    "count": 2947
+    "count": 2972
    },
    {
     "key": "F4320326762",
     "name": "Nemzeti Kutatási Fejlesztési és Innovációs Hivatal",
-    "count": 2947
+    "count": 2960
    },
    {
     "key": "F4320335489",
     "name": "Institute for Information and Communications Technology Promotion",
-    "count": 2941
+    "count": 2956
+   },
+   {
+    "key": "F4320322037",
+    "name": "Nuclear Safety and Security Commission",
+    "count": 2950
    },
    {
     "key": "F4320338075",
     "name": "Core Research for Evolutional Science and Technology",
-    "count": 2910
-   },
-   {
-    "key": "F4320309398",
-    "name": "California Institute of Technology",
-    "count": 2870
-   },
-   {
-    "key": "F4320321837",
-    "name": "Ministerio de Economía y Competitividad",
-    "count": 2857
-   },
-   {
-    "key": "F4320307105",
-    "name": "Amgen",
-    "count": 2845
-   },
-   {
-    "key": "F4320324805",
-    "name": "Chongqing Municipal Education Commission",
-    "count": 2823
+    "count": 2919
    },
    {
     "key": "F4320321592",
     "name": "Research Grants Council, University Grants Committee",
-    "count": 2801
+    "count": 2885
+   },
+   {
+    "key": "F4320309398",
+    "name": "California Institute of Technology",
+    "count": 2878
+   },
+   {
+    "key": "F4320307105",
+    "name": "Amgen",
+    "count": 2877
+   },
+   {
+    "key": "F4320321837",
+    "name": "Ministerio de Economía y Competitividad",
+    "count": 2862
+   },
+   {
+    "key": "F4320324805",
+    "name": "Chongqing Municipal Education Commission",
+    "count": 2832
+   },
+   {
+    "key": "F4320320994",
+    "name": "Canada Research Chairs",
+    "count": 2803
+   },
+   {
+    "key": "F4320323993",
+    "name": "Natural Science Foundation of Tianjin City",
+    "count": 2795
+   },
+   {
+    "key": "F4320332193",
+    "name": "Genentech",
+    "count": 2789
    }
   ],
   "fOa": [
    {
     "key": "F4320321001",
     "name": "National Natural Science Foundation of China",
-    "count": 207554
+    "count": 207631
    },
    {
     "key": "F4320332161",
     "name": "National Institutes of Health",
-    "count": 76410
+    "count": 76459
    },
    {
     "key": "F4320320300",
     "name": "European Commission",
-    "count": 69744
+    "count": 70157
    },
    {
     "key": "F4320306076",
     "name": "National Science Foundation",
-    "count": 58243
+    "count": 54919
    },
    {
     "key": "F4320335777",
     "name": "National Key Research and Development Program of China",
-    "count": 51357
+    "count": 51637
    },
    {
     "key": "F4320334764",
     "name": "Japan Society for the Promotion of Science",
-    "count": 42132
+    "count": 42066
    },
    {
     "key": "F4320320879",
     "name": "Deutsche Forschungsgemeinschaft",
-    "count": 32666
-   },
-   {
-    "key": "F4320337351",
-    "name": "National Cancer Institute",
-    "count": 21553
-   },
-   {
-    "key": "F4320335787",
-    "name": "Fundamental Research Funds for the Central Universities",
-    "count": 21105
-   },
-   {
-    "key": "F4320306084",
-    "name": "U.S. Department of Energy",
-    "count": 20820
-   },
-   {
-    "key": "F4320322120",
-    "name": "National Research Foundation of Korea",
-    "count": 20454
-   },
-   {
-    "key": "F4320320671",
-    "name": "National Research Foundation",
-    "count": 19481
+    "count": 32712
    },
    {
     "key": "F4320335598",
     "name": "Agencia Estatal de Investigación",
-    "count": 18165
+    "count": 21879
    },
    {
-    "key": "F4320337354",
-    "name": "National Institute of General Medical Sciences",
-    "count": 17877
+    "key": "F4320337351",
+    "name": "National Cancer Institute",
+    "count": 21534
    },
    {
-    "key": "F4320322025",
-    "name": "Conselho Nacional de Desenvolvimento Científico e Tecnológico",
-    "count": 17338
+    "key": "F4320335787",
+    "name": "Fundamental Research Funds for the Central Universities",
+    "count": 21146
    },
    {
-    "key": "F4320338335",
-    "name": "H2020 European Research Council",
-    "count": 16704
+    "key": "F4320306084",
+    "name": "U.S. Department of Energy",
+    "count": 20890
    },
    {
-    "key": "F4320335322",
-    "name": "European Regional Development Fund",
-    "count": 16700
-   },
-   {
-    "key": "F4320320883",
-    "name": "Agence Nationale de la Recherche",
-    "count": 16435
-   },
-   {
-    "key": "F4320334593",
-    "name": "Natural Sciences and Engineering Research Council of Canada",
-    "count": 15838
-   },
-   {
-    "key": "F4320332999",
-    "name": "Horizon 2020 Framework Programme",
-    "count": 15723
-   },
-   {
-    "key": "F4320321091",
-    "name": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior",
-    "count": 15024
+    "key": "F4320322120",
+    "name": "National Research Foundation of Korea",
+    "count": 20493
    },
    {
     "key": "F4320322930",
     "name": "Ministerio de Ciencia e Innovación",
-    "count": 14915
+    "count": 19108
    },
    {
-    "key": "F4320337338",
-    "name": "National Heart, Lung, and Blood Institute",
-    "count": 14030
+    "key": "F4320337354",
+    "name": "National Institute of General Medical Sciences",
+    "count": 17882
    },
    {
-    "key": "F4320334627",
-    "name": "Engineering and Physical Sciences Research Council",
-    "count": 13915
+    "key": "F4320322025",
+    "name": "Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+    "count": 17375
    },
    {
-    "key": "F7311471023",
-    "name": "NextGenerationEU",
-    "count": 13723
+    "key": "F4320335322",
+    "name": "European Regional Development Fund",
+    "count": 16852
    },
    {
-    "key": "F4320334626",
-    "name": "Medical Research Council",
-    "count": 13617
+    "key": "F4320338335",
+    "name": "H2020 European Research Council",
+    "count": 16785
+   },
+   {
+    "key": "F4320320883",
+    "name": "Agence Nationale de la Recherche",
+    "count": 16436
+   },
+   {
+    "key": "F4320334593",
+    "name": "Natural Sciences and Engineering Research Council of Canada",
+    "count": 15911
+   },
+   {
+    "key": "F4320332999",
+    "name": "Horizon 2020 Framework Programme",
+    "count": 15841
+   },
+   {
+    "key": "F4320321091",
+    "name": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior",
+    "count": 15078
    },
    {
     "key": "F4320328359",
     "name": "Ministry of Science and ICT, South Korea",
-    "count": 13554
+    "count": 14703
+   },
+   {
+    "key": "F4320337338",
+    "name": "National Heart, Lung, and Blood Institute",
+    "count": 14032
+   },
+   {
+    "key": "F7311471023",
+    "name": "NextGenerationEU",
+    "count": 13957
+   },
+   {
+    "key": "F4320334627",
+    "name": "Engineering and Physical Sciences Research Council",
+    "count": 13932
    },
    {
     "key": "F4320321543",
     "name": "China Postdoctoral Science Foundation",
-    "count": 13302
+    "count": 13577
    },
    {
     "key": "F4320337337",
     "name": "National Institute on Aging",
-    "count": 12550
+    "count": 12555
    },
    {
     "key": "F4320306101",
     "name": "National Aeronautics and Space Administration",
-    "count": 12231
-   },
-   {
-    "key": "F4320337355",
-    "name": "National Institute of Allergy and Infectious Diseases",
-    "count": 11991
+    "count": 12275
    },
    {
     "key": "F4320321133",
     "name": "Chinese Academy of Sciences",
-    "count": 11946
+    "count": 12013
+   },
+   {
+    "key": "F4320337355",
+    "name": "National Institute of Allergy and Infectious Diseases",
+    "count": 11997
    },
    {
     "key": "F4320334779",
     "name": "Fundação para a Ciência e a Tecnologia",
-    "count": 11470
+    "count": 11648
    },
    {
     "key": "F4320321114",
     "name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
-    "count": 11176
+    "count": 11214
+   },
+   {
+    "key": "F4320334626",
+    "name": "Medical Research Council",
+    "count": 11003
    },
    {
     "key": "F4320321605",
     "name": "Government of Jiangsu Province",
-    "count": 10814
+    "count": 10889
    },
    {
     "key": "F4320319990",
     "name": "National Institute for Health and Care Research",
-    "count": 10278
+    "count": 10303
    },
    {
     "key": "F4320337472",
     "name": "National Center for Advancing Translational Sciences",
-    "count": 10082
+    "count": 10088
+   },
+   {
+    "key": "F4320337357",
+    "name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+    "count": 10008
    },
    {
     "key": "F4320320924",
@@ -1198,54 +1198,59 @@
     "count": 9994
    },
    {
-    "key": "F4320337357",
-    "name": "National Institute of Diabetes and Digestive and Kidney Diseases",
-    "count": 9993
-   },
-   {
     "key": "F4320332359",
     "name": "Office of Science",
-    "count": 9976
+    "count": 9991
    },
    {
     "key": "F4320322725",
     "name": "China Scholarship Council",
-    "count": 9862
+    "count": 9918
+   },
+   {
+    "key": "F2461203286",
+    "name": "National Science and Technology Council",
+    "count": 9420
    },
    {
     "key": "F4320334704",
     "name": "Australian Research Council",
-    "count": 9208
+    "count": 9261
    },
    {
     "key": "F4320322581",
     "name": "Vetenskapsrådet",
-    "count": 9082
+    "count": 9103
    },
    {
     "key": "F4320306114",
     "name": "U.S. Department of Agriculture",
-    "count": 8858
+    "count": 8945
    },
    {
     "key": "F4320337346",
     "name": "National Institute of Mental Health",
-    "count": 8769
+    "count": 8768
    },
    {
     "key": "F4320311904",
     "name": "Wellcome Trust",
-    "count": 8747
+    "count": 8751
    },
    {
     "key": "F4320337359",
     "name": "National Institute of Neurological Disorders and Stroke",
-    "count": 8692
+    "count": 8707
+   },
+   {
+    "key": "F4320320671",
+    "name": "National Research Foundation",
+    "count": 8593
    },
    {
     "key": "F4320324174",
     "name": "Natural Science Foundation of Shandong Province",
-    "count": 8467
+    "count": 8478
    },
    {
     "key": "F4320337611",
@@ -1255,392 +1260,382 @@
    {
     "key": "F4320334322",
     "name": "HORIZON EUROPE Framework Programme",
-    "count": 8216
+    "count": 8277
    },
    {
     "key": "F4320337111",
     "name": "Basic and Applied Basic Research Foundation of Guangdong Province",
-    "count": 7898
+    "count": 7946
    },
    {
     "key": "F4320320912",
     "name": "Ministry of Education, Culture, Sports, Science and Technology",
-    "count": 7864
+    "count": 7873
    },
    {
     "key": "F4320321800",
     "name": "Nederlandse Organisatie voor Wetenschappelijk Onderzoek",
-    "count": 7753
+    "count": 7805
    },
    {
     "key": "F4320334506",
     "name": "Canadian Institutes of Health Research",
-    "count": 7545
+    "count": 7574
    },
    {
     "key": "F4320320997",
     "name": "Fundação de Amparo à Pesquisa do Estado de São Paulo",
-    "count": 7523
+    "count": 7538
    },
    {
     "key": "F4320321145",
     "name": "King Saud University",
-    "count": 7331
-   },
-   {
-    "key": "F2461203286",
-    "name": "National Science and Technology Council",
-    "count": 7114
-   },
-   {
-    "key": "F4320315062",
-    "name": "Ministerio de Ciencia, Innovación y Universidades",
-    "count": 7106
+    "count": 7321
    },
    {
     "key": "F4320314731",
     "name": "UK Research and Innovation",
-    "count": 6973
+    "count": 7003
    },
    {
     "key": "F4320306085",
     "name": "U.S. Department of Health and Human Services",
-    "count": 6966
-   },
-   {
-    "key": "F4320320719",
-    "name": "Department of Science and Technology, Ministry of Science and Technology, India",
-    "count": 6904
+    "count": 6969
    },
    {
     "key": "F4320322892",
     "name": "Centre National de la Recherche Scientifique",
-    "count": 6893
+    "count": 6911
    },
    {
     "key": "F4320334678",
     "name": "European Research Council",
-    "count": 6870
+    "count": 6904
+   },
+   {
+    "key": "F4320320719",
+    "name": "Department of Science and Technology, Ministry of Science and Technology, India",
+    "count": 6893
    },
    {
     "key": "F4320315885",
     "name": "Australian Government",
-    "count": 6737
+    "count": 6849
    },
    {
     "key": "F4320307765",
     "name": "Pfizer",
-    "count": 6701
+    "count": 6739
    },
    {
     "key": "F4320338464",
     "name": "Natural Science Foundation of Zhejiang Province",
-    "count": 6391
+    "count": 6397
    },
    {
     "key": "F4320334705",
     "name": "National Health and Medical Research Council",
-    "count": 6044
+    "count": 6062
    },
    {
     "key": "F4320322511",
     "name": "Narodowe Centrum Nauki",
-    "count": 5955
+    "count": 6031
    },
    {
     "key": "F4320334771",
     "name": "Science and Engineering Research Board",
-    "count": 5870
-   },
-   {
-    "key": "F4320323299",
-    "name": "Norges Forskningsråd",
-    "count": 5760
+    "count": 5846
    },
    {
     "key": "F4320337347",
     "name": "National Institute on Drug Abuse",
-    "count": 5758
+    "count": 5755
    },
    {
     "key": "F4320322769",
     "name": "Natural Science Foundation of Jiangsu Province",
-    "count": 5728
+    "count": 5753
    },
    {
     "key": "F4320322626",
     "name": "Türkiye Bilimsel ve Teknolojik Araştırma Kurumu",
-    "count": 5711
+    "count": 5717
+   },
+   {
+    "key": "F4320323299",
+    "name": "Norges Forskningsråd",
+    "count": 5686
    },
    {
     "key": "F4320306078",
     "name": "U.S. Department of Defense",
-    "count": 5667
+    "count": 5673
    },
    {
     "key": "F4320324099",
     "name": "Russian Science Foundation",
-    "count": 5536
+    "count": 5523
    },
    {
     "key": "F4320337367",
     "name": "Division of Materials Research",
-    "count": 5440
+    "count": 5386
    },
    {
     "key": "F4320332299",
     "name": "National Institute of Food and Agriculture",
-    "count": 5321
+    "count": 5361
    },
    {
     "key": "F4320338453",
     "name": "HORIZON EUROPE European Research Council",
+    "count": 5325
+   },
+   {
+    "key": "F4320334789",
+    "name": "Japan Science and Technology Agency",
     "count": 5321
    },
    {
     "key": "F4320332162",
     "name": "Centers for Disease Control and Prevention",
-    "count": 5319
+    "count": 5232
    },
    {
     "key": "F4320307770",
     "name": "AstraZeneca",
-    "count": 5155
+    "count": 5191
    },
    {
     "key": "F4320321730",
     "name": "Fonds Wetenschappelijk Onderzoek",
-    "count": 5065
+    "count": 5064
    },
    {
     "key": "F4320337480",
     "name": "Basic Energy Sciences",
-    "count": 4922
-   },
-   {
-    "key": "F4320334789",
-    "name": "Japan Science and Technology Agency",
-    "count": 4865
+    "count": 4930
    },
    {
     "key": "F4320321873",
     "name": "Ministero dell’Istruzione, dell’Università e della Ricerca",
-    "count": 4774
-   },
-   {
-    "key": "F4320322724",
-    "name": "Ministry of Education, India",
-    "count": 4725
-   },
-   {
-    "key": "F4320334632",
-    "name": "Science and Technology Facilities Council",
-    "count": 4715
+    "count": 4799
    },
    {
     "key": "F4320321921",
     "name": "Natural Science Foundation of Guangdong Province",
-    "count": 4702
+    "count": 4720
+   },
+   {
+    "key": "F4320334632",
+    "name": "Science and Technology Facilities Council",
+    "count": 4718
+   },
+   {
+    "key": "F4320322724",
+    "name": "Ministry of Education, India",
+    "count": 4714
    },
    {
     "key": "F4320338337",
     "name": "H2020 Marie Skłodowska-Curie Actions",
-    "count": 4504
+    "count": 4516
    },
    {
     "key": "F4320321181",
     "name": "Austrian Science Fund",
-    "count": 4495
-   },
-   {
-    "key": "F4320334629",
-    "name": "Biotechnology and Biological Sciences Research Council",
-    "count": 4484
+    "count": 4501
    },
    {
     "key": "F4320321885",
     "name": "Science and Technology Commission of Shanghai Municipality",
-    "count": 4467
+    "count": 4494
+   },
+   {
+    "key": "F4320334629",
+    "name": "Biotechnology and Biological Sciences Research Council",
+    "count": 4483
    },
    {
     "key": "F4320331146",
     "name": "Agencia Nacional de Investigación y Desarrollo",
-    "count": 4419
+    "count": 4420
    },
    {
     "key": "F4320306127",
     "name": "U.S. Department of Veterans Affairs",
-    "count": 4358
+    "count": 4359
    },
    {
     "key": "F4320321108",
     "name": "Research Council of Finland",
-    "count": 4290
-   },
-   {
-    "key": "F4320307758",
-    "name": "Eli Lilly and Company",
-    "count": 4226
-   },
-   {
-    "key": "F4320334923",
-    "name": "Instituto de Salud Carlos III",
-    "count": 4212
+    "count": 4325
    },
    {
     "key": "F4320321540",
     "name": "Ministry of Science and Technology of the People's Republic of China",
-    "count": 4211
+    "count": 4280
+   },
+   {
+    "key": "F4320307758",
+    "name": "Eli Lilly and Company",
+    "count": 4254
+   },
+   {
+    "key": "F4320334923",
+    "name": "Instituto de Salud Carlos III",
+    "count": 4227
    },
    {
     "key": "F4320321505",
     "name": "Generalitat de Catalunya",
-    "count": 4190
-   },
-   {
-    "key": "F4320337361",
-    "name": "National Institute of Environmental Health Sciences",
-    "count": 4174
+    "count": 4205
    },
    {
     "key": "F4320307781",
     "name": "Sanofi",
-    "count": 4145
+    "count": 4177
+   },
+   {
+    "key": "F4320337361",
+    "name": "National Institute of Environmental Health Sciences",
+    "count": 4176
    },
    {
     "key": "F4320334631",
     "name": "Natural Environment Research Council",
-    "count": 4100
+    "count": 4102
    },
    {
     "key": "F4320311405",
     "name": "Japan Agency for Medical Research and Development",
-    "count": 4064
+    "count": 4070
    },
    {
     "key": "F4320327336",
     "name": "Vlaamse regering",
-    "count": 4027
+    "count": 4031
    },
    {
     "key": "F4320322436",
     "name": "Novo Nordisk",
-    "count": 3984
+    "count": 3997
    },
    {
     "key": "F4320320006",
     "name": "Royal Society",
-    "count": 3964
+    "count": 3973
    },
    {
     "key": "F4320319994",
     "name": "Department of Health and Social Care",
-    "count": 3916
+    "count": 3931
    },
    {
     "key": "F4320321655",
     "name": "Science and Technology Development Fund",
-    "count": 3900
+    "count": 3901
    },
    {
     "key": "F4320337345",
     "name": "Office of Naval Research",
-    "count": 3840
+    "count": 3846
    },
    {
     "key": "F4320306137",
     "name": "Bill and Melinda Gates Foundation",
-    "count": 3791
+    "count": 3795
    },
    {
     "key": "F4320334630",
     "name": "Economic and Social Research Council",
-    "count": 3771
+    "count": 3777
    },
    {
     "key": "F4320321681",
     "name": "Ministry of Trade, Industry and Energy",
-    "count": 3661
+    "count": 3675
    },
    {
     "key": "F4320321739",
     "name": "Secretaría de Ciencia, Humanidades, Tecnología e Innovación",
-    "count": 3630
-   },
-   {
-    "key": "F4320321781",
-    "name": "Ministero della Salute",
-    "count": 3629
+    "count": 3664
    },
    {
     "key": "F4320338080",
     "name": "European Social Fund",
-    "count": 3621
+    "count": 3647
+   },
+   {
+    "key": "F4320321781",
+    "name": "Ministero della Salute",
+    "count": 3635
    },
    {
     "key": "F4320307115",
     "name": "Bristol-Myers Squibb",
-    "count": 3600
-   },
-   {
-    "key": "F4320337363",
-    "name": "National Institute of Biomedical Imaging and Bioengineering",
-    "count": 3571
+    "count": 3621
    },
    {
     "key": "F4320335869",
     "name": "National Social Science Fund of China",
-    "count": 3558
+    "count": 3601
    },
    {
     "key": "F4320322843",
     "name": "Natural Science Foundation of Hunan Province",
-    "count": 3554
+    "count": 3583
+   },
+   {
+    "key": "F4320337363",
+    "name": "National Institute of Biomedical Imaging and Bioengineering",
+    "count": 3572
    },
    {
     "key": "F4320321006",
     "name": "Grantová Agentura České Republiky",
-    "count": 3464
+    "count": 3465
    },
    {
     "key": "F4320338438",
     "name": "HORIZON EUROPE Marie Sklodowska-Curie Actions",
-    "count": 3445
+    "count": 3461
    },
    {
     "key": "F4320337364",
     "name": "National Institute of Child Health and Human Development",
-    "count": 3437
+    "count": 3436
    },
    {
     "key": "F4320310145",
     "name": "Johns Hopkins University",
-    "count": 3411
-   },
-   {
-    "key": "F4320332167",
-    "name": "Directorate for Biological Sciences",
-    "count": 3397
+    "count": 3417
    },
    {
     "key": "F4320325957",
     "name": "Novo Nordisk Fonden",
-    "count": 3376
+    "count": 3392
+   },
+   {
+    "key": "F4320331528",
+    "name": "Ministero dell'Università e della Ricerca",
+    "count": 3392
    },
    {
     "key": "F4320322434",
     "name": "Max-Planck-Gesellschaft",
-    "count": 3324
+    "count": 3334
+   },
+   {
+    "key": "F4320332167",
+    "name": "Directorate for Biological Sciences",
+    "count": 3321
    },
    {
     "key": "F4320321878",
     "name": "Natural Science Foundation of Fujian Province",
-    "count": 3267
-   },
-   {
-    "key": "F4320322795",
-    "name": "Ministry of Science and Technology, Taiwan",
-    "count": 3259
+    "count": 3280
    },
    {
     "key": "F4320337362",
@@ -1650,187 +1645,182 @@
    {
     "key": "F4320322174",
     "name": "People's Government of Jilin Province",
-    "count": 3233
+    "count": 3246
    },
    {
     "key": "F4320338279",
     "name": "Air Force Office of Scientific Research",
-    "count": 3229
-   },
-   {
-    "key": "F4320331528",
-    "name": "Ministero dell'Università e della Ricerca",
-    "count": 3190
+    "count": 3236
    },
    {
     "key": "F4320320290",
     "name": "University of Oxford",
-    "count": 3159
+    "count": 3180
    },
    {
     "key": "F4320321594",
     "name": "Consejo Nacional de Investigaciones Científicas y Técnicas",
-    "count": 3156
+    "count": 3157
    },
    {
     "key": "F4320322252",
     "name": "Israel Science Foundation",
-    "count": 3122
+    "count": 3124
    },
    {
     "key": "F4320308269",
     "name": "Alexander von Humboldt-Stiftung",
-    "count": 3038
+    "count": 3040
    },
    {
     "key": "F4320306164",
     "name": "Simons Foundation",
-    "count": 2989
+    "count": 2998
    },
    {
     "key": "F4320309370",
     "name": "University of Pennsylvania",
-    "count": 2987
+    "count": 2993
    },
    {
     "key": "F4320327494",
     "name": "Ministry of Science and Higher Education of the Russian Federation",
-    "count": 2963
-   },
-   {
-    "key": "F4320337350",
-    "name": "National Eye Institute",
-    "count": 2945
-   },
-   {
-    "key": "F4320324787",
-    "name": "Peking University",
-    "count": 2943
+    "count": 2977
    },
    {
     "key": "F4320332181",
     "name": "National Oceanic and Atmospheric Administration",
-    "count": 2933
+    "count": 2960
+   },
+   {
+    "key": "F4320324787",
+    "name": "Peking University",
+    "count": 2954
+   },
+   {
+    "key": "F4320337350",
+    "name": "National Eye Institute",
+    "count": 2947
    },
    {
     "key": "F4320337534",
     "name": "National Institute on Minority Health and Health Disparities",
-    "count": 2920
+    "count": 2923
    },
    {
     "key": "F4320319993",
     "name": "Leverhulme Trust",
-    "count": 2909
+    "count": 2914
    },
    {
     "key": "F4320322037",
     "name": "Nuclear Safety and Security Commission",
-    "count": 2890
+    "count": 2891
    },
    {
     "key": "F4320337393",
     "name": "Division of Chemistry",
-    "count": 2862
+    "count": 2868
    },
    {
     "key": "F4320326762",
     "name": "Nemzeti Kutatási Fejlesztési és Innovációs Hivatal",
-    "count": 2825
-   },
-   {
-    "key": "F4320309398",
-    "name": "California Institute of Technology",
-    "count": 2788
+    "count": 2836
    },
    {
     "key": "F4320307105",
     "name": "Amgen",
-    "count": 2770
+    "count": 2801
    },
    {
-    "key": "F4320321005",
-    "name": "Ministerstvo Školství, Mládeže a Tělovýchovy",
-    "count": 2755
+    "key": "F4320309398",
+    "name": "California Institute of Technology",
+    "count": 2797
    },
    {
     "key": "F4320318240",
     "name": "European Space Agency",
-    "count": 2749
+    "count": 2759
+   },
+   {
+    "key": "F4320321005",
+    "name": "Ministerstvo Školství, Mládeže a Tělovýchovy",
+    "count": 2759
    },
    {
     "key": "F4320332193",
     "name": "Genentech",
-    "count": 2675
-   },
-   {
-    "key": "F4320306230",
-    "name": "American Heart Association",
-    "count": 2672
-   },
-   {
-    "key": "F4320322919",
-    "name": "Natural Science Foundation of Beijing Municipality",
-    "count": 2668
+    "count": 2685
    },
    {
     "key": "F4320322186",
     "name": "Natural Science Foundation of Hubei Province",
-    "count": 2665
+    "count": 2682
+   },
+   {
+    "key": "F4320306230",
+    "name": "American Heart Association",
+    "count": 2680
+   },
+   {
+    "key": "F4320322919",
+    "name": "Natural Science Foundation of Beijing Municipality",
+    "count": 2667
    },
    {
     "key": "F4320321837",
     "name": "Ministerio de Economía y Competitividad",
-    "count": 2663
-   },
-   {
-    "key": "F4320327557",
-    "name": "National Office for Philosophy and Social Sciences",
-    "count": 2640
+    "count": 2665
    },
    {
     "key": "F4320321864",
     "name": "Generalitat Valenciana",
-    "count": 2629
+    "count": 2646
    },
    {
-    "key": "F4320322554",
-    "name": "The Slovenian Research and Innovation Agency",
-    "count": 2587
-   },
-   {
-    "key": "F4320334617",
-    "name": "Social Sciences and Humanities Research Council of Canada",
-    "count": 2584
+    "key": "F4320327557",
+    "name": "National Office for Philosophy and Social Sciences",
+    "count": 2642
    },
    {
     "key": "F4320321106",
     "name": "Ministry of Education of the People's Republic of China",
-    "count": 2572
+    "count": 2618
+   },
+   {
+    "key": "F4320322554",
+    "name": "The Slovenian Research and Innovation Agency",
+    "count": 2593
+   },
+   {
+    "key": "F4320334617",
+    "name": "Social Sciences and Humanities Research Council of Canada",
+    "count": 2589
    },
    {
     "key": "F4320322999",
     "name": "Shanghai Jiao Tong University",
-    "count": 2551
+    "count": 2562
    },
    {
     "key": "F4320308573",
     "name": "Gilead Sciences",
-    "count": 2541
+    "count": 2556
    },
    {
     "key": "F4320338075",
     "name": "Core Research for Evolutional Science and Technology",
-    "count": 2534
-   },
-   {
-    "key": "F4320322030",
-    "name": "Ministry of Science, ICT and Future Planning",
-    "count": 2519
+    "count": 2530
    },
    {
     "key": "F4320322927",
     "name": "Zhejiang University",
-    "count": 2499
+    "count": 2512
+   },
+   {
+    "key": "F4320323172",
+    "name": "Natural Science Foundation of Chongqing",
+    "count": 2449
    },
    {
     "key": "F4320322990",
@@ -1838,44 +1828,44 @@
     "count": 2440
    },
    {
-    "key": "F4320323172",
-    "name": "Natural Science Foundation of Chongqing",
-    "count": 2438
-   },
-   {
     "key": "F4320310094",
     "name": "University of Washington",
-    "count": 2431
+    "count": 2432
    },
    {
     "key": "F4320320847",
     "name": "Science Foundation Ireland",
-    "count": 2424
+    "count": 2431
    },
    {
     "key": "F4320309612",
     "name": "Natural Science Foundation of Shanghai",
-    "count": 2420
+    "count": 2425
    },
    {
     "key": "F4320337330",
     "name": "National Institute on Alcohol Abuse and Alcoholism",
-    "count": 2416
+    "count": 2415
    },
    {
     "key": "F4320329861",
     "name": "Natural Science Foundation of Sichuan Province",
-    "count": 2409
-   },
-   {
-    "key": "F4320322327",
-    "name": "Knut och Alice Wallenbergs Stiftelse",
-    "count": 2402
+    "count": 2413
    },
    {
     "key": "F4320320721",
     "name": "Council of Scientific and Industrial Research, India",
-    "count": 2390
+    "count": 2411
+   },
+   {
+    "key": "F4320322327",
+    "name": "Knut och Alice Wallenbergs Stiftelse",
+    "count": 2411
+   },
+   {
+    "key": "F4320320273",
+    "name": "University of Cambridge",
+    "count": 2401
    },
    {
     "key": "F4320322749",
@@ -1883,324 +1873,334 @@
     "count": 2388
    },
    {
-    "key": "F4320320273",
-    "name": "University of Cambridge",
-    "count": 2387
-   },
-   {
     "key": "F4320307856",
     "name": "World Health Organization",
-    "count": 2348
+    "count": 2356
    },
    {
     "key": "F4320320893",
     "name": "Institut National de la Santé et de la Recherche Médicale",
-    "count": 2342
+    "count": 2353
    },
    {
     "key": "F4320319985",
     "name": "Cancer Research UK",
-    "count": 2341
+    "count": 2345
+   },
+   {
+    "key": "F4320331165",
+    "name": "Fonds de recherche du Québec",
+    "count": 2333
    },
    {
     "key": "F4320335489",
     "name": "Institute for Information and Communications Technology Promotion",
-    "count": 2318
+    "count": 2332
    },
    {
     "key": "F4320327912",
     "name": "Higher Education Discipline Innovation Project",
-    "count": 2312
+    "count": 2327
    },
    {
     "key": "F4320308380",
     "name": "Yale University",
-    "count": 2307
-   },
-   {
-    "key": "F4320322163",
-    "name": "Natural Science Foundation of Hebei Province",
-    "count": 2292
+    "count": 2310
    },
    {
     "key": "F4320334763",
     "name": "Leibniz-Gemeinschaft",
-    "count": 2289
-   },
-   {
-    "key": "F4320337348",
-    "name": "National Human Genome Research Institute",
-    "count": 2286
-   },
-   {
-    "key": "F4320314997",
-    "name": "Strong",
-    "count": 2285
+    "count": 2302
    },
    {
     "key": "F7296444849",
     "name": "Ministerio de Universidades",
-    "count": 2280
+    "count": 2300
+   },
+   {
+    "key": "F4320314997",
+    "name": "Strong",
+    "count": 2292
    },
    {
     "key": "F4320320994",
     "name": "Canada Research Chairs",
-    "count": 2272
+    "count": 2292
    },
    {
-    "key": "F4320321390",
-    "name": "Fonds De La Recherche Scientifique - FNRS",
-    "count": 2262
+    "key": "F4320322163",
+    "name": "Natural Science Foundation of Hebei Province",
+    "count": 2290
    },
    {
-    "key": "F4320324433",
-    "name": "King Khalid University",
-    "count": 2253
+    "key": "F4320337348",
+    "name": "National Human Genome Research Institute",
+    "count": 2287
    },
    {
     "key": "F4320321408",
     "name": "Ministry of Education",
-    "count": 2235
+    "count": 2277
+   },
+   {
+    "key": "F4320321390",
+    "name": "Fonds De La Recherche Scientifique - FNRS",
+    "count": 2276
    },
    {
     "key": "F4320323642",
     "name": "Ministério da Ciência, Tecnologia e Ensino Superior",
-    "count": 2230
+    "count": 2270
+   },
+   {
+    "key": "F4320324433",
+    "name": "King Khalid University",
+    "count": 2269
    },
    {
     "key": "F4320322832",
     "name": "University of Tokyo",
-    "count": 2206
+    "count": 2214
    },
    {
     "key": "F4320321007",
     "name": "ZonMw",
-    "count": 2200
+    "count": 2209
    },
    {
     "key": "F4320320875",
     "name": "Deutscher Akademischer Austauschdienst",
-    "count": 2182
+    "count": 2192
    },
    {
     "key": "F4320326754",
     "name": "Junta de Andalucía",
-    "count": 2150
+    "count": 2159
    },
    {
     "key": "F4320338281",
     "name": "Army Research Office",
-    "count": 2145
-   },
-   {
-    "key": "F4320309475",
-    "name": "Northwestern University",
-    "count": 2137
+    "count": 2146
    },
    {
     "key": "F4320322847",
     "name": "Youth Innovation Promotion Association of the Chinese Academy of Sciences",
-    "count": 2101
+    "count": 2109
    },
    {
     "key": "F4320337368",
     "name": "Division of Graduate Education",
-    "count": 2096
+    "count": 2102
    },
    {
-    "key": "F4320320767",
-    "name": "University Grants Commission",
-    "count": 2076
+    "key": "F4320332183",
+    "name": "U.S. Geological Survey",
+    "count": 2084
    },
    {
-    "key": "F4320328119",
-    "name": "National University's Basic Research Foundation of China",
-    "count": 1375
-   },
-   {
-    "key": "F4320334897",
-    "name": "Natural Science Foundation of Anhui Province",
-    "count": 2035
+    "key": "F4320323803",
+    "name": "Bundesministerium für Wirtschaft und Energie",
+    "count": 2077
    },
    {
     "key": "F4320327518",
     "name": "Priority Academic Program Development of Jiangsu Higher Education Institutions",
-    "count": 2063
+    "count": 2072
+   },
+   {
+    "key": "F4320320767",
+    "name": "University Grants Commission",
+    "count": 2056
+   },
+   {
+    "key": "F4320334897",
+    "name": "Natural Science Foundation of Anhui Province",
+    "count": 2038
+   },
+   {
+    "key": "F4320328119",
+    "name": "National University's Basic Research Foundation of China",
+    "count": 1377
    },
    {
     "key": "F4320322665",
     "name": "Natural Science Foundation of Jiangxi Province",
-    "count": 1768
+    "count": 1772
    },
    {
     "key": "F4320333335",
     "name": "Sichuan Province Science and Technology Support Program",
-    "count": 1702
+    "count": 1710
    },
    {
     "key": "F4320335774",
     "name": "Key Technologies Research and Development Program",
-    "count": 1751
+    "count": 1758
    },
    {
     "key": "F4320336350",
     "name": "Key Research and Development Projects of Shaanxi Province",
-    "count": 1711
-   },
-   {
-    "key": "F4320336567",
-    "name": "Natural Science Basic Research Program of Shaanxi Province",
-    "count": 1555
-   },
-   {
-    "key": "F4320323085",
-    "name": "Natural Science Foundation of Heilongjiang Province",
-    "count": 1504
-   },
-   {
-    "key": "F4320320717",
-    "name": "Department of Biotechnology, Ministry of Science and Technology, India",
-    "count": 1998
-   },
-   {
-    "key": "F4320326705",
-    "name": "Science, Technology and Innovation Commission of Shenzhen Municipality",
-    "count": 1683
-   },
-   {
-    "key": "F4320322980",
-    "name": "Fundação de Amparo à Pesquisa do Estado de Minas Gerais",
-    "count": 1994
-   },
-   {
-    "key": "F4320322768",
-    "name": "Natural Science Foundation of Guangxi Province",
-    "count": 1659
-   },
-   {
-    "key": "F4320320720",
-    "name": "Indian Council of Medical Research",
-    "count": 1970
-   },
-   {
-    "key": "F4320322484",
-    "name": "Princess Nourah Bint Abdulrahman University",
-    "count": 2051
-   },
-   {
-    "key": "F4320320769",
-    "name": "Indian Council of Agricultural Research",
-    "count": 1866
-   },
-   {
-    "key": "F4320323845",
-    "name": "Natural Science Foundation of Henan Province",
-    "count": 1393
-   },
-   {
-    "key": "F8142712028",
-    "name": "Key Research and Development Program of Zhejiang Province",
-    "count": 1451
-   },
-   {
-    "key": "F4320334801",
-    "name": "Russian Academy of Sciences",
-    "count": 1082
+    "count": 1734
    },
    {
     "key": "F4320329860",
     "name": "National Science and Technology Major Project",
-    "count": 1434
+    "count": 1725
+   },
+   {
+    "key": "F4320336567",
+    "name": "Natural Science Basic Research Program of Shaanxi Province",
+    "count": 1572
+   },
+   {
+    "key": "F4320323085",
+    "name": "Natural Science Foundation of Heilongjiang Province",
+    "count": 1505
+   },
+   {
+    "key": "F4320320717",
+    "name": "Department of Biotechnology, Ministry of Science and Technology, India",
+    "count": 2005
+   },
+   {
+    "key": "F4320326705",
+    "name": "Science, Technology and Innovation Commission of Shenzhen Municipality",
+    "count": 1698
+   },
+   {
+    "key": "F4320322980",
+    "name": "Fundação de Amparo à Pesquisa do Estado de Minas Gerais",
+    "count": 2000
+   },
+   {
+    "key": "F4320322768",
+    "name": "Natural Science Foundation of Guangxi Province",
+    "count": 1665
+   },
+   {
+    "key": "F4320320720",
+    "name": "Indian Council of Medical Research",
+    "count": 1976
+   },
+   {
+    "key": "F4320322484",
+    "name": "Princess Nourah Bint Abdulrahman University",
+    "count": 2043
+   },
+   {
+    "key": "F4320320769",
+    "name": "Indian Council of Agricultural Research",
+    "count": 1878
+   },
+   {
+    "key": "F4320323845",
+    "name": "Natural Science Foundation of Henan Province",
+    "count": 1400
+   },
+   {
+    "key": "F8142712028",
+    "name": "Key Research and Development Program of Zhejiang Province",
+    "count": 1463
+   },
+   {
+    "key": "F4320334801",
+    "name": "Russian Academy of Sciences",
+    "count": 1083
    },
    {
     "key": "F4320323086",
     "name": "Natural Science Foundation of Liaoning Province",
-    "count": 1200
+    "count": 1202
    },
    {
     "key": "F4320321514",
     "name": "Central South University",
-    "count": 1657
+    "count": 1664
    },
    {
     "key": "F4320324173",
     "name": "Natural Science Foundation of Shaanxi Province",
-    "count": 1284
+    "count": 1287
+   },
+   {
+    "key": "F4320322922",
+    "name": "Science and Technology Department of Sichuan Province",
+    "count": 1565
    }
   ],
-  "fCapMin": 2801,
+  "fCapMin": 2789,
   "yAll": [
    {
     "key": "2018",
     "name": "2018",
-    "count": 2372935
+    "count": 2369359
    },
    {
     "key": "2019",
     "name": "2019",
-    "count": 2515103
+    "count": 2514204
    },
    {
     "key": "2020",
     "name": "2020",
-    "count": 2768407
+    "count": 2766617
    },
    {
     "key": "2021",
     "name": "2021",
-    "count": 2876083
+    "count": 2874754
    },
    {
     "key": "2022",
     "name": "2022",
-    "count": 2872348
+    "count": 2870801
    },
    {
     "key": "2023",
     "name": "2023",
-    "count": 2880280
+    "count": 2879255
    },
    {
     "key": "2024",
     "name": "2024",
-    "count": 3130976
+    "count": 3130664
    }
   ],
   "yOa": [
    {
     "key": "2018",
     "name": "2018",
-    "count": 1273518
+    "count": 1262672
    },
    {
     "key": "2019",
     "name": "2019",
-    "count": 1393129
+    "count": 1383962
    },
    {
     "key": "2020",
     "name": "2020",
-    "count": 1644077
+    "count": 1635673
    },
    {
     "key": "2021",
     "name": "2021",
-    "count": 1797083
+    "count": 1789476
    },
    {
     "key": "2022",
     "name": "2022",
-    "count": 1882910
+    "count": 1876277
    },
    {
     "key": "2023",
     "name": "2023",
-    "count": 1954732
+    "count": 1947868
    },
    {
     "key": "2024",
     "name": "2024",
-    "count": 2096147
+    "count": 2091666
    }
   ]
  }

@@ -1,6 +1,6 @@
 {
- "collectedAt": "2026-12-16T16:49:48.574Z",
- "builtAt": "2026-12-16T16:55:33.998Z",
+ "collectedAt": "2026-12-21T01:54:17.534Z",
+ "builtAt": "2026-12-21T01:55:45.329Z",
  "period": {
   "ja": "2019〜2024年の論文",
   "en": "Papers 2019–2024",
@@ -9,7 +9,7 @@
   "es": "Artículos 2019–2024"
  },
  "stats": {
-  "topics": 3251,
+  "topics": 3248,
   "surged": 106,
   "worldRatio": 1.25,
   "first": 2019,
@@ -141,13 +141,13 @@
      "url": "https://openalex.org/topics/T10990",
      "base": 113,
      "peakYear": "2020",
-     "peak": 2852,
-     "last": 751,
-     "growth": 25.24,
+     "peak": 2853,
+     "last": 750,
+     "growth": 25.25,
      "vsPeak": 26.3,
-     "vsBase": 6.65,
+     "vsBase": 6.64,
      "_rank": 1,
-     "_prev": null
+     "_prev": 1
     },
     {
      "key": "T10118",
@@ -156,12 +156,12 @@
      "base": 171,
      "peakYear": "2022",
      "peak": 12148,
-     "last": 5190,
+     "last": 5192,
      "growth": 71.04,
      "vsPeak": 42.7,
-     "vsBase": 30.35,
+     "vsBase": 30.36,
      "_rank": 2,
-     "_prev": null
+     "_prev": 2
     },
     {
      "key": "T11892",
@@ -170,12 +170,12 @@
      "base": 332,
      "peakYear": "2021",
      "peak": 1026,
-     "last": 504,
+     "last": 505,
      "growth": 3.09,
-     "vsPeak": 49.1,
+     "vsPeak": 49.2,
      "vsBase": 1.52,
      "_rank": 3,
-     "_prev": null
+     "_prev": 3
     },
     {
      "key": "T10833",
@@ -184,12 +184,12 @@
      "base": 1267,
      "peakYear": "2022",
      "peak": 4863,
-     "last": 3136,
+     "last": 3137,
      "growth": 3.84,
      "vsPeak": 64.5,
      "vsBase": 2.48,
      "_rank": 4,
-     "_prev": null
+     "_prev": 4
     },
     {
      "key": "T11765",
@@ -197,13 +197,13 @@
      "url": "https://openalex.org/topics/T11765",
      "base": 945,
      "peakYear": "2022",
-     "peak": 2199,
+     "peak": 2198,
      "last": 1455,
      "growth": 2.33,
      "vsPeak": 66.2,
      "vsBase": 1.54,
      "_rank": 5,
-     "_prev": null
+     "_prev": 5
     },
     {
      "key": "T10912",
@@ -212,12 +212,26 @@
      "base": 1158,
      "peakYear": "2021",
      "peak": 3979,
-     "last": 2808,
+     "last": 2812,
      "growth": 3.44,
-     "vsPeak": 70.6,
-     "vsBase": 2.42,
+     "vsPeak": 70.7,
+     "vsBase": 2.43,
      "_rank": 6,
-     "_prev": null
+     "_prev": 6
+    },
+    {
+     "key": "T11430",
+     "topic": "Disaster Response and Management",
+     "url": "https://openalex.org/topics/T11430",
+     "base": 806,
+     "peakYear": "2020",
+     "peak": 1508,
+     "last": 1080,
+     "growth": 1.87,
+     "vsPeak": 71.6,
+     "vsBase": 1.34,
+     "_rank": 7,
+     "_prev": 8
     },
     {
      "key": "T11112",
@@ -230,36 +244,22 @@
      "growth": 1.62,
      "vsPeak": 71.7,
      "vsBase": 1.16,
-     "_rank": 7,
-     "_prev": null
-    },
-    {
-     "key": "T11430",
-     "topic": "Disaster Response and Management",
-     "url": "https://openalex.org/topics/T11430",
-     "base": 804,
-     "peakYear": "2020",
-     "peak": 1507,
-     "last": 1080,
-     "growth": 1.87,
-     "vsPeak": 71.7,
-     "vsBase": 1.34,
      "_rank": 8,
-     "_prev": null
+     "_prev": 7
     },
     {
      "key": "T13607",
      "topic": "Academic Publishing and Open Access",
      "url": "https://openalex.org/topics/T13607",
-     "base": 477,
+     "base": 479,
      "peakYear": "2021",
-     "peak": 1003,
+     "peak": 1000,
      "last": 747,
-     "growth": 2.1,
-     "vsPeak": 74.5,
-     "vsBase": 1.57,
+     "growth": 2.09,
+     "vsPeak": 74.7,
+     "vsBase": 1.56,
      "_rank": 9,
-     "_prev": null
+     "_prev": 9
     },
     {
      "key": "T11376",
@@ -273,7 +273,7 @@
      "vsPeak": 78.2,
      "vsBase": 1.23,
      "_rank": 10,
-     "_prev": null
+     "_prev": 10
     },
     {
      "key": "T11767",
@@ -287,21 +287,21 @@
      "vsPeak": 79.6,
      "vsBase": 4.39,
      "_rank": 11,
-     "_prev": null
+     "_prev": 11
     },
     {
      "key": "T10652",
      "topic": "Racial and Ethnic Identity Research",
      "url": "https://openalex.org/topics/T10652",
-     "base": 661,
+     "base": 658,
      "peakYear": "2021",
-     "peak": 1247,
-     "last": 1080,
-     "growth": 1.89,
-     "vsPeak": 86.6,
-     "vsBase": 1.63,
+     "peak": 1249,
+     "last": 1079,
+     "growth": 1.9,
+     "vsPeak": 86.4,
+     "vsBase": 1.64,
      "_rank": 12,
-     "_prev": null
+     "_prev": 12
     },
     {
      "key": "T11384",
@@ -315,7 +315,21 @@
      "vsPeak": 92.9,
      "vsBase": 1.46,
      "_rank": 13,
-     "_prev": null
+     "_prev": 13
+    },
+    {
+     "key": "T10843",
+     "topic": "Diversity and Career in Medicine",
+     "url": "https://openalex.org/topics/T10843",
+     "base": 1252,
+     "peakYear": "2022",
+     "peak": 1911,
+     "last": 1948,
+     "growth": 1.53,
+     "vsPeak": 101.9,
+     "vsBase": 1.56,
+     "_rank": 14,
+     "_prev": 15
     },
     {
      "key": "T13772",
@@ -324,54 +338,40 @@
      "base": 704,
      "peakYear": "2022",
      "peak": 1243,
-     "last": 1265,
+     "last": 1266,
      "growth": 1.77,
-     "vsPeak": 101.8,
-     "vsBase": 1.8,
-     "_rank": 14,
-     "_prev": null
-    },
-    {
-     "key": "T10843",
-     "topic": "Diversity and Career in Medicine",
-     "url": "https://openalex.org/topics/T10843",
-     "base": 1251,
-     "peakYear": "2022",
-     "peak": 1911,
-     "last": 1948,
-     "growth": 1.53,
      "vsPeak": 101.9,
-     "vsBase": 1.56,
+     "vsBase": 1.8,
      "_rank": 15,
-     "_prev": null
+     "_prev": 14
     },
     {
      "key": "T10722",
      "topic": "Work-Family Balance Challenges",
      "url": "https://openalex.org/topics/T10722",
-     "base": 782,
+     "base": 783,
      "peakYear": "2022",
-     "peak": 1658,
-     "last": 1695,
+     "peak": 1661,
+     "last": 1696,
      "growth": 2.12,
-     "vsPeak": 102.2,
+     "vsPeak": 102.1,
      "vsBase": 2.17,
      "_rank": 16,
-     "_prev": null
+     "_prev": 16
     },
     {
      "key": "T11017",
      "topic": "Chaos-based Image/Signal Encryption",
      "url": "https://openalex.org/topics/T11017",
-     "base": 787,
+     "base": 788,
      "peakYear": "2022",
-     "peak": 1212,
-     "last": 1246,
-     "growth": 1.54,
-     "vsPeak": 102.8,
+     "peak": 1208,
+     "last": 1244,
+     "growth": 1.53,
+     "vsPeak": 103,
      "vsBase": 1.58,
      "_rank": 17,
-     "_prev": null
+     "_prev": 17
     },
     {
      "key": "T10162",
@@ -379,27 +379,27 @@
      "url": "https://openalex.org/topics/T10162",
      "base": 1139,
      "peakYear": "2022",
-     "peak": 1849,
-     "last": 1919,
+     "peak": 1843,
+     "last": 1918,
      "growth": 1.62,
-     "vsPeak": 103.8,
+     "vsPeak": 104.1,
      "vsBase": 1.68,
      "_rank": 18,
-     "_prev": null
+     "_prev": 18
     },
     {
      "key": "T11610",
      "topic": "Food Security and Health in Diverse Populations",
      "url": "https://openalex.org/topics/T11610",
-     "base": 782,
+     "base": 783,
      "peakYear": "2022",
-     "peak": 1192,
+     "peak": 1193,
      "last": 1274,
      "growth": 1.52,
-     "vsPeak": 106.9,
+     "vsPeak": 106.8,
      "vsBase": 1.63,
      "_rank": 19,
-     "_prev": null
+     "_prev": 19
     },
     {
      "key": "T11482",
@@ -408,12 +408,12 @@
      "base": 396,
      "peakYear": "2022",
      "peak": 1327,
-     "last": 1426,
+     "last": 1427,
      "growth": 3.35,
      "vsPeak": 107.5,
      "vsBase": 3.6,
      "_rank": 20,
-     "_prev": null
+     "_prev": 20
     },
     {
      "key": "T11147",
@@ -421,27 +421,27 @@
      "url": "https://openalex.org/topics/T11147",
      "base": 754,
      "peakYear": "2022",
-     "peak": 2158,
+     "peak": 2154,
      "last": 2396,
      "growth": 2.86,
-     "vsPeak": 111,
+     "vsPeak": 111.2,
      "vsBase": 3.18,
      "_rank": 21,
-     "_prev": null
+     "_prev": 21
     },
     {
      "key": "T10273",
      "topic": "IoT and Edge/Fog Computing",
      "url": "https://openalex.org/topics/T10273",
-     "base": 1815,
+     "base": 1816,
      "peakYear": "2022",
-     "peak": 2736,
+     "peak": 2730,
      "last": 3075,
-     "growth": 1.51,
-     "vsPeak": 112.4,
+     "growth": 1.5,
+     "vsPeak": 112.6,
      "vsBase": 1.69,
      "_rank": 22,
-     "_prev": null
+     "_prev": 22
     },
     {
      "key": "T11237",
@@ -449,13 +449,13 @@
      "url": "https://openalex.org/topics/T11237",
      "base": 676,
      "peakYear": "2022",
-     "peak": 1141,
-     "last": 1289,
+     "peak": 1140,
+     "last": 1290,
      "growth": 1.69,
-     "vsPeak": 113,
+     "vsPeak": 113.2,
      "vsBase": 1.91,
      "_rank": 23,
-     "_prev": null
+     "_prev": 23
     },
     {
      "key": "T10161",
@@ -463,27 +463,27 @@
      "url": "https://openalex.org/topics/T10161",
      "base": 1977,
      "peakYear": "2022",
-     "peak": 3352,
-     "last": 3799,
-     "growth": 1.7,
-     "vsPeak": 113.3,
+     "peak": 3350,
+     "last": 3800,
+     "growth": 1.69,
+     "vsPeak": 113.4,
      "vsBase": 1.92,
      "_rank": 24,
-     "_prev": null
+     "_prev": 24
     },
     {
      "key": "T10226",
      "topic": "Land Use and Ecosystem Services",
      "url": "https://openalex.org/topics/T10226",
-     "base": 1891,
+     "base": 1890,
      "peakYear": "2022",
-     "peak": 3212,
-     "last": 3687,
+     "peak": 3209,
+     "last": 3690,
      "growth": 1.7,
-     "vsPeak": 114.8,
+     "vsPeak": 115,
      "vsBase": 1.95,
      "_rank": 25,
-     "_prev": null
+     "_prev": 25
     },
     {
      "key": "T10773",
@@ -491,27 +491,27 @@
      "url": "https://openalex.org/topics/T10773",
      "base": 1755,
      "peakYear": "2022",
-     "peak": 2991,
-     "last": 3472,
+     "peak": 2989,
+     "last": 3474,
      "growth": 1.7,
-     "vsPeak": 116.1,
+     "vsPeak": 116.2,
      "vsBase": 1.98,
      "_rank": 26,
-     "_prev": null
+     "_prev": 26
     },
     {
      "key": "T10211",
      "topic": "Computational Drug Discovery Methods",
      "url": "https://openalex.org/topics/T10211",
-     "base": 3153,
+     "base": 3156,
      "peakYear": "2022",
-     "peak": 5728,
-     "last": 6757,
-     "growth": 1.82,
-     "vsPeak": 118,
+     "peak": 5723,
+     "last": 6760,
+     "growth": 1.81,
+     "vsPeak": 118.1,
      "vsBase": 2.14,
      "_rank": 27,
-     "_prev": null
+     "_prev": 27
     },
     {
      "key": "T11059",
@@ -520,12 +520,12 @@
      "base": 1050,
      "peakYear": "2022",
      "peak": 1721,
-     "last": 2035,
+     "last": 2033,
      "growth": 1.64,
-     "vsPeak": 118.2,
+     "vsPeak": 118.1,
      "vsBase": 1.94,
      "_rank": 28,
-     "_prev": null
+     "_prev": 28
     },
     {
      "key": "T10438",
@@ -534,26 +534,26 @@
      "base": 1832,
      "peakYear": "2022",
      "peak": 5186,
-     "last": 6154,
+     "last": 6158,
      "growth": 2.83,
      "vsPeak": 118.7,
      "vsBase": 3.36,
      "_rank": 29,
-     "_prev": null
+     "_prev": 29
     },
     {
      "key": "T11046",
      "topic": "Geotechnical Engineering and Analysis",
      "url": "https://openalex.org/topics/T11046",
-     "base": 1088,
+     "base": 1089,
      "peakYear": "2022",
      "peak": 1636,
      "last": 1943,
      "growth": 1.5,
      "vsPeak": 118.8,
-     "vsBase": 1.79,
+     "vsBase": 1.78,
      "_rank": 30,
-     "_prev": null
+     "_prev": 30
     },
     {
      "key": "T10938",
@@ -567,21 +567,7 @@
      "vsPeak": 119.4,
      "vsBase": 1.9,
      "_rank": 31,
-     "_prev": null
-    },
-    {
-     "key": "T10066",
-     "topic": "Gut microbiota and health",
-     "url": "https://openalex.org/topics/T10066",
-     "base": 3316,
-     "peakYear": "2022",
-     "peak": 5450,
-     "last": 6518,
-     "growth": 1.64,
-     "vsPeak": 119.6,
-     "vsBase": 1.97,
-     "_rank": 32,
-     "_prev": null
+     "_prev": 31
     },
     {
      "key": "T11006",
@@ -589,13 +575,27 @@
      "url": "https://openalex.org/topics/T11006",
      "base": 819,
      "peakYear": "2022",
-     "peak": 1365,
-     "last": 1638,
+     "peak": 1366,
+     "last": 1632,
      "growth": 1.67,
-     "vsPeak": 120,
-     "vsBase": 2,
+     "vsPeak": 119.5,
+     "vsBase": 1.99,
+     "_rank": 32,
+     "_prev": 33
+    },
+    {
+     "key": "T10066",
+     "topic": "Gut microbiota and health",
+     "url": "https://openalex.org/topics/T10066",
+     "base": 3319,
+     "peakYear": "2022",
+     "peak": 5451,
+     "last": 6518,
+     "growth": 1.64,
+     "vsPeak": 119.6,
+     "vsBase": 1.96,
      "_rank": 33,
-     "_prev": null
+     "_prev": 32
     },
     {
      "key": "T10782",
@@ -603,13 +603,13 @@
      "url": "https://openalex.org/topics/T10782",
      "base": 2029,
      "peakYear": "2022",
-     "peak": 3240,
+     "peak": 3239,
      "last": 3902,
      "growth": 1.6,
-     "vsPeak": 120.4,
+     "vsPeak": 120.5,
      "vsBase": 1.92,
      "_rank": 34,
-     "_prev": null
+     "_prev": 34
     },
     {
      "key": "T10763",
@@ -618,12 +618,12 @@
      "base": 1067,
      "peakYear": "2022",
      "peak": 1766,
-     "last": 2140,
+     "last": 2139,
      "growth": 1.66,
-     "vsPeak": 121.2,
-     "vsBase": 2.01,
+     "vsPeak": 121.1,
+     "vsBase": 2,
      "_rank": 35,
-     "_prev": null
+     "_prev": 35
     },
     {
      "key": "T10868",
@@ -631,13 +631,13 @@
      "url": "https://openalex.org/topics/T10868",
      "base": 720,
      "peakYear": "2022",
-     "peak": 1288,
+     "peak": 1287,
      "last": 1564,
      "growth": 1.79,
-     "vsPeak": 121.4,
+     "vsPeak": 121.5,
      "vsBase": 2.17,
      "_rank": 36,
-     "_prev": null
+     "_prev": 36
     },
     {
      "key": "T10707",
@@ -645,27 +645,27 @@
      "url": "https://openalex.org/topics/T10707",
      "base": 1338,
      "peakYear": "2022",
-     "peak": 2155,
+     "peak": 2154,
      "last": 2622,
      "growth": 1.61,
      "vsPeak": 121.7,
      "vsBase": 1.96,
      "_rank": 37,
-     "_prev": null
+     "_prev": 37
     },
     {
      "key": "T11185",
      "topic": "Integrated Energy Systems Optimization",
      "url": "https://openalex.org/topics/T11185",
-     "base": 1224,
+     "base": 1223,
      "peakYear": "2022",
-     "peak": 1985,
-     "last": 2415,
+     "peak": 1984,
+     "last": 2416,
      "growth": 1.62,
-     "vsPeak": 121.7,
-     "vsBase": 1.97,
+     "vsPeak": 121.8,
+     "vsBase": 1.98,
      "_rank": 38,
-     "_prev": null
+     "_prev": 38
     },
     {
      "key": "T10705",
@@ -673,27 +673,13 @@
      "url": "https://openalex.org/topics/T10705",
      "base": 2044,
      "peakYear": "2022",
-     "peak": 3942,
-     "last": 4816,
+     "peak": 3941,
+     "last": 4817,
      "growth": 1.93,
      "vsPeak": 122.2,
      "vsBase": 2.36,
      "_rank": 39,
-     "_prev": null
-    },
-    {
-     "key": "T10068",
-     "topic": "Technology Adoption and User Behaviour",
-     "url": "https://openalex.org/topics/T10068",
-     "base": 1644,
-     "peakYear": "2022",
-     "peak": 2511,
-     "last": 3078,
-     "growth": 1.53,
-     "vsPeak": 122.6,
-     "vsBase": 1.87,
-     "_rank": 40,
-     "_prev": null
+     "_prev": 39
     },
     {
      "key": "T12046",
@@ -701,13 +687,27 @@
      "url": "https://openalex.org/topics/T12046",
      "base": 567,
      "peakYear": "2022",
-     "peak": 1049,
+     "peak": 1048,
      "last": 1286,
      "growth": 1.85,
-     "vsPeak": 122.6,
+     "vsPeak": 122.7,
      "vsBase": 2.27,
+     "_rank": 40,
+     "_prev": 41
+    },
+    {
+     "key": "T10068",
+     "topic": "Technology Adoption and User Behaviour",
+     "url": "https://openalex.org/topics/T10068",
+     "base": 1643,
+     "peakYear": "2022",
+     "peak": 2506,
+     "last": 3078,
+     "growth": 1.53,
+     "vsPeak": 122.8,
+     "vsBase": 1.87,
      "_rank": 41,
-     "_prev": null
+     "_prev": 40
     },
     {
      "key": "T10539",
@@ -715,13 +715,13 @@
      "url": "https://openalex.org/topics/T10539",
      "base": 1405,
      "peakYear": "2022",
-     "peak": 2421,
-     "last": 2975,
+     "peak": 2420,
+     "last": 2974,
      "growth": 1.72,
      "vsPeak": 122.9,
      "vsBase": 2.12,
      "_rank": 42,
-     "_prev": null
+     "_prev": 42
     },
     {
      "key": "T12120",
@@ -729,13 +729,13 @@
      "url": "https://openalex.org/topics/T12120",
      "base": 630,
      "peakYear": "2022",
-     "peak": 1053,
-     "last": 1305,
+     "peak": 1051,
+     "last": 1304,
      "growth": 1.67,
-     "vsPeak": 123.9,
+     "vsPeak": 124.1,
      "vsBase": 2.07,
      "_rank": 43,
-     "_prev": null
+     "_prev": 43
     },
     {
      "key": "T10270",
@@ -743,13 +743,13 @@
      "url": "https://openalex.org/topics/T10270",
      "base": 1720,
      "peakYear": "2022",
-     "peak": 3922,
-     "last": 4895,
+     "peak": 3920,
+     "last": 4886,
      "growth": 2.28,
-     "vsPeak": 124.8,
-     "vsBase": 2.85,
+     "vsPeak": 124.6,
+     "vsBase": 2.84,
      "_rank": 44,
-     "_prev": null
+     "_prev": 44
     },
     {
      "key": "T10281",
@@ -757,13 +757,13 @@
      "url": "https://openalex.org/topics/T10281",
      "base": 3863,
      "peakYear": "2022",
-     "peak": 5787,
+     "peak": 5786,
      "last": 7331,
      "growth": 1.5,
      "vsPeak": 126.7,
      "vsBase": 1.9,
      "_rank": 45,
-     "_prev": null
+     "_prev": 45
     },
     {
      "key": "T10502",
@@ -771,13 +771,13 @@
      "url": "https://openalex.org/topics/T10502",
      "base": 1760,
      "peakYear": "2022",
-     "peak": 2645,
+     "peak": 2644,
      "last": 3351,
      "growth": 1.5,
      "vsPeak": 126.7,
      "vsBase": 1.9,
      "_rank": 46,
-     "_prev": null
+     "_prev": 46
     },
     {
      "key": "T11491",
@@ -786,82 +786,82 @@
      "base": 852,
      "peakYear": "2022",
      "peak": 1310,
-     "last": 1666,
+     "last": 1667,
      "growth": 1.54,
-     "vsPeak": 127.2,
+     "vsPeak": 127.3,
      "vsBase": 1.96,
      "_rank": 47,
-     "_prev": null
+     "_prev": 47
     },
     {
      "key": "T11052",
      "topic": "Energy Load and Power Forecasting",
      "url": "https://openalex.org/topics/T11052",
-     "base": 734,
+     "base": 733,
      "peakYear": "2022",
-     "peak": 1391,
-     "last": 1778,
+     "peak": 1392,
+     "last": 1777,
      "growth": 1.9,
-     "vsPeak": 127.8,
+     "vsPeak": 127.7,
      "vsBase": 2.42,
      "_rank": 48,
-     "_prev": null
+     "_prev": 48
     },
     {
      "key": "T11133",
      "topic": "UAV Applications and Optimization",
      "url": "https://openalex.org/topics/T11133",
-     "base": 618,
+     "base": 620,
      "peakYear": "2022",
-     "peak": 1040,
-     "last": 1341,
+     "peak": 1039,
+     "last": 1339,
      "growth": 1.68,
      "vsPeak": 128.9,
-     "vsBase": 2.17,
+     "vsBase": 2.16,
      "_rank": 49,
-     "_prev": null
+     "_prev": 49
     },
     {
      "key": "T10692",
      "topic": "Urban Green Space and Health",
      "url": "https://openalex.org/topics/T10692",
-     "base": 737,
+     "base": 738,
      "peakYear": "2022",
      "peak": 1337,
-     "last": 1734,
+     "last": 1736,
      "growth": 1.81,
-     "vsPeak": 129.7,
+     "vsPeak": 129.8,
      "vsBase": 2.35,
      "_rank": 50,
-     "_prev": null
+     "_prev": 50
     },
     {
      "key": "T10355",
      "topic": "Impact of Technology on Adolescents",
      "url": "https://openalex.org/topics/T10355",
-     "base": 1371,
+     "base": 1373,
      "peakYear": "2022",
      "peak": 2056,
-     "last": 2672,
+     "last": 2674,
      "growth": 1.5,
-     "vsPeak": 130,
+     "vsPeak": 130.1,
      "vsBase": 1.95,
      "_rank": 51,
-     "_prev": null
+     "_prev": 51
     },
     {
      "key": "T10783",
      "topic": "Additive Manufacturing and 3D Printing Technologies",
      "url": "https://openalex.org/topics/T10783",
-     "base": 1694,
+     "base": 1696,
      "peakYear": "2022",
-     "peak": 2758,
-     "last": 3588,
+     "peak": 2757,
+     "last": 3587,
      "growth": 1.63,
      "vsPeak": 130.1,
-     "vsBase": 2.12,
+     "vsBase": 2.11,
      "_rank": 52,
-     "_prev": null
+     "_prev": 52
     },
     {
      "key": "T10664",
@@ -870,12 +870,12 @@
      "base": 1268,
      "peakYear": "2022",
      "peak": 2002,
-     "last": 2618,
+     "last": 2613,
      "growth": 1.58,
-     "vsPeak": 130.8,
+     "vsPeak": 130.5,
      "vsBase": 2.06,
      "_rank": 53,
-     "_prev": null
+     "_prev": 53
     },
     {
      "key": "T11224",
@@ -884,12 +884,12 @@
      "base": 1405,
      "peakYear": "2022",
      "peak": 2254,
-     "last": 2967,
+     "last": 2968,
      "growth": 1.6,
-     "vsPeak": 131.6,
+     "vsPeak": 131.7,
      "vsBase": 2.11,
      "_rank": 54,
-     "_prev": null
+     "_prev": 54
     },
     {
      "key": "T10653",
@@ -903,35 +903,35 @@
      "vsPeak": 131.9,
      "vsBase": 2.26,
      "_rank": 55,
-     "_prev": null
+     "_prev": 55
     },
     {
      "key": "T10667",
      "topic": "Emotion and Mood Recognition",
      "url": "https://openalex.org/topics/T10667",
-     "base": 949,
+     "base": 950,
      "peakYear": "2022",
-     "peak": 1694,
+     "peak": 1693,
      "last": 2241,
-     "growth": 1.79,
-     "vsPeak": 132.3,
+     "growth": 1.78,
+     "vsPeak": 132.4,
      "vsBase": 2.36,
      "_rank": 56,
-     "_prev": null
+     "_prev": 56
     },
     {
      "key": "T12422",
      "topic": "Radiomics and Machine Learning in Medical Imaging",
      "url": "https://openalex.org/topics/T12422",
-     "base": 1017,
+     "base": 1018,
      "peakYear": "2022",
-     "peak": 2060,
-     "last": 2733,
-     "growth": 2.03,
-     "vsPeak": 132.7,
-     "vsBase": 2.69,
+     "peak": 2061,
+     "last": 2732,
+     "growth": 2.02,
+     "vsPeak": 132.6,
+     "vsBase": 2.68,
      "_rank": 57,
-     "_prev": null
+     "_prev": 57
     },
     {
      "key": "T11847",
@@ -940,12 +940,12 @@
      "base": 731,
      "peakYear": "2022",
      "peak": 1245,
-     "last": 1658,
+     "last": 1659,
      "growth": 1.7,
-     "vsPeak": 133.2,
+     "vsPeak": 133.3,
      "vsBase": 2.27,
      "_rank": 58,
-     "_prev": null
+     "_prev": 58
     },
     {
      "key": "T10411",
@@ -953,13 +953,13 @@
      "url": "https://openalex.org/topics/T10411",
      "base": 1694,
      "peakYear": "2022",
-     "peak": 2684,
-     "last": 3577,
+     "peak": 2682,
+     "last": 3579,
      "growth": 1.58,
-     "vsPeak": 133.3,
+     "vsPeak": 133.4,
      "vsBase": 2.11,
      "_rank": 59,
-     "_prev": null
+     "_prev": 59
     },
     {
      "key": "T11143",
@@ -967,13 +967,13 @@
      "url": "https://openalex.org/topics/T11143",
      "base": 974,
      "peakYear": "2022",
-     "peak": 2219,
+     "peak": 2218,
      "last": 2993,
      "growth": 2.28,
      "vsPeak": 134.9,
      "vsBase": 3.07,
      "_rank": 60,
-     "_prev": null
+     "_prev": 60
     },
     {
      "key": "T10812",
@@ -982,26 +982,26 @@
      "base": 559,
      "peakYear": "2022",
      "peak": 1265,
-     "last": 1718,
+     "last": 1712,
      "growth": 2.26,
-     "vsPeak": 135.8,
-     "vsBase": 3.07,
+     "vsPeak": 135.3,
+     "vsBase": 3.06,
      "_rank": 61,
-     "_prev": null
+     "_prev": 61
     },
     {
      "key": "T10488",
      "topic": "Nanocomposite Films for Food Packaging",
      "url": "https://openalex.org/topics/T10488",
-     "base": 1483,
+     "base": 1484,
      "peakYear": "2022",
      "peak": 2263,
      "last": 3076,
-     "growth": 1.53,
+     "growth": 1.52,
      "vsPeak": 135.9,
      "vsBase": 2.07,
      "_rank": 62,
-     "_prev": null
+     "_prev": 62
     },
     {
      "key": "T10191",
@@ -1015,35 +1015,21 @@
      "vsPeak": 137.1,
      "vsBase": 2.36,
      "_rank": 63,
-     "_prev": null
-    },
-    {
-     "key": "T10771",
-     "topic": "Wound Healing and Treatments",
-     "url": "https://openalex.org/topics/T10771",
-     "base": 1826,
-     "peakYear": "2022",
-     "peak": 2857,
-     "last": 3965,
-     "growth": 1.56,
-     "vsPeak": 138.8,
-     "vsBase": 2.17,
-     "_rank": 64,
-     "_prev": null
+     "_prev": 63
     },
     {
      "key": "T12008",
      "topic": "Solar-Powered Water Purification Methods",
      "url": "https://openalex.org/topics/T12008",
-     "base": 595,
+     "base": 594,
      "peakYear": "2022",
      "peak": 1218,
      "last": 1690,
      "growth": 2.05,
      "vsPeak": 138.8,
-     "vsBase": 2.84,
-     "_rank": 65,
-     "_prev": null
+     "vsBase": 2.85,
+     "_rank": 64,
+     "_prev": 65
     },
     {
      "key": "T10338",
@@ -1051,13 +1037,27 @@
      "url": "https://openalex.org/topics/T10338",
      "base": 1958,
      "peakYear": "2022",
-     "peak": 4044,
+     "peak": 4043,
      "last": 5620,
-     "growth": 2.07,
+     "growth": 2.06,
      "vsPeak": 139,
      "vsBase": 2.87,
+     "_rank": 65,
+     "_prev": 66
+    },
+    {
+     "key": "T10771",
+     "topic": "Wound Healing and Treatments",
+     "url": "https://openalex.org/topics/T10771",
+     "base": 1829,
+     "peakYear": "2022",
+     "peak": 2854,
+     "last": 3967,
+     "growth": 1.56,
+     "vsPeak": 139,
+     "vsBase": 2.17,
      "_rank": 66,
-     "_prev": null
+     "_prev": 64
     },
     {
      "key": "T10220",
@@ -1065,13 +1065,13 @@
      "url": "https://openalex.org/topics/T10220",
      "base": 1958,
      "peakYear": "2022",
-     "peak": 3559,
-     "last": 4960,
+     "peak": 3560,
+     "last": 4956,
      "growth": 1.82,
-     "vsPeak": 139.4,
+     "vsPeak": 139.2,
      "vsBase": 2.53,
      "_rank": 67,
-     "_prev": null
+     "_prev": 67
     },
     {
      "key": "T11490",
@@ -1085,21 +1085,7 @@
      "vsPeak": 139.4,
      "vsBase": 2.94,
      "_rank": 68,
-     "_prev": null
-    },
-    {
-     "key": "T11289",
-     "topic": "Single-cell and spatial transcriptomics",
-     "url": "https://openalex.org/topics/T11289",
-     "base": 604,
-     "peakYear": "2022",
-     "peak": 1358,
-     "last": 1895,
-     "growth": 2.25,
-     "vsPeak": 139.5,
-     "vsBase": 3.14,
-     "_rank": 69,
-     "_prev": null
+     "_prev": 68
     },
     {
      "key": "T11244",
@@ -1107,27 +1093,41 @@
      "url": "https://openalex.org/topics/T11244",
      "base": 594,
      "peakYear": "2022",
-     "peak": 1092,
+     "peak": 1094,
      "last": 1527,
      "growth": 1.84,
-     "vsPeak": 139.8,
+     "vsPeak": 139.6,
      "vsBase": 2.57,
+     "_rank": 69,
+     "_prev": 70
+    },
+    {
+     "key": "T11289",
+     "topic": "Single-cell and spatial transcriptomics",
+     "url": "https://openalex.org/topics/T11289",
+     "base": 605,
+     "peakYear": "2022",
+     "peak": 1356,
+     "last": 1896,
+     "growth": 2.24,
+     "vsPeak": 139.8,
+     "vsBase": 3.13,
      "_rank": 70,
-     "_prev": null
+     "_prev": 69
     },
     {
      "key": "T11019",
      "topic": "Image Enhancement Techniques",
      "url": "https://openalex.org/topics/T11019",
-     "base": 763,
+     "base": 764,
      "peakYear": "2022",
      "peak": 1195,
-     "last": 1696,
-     "growth": 1.57,
-     "vsPeak": 141.9,
+     "last": 1695,
+     "growth": 1.56,
+     "vsPeak": 141.8,
      "vsBase": 2.22,
      "_rank": 71,
-     "_prev": null
+     "_prev": 71
     },
     {
      "key": "T10586",
@@ -1135,13 +1135,13 @@
      "url": "https://openalex.org/topics/T10586",
      "base": 702,
      "peakYear": "2022",
-     "peak": 1264,
-     "last": 1797,
+     "peak": 1263,
+     "last": 1794,
      "growth": 1.8,
-     "vsPeak": 142.2,
+     "vsPeak": 142,
      "vsBase": 2.56,
      "_rank": 72,
-     "_prev": null
+     "_prev": 72
     },
     {
      "key": "T11297",
@@ -1149,27 +1149,27 @@
      "url": "https://openalex.org/topics/T11297",
      "base": 152,
      "peakYear": "2022",
-     "peak": 1568,
-     "last": 2238,
-     "growth": 10.32,
-     "vsPeak": 142.7,
-     "vsBase": 14.72,
+     "peak": 1571,
+     "last": 2240,
+     "growth": 10.34,
+     "vsPeak": 142.6,
+     "vsBase": 14.74,
      "_rank": 73,
-     "_prev": null
+     "_prev": 73
     },
     {
      "key": "T10648",
      "topic": "Virtual Reality Applications and Impacts",
      "url": "https://openalex.org/topics/T10648",
-     "base": 783,
+     "base": 784,
      "peakYear": "2022",
-     "peak": 1272,
-     "last": 1841,
+     "peak": 1269,
+     "last": 1840,
      "growth": 1.62,
-     "vsPeak": 144.7,
+     "vsPeak": 145,
      "vsBase": 2.35,
      "_rank": 74,
-     "_prev": null
+     "_prev": 74
     },
     {
      "key": "T10663",
@@ -1178,12 +1178,12 @@
      "base": 1277,
      "peakYear": "2022",
      "peak": 2806,
-     "last": 4074,
+     "last": 4073,
      "growth": 2.2,
      "vsPeak": 145.2,
      "vsBase": 3.19,
      "_rank": 75,
-     "_prev": null
+     "_prev": 75
     },
     {
      "key": "T10862",
@@ -1191,27 +1191,27 @@
      "url": "https://openalex.org/topics/T10862",
      "base": 1169,
      "peakYear": "2022",
-     "peak": 2431,
-     "last": 3589,
+     "peak": 2430,
+     "last": 3585,
      "growth": 2.08,
-     "vsPeak": 147.6,
+     "vsPeak": 147.5,
      "vsBase": 3.07,
      "_rank": 76,
-     "_prev": null
+     "_prev": 76
     },
     {
      "key": "T10753",
      "topic": "Microplastics and Plastic Pollution",
      "url": "https://openalex.org/topics/T10753",
-     "base": 1305,
+     "base": 1304,
      "peakYear": "2022",
-     "peak": 3860,
-     "last": 5725,
+     "peak": 3861,
+     "last": 5726,
      "growth": 2.96,
      "vsPeak": 148.3,
      "vsBase": 4.39,
      "_rank": 77,
-     "_prev": null
+     "_prev": 77
     },
     {
      "key": "T10462",
@@ -1225,7 +1225,7 @@
      "vsPeak": 149.3,
      "vsBase": 3.81,
      "_rank": 78,
-     "_prev": null
+     "_prev": 78
     },
     {
      "key": "T10768",
@@ -1234,12 +1234,12 @@
      "base": 1081,
      "peakYear": "2022",
      "peak": 1989,
-     "last": 2997,
+     "last": 2995,
      "growth": 1.84,
-     "vsPeak": 150.7,
+     "vsPeak": 150.6,
      "vsBase": 2.77,
      "_rank": 79,
-     "_prev": null
+     "_prev": 79
     },
     {
      "key": "T10719",
@@ -1247,13 +1247,27 @@
      "url": "https://openalex.org/topics/T10719",
      "base": 611,
      "peakYear": "2022",
-     "peak": 1136,
-     "last": 1713,
+     "peak": 1135,
+     "last": 1711,
      "growth": 1.86,
-     "vsPeak": 150.8,
+     "vsPeak": 150.7,
      "vsBase": 2.8,
      "_rank": 80,
-     "_prev": null
+     "_prev": 80
+    },
+    {
+     "key": "T11099",
+     "topic": "Autonomous Vehicle Technology and Safety",
+     "url": "https://openalex.org/topics/T11099",
+     "base": 594,
+     "peakYear": "2022",
+     "peak": 1088,
+     "last": 1663,
+     "growth": 1.83,
+     "vsPeak": 152.8,
+     "vsBase": 2.8,
+     "_rank": 81,
+     "_prev": 82
     },
     {
      "key": "T10682",
@@ -1262,26 +1276,12 @@
      "base": 967,
      "peakYear": "2022",
      "peak": 1876,
-     "last": 2873,
+     "last": 2876,
      "growth": 1.94,
-     "vsPeak": 153.1,
+     "vsPeak": 153.3,
      "vsBase": 2.97,
-     "_rank": 81,
-     "_prev": null
-    },
-    {
-     "key": "T11099",
-     "topic": "Autonomous Vehicle Technology and Safety",
-     "url": "https://openalex.org/topics/T11099",
-     "base": 594,
-     "peakYear": "2022",
-     "peak": 1089,
-     "last": 1667,
-     "growth": 1.83,
-     "vsPeak": 153.1,
-     "vsBase": 2.81,
      "_rank": 82,
-     "_prev": null
+     "_prev": 81
     },
     {
      "key": "T10880",
@@ -1289,27 +1289,27 @@
      "url": "https://openalex.org/topics/T10880",
      "base": 1143,
      "peakYear": "2022",
-     "peak": 2205,
-     "last": 3382,
+     "peak": 2206,
+     "last": 3381,
      "growth": 1.93,
-     "vsPeak": 153.4,
+     "vsPeak": 153.3,
      "vsBase": 2.96,
      "_rank": 83,
-     "_prev": null
+     "_prev": 83
     },
     {
      "key": "T11007",
      "topic": "Hybrid Renewable Energy Systems",
      "url": "https://openalex.org/topics/T11007",
-     "base": 748,
+     "base": 747,
      "peakYear": "2022",
      "peak": 1537,
-     "last": 2360,
-     "growth": 2.05,
-     "vsPeak": 153.5,
+     "last": 2358,
+     "growth": 2.06,
+     "vsPeak": 153.4,
      "vsBase": 3.16,
      "_rank": 84,
-     "_prev": null
+     "_prev": 84
     },
     {
      "key": "T11458",
@@ -1317,27 +1317,27 @@
      "url": "https://openalex.org/topics/T11458",
      "base": 417,
      "peakYear": "2022",
-     "peak": 1510,
-     "last": 2334,
+     "peak": 1509,
+     "last": 2335,
      "growth": 3.62,
-     "vsPeak": 154.6,
+     "vsPeak": 154.7,
      "vsBase": 5.6,
      "_rank": 85,
-     "_prev": null
+     "_prev": 85
     },
     {
      "key": "T12038",
      "topic": "Covalent Organic Framework Applications",
      "url": "https://openalex.org/topics/T12038",
-     "base": 548,
+     "base": 547,
      "peakYear": "2022",
      "peak": 1106,
      "last": 1723,
      "growth": 2.02,
      "vsPeak": 155.8,
-     "vsBase": 3.14,
+     "vsBase": 3.15,
      "_rank": 86,
-     "_prev": null
+     "_prev": 86
     },
     {
      "key": "T11784",
@@ -1351,7 +1351,7 @@
      "vsPeak": 155.9,
      "vsBase": 3.01,
      "_rank": 87,
-     "_prev": null
+     "_prev": 87
     },
     {
      "key": "T11869",
@@ -1365,7 +1365,7 @@
      "vsPeak": 155.9,
      "vsBase": 2.9,
      "_rank": 88,
-     "_prev": null
+     "_prev": 88
     },
     {
      "key": "T12112",
@@ -1379,7 +1379,7 @@
      "vsPeak": 155.9,
      "vsBase": 3.37,
      "_rank": 89,
-     "_prev": null
+     "_prev": 89
     },
     {
      "key": "T11396",
@@ -1387,13 +1387,13 @@
      "url": "https://openalex.org/topics/T11396",
      "base": 1333,
      "peakYear": "2022",
-     "peak": 2296,
-     "last": 3619,
+     "peak": 2293,
+     "last": 3608,
      "growth": 1.72,
-     "vsPeak": 157.6,
+     "vsPeak": 157.3,
      "vsBase": 2.71,
      "_rank": 90,
-     "_prev": null
+     "_prev": 90
     },
     {
      "key": "T10036",
@@ -1401,13 +1401,13 @@
      "url": "https://openalex.org/topics/T10036",
      "base": 2043,
      "peakYear": "2022",
-     "peak": 5477,
-     "last": 8661,
+     "peak": 5476,
+     "last": 8656,
      "growth": 2.68,
      "vsPeak": 158.1,
      "vsBase": 4.24,
      "_rank": 91,
-     "_prev": null
+     "_prev": 91
     },
     {
      "key": "T11690",
@@ -1416,12 +1416,26 @@
      "base": 1373,
      "peakYear": "2022",
      "peak": 2949,
-     "last": 4670,
+     "last": 4669,
      "growth": 2.15,
-     "vsPeak": 158.4,
+     "vsPeak": 158.3,
      "vsBase": 3.4,
      "_rank": 92,
-     "_prev": null
+     "_prev": 92
+    },
+    {
+     "key": "T11326",
+     "topic": "Stock Market Forecasting Methods",
+     "url": "https://openalex.org/topics/T11326",
+     "base": 607,
+     "peakYear": "2022",
+     "peak": 1390,
+     "last": 2213,
+     "growth": 2.29,
+     "vsPeak": 159.2,
+     "vsBase": 3.65,
+     "_rank": 93,
+     "_prev": 94
     },
     {
      "key": "T11307",
@@ -1434,50 +1448,36 @@
      "growth": 3.64,
      "vsPeak": 159.5,
      "vsBase": 5.8,
-     "_rank": 93,
-     "_prev": null
-    },
-    {
-     "key": "T11326",
-     "topic": "Stock Market Forecasting Methods",
-     "url": "https://openalex.org/topics/T11326",
-     "base": 607,
-     "peakYear": "2022",
-     "peak": 1390,
-     "last": 2217,
-     "growth": 2.29,
-     "vsPeak": 159.5,
-     "vsBase": 3.65,
      "_rank": 94,
-     "_prev": null
+     "_prev": 93
     },
     {
      "key": "T10115",
      "topic": "Corporate Social Responsibility Reporting",
      "url": "https://openalex.org/topics/T10115",
-     "base": 1754,
+     "base": 1755,
      "peakYear": "2022",
-     "peak": 2734,
-     "last": 4424,
+     "peak": 2732,
+     "last": 4422,
      "growth": 1.56,
-     "vsPeak": 161.8,
+     "vsPeak": 161.9,
      "vsBase": 2.52,
      "_rank": 95,
-     "_prev": null
+     "_prev": 95
     },
     {
-     "key": "T10400",
-     "topic": "Network Security and Intrusion Detection",
-     "url": "https://openalex.org/topics/T10400",
-     "base": 1345,
+     "key": "T11606",
+     "topic": "Infrastructure Maintenance and Monitoring",
+     "url": "https://openalex.org/topics/T11606",
+     "base": 467,
      "peakYear": "2022",
-     "peak": 2493,
-     "last": 4045,
-     "growth": 1.85,
-     "vsPeak": 162.3,
-     "vsBase": 3.01,
+     "peak": 1079,
+     "last": 1759,
+     "growth": 2.31,
+     "vsPeak": 163,
+     "vsBase": 3.77,
      "_rank": 96,
-     "_prev": null
+     "_prev": 98
     },
     {
      "key": "T12302",
@@ -1485,27 +1485,27 @@
      "url": "https://openalex.org/topics/T12302",
      "base": 536,
      "peakYear": "2022",
-     "peak": 1050,
+     "peak": 1048,
      "last": 1711,
      "growth": 1.96,
-     "vsPeak": 163,
+     "vsPeak": 163.3,
      "vsBase": 3.19,
      "_rank": 97,
-     "_prev": null
+     "_prev": 97
     },
     {
-     "key": "T11606",
-     "topic": "Infrastructure Maintenance and Monitoring",
-     "url": "https://openalex.org/topics/T11606",
-     "base": 466,
+     "key": "T10400",
+     "topic": "Network Security and Intrusion Detection",
+     "url": "https://openalex.org/topics/T10400",
+     "base": 1348,
      "peakYear": "2022",
-     "peak": 1079,
-     "last": 1760,
-     "growth": 2.32,
-     "vsPeak": 163.1,
-     "vsBase": 3.78,
+     "peak": 2466,
+     "last": 4029,
+     "growth": 1.83,
+     "vsPeak": 163.4,
+     "vsBase": 2.99,
      "_rank": 98,
-     "_prev": null
+     "_prev": 96
     },
     {
      "key": "T11948",
@@ -1519,7 +1519,7 @@
      "vsPeak": 163.8,
      "vsBase": 3.79,
      "_rank": 99,
-     "_prev": null
+     "_prev": 99
     },
     {
      "key": "T11206",
@@ -1528,12 +1528,12 @@
      "base": 691,
      "peakYear": "2022",
      "peak": 1659,
-     "last": 2724,
+     "last": 2725,
      "growth": 2.4,
-     "vsPeak": 164.2,
+     "vsPeak": 164.3,
      "vsBase": 3.94,
      "_rank": 100,
-     "_prev": null
+     "_prev": 100
     }
    ],
    "sort": {
@@ -1541,7 +1541,7 @@
     "dir": 1
    },
    "minRows": 8,
-   "hasPrev": false
+   "hasPrev": true
   },
   {
    "id": "stayed",
@@ -1651,41 +1651,41 @@
      "url": "https://openalex.org/topics/T11636",
      "base": 661,
      "peakYear": "2022",
-     "peak": 1257,
-     "last": 6085,
+     "peak": 1259,
+     "last": 6092,
      "growth": 1.9,
-     "vsPeak": 484.1,
-     "vsBase": 9.21,
+     "vsPeak": 483.9,
+     "vsBase": 9.22,
      "_rank": 1,
-     "_prev": null
+     "_prev": 1
     },
     {
      "key": "T10883",
      "topic": "Ethics and Social Impacts of AI",
      "url": "https://openalex.org/topics/T10883",
-     "base": 610,
+     "base": 611,
      "peakYear": "2022",
      "peak": 1326,
-     "last": 2750,
+     "last": 2752,
      "growth": 2.17,
-     "vsPeak": 207.4,
-     "vsBase": 4.51,
+     "vsPeak": 207.5,
+     "vsBase": 4.5,
      "_rank": 2,
-     "_prev": null
+     "_prev": 2
     },
     {
      "key": "T10764",
      "topic": "Privacy-Preserving Technologies in Data",
      "url": "https://openalex.org/topics/T10764",
-     "base": 773,
+     "base": 772,
      "peakYear": "2022",
-     "peak": 1969,
-     "last": 3540,
+     "peak": 1967,
+     "last": 3537,
      "growth": 2.55,
      "vsPeak": 179.8,
      "vsBase": 4.58,
      "_rank": 3,
-     "_prev": null
+     "_prev": 3
     },
     {
      "key": "T10028",
@@ -1694,40 +1694,40 @@
      "base": 736,
      "peakYear": "2022",
      "peak": 1390,
-     "last": 2444,
+     "last": 2443,
      "growth": 1.89,
      "vsPeak": 175.8,
      "vsBase": 3.32,
      "_rank": 4,
-     "_prev": null
+     "_prev": 4
     },
     {
      "key": "T10616",
      "topic": "Smart Agriculture and AI",
      "url": "https://openalex.org/topics/T10616",
-     "base": 1749,
+     "base": 1750,
      "peakYear": "2022",
-     "peak": 3943,
-     "last": 6668,
+     "peak": 3942,
+     "last": 6670,
      "growth": 2.25,
-     "vsPeak": 169.1,
+     "vsPeak": 169.2,
      "vsBase": 3.81,
      "_rank": 5,
-     "_prev": null
+     "_prev": 5
     },
     {
      "key": "T12111",
      "topic": "Industrial Vision Systems and Defect Detection",
      "url": "https://openalex.org/topics/T12111",
-     "base": 624,
+     "base": 625,
      "peakYear": "2022",
-     "peak": 1352,
+     "peak": 1353,
      "last": 2238,
-     "growth": 2.17,
-     "vsPeak": 165.5,
-     "vsBase": 3.59,
+     "growth": 2.16,
+     "vsPeak": 165.4,
+     "vsBase": 3.58,
      "_rank": 6,
-     "_prev": null
+     "_prev": 6
     },
     {
      "key": "T11206",
@@ -1736,12 +1736,12 @@
      "base": 691,
      "peakYear": "2022",
      "peak": 1659,
-     "last": 2724,
+     "last": 2725,
      "growth": 2.4,
-     "vsPeak": 164.2,
+     "vsPeak": 164.3,
      "vsBase": 3.94,
      "_rank": 7,
-     "_prev": null
+     "_prev": 7
     },
     {
      "key": "T11948",
@@ -1755,21 +1755,21 @@
      "vsPeak": 163.8,
      "vsBase": 3.79,
      "_rank": 8,
-     "_prev": null
+     "_prev": 8
     },
     {
-     "key": "T11606",
-     "topic": "Infrastructure Maintenance and Monitoring",
-     "url": "https://openalex.org/topics/T11606",
-     "base": 466,
+     "key": "T10400",
+     "topic": "Network Security and Intrusion Detection",
+     "url": "https://openalex.org/topics/T10400",
+     "base": 1348,
      "peakYear": "2022",
-     "peak": 1079,
-     "last": 1760,
-     "growth": 2.32,
-     "vsPeak": 163.1,
-     "vsBase": 3.78,
+     "peak": 2466,
+     "last": 4029,
+     "growth": 1.83,
+     "vsPeak": 163.4,
+     "vsBase": 2.99,
      "_rank": 9,
-     "_prev": null
+     "_prev": 11
     },
     {
      "key": "T12302",
@@ -1777,41 +1777,41 @@
      "url": "https://openalex.org/topics/T12302",
      "base": 536,
      "peakYear": "2022",
-     "peak": 1050,
+     "peak": 1048,
      "last": 1711,
      "growth": 1.96,
-     "vsPeak": 163,
+     "vsPeak": 163.3,
      "vsBase": 3.19,
      "_rank": 10,
-     "_prev": null
+     "_prev": 10
     },
     {
-     "key": "T10400",
-     "topic": "Network Security and Intrusion Detection",
-     "url": "https://openalex.org/topics/T10400",
-     "base": 1345,
+     "key": "T11606",
+     "topic": "Infrastructure Maintenance and Monitoring",
+     "url": "https://openalex.org/topics/T11606",
+     "base": 467,
      "peakYear": "2022",
-     "peak": 2493,
-     "last": 4045,
-     "growth": 1.85,
-     "vsPeak": 162.3,
-     "vsBase": 3.01,
+     "peak": 1079,
+     "last": 1759,
+     "growth": 2.31,
+     "vsPeak": 163,
+     "vsBase": 3.77,
      "_rank": 11,
-     "_prev": null
+     "_prev": 9
     },
     {
      "key": "T10115",
      "topic": "Corporate Social Responsibility Reporting",
      "url": "https://openalex.org/topics/T10115",
-     "base": 1754,
+     "base": 1755,
      "peakYear": "2022",
-     "peak": 2734,
-     "last": 4424,
+     "peak": 2732,
+     "last": 4422,
      "growth": 1.56,
-     "vsPeak": 161.8,
+     "vsPeak": 161.9,
      "vsBase": 2.52,
      "_rank": 12,
-     "_prev": null
+     "_prev": 12
     },
     {
      "key": "T11307",
@@ -1825,7 +1825,7 @@
      "vsPeak": 159.5,
      "vsBase": 5.8,
      "_rank": 13,
-     "_prev": null
+     "_prev": 13
     },
     {
      "key": "T11326",
@@ -1834,12 +1834,12 @@
      "base": 607,
      "peakYear": "2022",
      "peak": 1390,
-     "last": 2217,
+     "last": 2213,
      "growth": 2.29,
-     "vsPeak": 159.5,
+     "vsPeak": 159.2,
      "vsBase": 3.65,
      "_rank": 14,
-     "_prev": null
+     "_prev": 14
     },
     {
      "key": "T11690",
@@ -1848,12 +1848,12 @@
      "base": 1373,
      "peakYear": "2022",
      "peak": 2949,
-     "last": 4670,
+     "last": 4669,
      "growth": 2.15,
-     "vsPeak": 158.4,
+     "vsPeak": 158.3,
      "vsBase": 3.4,
      "_rank": 15,
-     "_prev": null
+     "_prev": 15
     },
     {
      "key": "T10036",
@@ -1861,13 +1861,13 @@
      "url": "https://openalex.org/topics/T10036",
      "base": 2043,
      "peakYear": "2022",
-     "peak": 5477,
-     "last": 8661,
+     "peak": 5476,
+     "last": 8656,
      "growth": 2.68,
      "vsPeak": 158.1,
      "vsBase": 4.24,
      "_rank": 16,
-     "_prev": null
+     "_prev": 16
     },
     {
      "key": "T11396",
@@ -1875,13 +1875,13 @@
      "url": "https://openalex.org/topics/T11396",
      "base": 1333,
      "peakYear": "2022",
-     "peak": 2296,
-     "last": 3619,
+     "peak": 2293,
+     "last": 3608,
      "growth": 1.72,
-     "vsPeak": 157.6,
+     "vsPeak": 157.3,
      "vsBase": 2.71,
      "_rank": 17,
-     "_prev": null
+     "_prev": 17
     },
     {
      "key": "T11784",
@@ -1895,7 +1895,7 @@
      "vsPeak": 155.9,
      "vsBase": 3.01,
      "_rank": 18,
-     "_prev": null
+     "_prev": 18
     },
     {
      "key": "T11869",
@@ -1909,7 +1909,7 @@
      "vsPeak": 155.9,
      "vsBase": 2.9,
      "_rank": 19,
-     "_prev": null
+     "_prev": 19
     },
     {
      "key": "T12112",
@@ -1923,21 +1923,21 @@
      "vsPeak": 155.9,
      "vsBase": 3.37,
      "_rank": 20,
-     "_prev": null
+     "_prev": 20
     },
     {
      "key": "T12038",
      "topic": "Covalent Organic Framework Applications",
      "url": "https://openalex.org/topics/T12038",
-     "base": 548,
+     "base": 547,
      "peakYear": "2022",
      "peak": 1106,
      "last": 1723,
      "growth": 2.02,
      "vsPeak": 155.8,
-     "vsBase": 3.14,
+     "vsBase": 3.15,
      "_rank": 21,
-     "_prev": null
+     "_prev": 21
     },
     {
      "key": "T11458",
@@ -1945,41 +1945,27 @@
      "url": "https://openalex.org/topics/T11458",
      "base": 417,
      "peakYear": "2022",
-     "peak": 1510,
-     "last": 2334,
+     "peak": 1509,
+     "last": 2335,
      "growth": 3.62,
-     "vsPeak": 154.6,
+     "vsPeak": 154.7,
      "vsBase": 5.6,
      "_rank": 22,
-     "_prev": null
+     "_prev": 22
     },
     {
      "key": "T11007",
      "topic": "Hybrid Renewable Energy Systems",
      "url": "https://openalex.org/topics/T11007",
-     "base": 748,
+     "base": 747,
      "peakYear": "2022",
      "peak": 1537,
-     "last": 2360,
-     "growth": 2.05,
-     "vsPeak": 153.5,
+     "last": 2358,
+     "growth": 2.06,
+     "vsPeak": 153.4,
      "vsBase": 3.16,
      "_rank": 23,
-     "_prev": null
-    },
-    {
-     "key": "T10880",
-     "topic": "Environmental Sustainability in Business",
-     "url": "https://openalex.org/topics/T10880",
-     "base": 1143,
-     "peakYear": "2022",
-     "peak": 2205,
-     "last": 3382,
-     "growth": 1.93,
-     "vsPeak": 153.4,
-     "vsBase": 2.96,
-     "_rank": 24,
-     "_prev": null
+     "_prev": 23
     },
     {
      "key": "T10682",
@@ -1988,12 +1974,26 @@
      "base": 967,
      "peakYear": "2022",
      "peak": 1876,
-     "last": 2873,
+     "last": 2876,
      "growth": 1.94,
-     "vsPeak": 153.1,
+     "vsPeak": 153.3,
      "vsBase": 2.97,
+     "_rank": 24,
+     "_prev": 25
+    },
+    {
+     "key": "T10880",
+     "topic": "Environmental Sustainability in Business",
+     "url": "https://openalex.org/topics/T10880",
+     "base": 1143,
+     "peakYear": "2022",
+     "peak": 2206,
+     "last": 3381,
+     "growth": 1.93,
+     "vsPeak": 153.3,
+     "vsBase": 2.96,
      "_rank": 25,
-     "_prev": null
+     "_prev": 24
     },
     {
      "key": "T11099",
@@ -2001,13 +2001,13 @@
      "url": "https://openalex.org/topics/T11099",
      "base": 594,
      "peakYear": "2022",
-     "peak": 1089,
-     "last": 1667,
+     "peak": 1088,
+     "last": 1663,
      "growth": 1.83,
-     "vsPeak": 153.1,
-     "vsBase": 2.81,
+     "vsPeak": 152.8,
+     "vsBase": 2.8,
      "_rank": 26,
-     "_prev": null
+     "_prev": 26
     },
     {
      "key": "T10719",
@@ -2015,13 +2015,13 @@
      "url": "https://openalex.org/topics/T10719",
      "base": 611,
      "peakYear": "2022",
-     "peak": 1136,
-     "last": 1713,
+     "peak": 1135,
+     "last": 1711,
      "growth": 1.86,
-     "vsPeak": 150.8,
+     "vsPeak": 150.7,
      "vsBase": 2.8,
      "_rank": 27,
-     "_prev": null
+     "_prev": 27
     },
     {
      "key": "T10768",
@@ -2030,12 +2030,12 @@
      "base": 1081,
      "peakYear": "2022",
      "peak": 1989,
-     "last": 2997,
+     "last": 2995,
      "growth": 1.84,
-     "vsPeak": 150.7,
+     "vsPeak": 150.6,
      "vsBase": 2.77,
      "_rank": 28,
-     "_prev": null
+     "_prev": 28
     },
     {
      "key": "T10462",
@@ -2049,21 +2049,21 @@
      "vsPeak": 149.3,
      "vsBase": 3.81,
      "_rank": 29,
-     "_prev": null
+     "_prev": 29
     },
     {
      "key": "T10753",
      "topic": "Microplastics and Plastic Pollution",
      "url": "https://openalex.org/topics/T10753",
-     "base": 1305,
+     "base": 1304,
      "peakYear": "2022",
-     "peak": 3860,
-     "last": 5725,
+     "peak": 3861,
+     "last": 5726,
      "growth": 2.96,
      "vsPeak": 148.3,
      "vsBase": 4.39,
      "_rank": 30,
-     "_prev": null
+     "_prev": 30
     },
     {
      "key": "T10862",
@@ -2071,13 +2071,13 @@
      "url": "https://openalex.org/topics/T10862",
      "base": 1169,
      "peakYear": "2022",
-     "peak": 2431,
-     "last": 3589,
+     "peak": 2430,
+     "last": 3585,
      "growth": 2.08,
-     "vsPeak": 147.6,
+     "vsPeak": 147.5,
      "vsBase": 3.07,
      "_rank": 31,
-     "_prev": null
+     "_prev": 31
     },
     {
      "key": "T10663",
@@ -2086,26 +2086,26 @@
      "base": 1277,
      "peakYear": "2022",
      "peak": 2806,
-     "last": 4074,
+     "last": 4073,
      "growth": 2.2,
      "vsPeak": 145.2,
      "vsBase": 3.19,
      "_rank": 32,
-     "_prev": null
+     "_prev": 32
     },
     {
      "key": "T10648",
      "topic": "Virtual Reality Applications and Impacts",
      "url": "https://openalex.org/topics/T10648",
-     "base": 783,
+     "base": 784,
      "peakYear": "2022",
-     "peak": 1272,
-     "last": 1841,
+     "peak": 1269,
+     "last": 1840,
      "growth": 1.62,
-     "vsPeak": 144.7,
+     "vsPeak": 145,
      "vsBase": 2.35,
      "_rank": 33,
-     "_prev": null
+     "_prev": 33
     },
     {
      "key": "T11297",
@@ -2113,13 +2113,13 @@
      "url": "https://openalex.org/topics/T11297",
      "base": 152,
      "peakYear": "2022",
-     "peak": 1568,
-     "last": 2238,
-     "growth": 10.32,
-     "vsPeak": 142.7,
-     "vsBase": 14.72,
+     "peak": 1571,
+     "last": 2240,
+     "growth": 10.34,
+     "vsPeak": 142.6,
+     "vsBase": 14.74,
      "_rank": 34,
-     "_prev": null
+     "_prev": 34
     },
     {
      "key": "T10586",
@@ -2127,27 +2127,41 @@
      "url": "https://openalex.org/topics/T10586",
      "base": 702,
      "peakYear": "2022",
-     "peak": 1264,
-     "last": 1797,
+     "peak": 1263,
+     "last": 1794,
      "growth": 1.8,
-     "vsPeak": 142.2,
+     "vsPeak": 142,
      "vsBase": 2.56,
      "_rank": 35,
-     "_prev": null
+     "_prev": 35
     },
     {
      "key": "T11019",
      "topic": "Image Enhancement Techniques",
      "url": "https://openalex.org/topics/T11019",
-     "base": 763,
+     "base": 764,
      "peakYear": "2022",
      "peak": 1195,
-     "last": 1696,
-     "growth": 1.57,
-     "vsPeak": 141.9,
+     "last": 1695,
+     "growth": 1.56,
+     "vsPeak": 141.8,
      "vsBase": 2.22,
      "_rank": 36,
-     "_prev": null
+     "_prev": 36
+    },
+    {
+     "key": "T11289",
+     "topic": "Single-cell and spatial transcriptomics",
+     "url": "https://openalex.org/topics/T11289",
+     "base": 605,
+     "peakYear": "2022",
+     "peak": 1356,
+     "last": 1896,
+     "growth": 2.24,
+     "vsPeak": 139.8,
+     "vsBase": 3.13,
+     "_rank": 37,
+     "_prev": 38
     },
     {
      "key": "T11244",
@@ -2155,41 +2169,13 @@
      "url": "https://openalex.org/topics/T11244",
      "base": 594,
      "peakYear": "2022",
-     "peak": 1092,
+     "peak": 1094,
      "last": 1527,
      "growth": 1.84,
-     "vsPeak": 139.8,
+     "vsPeak": 139.6,
      "vsBase": 2.57,
-     "_rank": 37,
-     "_prev": null
-    },
-    {
-     "key": "T11289",
-     "topic": "Single-cell and spatial transcriptomics",
-     "url": "https://openalex.org/topics/T11289",
-     "base": 604,
-     "peakYear": "2022",
-     "peak": 1358,
-     "last": 1895,
-     "growth": 2.25,
-     "vsPeak": 139.5,
-     "vsBase": 3.14,
      "_rank": 38,
-     "_prev": null
-    },
-    {
-     "key": "T10220",
-     "topic": "Machine Fault Diagnosis Techniques",
-     "url": "https://openalex.org/topics/T10220",
-     "base": 1958,
-     "peakYear": "2022",
-     "peak": 3559,
-     "last": 4960,
-     "growth": 1.82,
-     "vsPeak": 139.4,
-     "vsBase": 2.53,
-     "_rank": 39,
-     "_prev": null
+     "_prev": 37
     },
     {
      "key": "T11490",
@@ -2202,8 +2188,22 @@
      "growth": 2.11,
      "vsPeak": 139.4,
      "vsBase": 2.94,
+     "_rank": 39,
+     "_prev": 40
+    },
+    {
+     "key": "T10220",
+     "topic": "Machine Fault Diagnosis Techniques",
+     "url": "https://openalex.org/topics/T10220",
+     "base": 1958,
+     "peakYear": "2022",
+     "peak": 3560,
+     "last": 4956,
+     "growth": 1.82,
+     "vsPeak": 139.2,
+     "vsBase": 2.53,
      "_rank": 40,
-     "_prev": null
+     "_prev": 39
     },
     {
      "key": "T10338",
@@ -2211,41 +2211,41 @@
      "url": "https://openalex.org/topics/T10338",
      "base": 1958,
      "peakYear": "2022",
-     "peak": 4044,
+     "peak": 4043,
      "last": 5620,
-     "growth": 2.07,
+     "growth": 2.06,
      "vsPeak": 139,
      "vsBase": 2.87,
      "_rank": 41,
-     "_prev": null
+     "_prev": 41
     },
     {
      "key": "T10771",
      "topic": "Wound Healing and Treatments",
      "url": "https://openalex.org/topics/T10771",
-     "base": 1826,
+     "base": 1829,
      "peakYear": "2022",
-     "peak": 2857,
-     "last": 3965,
+     "peak": 2854,
+     "last": 3967,
      "growth": 1.56,
-     "vsPeak": 138.8,
+     "vsPeak": 139,
      "vsBase": 2.17,
      "_rank": 42,
-     "_prev": null
+     "_prev": 42
     },
     {
      "key": "T12008",
      "topic": "Solar-Powered Water Purification Methods",
      "url": "https://openalex.org/topics/T12008",
-     "base": 595,
+     "base": 594,
      "peakYear": "2022",
      "peak": 1218,
      "last": 1690,
      "growth": 2.05,
      "vsPeak": 138.8,
-     "vsBase": 2.84,
+     "vsBase": 2.85,
      "_rank": 43,
-     "_prev": null
+     "_prev": 43
     },
     {
      "key": "T10191",
@@ -2259,21 +2259,21 @@
      "vsPeak": 137.1,
      "vsBase": 2.36,
      "_rank": 44,
-     "_prev": null
+     "_prev": 44
     },
     {
      "key": "T10488",
      "topic": "Nanocomposite Films for Food Packaging",
      "url": "https://openalex.org/topics/T10488",
-     "base": 1483,
+     "base": 1484,
      "peakYear": "2022",
      "peak": 2263,
      "last": 3076,
-     "growth": 1.53,
+     "growth": 1.52,
      "vsPeak": 135.9,
      "vsBase": 2.07,
      "_rank": 45,
-     "_prev": null
+     "_prev": 45
     },
     {
      "key": "T10812",
@@ -2282,12 +2282,12 @@
      "base": 559,
      "peakYear": "2022",
      "peak": 1265,
-     "last": 1718,
+     "last": 1712,
      "growth": 2.26,
-     "vsPeak": 135.8,
-     "vsBase": 3.07,
+     "vsPeak": 135.3,
+     "vsBase": 3.06,
      "_rank": 46,
-     "_prev": null
+     "_prev": 46
     },
     {
      "key": "T11143",
@@ -2295,13 +2295,13 @@
      "url": "https://openalex.org/topics/T11143",
      "base": 974,
      "peakYear": "2022",
-     "peak": 2219,
+     "peak": 2218,
      "last": 2993,
      "growth": 2.28,
      "vsPeak": 134.9,
      "vsBase": 3.07,
      "_rank": 47,
-     "_prev": null
+     "_prev": 47
     },
     {
      "key": "T10411",
@@ -2309,13 +2309,13 @@
      "url": "https://openalex.org/topics/T10411",
      "base": 1694,
      "peakYear": "2022",
-     "peak": 2684,
-     "last": 3577,
+     "peak": 2682,
+     "last": 3579,
      "growth": 1.58,
-     "vsPeak": 133.3,
+     "vsPeak": 133.4,
      "vsBase": 2.11,
      "_rank": 48,
-     "_prev": null
+     "_prev": 48
     },
     {
      "key": "T11847",
@@ -2324,40 +2324,40 @@
      "base": 731,
      "peakYear": "2022",
      "peak": 1245,
-     "last": 1658,
+     "last": 1659,
      "growth": 1.7,
-     "vsPeak": 133.2,
+     "vsPeak": 133.3,
      "vsBase": 2.27,
      "_rank": 49,
-     "_prev": null
+     "_prev": 49
     },
     {
      "key": "T12422",
      "topic": "Radiomics and Machine Learning in Medical Imaging",
      "url": "https://openalex.org/topics/T12422",
-     "base": 1017,
+     "base": 1018,
      "peakYear": "2022",
-     "peak": 2060,
-     "last": 2733,
-     "growth": 2.03,
-     "vsPeak": 132.7,
-     "vsBase": 2.69,
+     "peak": 2061,
+     "last": 2732,
+     "growth": 2.02,
+     "vsPeak": 132.6,
+     "vsBase": 2.68,
      "_rank": 50,
-     "_prev": null
+     "_prev": 50
     },
     {
      "key": "T10667",
      "topic": "Emotion and Mood Recognition",
      "url": "https://openalex.org/topics/T10667",
-     "base": 949,
+     "base": 950,
      "peakYear": "2022",
-     "peak": 1694,
+     "peak": 1693,
      "last": 2241,
-     "growth": 1.79,
-     "vsPeak": 132.3,
+     "growth": 1.78,
+     "vsPeak": 132.4,
      "vsBase": 2.36,
      "_rank": 51,
-     "_prev": null
+     "_prev": 51
     },
     {
      "key": "T10653",
@@ -2371,7 +2371,7 @@
      "vsPeak": 131.9,
      "vsBase": 2.26,
      "_rank": 52,
-     "_prev": null
+     "_prev": 52
     },
     {
      "key": "T11224",
@@ -2380,12 +2380,12 @@
      "base": 1405,
      "peakYear": "2022",
      "peak": 2254,
-     "last": 2967,
+     "last": 2968,
      "growth": 1.6,
-     "vsPeak": 131.6,
+     "vsPeak": 131.7,
      "vsBase": 2.11,
      "_rank": 53,
-     "_prev": null
+     "_prev": 53
     },
     {
      "key": "T10664",
@@ -2394,82 +2394,82 @@
      "base": 1268,
      "peakYear": "2022",
      "peak": 2002,
-     "last": 2618,
+     "last": 2613,
      "growth": 1.58,
-     "vsPeak": 130.8,
+     "vsPeak": 130.5,
      "vsBase": 2.06,
      "_rank": 54,
-     "_prev": null
-    },
-    {
-     "key": "T10783",
-     "topic": "Additive Manufacturing and 3D Printing Technologies",
-     "url": "https://openalex.org/topics/T10783",
-     "base": 1694,
-     "peakYear": "2022",
-     "peak": 2758,
-     "last": 3588,
-     "growth": 1.63,
-     "vsPeak": 130.1,
-     "vsBase": 2.12,
-     "_rank": 55,
-     "_prev": null
+     "_prev": 54
     },
     {
      "key": "T10355",
      "topic": "Impact of Technology on Adolescents",
      "url": "https://openalex.org/topics/T10355",
-     "base": 1371,
+     "base": 1373,
      "peakYear": "2022",
      "peak": 2056,
-     "last": 2672,
+     "last": 2674,
      "growth": 1.5,
-     "vsPeak": 130,
+     "vsPeak": 130.1,
      "vsBase": 1.95,
+     "_rank": 55,
+     "_prev": 56
+    },
+    {
+     "key": "T10783",
+     "topic": "Additive Manufacturing and 3D Printing Technologies",
+     "url": "https://openalex.org/topics/T10783",
+     "base": 1696,
+     "peakYear": "2022",
+     "peak": 2757,
+     "last": 3587,
+     "growth": 1.63,
+     "vsPeak": 130.1,
+     "vsBase": 2.11,
      "_rank": 56,
-     "_prev": null
+     "_prev": 55
     },
     {
      "key": "T10692",
      "topic": "Urban Green Space and Health",
      "url": "https://openalex.org/topics/T10692",
-     "base": 737,
+     "base": 738,
      "peakYear": "2022",
      "peak": 1337,
-     "last": 1734,
+     "last": 1736,
      "growth": 1.81,
-     "vsPeak": 129.7,
+     "vsPeak": 129.8,
      "vsBase": 2.35,
      "_rank": 57,
-     "_prev": null
+     "_prev": 57
     },
     {
      "key": "T11133",
      "topic": "UAV Applications and Optimization",
      "url": "https://openalex.org/topics/T11133",
-     "base": 618,
+     "base": 620,
      "peakYear": "2022",
-     "peak": 1040,
-     "last": 1341,
+     "peak": 1039,
+     "last": 1339,
      "growth": 1.68,
      "vsPeak": 128.9,
-     "vsBase": 2.17,
+     "vsBase": 2.16,
      "_rank": 58,
-     "_prev": null
+     "_prev": 58
     },
     {
      "key": "T11052",
      "topic": "Energy Load and Power Forecasting",
      "url": "https://openalex.org/topics/T11052",
-     "base": 734,
+     "base": 733,
      "peakYear": "2022",
-     "peak": 1391,
-     "last": 1778,
+     "peak": 1392,
+     "last": 1777,
      "growth": 1.9,
-     "vsPeak": 127.8,
+     "vsPeak": 127.7,
      "vsBase": 2.42,
      "_rank": 59,
-     "_prev": null
+     "_prev": 59
     },
     {
      "key": "T11491",
@@ -2478,12 +2478,12 @@
      "base": 852,
      "peakYear": "2022",
      "peak": 1310,
-     "last": 1666,
+     "last": 1667,
      "growth": 1.54,
-     "vsPeak": 127.2,
+     "vsPeak": 127.3,
      "vsBase": 1.96,
      "_rank": 60,
-     "_prev": null
+     "_prev": 60
     },
     {
      "key": "T10281",
@@ -2491,13 +2491,13 @@
      "url": "https://openalex.org/topics/T10281",
      "base": 3863,
      "peakYear": "2022",
-     "peak": 5787,
+     "peak": 5786,
      "last": 7331,
      "growth": 1.5,
      "vsPeak": 126.7,
      "vsBase": 1.9,
      "_rank": 61,
-     "_prev": null
+     "_prev": 61
     },
     {
      "key": "T10502",
@@ -2505,13 +2505,13 @@
      "url": "https://openalex.org/topics/T10502",
      "base": 1760,
      "peakYear": "2022",
-     "peak": 2645,
+     "peak": 2644,
      "last": 3351,
      "growth": 1.5,
      "vsPeak": 126.7,
      "vsBase": 1.9,
      "_rank": 62,
-     "_prev": null
+     "_prev": 62
     },
     {
      "key": "T10270",
@@ -2519,13 +2519,13 @@
      "url": "https://openalex.org/topics/T10270",
      "base": 1720,
      "peakYear": "2022",
-     "peak": 3922,
-     "last": 4895,
+     "peak": 3920,
+     "last": 4886,
      "growth": 2.28,
-     "vsPeak": 124.8,
-     "vsBase": 2.85,
+     "vsPeak": 124.6,
+     "vsBase": 2.84,
      "_rank": 63,
-     "_prev": null
+     "_prev": 63
     },
     {
      "key": "T12120",
@@ -2533,13 +2533,13 @@
      "url": "https://openalex.org/topics/T12120",
      "base": 630,
      "peakYear": "2022",
-     "peak": 1053,
-     "last": 1305,
+     "peak": 1051,
+     "last": 1304,
      "growth": 1.67,
-     "vsPeak": 123.9,
+     "vsPeak": 124.1,
      "vsBase": 2.07,
      "_rank": 64,
-     "_prev": null
+     "_prev": 64
     },
     {
      "key": "T10539",
@@ -2547,27 +2547,27 @@
      "url": "https://openalex.org/topics/T10539",
      "base": 1405,
      "peakYear": "2022",
-     "peak": 2421,
-     "last": 2975,
+     "peak": 2420,
+     "last": 2974,
      "growth": 1.72,
      "vsPeak": 122.9,
      "vsBase": 2.12,
      "_rank": 65,
-     "_prev": null
+     "_prev": 65
     },
     {
      "key": "T10068",
      "topic": "Technology Adoption and User Behaviour",
      "url": "https://openalex.org/topics/T10068",
-     "base": 1644,
+     "base": 1643,
      "peakYear": "2022",
-     "peak": 2511,
+     "peak": 2506,
      "last": 3078,
      "growth": 1.53,
-     "vsPeak": 122.6,
+     "vsPeak": 122.8,
      "vsBase": 1.87,
      "_rank": 66,
-     "_prev": null
+     "_prev": 66
     },
     {
      "key": "T12046",
@@ -2575,13 +2575,13 @@
      "url": "https://openalex.org/topics/T12046",
      "base": 567,
      "peakYear": "2022",
-     "peak": 1049,
+     "peak": 1048,
      "last": 1286,
      "growth": 1.85,
-     "vsPeak": 122.6,
+     "vsPeak": 122.7,
      "vsBase": 2.27,
      "_rank": 67,
-     "_prev": null
+     "_prev": 67
     },
     {
      "key": "T10705",
@@ -2589,13 +2589,27 @@
      "url": "https://openalex.org/topics/T10705",
      "base": 2044,
      "peakYear": "2022",
-     "peak": 3942,
-     "last": 4816,
+     "peak": 3941,
+     "last": 4817,
      "growth": 1.93,
      "vsPeak": 122.2,
      "vsBase": 2.36,
      "_rank": 68,
-     "_prev": null
+     "_prev": 68
+    },
+    {
+     "key": "T11185",
+     "topic": "Integrated Energy Systems Optimization",
+     "url": "https://openalex.org/topics/T11185",
+     "base": 1223,
+     "peakYear": "2022",
+     "peak": 1984,
+     "last": 2416,
+     "growth": 1.62,
+     "vsPeak": 121.8,
+     "vsBase": 1.98,
+     "_rank": 69,
+     "_prev": 70
     },
     {
      "key": "T10707",
@@ -2603,27 +2617,13 @@
      "url": "https://openalex.org/topics/T10707",
      "base": 1338,
      "peakYear": "2022",
-     "peak": 2155,
+     "peak": 2154,
      "last": 2622,
      "growth": 1.61,
      "vsPeak": 121.7,
      "vsBase": 1.96,
-     "_rank": 69,
-     "_prev": null
-    },
-    {
-     "key": "T11185",
-     "topic": "Integrated Energy Systems Optimization",
-     "url": "https://openalex.org/topics/T11185",
-     "base": 1224,
-     "peakYear": "2022",
-     "peak": 1985,
-     "last": 2415,
-     "growth": 1.62,
-     "vsPeak": 121.7,
-     "vsBase": 1.97,
      "_rank": 70,
-     "_prev": null
+     "_prev": 69
     },
     {
      "key": "T10868",
@@ -2631,13 +2631,13 @@
      "url": "https://openalex.org/topics/T10868",
      "base": 720,
      "peakYear": "2022",
-     "peak": 1288,
+     "peak": 1287,
      "last": 1564,
      "growth": 1.79,
-     "vsPeak": 121.4,
+     "vsPeak": 121.5,
      "vsBase": 2.17,
      "_rank": 71,
-     "_prev": null
+     "_prev": 71
     },
     {
      "key": "T10763",
@@ -2646,12 +2646,12 @@
      "base": 1067,
      "peakYear": "2022",
      "peak": 1766,
-     "last": 2140,
+     "last": 2139,
      "growth": 1.66,
-     "vsPeak": 121.2,
-     "vsBase": 2.01,
+     "vsPeak": 121.1,
+     "vsBase": 2,
      "_rank": 72,
-     "_prev": null
+     "_prev": 72
     },
     {
      "key": "T10782",
@@ -2659,13 +2659,27 @@
      "url": "https://openalex.org/topics/T10782",
      "base": 2029,
      "peakYear": "2022",
-     "peak": 3240,
+     "peak": 3239,
      "last": 3902,
      "growth": 1.6,
-     "vsPeak": 120.4,
+     "vsPeak": 120.5,
      "vsBase": 1.92,
      "_rank": 73,
-     "_prev": null
+     "_prev": 73
+    },
+    {
+     "key": "T10066",
+     "topic": "Gut microbiota and health",
+     "url": "https://openalex.org/topics/T10066",
+     "base": 3319,
+     "peakYear": "2022",
+     "peak": 5451,
+     "last": 6518,
+     "growth": 1.64,
+     "vsPeak": 119.6,
+     "vsBase": 1.96,
+     "_rank": 74,
+     "_prev": 75
     },
     {
      "key": "T11006",
@@ -2673,27 +2687,13 @@
      "url": "https://openalex.org/topics/T11006",
      "base": 819,
      "peakYear": "2022",
-     "peak": 1365,
-     "last": 1638,
+     "peak": 1366,
+     "last": 1632,
      "growth": 1.67,
-     "vsPeak": 120,
-     "vsBase": 2,
-     "_rank": 74,
-     "_prev": null
-    },
-    {
-     "key": "T10066",
-     "topic": "Gut microbiota and health",
-     "url": "https://openalex.org/topics/T10066",
-     "base": 3316,
-     "peakYear": "2022",
-     "peak": 5450,
-     "last": 6518,
-     "growth": 1.64,
-     "vsPeak": 119.6,
-     "vsBase": 1.97,
+     "vsPeak": 119.5,
+     "vsBase": 1.99,
      "_rank": 75,
-     "_prev": null
+     "_prev": 74
     },
     {
      "key": "T10938",
@@ -2707,21 +2707,21 @@
      "vsPeak": 119.4,
      "vsBase": 1.9,
      "_rank": 76,
-     "_prev": null
+     "_prev": 76
     },
     {
      "key": "T11046",
      "topic": "Geotechnical Engineering and Analysis",
      "url": "https://openalex.org/topics/T11046",
-     "base": 1088,
+     "base": 1089,
      "peakYear": "2022",
      "peak": 1636,
      "last": 1943,
      "growth": 1.5,
      "vsPeak": 118.8,
-     "vsBase": 1.79,
+     "vsBase": 1.78,
      "_rank": 77,
-     "_prev": null
+     "_prev": 77
     },
     {
      "key": "T10438",
@@ -2730,12 +2730,26 @@
      "base": 1832,
      "peakYear": "2022",
      "peak": 5186,
-     "last": 6154,
+     "last": 6158,
      "growth": 2.83,
      "vsPeak": 118.7,
      "vsBase": 3.36,
      "_rank": 78,
-     "_prev": null
+     "_prev": 78
+    },
+    {
+     "key": "T10211",
+     "topic": "Computational Drug Discovery Methods",
+     "url": "https://openalex.org/topics/T10211",
+     "base": 3156,
+     "peakYear": "2022",
+     "peak": 5723,
+     "last": 6760,
+     "growth": 1.81,
+     "vsPeak": 118.1,
+     "vsBase": 2.14,
+     "_rank": 79,
+     "_prev": 80
     },
     {
      "key": "T11059",
@@ -2744,26 +2758,12 @@
      "base": 1050,
      "peakYear": "2022",
      "peak": 1721,
-     "last": 2035,
+     "last": 2033,
      "growth": 1.64,
-     "vsPeak": 118.2,
+     "vsPeak": 118.1,
      "vsBase": 1.94,
-     "_rank": 79,
-     "_prev": null
-    },
-    {
-     "key": "T10211",
-     "topic": "Computational Drug Discovery Methods",
-     "url": "https://openalex.org/topics/T10211",
-     "base": 3153,
-     "peakYear": "2022",
-     "peak": 5728,
-     "last": 6757,
-     "growth": 1.82,
-     "vsPeak": 118,
-     "vsBase": 2.14,
      "_rank": 80,
-     "_prev": null
+     "_prev": 79
     },
     {
      "key": "T10773",
@@ -2771,27 +2771,27 @@
      "url": "https://openalex.org/topics/T10773",
      "base": 1755,
      "peakYear": "2022",
-     "peak": 2991,
-     "last": 3472,
+     "peak": 2989,
+     "last": 3474,
      "growth": 1.7,
-     "vsPeak": 116.1,
+     "vsPeak": 116.2,
      "vsBase": 1.98,
      "_rank": 81,
-     "_prev": null
+     "_prev": 81
     },
     {
      "key": "T10226",
      "topic": "Land Use and Ecosystem Services",
      "url": "https://openalex.org/topics/T10226",
-     "base": 1891,
+     "base": 1890,
      "peakYear": "2022",
-     "peak": 3212,
-     "last": 3687,
+     "peak": 3209,
+     "last": 3690,
      "growth": 1.7,
-     "vsPeak": 114.8,
+     "vsPeak": 115,
      "vsBase": 1.95,
      "_rank": 82,
-     "_prev": null
+     "_prev": 82
     },
     {
      "key": "T10161",
@@ -2799,13 +2799,13 @@
      "url": "https://openalex.org/topics/T10161",
      "base": 1977,
      "peakYear": "2022",
-     "peak": 3352,
-     "last": 3799,
-     "growth": 1.7,
-     "vsPeak": 113.3,
+     "peak": 3350,
+     "last": 3800,
+     "growth": 1.69,
+     "vsPeak": 113.4,
      "vsBase": 1.92,
      "_rank": 83,
-     "_prev": null
+     "_prev": 83
     },
     {
      "key": "T11237",
@@ -2813,27 +2813,27 @@
      "url": "https://openalex.org/topics/T11237",
      "base": 676,
      "peakYear": "2022",
-     "peak": 1141,
-     "last": 1289,
+     "peak": 1140,
+     "last": 1290,
      "growth": 1.69,
-     "vsPeak": 113,
+     "vsPeak": 113.2,
      "vsBase": 1.91,
      "_rank": 84,
-     "_prev": null
+     "_prev": 84
     },
     {
      "key": "T10273",
      "topic": "IoT and Edge/Fog Computing",
      "url": "https://openalex.org/topics/T10273",
-     "base": 1815,
+     "base": 1816,
      "peakYear": "2022",
-     "peak": 2736,
+     "peak": 2730,
      "last": 3075,
-     "growth": 1.51,
-     "vsPeak": 112.4,
+     "growth": 1.5,
+     "vsPeak": 112.6,
      "vsBase": 1.69,
      "_rank": 85,
-     "_prev": null
+     "_prev": 85
     },
     {
      "key": "T11147",
@@ -2841,13 +2841,13 @@
      "url": "https://openalex.org/topics/T11147",
      "base": 754,
      "peakYear": "2022",
-     "peak": 2158,
+     "peak": 2154,
      "last": 2396,
      "growth": 2.86,
-     "vsPeak": 111,
+     "vsPeak": 111.2,
      "vsBase": 3.18,
      "_rank": 86,
-     "_prev": null
+     "_prev": 86
     },
     {
      "key": "T11482",
@@ -2856,26 +2856,26 @@
      "base": 396,
      "peakYear": "2022",
      "peak": 1327,
-     "last": 1426,
+     "last": 1427,
      "growth": 3.35,
      "vsPeak": 107.5,
      "vsBase": 3.6,
      "_rank": 87,
-     "_prev": null
+     "_prev": 87
     },
     {
      "key": "T11610",
      "topic": "Food Security and Health in Diverse Populations",
      "url": "https://openalex.org/topics/T11610",
-     "base": 782,
+     "base": 783,
      "peakYear": "2022",
-     "peak": 1192,
+     "peak": 1193,
      "last": 1274,
      "growth": 1.52,
-     "vsPeak": 106.9,
+     "vsPeak": 106.8,
      "vsBase": 1.63,
      "_rank": 88,
-     "_prev": null
+     "_prev": 88
     },
     {
      "key": "T10162",
@@ -2883,47 +2883,47 @@
      "url": "https://openalex.org/topics/T10162",
      "base": 1139,
      "peakYear": "2022",
-     "peak": 1849,
-     "last": 1919,
+     "peak": 1843,
+     "last": 1918,
      "growth": 1.62,
-     "vsPeak": 103.8,
+     "vsPeak": 104.1,
      "vsBase": 1.68,
      "_rank": 89,
-     "_prev": null
+     "_prev": 89
     },
     {
      "key": "T11017",
      "topic": "Chaos-based Image/Signal Encryption",
      "url": "https://openalex.org/topics/T11017",
-     "base": 787,
+     "base": 788,
      "peakYear": "2022",
-     "peak": 1212,
-     "last": 1246,
-     "growth": 1.54,
-     "vsPeak": 102.8,
+     "peak": 1208,
+     "last": 1244,
+     "growth": 1.53,
+     "vsPeak": 103,
      "vsBase": 1.58,
      "_rank": 90,
-     "_prev": null
+     "_prev": 90
     },
     {
      "key": "T10722",
      "topic": "Work-Family Balance Challenges",
      "url": "https://openalex.org/topics/T10722",
-     "base": 782,
+     "base": 783,
      "peakYear": "2022",
-     "peak": 1658,
-     "last": 1695,
+     "peak": 1661,
+     "last": 1696,
      "growth": 2.12,
-     "vsPeak": 102.2,
+     "vsPeak": 102.1,
      "vsBase": 2.17,
      "_rank": 91,
-     "_prev": null
+     "_prev": 91
     },
     {
      "key": "T10843",
      "topic": "Diversity and Career in Medicine",
      "url": "https://openalex.org/topics/T10843",
-     "base": 1251,
+     "base": 1252,
      "peakYear": "2022",
      "peak": 1911,
      "last": 1948,
@@ -2931,7 +2931,7 @@
      "vsPeak": 101.9,
      "vsBase": 1.56,
      "_rank": 92,
-     "_prev": null
+     "_prev": 92
     },
     {
      "key": "T13772",
@@ -2940,12 +2940,12 @@
      "base": 704,
      "peakYear": "2022",
      "peak": 1243,
-     "last": 1265,
+     "last": 1266,
      "growth": 1.77,
-     "vsPeak": 101.8,
+     "vsPeak": 101.9,
      "vsBase": 1.8,
      "_rank": 93,
-     "_prev": null
+     "_prev": 93
     },
     {
      "key": "T11384",
@@ -2959,21 +2959,21 @@
      "vsPeak": 92.9,
      "vsBase": 1.46,
      "_rank": 94,
-     "_prev": null
+     "_prev": 94
     },
     {
      "key": "T10652",
      "topic": "Racial and Ethnic Identity Research",
      "url": "https://openalex.org/topics/T10652",
-     "base": 661,
+     "base": 658,
      "peakYear": "2021",
-     "peak": 1247,
-     "last": 1080,
-     "growth": 1.89,
-     "vsPeak": 86.6,
-     "vsBase": 1.63,
+     "peak": 1249,
+     "last": 1079,
+     "growth": 1.9,
+     "vsPeak": 86.4,
+     "vsBase": 1.64,
      "_rank": 95,
-     "_prev": null
+     "_prev": 95
     },
     {
      "key": "T11767",
@@ -2987,7 +2987,7 @@
      "vsPeak": 79.6,
      "vsBase": 4.39,
      "_rank": 96,
-     "_prev": null
+     "_prev": 96
     },
     {
      "key": "T11376",
@@ -3001,21 +3001,21 @@
      "vsPeak": 78.2,
      "vsBase": 1.23,
      "_rank": 97,
-     "_prev": null
+     "_prev": 97
     },
     {
      "key": "T13607",
      "topic": "Academic Publishing and Open Access",
      "url": "https://openalex.org/topics/T13607",
-     "base": 477,
+     "base": 479,
      "peakYear": "2021",
-     "peak": 1003,
+     "peak": 1000,
      "last": 747,
-     "growth": 2.1,
-     "vsPeak": 74.5,
-     "vsBase": 1.57,
+     "growth": 2.09,
+     "vsPeak": 74.7,
+     "vsBase": 1.56,
      "_rank": 98,
-     "_prev": null
+     "_prev": 98
     },
     {
      "key": "T11112",
@@ -3029,21 +3029,21 @@
      "vsPeak": 71.7,
      "vsBase": 1.16,
      "_rank": 99,
-     "_prev": null
+     "_prev": 99
     },
     {
      "key": "T11430",
      "topic": "Disaster Response and Management",
      "url": "https://openalex.org/topics/T11430",
-     "base": 804,
+     "base": 806,
      "peakYear": "2020",
-     "peak": 1507,
+     "peak": 1508,
      "last": 1080,
      "growth": 1.87,
-     "vsPeak": 71.7,
+     "vsPeak": 71.6,
      "vsBase": 1.34,
      "_rank": 100,
-     "_prev": null
+     "_prev": 100
     }
    ],
    "sort": {
@@ -3051,7 +3051,7 @@
     "dir": -1
    },
    "minRows": 8,
-   "hasPrev": false
+   "hasPrev": true
   },
   {
    "id": "surge",
@@ -3162,12 +3162,12 @@
      "base": 171,
      "peakYear": "2022",
      "peak": 12148,
-     "last": 5190,
+     "last": 5192,
      "growth": 71.04,
      "vsPeak": 42.7,
-     "vsBase": 30.35,
+     "vsBase": 30.36,
      "_rank": 1,
-     "_prev": null
+     "_prev": 1
     },
     {
      "key": "T10990",
@@ -3175,13 +3175,13 @@
      "url": "https://openalex.org/topics/T10990",
      "base": 113,
      "peakYear": "2020",
-     "peak": 2852,
-     "last": 751,
-     "growth": 25.24,
+     "peak": 2853,
+     "last": 750,
+     "growth": 25.25,
      "vsPeak": 26.3,
-     "vsBase": 6.65,
+     "vsBase": 6.64,
      "_rank": 2,
-     "_prev": null
+     "_prev": 2
     },
     {
      "key": "T11297",
@@ -3189,13 +3189,13 @@
      "url": "https://openalex.org/topics/T11297",
      "base": 152,
      "peakYear": "2022",
-     "peak": 1568,
-     "last": 2238,
-     "growth": 10.32,
-     "vsPeak": 142.7,
-     "vsBase": 14.72,
+     "peak": 1571,
+     "last": 2240,
+     "growth": 10.34,
+     "vsPeak": 142.6,
+     "vsBase": 14.74,
      "_rank": 3,
-     "_prev": null
+     "_prev": 3
     },
     {
      "key": "T11767",
@@ -3209,7 +3209,7 @@
      "vsPeak": 79.6,
      "vsBase": 4.39,
      "_rank": 4,
-     "_prev": null
+     "_prev": 4
     },
     {
      "key": "T10833",
@@ -3218,12 +3218,12 @@
      "base": 1267,
      "peakYear": "2022",
      "peak": 4863,
-     "last": 3136,
+     "last": 3137,
      "growth": 3.84,
      "vsPeak": 64.5,
      "vsBase": 2.48,
      "_rank": 5,
-     "_prev": null
+     "_prev": 5
     },
     {
      "key": "T11307",
@@ -3237,7 +3237,7 @@
      "vsPeak": 159.5,
      "vsBase": 5.8,
      "_rank": 6,
-     "_prev": null
+     "_prev": 6
     },
     {
      "key": "T11458",
@@ -3245,13 +3245,13 @@
      "url": "https://openalex.org/topics/T11458",
      "base": 417,
      "peakYear": "2022",
-     "peak": 1510,
-     "last": 2334,
+     "peak": 1509,
+     "last": 2335,
      "growth": 3.62,
-     "vsPeak": 154.6,
+     "vsPeak": 154.7,
      "vsBase": 5.6,
      "_rank": 7,
-     "_prev": null
+     "_prev": 7
     },
     {
      "key": "T10912",
@@ -3260,12 +3260,12 @@
      "base": 1158,
      "peakYear": "2021",
      "peak": 3979,
-     "last": 2808,
+     "last": 2812,
      "growth": 3.44,
-     "vsPeak": 70.6,
-     "vsBase": 2.42,
+     "vsPeak": 70.7,
+     "vsBase": 2.43,
      "_rank": 8,
-     "_prev": null
+     "_prev": 8
     },
     {
      "key": "T11482",
@@ -3274,12 +3274,12 @@
      "base": 396,
      "peakYear": "2022",
      "peak": 1327,
-     "last": 1426,
+     "last": 1427,
      "growth": 3.35,
      "vsPeak": 107.5,
      "vsBase": 3.6,
      "_rank": 9,
-     "_prev": null
+     "_prev": 9
     },
     {
      "key": "T11892",
@@ -3288,26 +3288,26 @@
      "base": 332,
      "peakYear": "2021",
      "peak": 1026,
-     "last": 504,
+     "last": 505,
      "growth": 3.09,
-     "vsPeak": 49.1,
+     "vsPeak": 49.2,
      "vsBase": 1.52,
      "_rank": 10,
-     "_prev": null
+     "_prev": 10
     },
     {
      "key": "T10753",
      "topic": "Microplastics and Plastic Pollution",
      "url": "https://openalex.org/topics/T10753",
-     "base": 1305,
+     "base": 1304,
      "peakYear": "2022",
-     "peak": 3860,
-     "last": 5725,
+     "peak": 3861,
+     "last": 5726,
      "growth": 2.96,
      "vsPeak": 148.3,
      "vsBase": 4.39,
      "_rank": 11,
-     "_prev": null
+     "_prev": 11
     },
     {
      "key": "T11147",
@@ -3315,13 +3315,13 @@
      "url": "https://openalex.org/topics/T11147",
      "base": 754,
      "peakYear": "2022",
-     "peak": 2158,
+     "peak": 2154,
      "last": 2396,
      "growth": 2.86,
-     "vsPeak": 111,
+     "vsPeak": 111.2,
      "vsBase": 3.18,
      "_rank": 12,
-     "_prev": null
+     "_prev": 12
     },
     {
      "key": "T10438",
@@ -3330,12 +3330,12 @@
      "base": 1832,
      "peakYear": "2022",
      "peak": 5186,
-     "last": 6154,
+     "last": 6158,
      "growth": 2.83,
      "vsPeak": 118.7,
      "vsBase": 3.36,
      "_rank": 13,
-     "_prev": null
+     "_prev": 13
     },
     {
      "key": "T10036",
@@ -3343,13 +3343,13 @@
      "url": "https://openalex.org/topics/T10036",
      "base": 2043,
      "peakYear": "2022",
-     "peak": 5477,
-     "last": 8661,
+     "peak": 5476,
+     "last": 8656,
      "growth": 2.68,
      "vsPeak": 158.1,
      "vsBase": 4.24,
      "_rank": 14,
-     "_prev": null
+     "_prev": 14
     },
     {
      "key": "T10462",
@@ -3363,21 +3363,21 @@
      "vsPeak": 149.3,
      "vsBase": 3.81,
      "_rank": 15,
-     "_prev": null
+     "_prev": 15
     },
     {
      "key": "T10764",
      "topic": "Privacy-Preserving Technologies in Data",
      "url": "https://openalex.org/topics/T10764",
-     "base": 773,
+     "base": 772,
      "peakYear": "2022",
-     "peak": 1969,
-     "last": 3540,
+     "peak": 1967,
+     "last": 3537,
      "growth": 2.55,
      "vsPeak": 179.8,
      "vsBase": 4.58,
      "_rank": 16,
-     "_prev": null
+     "_prev": 16
     },
     {
      "key": "T11206",
@@ -3386,12 +3386,12 @@
      "base": 691,
      "peakYear": "2022",
      "peak": 1659,
-     "last": 2724,
+     "last": 2725,
      "growth": 2.4,
-     "vsPeak": 164.2,
+     "vsPeak": 164.3,
      "vsBase": 3.94,
      "_rank": 17,
-     "_prev": null
+     "_prev": 17
     },
     {
      "key": "T11765",
@@ -3399,27 +3399,13 @@
      "url": "https://openalex.org/topics/T11765",
      "base": 945,
      "peakYear": "2022",
-     "peak": 2199,
+     "peak": 2198,
      "last": 1455,
      "growth": 2.33,
      "vsPeak": 66.2,
      "vsBase": 1.54,
      "_rank": 18,
-     "_prev": null
-    },
-    {
-     "key": "T11606",
-     "topic": "Infrastructure Maintenance and Monitoring",
-     "url": "https://openalex.org/topics/T11606",
-     "base": 466,
-     "peakYear": "2022",
-     "peak": 1079,
-     "last": 1760,
-     "growth": 2.32,
-     "vsPeak": 163.1,
-     "vsBase": 3.78,
-     "_rank": 19,
-     "_prev": null
+     "_prev": 18
     },
     {
      "key": "T11948",
@@ -3432,8 +3418,22 @@
      "growth": 2.32,
      "vsPeak": 163.8,
      "vsBase": 3.79,
+     "_rank": 19,
+     "_prev": 20
+    },
+    {
+     "key": "T11606",
+     "topic": "Infrastructure Maintenance and Monitoring",
+     "url": "https://openalex.org/topics/T11606",
+     "base": 467,
+     "peakYear": "2022",
+     "peak": 1079,
+     "last": 1759,
+     "growth": 2.31,
+     "vsPeak": 163,
+     "vsBase": 3.77,
      "_rank": 20,
-     "_prev": null
+     "_prev": 19
     },
     {
      "key": "T11326",
@@ -3442,12 +3442,12 @@
      "base": 607,
      "peakYear": "2022",
      "peak": 1390,
-     "last": 2217,
+     "last": 2213,
      "growth": 2.29,
-     "vsPeak": 159.5,
+     "vsPeak": 159.2,
      "vsBase": 3.65,
      "_rank": 21,
-     "_prev": null
+     "_prev": 21
     },
     {
      "key": "T10270",
@@ -3455,13 +3455,13 @@
      "url": "https://openalex.org/topics/T10270",
      "base": 1720,
      "peakYear": "2022",
-     "peak": 3922,
-     "last": 4895,
+     "peak": 3920,
+     "last": 4886,
      "growth": 2.28,
-     "vsPeak": 124.8,
-     "vsBase": 2.85,
+     "vsPeak": 124.6,
+     "vsBase": 2.84,
      "_rank": 22,
-     "_prev": null
+     "_prev": 22
     },
     {
      "key": "T11143",
@@ -3469,13 +3469,13 @@
      "url": "https://openalex.org/topics/T11143",
      "base": 974,
      "peakYear": "2022",
-     "peak": 2219,
+     "peak": 2218,
      "last": 2993,
      "growth": 2.28,
      "vsPeak": 134.9,
      "vsBase": 3.07,
      "_rank": 23,
-     "_prev": null
+     "_prev": 23
     },
     {
      "key": "T10812",
@@ -3484,40 +3484,40 @@
      "base": 559,
      "peakYear": "2022",
      "peak": 1265,
-     "last": 1718,
+     "last": 1712,
      "growth": 2.26,
-     "vsPeak": 135.8,
-     "vsBase": 3.07,
+     "vsPeak": 135.3,
+     "vsBase": 3.06,
      "_rank": 24,
-     "_prev": null
+     "_prev": 24
     },
     {
      "key": "T10616",
      "topic": "Smart Agriculture and AI",
      "url": "https://openalex.org/topics/T10616",
-     "base": 1749,
+     "base": 1750,
      "peakYear": "2022",
-     "peak": 3943,
-     "last": 6668,
+     "peak": 3942,
+     "last": 6670,
      "growth": 2.25,
-     "vsPeak": 169.1,
+     "vsPeak": 169.2,
      "vsBase": 3.81,
      "_rank": 25,
-     "_prev": null
+     "_prev": 25
     },
     {
      "key": "T11289",
      "topic": "Single-cell and spatial transcriptomics",
      "url": "https://openalex.org/topics/T11289",
-     "base": 604,
+     "base": 605,
      "peakYear": "2022",
-     "peak": 1358,
-     "last": 1895,
-     "growth": 2.25,
-     "vsPeak": 139.5,
-     "vsBase": 3.14,
+     "peak": 1356,
+     "last": 1896,
+     "growth": 2.24,
+     "vsPeak": 139.8,
+     "vsBase": 3.13,
      "_rank": 26,
-     "_prev": null
+     "_prev": 26
     },
     {
      "key": "T10663",
@@ -3526,40 +3526,40 @@
      "base": 1277,
      "peakYear": "2022",
      "peak": 2806,
-     "last": 4074,
+     "last": 4073,
      "growth": 2.2,
      "vsPeak": 145.2,
      "vsBase": 3.19,
      "_rank": 27,
-     "_prev": null
+     "_prev": 27
     },
     {
      "key": "T10883",
      "topic": "Ethics and Social Impacts of AI",
      "url": "https://openalex.org/topics/T10883",
-     "base": 610,
+     "base": 611,
      "peakYear": "2022",
      "peak": 1326,
-     "last": 2750,
+     "last": 2752,
      "growth": 2.17,
-     "vsPeak": 207.4,
-     "vsBase": 4.51,
+     "vsPeak": 207.5,
+     "vsBase": 4.5,
      "_rank": 28,
-     "_prev": null
+     "_prev": 28
     },
     {
      "key": "T12111",
      "topic": "Industrial Vision Systems and Defect Detection",
      "url": "https://openalex.org/topics/T12111",
-     "base": 624,
+     "base": 625,
      "peakYear": "2022",
-     "peak": 1352,
+     "peak": 1353,
      "last": 2238,
-     "growth": 2.17,
-     "vsPeak": 165.5,
-     "vsBase": 3.59,
+     "growth": 2.16,
+     "vsPeak": 165.4,
+     "vsBase": 3.58,
      "_rank": 29,
-     "_prev": null
+     "_prev": 29
     },
     {
      "key": "T12112",
@@ -3573,7 +3573,7 @@
      "vsPeak": 155.9,
      "vsBase": 3.37,
      "_rank": 30,
-     "_prev": null
+     "_prev": 30
     },
     {
      "key": "T11690",
@@ -3582,26 +3582,26 @@
      "base": 1373,
      "peakYear": "2022",
      "peak": 2949,
-     "last": 4670,
+     "last": 4669,
      "growth": 2.15,
-     "vsPeak": 158.4,
+     "vsPeak": 158.3,
      "vsBase": 3.4,
      "_rank": 31,
-     "_prev": null
+     "_prev": 31
     },
     {
      "key": "T10722",
      "topic": "Work-Family Balance Challenges",
      "url": "https://openalex.org/topics/T10722",
-     "base": 782,
+     "base": 783,
      "peakYear": "2022",
-     "peak": 1658,
-     "last": 1695,
+     "peak": 1661,
+     "last": 1696,
      "growth": 2.12,
-     "vsPeak": 102.2,
+     "vsPeak": 102.1,
      "vsBase": 2.17,
      "_rank": 32,
-     "_prev": null
+     "_prev": 32
     },
     {
      "key": "T11490",
@@ -3615,21 +3615,21 @@
      "vsPeak": 139.4,
      "vsBase": 2.94,
      "_rank": 33,
-     "_prev": null
+     "_prev": 33
     },
     {
      "key": "T13607",
      "topic": "Academic Publishing and Open Access",
      "url": "https://openalex.org/topics/T13607",
-     "base": 477,
+     "base": 479,
      "peakYear": "2021",
-     "peak": 1003,
+     "peak": 1000,
      "last": 747,
-     "growth": 2.1,
-     "vsPeak": 74.5,
-     "vsBase": 1.57,
+     "growth": 2.09,
+     "vsPeak": 74.7,
+     "vsBase": 1.56,
      "_rank": 34,
-     "_prev": null
+     "_prev": 34
     },
     {
      "key": "T10862",
@@ -3637,13 +3637,13 @@
      "url": "https://openalex.org/topics/T10862",
      "base": 1169,
      "peakYear": "2022",
-     "peak": 2431,
-     "last": 3589,
+     "peak": 2430,
+     "last": 3585,
      "growth": 2.08,
-     "vsPeak": 147.6,
+     "vsPeak": 147.5,
      "vsBase": 3.07,
      "_rank": 35,
-     "_prev": null
+     "_prev": 35
     },
     {
      "key": "T10338",
@@ -3651,69 +3651,69 @@
      "url": "https://openalex.org/topics/T10338",
      "base": 1958,
      "peakYear": "2022",
-     "peak": 4044,
+     "peak": 4043,
      "last": 5620,
-     "growth": 2.07,
+     "growth": 2.06,
      "vsPeak": 139,
      "vsBase": 2.87,
      "_rank": 36,
-     "_prev": null
+     "_prev": 36
     },
     {
      "key": "T11007",
      "topic": "Hybrid Renewable Energy Systems",
      "url": "https://openalex.org/topics/T11007",
-     "base": 748,
+     "base": 747,
      "peakYear": "2022",
      "peak": 1537,
-     "last": 2360,
-     "growth": 2.05,
-     "vsPeak": 153.5,
+     "last": 2358,
+     "growth": 2.06,
+     "vsPeak": 153.4,
      "vsBase": 3.16,
      "_rank": 37,
-     "_prev": null
+     "_prev": 37
     },
     {
      "key": "T12008",
      "topic": "Solar-Powered Water Purification Methods",
      "url": "https://openalex.org/topics/T12008",
-     "base": 595,
+     "base": 594,
      "peakYear": "2022",
      "peak": 1218,
      "last": 1690,
      "growth": 2.05,
      "vsPeak": 138.8,
-     "vsBase": 2.84,
+     "vsBase": 2.85,
      "_rank": 38,
-     "_prev": null
-    },
-    {
-     "key": "T12422",
-     "topic": "Radiomics and Machine Learning in Medical Imaging",
-     "url": "https://openalex.org/topics/T12422",
-     "base": 1017,
-     "peakYear": "2022",
-     "peak": 2060,
-     "last": 2733,
-     "growth": 2.03,
-     "vsPeak": 132.7,
-     "vsBase": 2.69,
-     "_rank": 39,
-     "_prev": null
+     "_prev": 38
     },
     {
      "key": "T12038",
      "topic": "Covalent Organic Framework Applications",
      "url": "https://openalex.org/topics/T12038",
-     "base": 548,
+     "base": 547,
      "peakYear": "2022",
      "peak": 1106,
      "last": 1723,
      "growth": 2.02,
      "vsPeak": 155.8,
-     "vsBase": 3.14,
+     "vsBase": 3.15,
+     "_rank": 39,
+     "_prev": 40
+    },
+    {
+     "key": "T12422",
+     "topic": "Radiomics and Machine Learning in Medical Imaging",
+     "url": "https://openalex.org/topics/T12422",
+     "base": 1018,
+     "peakYear": "2022",
+     "peak": 2061,
+     "last": 2732,
+     "growth": 2.02,
+     "vsPeak": 132.6,
+     "vsBase": 2.68,
      "_rank": 40,
-     "_prev": null
+     "_prev": 39
     },
     {
      "key": "T12302",
@@ -3721,13 +3721,13 @@
      "url": "https://openalex.org/topics/T12302",
      "base": 536,
      "peakYear": "2022",
-     "peak": 1050,
+     "peak": 1048,
      "last": 1711,
      "growth": 1.96,
-     "vsPeak": 163,
+     "vsPeak": 163.3,
      "vsBase": 3.19,
      "_rank": 41,
-     "_prev": null
+     "_prev": 41
     },
     {
      "key": "T10682",
@@ -3736,12 +3736,12 @@
      "base": 967,
      "peakYear": "2022",
      "peak": 1876,
-     "last": 2873,
+     "last": 2876,
      "growth": 1.94,
-     "vsPeak": 153.1,
+     "vsPeak": 153.3,
      "vsBase": 2.97,
      "_rank": 42,
-     "_prev": null
+     "_prev": 42
     },
     {
      "key": "T10705",
@@ -3749,13 +3749,13 @@
      "url": "https://openalex.org/topics/T10705",
      "base": 2044,
      "peakYear": "2022",
-     "peak": 3942,
-     "last": 4816,
+     "peak": 3941,
+     "last": 4817,
      "growth": 1.93,
      "vsPeak": 122.2,
      "vsBase": 2.36,
      "_rank": 43,
-     "_prev": null
+     "_prev": 43
     },
     {
      "key": "T10880",
@@ -3763,13 +3763,13 @@
      "url": "https://openalex.org/topics/T10880",
      "base": 1143,
      "peakYear": "2022",
-     "peak": 2205,
-     "last": 3382,
+     "peak": 2206,
+     "last": 3381,
      "growth": 1.93,
-     "vsPeak": 153.4,
+     "vsPeak": 153.3,
      "vsBase": 2.96,
      "_rank": 44,
-     "_prev": null
+     "_prev": 44
     },
     {
      "key": "T11784",
@@ -3783,21 +3783,35 @@
      "vsPeak": 155.9,
      "vsBase": 3.01,
      "_rank": 45,
-     "_prev": null
+     "_prev": 45
+    },
+    {
+     "key": "T10652",
+     "topic": "Racial and Ethnic Identity Research",
+     "url": "https://openalex.org/topics/T10652",
+     "base": 658,
+     "peakYear": "2021",
+     "peak": 1249,
+     "last": 1079,
+     "growth": 1.9,
+     "vsPeak": 86.4,
+     "vsBase": 1.64,
+     "_rank": 46,
+     "_prev": 49
     },
     {
      "key": "T11052",
      "topic": "Energy Load and Power Forecasting",
      "url": "https://openalex.org/topics/T11052",
-     "base": 734,
+     "base": 733,
      "peakYear": "2022",
-     "peak": 1391,
-     "last": 1778,
+     "peak": 1392,
+     "last": 1777,
      "growth": 1.9,
-     "vsPeak": 127.8,
+     "vsPeak": 127.7,
      "vsBase": 2.42,
-     "_rank": 46,
-     "_prev": null
+     "_rank": 47,
+     "_prev": 46
     },
     {
      "key": "T11636",
@@ -3805,13 +3819,13 @@
      "url": "https://openalex.org/topics/T11636",
      "base": 661,
      "peakYear": "2022",
-     "peak": 1257,
-     "last": 6085,
+     "peak": 1259,
+     "last": 6092,
      "growth": 1.9,
-     "vsPeak": 484.1,
-     "vsBase": 9.21,
-     "_rank": 47,
-     "_prev": null
+     "vsPeak": 483.9,
+     "vsBase": 9.22,
+     "_rank": 48,
+     "_prev": 47
     },
     {
      "key": "T10028",
@@ -3820,40 +3834,26 @@
      "base": 736,
      "peakYear": "2022",
      "peak": 1390,
-     "last": 2444,
+     "last": 2443,
      "growth": 1.89,
      "vsPeak": 175.8,
      "vsBase": 3.32,
-     "_rank": 48,
-     "_prev": null
-    },
-    {
-     "key": "T10652",
-     "topic": "Racial and Ethnic Identity Research",
-     "url": "https://openalex.org/topics/T10652",
-     "base": 661,
-     "peakYear": "2021",
-     "peak": 1247,
-     "last": 1080,
-     "growth": 1.89,
-     "vsPeak": 86.6,
-     "vsBase": 1.63,
      "_rank": 49,
-     "_prev": null
+     "_prev": 48
     },
     {
      "key": "T11430",
      "topic": "Disaster Response and Management",
      "url": "https://openalex.org/topics/T11430",
-     "base": 804,
+     "base": 806,
      "peakYear": "2020",
-     "peak": 1507,
+     "peak": 1508,
      "last": 1080,
      "growth": 1.87,
-     "vsPeak": 71.7,
+     "vsPeak": 71.6,
      "vsBase": 1.34,
      "_rank": 50,
-     "_prev": null
+     "_prev": 50
     },
     {
      "key": "T10719",
@@ -3861,13 +3861,13 @@
      "url": "https://openalex.org/topics/T10719",
      "base": 611,
      "peakYear": "2022",
-     "peak": 1136,
-     "last": 1713,
+     "peak": 1135,
+     "last": 1711,
      "growth": 1.86,
-     "vsPeak": 150.8,
+     "vsPeak": 150.7,
      "vsBase": 2.8,
      "_rank": 51,
-     "_prev": null
+     "_prev": 51
     },
     {
      "key": "T11869",
@@ -3881,21 +3881,7 @@
      "vsPeak": 155.9,
      "vsBase": 2.9,
      "_rank": 52,
-     "_prev": null
-    },
-    {
-     "key": "T10400",
-     "topic": "Network Security and Intrusion Detection",
-     "url": "https://openalex.org/topics/T10400",
-     "base": 1345,
-     "peakYear": "2022",
-     "peak": 2493,
-     "last": 4045,
-     "growth": 1.85,
-     "vsPeak": 162.3,
-     "vsBase": 3.01,
-     "_rank": 53,
-     "_prev": null
+     "_prev": 52
     },
     {
      "key": "T12046",
@@ -3903,13 +3889,13 @@
      "url": "https://openalex.org/topics/T12046",
      "base": 567,
      "peakYear": "2022",
-     "peak": 1049,
+     "peak": 1048,
      "last": 1286,
      "growth": 1.85,
-     "vsPeak": 122.6,
+     "vsPeak": 122.7,
      "vsBase": 2.27,
-     "_rank": 54,
-     "_prev": null
+     "_rank": 53,
+     "_prev": 54
     },
     {
      "key": "T10768",
@@ -3918,12 +3904,12 @@
      "base": 1081,
      "peakYear": "2022",
      "peak": 1989,
-     "last": 2997,
+     "last": 2995,
      "growth": 1.84,
-     "vsPeak": 150.7,
+     "vsPeak": 150.6,
      "vsBase": 2.77,
-     "_rank": 55,
-     "_prev": null
+     "_rank": 54,
+     "_prev": 55
     },
     {
      "key": "T11244",
@@ -3931,13 +3917,27 @@
      "url": "https://openalex.org/topics/T11244",
      "base": 594,
      "peakYear": "2022",
-     "peak": 1092,
+     "peak": 1094,
      "last": 1527,
      "growth": 1.84,
-     "vsPeak": 139.8,
+     "vsPeak": 139.6,
      "vsBase": 2.57,
+     "_rank": 55,
+     "_prev": 56
+    },
+    {
+     "key": "T10400",
+     "topic": "Network Security and Intrusion Detection",
+     "url": "https://openalex.org/topics/T10400",
+     "base": 1348,
+     "peakYear": "2022",
+     "peak": 2466,
+     "last": 4029,
+     "growth": 1.83,
+     "vsPeak": 163.4,
+     "vsBase": 2.99,
      "_rank": 56,
-     "_prev": null
+     "_prev": 53
     },
     {
      "key": "T11099",
@@ -3945,27 +3945,13 @@
      "url": "https://openalex.org/topics/T11099",
      "base": 594,
      "peakYear": "2022",
-     "peak": 1089,
-     "last": 1667,
+     "peak": 1088,
+     "last": 1663,
      "growth": 1.83,
-     "vsPeak": 153.1,
-     "vsBase": 2.81,
+     "vsPeak": 152.8,
+     "vsBase": 2.8,
      "_rank": 57,
-     "_prev": null
-    },
-    {
-     "key": "T10211",
-     "topic": "Computational Drug Discovery Methods",
-     "url": "https://openalex.org/topics/T10211",
-     "base": 3153,
-     "peakYear": "2022",
-     "peak": 5728,
-     "last": 6757,
-     "growth": 1.82,
-     "vsPeak": 118,
-     "vsBase": 2.14,
-     "_rank": 58,
-     "_prev": null
+     "_prev": 57
     },
     {
      "key": "T10220",
@@ -3973,27 +3959,41 @@
      "url": "https://openalex.org/topics/T10220",
      "base": 1958,
      "peakYear": "2022",
-     "peak": 3559,
-     "last": 4960,
+     "peak": 3560,
+     "last": 4956,
      "growth": 1.82,
-     "vsPeak": 139.4,
+     "vsPeak": 139.2,
      "vsBase": 2.53,
+     "_rank": 58,
+     "_prev": 59
+    },
+    {
+     "key": "T10211",
+     "topic": "Computational Drug Discovery Methods",
+     "url": "https://openalex.org/topics/T10211",
+     "base": 3156,
+     "peakYear": "2022",
+     "peak": 5723,
+     "last": 6760,
+     "growth": 1.81,
+     "vsPeak": 118.1,
+     "vsBase": 2.14,
      "_rank": 59,
-     "_prev": null
+     "_prev": 58
     },
     {
      "key": "T10692",
      "topic": "Urban Green Space and Health",
      "url": "https://openalex.org/topics/T10692",
-     "base": 737,
+     "base": 738,
      "peakYear": "2022",
      "peak": 1337,
-     "last": 1734,
+     "last": 1736,
      "growth": 1.81,
-     "vsPeak": 129.7,
+     "vsPeak": 129.8,
      "vsBase": 2.35,
      "_rank": 60,
-     "_prev": null
+     "_prev": 60
     },
     {
      "key": "T10586",
@@ -4001,27 +4001,13 @@
      "url": "https://openalex.org/topics/T10586",
      "base": 702,
      "peakYear": "2022",
-     "peak": 1264,
-     "last": 1797,
+     "peak": 1263,
+     "last": 1794,
      "growth": 1.8,
-     "vsPeak": 142.2,
+     "vsPeak": 142,
      "vsBase": 2.56,
      "_rank": 61,
-     "_prev": null
-    },
-    {
-     "key": "T10667",
-     "topic": "Emotion and Mood Recognition",
-     "url": "https://openalex.org/topics/T10667",
-     "base": 949,
-     "peakYear": "2022",
-     "peak": 1694,
-     "last": 2241,
-     "growth": 1.79,
-     "vsPeak": 132.3,
-     "vsBase": 2.36,
-     "_rank": 62,
-     "_prev": null
+     "_prev": 61
     },
     {
      "key": "T10868",
@@ -4029,13 +4015,27 @@
      "url": "https://openalex.org/topics/T10868",
      "base": 720,
      "peakYear": "2022",
-     "peak": 1288,
+     "peak": 1287,
      "last": 1564,
      "growth": 1.79,
-     "vsPeak": 121.4,
+     "vsPeak": 121.5,
      "vsBase": 2.17,
+     "_rank": 62,
+     "_prev": 63
+    },
+    {
+     "key": "T10667",
+     "topic": "Emotion and Mood Recognition",
+     "url": "https://openalex.org/topics/T10667",
+     "base": 950,
+     "peakYear": "2022",
+     "peak": 1693,
+     "last": 2241,
+     "growth": 1.78,
+     "vsPeak": 132.4,
+     "vsBase": 2.36,
      "_rank": 63,
-     "_prev": null
+     "_prev": 62
     },
     {
      "key": "T13772",
@@ -4044,12 +4044,12 @@
      "base": 704,
      "peakYear": "2022",
      "peak": 1243,
-     "last": 1265,
+     "last": 1266,
      "growth": 1.77,
-     "vsPeak": 101.8,
+     "vsPeak": 101.9,
      "vsBase": 1.8,
      "_rank": 64,
-     "_prev": null
+     "_prev": 64
     },
     {
      "key": "T10191",
@@ -4063,7 +4063,7 @@
      "vsPeak": 137.1,
      "vsBase": 2.36,
      "_rank": 65,
-     "_prev": null
+     "_prev": 65
     },
     {
      "key": "T10539",
@@ -4071,13 +4071,13 @@
      "url": "https://openalex.org/topics/T10539",
      "base": 1405,
      "peakYear": "2022",
-     "peak": 2421,
-     "last": 2975,
+     "peak": 2420,
+     "last": 2974,
      "growth": 1.72,
      "vsPeak": 122.9,
      "vsBase": 2.12,
      "_rank": 66,
-     "_prev": null
+     "_prev": 66
     },
     {
      "key": "T10653",
@@ -4091,7 +4091,7 @@
      "vsPeak": 131.9,
      "vsBase": 2.26,
      "_rank": 67,
-     "_prev": null
+     "_prev": 67
     },
     {
      "key": "T11396",
@@ -4099,41 +4099,27 @@
      "url": "https://openalex.org/topics/T11396",
      "base": 1333,
      "peakYear": "2022",
-     "peak": 2296,
-     "last": 3619,
+     "peak": 2293,
+     "last": 3608,
      "growth": 1.72,
-     "vsPeak": 157.6,
+     "vsPeak": 157.3,
      "vsBase": 2.71,
      "_rank": 68,
-     "_prev": null
-    },
-    {
-     "key": "T10161",
-     "topic": "Rock Mechanics and Modeling",
-     "url": "https://openalex.org/topics/T10161",
-     "base": 1977,
-     "peakYear": "2022",
-     "peak": 3352,
-     "last": 3799,
-     "growth": 1.7,
-     "vsPeak": 113.3,
-     "vsBase": 1.92,
-     "_rank": 69,
-     "_prev": null
+     "_prev": 68
     },
     {
      "key": "T10226",
      "topic": "Land Use and Ecosystem Services",
      "url": "https://openalex.org/topics/T10226",
-     "base": 1891,
+     "base": 1890,
      "peakYear": "2022",
-     "peak": 3212,
-     "last": 3687,
+     "peak": 3209,
+     "last": 3690,
      "growth": 1.7,
-     "vsPeak": 114.8,
+     "vsPeak": 115,
      "vsBase": 1.95,
-     "_rank": 70,
-     "_prev": null
+     "_rank": 69,
+     "_prev": 70
     },
     {
      "key": "T10773",
@@ -4141,13 +4127,13 @@
      "url": "https://openalex.org/topics/T10773",
      "base": 1755,
      "peakYear": "2022",
-     "peak": 2991,
-     "last": 3472,
+     "peak": 2989,
+     "last": 3474,
      "growth": 1.7,
-     "vsPeak": 116.1,
+     "vsPeak": 116.2,
      "vsBase": 1.98,
-     "_rank": 71,
-     "_prev": null
+     "_rank": 70,
+     "_prev": 71
     },
     {
      "key": "T11847",
@@ -4156,12 +4142,26 @@
      "base": 731,
      "peakYear": "2022",
      "peak": 1245,
-     "last": 1658,
+     "last": 1659,
      "growth": 1.7,
-     "vsPeak": 133.2,
+     "vsPeak": 133.3,
      "vsBase": 2.27,
+     "_rank": 71,
+     "_prev": 72
+    },
+    {
+     "key": "T10161",
+     "topic": "Rock Mechanics and Modeling",
+     "url": "https://openalex.org/topics/T10161",
+     "base": 1977,
+     "peakYear": "2022",
+     "peak": 3350,
+     "last": 3800,
+     "growth": 1.69,
+     "vsPeak": 113.4,
+     "vsBase": 1.92,
      "_rank": 72,
-     "_prev": null
+     "_prev": 69
     },
     {
      "key": "T11237",
@@ -4169,27 +4169,27 @@
      "url": "https://openalex.org/topics/T11237",
      "base": 676,
      "peakYear": "2022",
-     "peak": 1141,
-     "last": 1289,
+     "peak": 1140,
+     "last": 1290,
      "growth": 1.69,
-     "vsPeak": 113,
+     "vsPeak": 113.2,
      "vsBase": 1.91,
      "_rank": 73,
-     "_prev": null
+     "_prev": 73
     },
     {
      "key": "T11133",
      "topic": "UAV Applications and Optimization",
      "url": "https://openalex.org/topics/T11133",
-     "base": 618,
+     "base": 620,
      "peakYear": "2022",
-     "peak": 1040,
-     "last": 1341,
+     "peak": 1039,
+     "last": 1339,
      "growth": 1.68,
      "vsPeak": 128.9,
-     "vsBase": 2.17,
+     "vsBase": 2.16,
      "_rank": 74,
-     "_prev": null
+     "_prev": 74
     },
     {
      "key": "T11006",
@@ -4197,13 +4197,13 @@
      "url": "https://openalex.org/topics/T11006",
      "base": 819,
      "peakYear": "2022",
-     "peak": 1365,
-     "last": 1638,
+     "peak": 1366,
+     "last": 1632,
      "growth": 1.67,
-     "vsPeak": 120,
-     "vsBase": 2,
+     "vsPeak": 119.5,
+     "vsBase": 1.99,
      "_rank": 75,
-     "_prev": null
+     "_prev": 75
     },
     {
      "key": "T12120",
@@ -4211,13 +4211,13 @@
      "url": "https://openalex.org/topics/T12120",
      "base": 630,
      "peakYear": "2022",
-     "peak": 1053,
-     "last": 1305,
+     "peak": 1051,
+     "last": 1304,
      "growth": 1.67,
-     "vsPeak": 123.9,
+     "vsPeak": 124.1,
      "vsBase": 2.07,
      "_rank": 76,
-     "_prev": null
+     "_prev": 76
     },
     {
      "key": "T10763",
@@ -4226,26 +4226,26 @@
      "base": 1067,
      "peakYear": "2022",
      "peak": 1766,
-     "last": 2140,
+     "last": 2139,
      "growth": 1.66,
-     "vsPeak": 121.2,
-     "vsBase": 2.01,
+     "vsPeak": 121.1,
+     "vsBase": 2,
      "_rank": 77,
-     "_prev": null
+     "_prev": 77
     },
     {
      "key": "T10066",
      "topic": "Gut microbiota and health",
      "url": "https://openalex.org/topics/T10066",
-     "base": 3316,
+     "base": 3319,
      "peakYear": "2022",
-     "peak": 5450,
+     "peak": 5451,
      "last": 6518,
      "growth": 1.64,
      "vsPeak": 119.6,
-     "vsBase": 1.97,
+     "vsBase": 1.96,
      "_rank": 78,
-     "_prev": null
+     "_prev": 78
     },
     {
      "key": "T11059",
@@ -4254,26 +4254,26 @@
      "base": 1050,
      "peakYear": "2022",
      "peak": 1721,
-     "last": 2035,
+     "last": 2033,
      "growth": 1.64,
-     "vsPeak": 118.2,
+     "vsPeak": 118.1,
      "vsBase": 1.94,
      "_rank": 79,
-     "_prev": null
+     "_prev": 79
     },
     {
      "key": "T10783",
      "topic": "Additive Manufacturing and 3D Printing Technologies",
      "url": "https://openalex.org/topics/T10783",
-     "base": 1694,
+     "base": 1696,
      "peakYear": "2022",
-     "peak": 2758,
-     "last": 3588,
+     "peak": 2757,
+     "last": 3587,
      "growth": 1.63,
      "vsPeak": 130.1,
-     "vsBase": 2.12,
+     "vsBase": 2.11,
      "_rank": 80,
-     "_prev": null
+     "_prev": 80
     },
     {
      "key": "T10162",
@@ -4281,27 +4281,27 @@
      "url": "https://openalex.org/topics/T10162",
      "base": 1139,
      "peakYear": "2022",
-     "peak": 1849,
-     "last": 1919,
+     "peak": 1843,
+     "last": 1918,
      "growth": 1.62,
-     "vsPeak": 103.8,
+     "vsPeak": 104.1,
      "vsBase": 1.68,
      "_rank": 81,
-     "_prev": null
+     "_prev": 81
     },
     {
      "key": "T10648",
      "topic": "Virtual Reality Applications and Impacts",
      "url": "https://openalex.org/topics/T10648",
-     "base": 783,
+     "base": 784,
      "peakYear": "2022",
-     "peak": 1272,
-     "last": 1841,
+     "peak": 1269,
+     "last": 1840,
      "growth": 1.62,
-     "vsPeak": 144.7,
+     "vsPeak": 145,
      "vsBase": 2.35,
      "_rank": 82,
-     "_prev": null
+     "_prev": 82
     },
     {
      "key": "T11112",
@@ -4315,21 +4315,21 @@
      "vsPeak": 71.7,
      "vsBase": 1.16,
      "_rank": 83,
-     "_prev": null
+     "_prev": 83
     },
     {
      "key": "T11185",
      "topic": "Integrated Energy Systems Optimization",
      "url": "https://openalex.org/topics/T11185",
-     "base": 1224,
+     "base": 1223,
      "peakYear": "2022",
-     "peak": 1985,
-     "last": 2415,
+     "peak": 1984,
+     "last": 2416,
      "growth": 1.62,
-     "vsPeak": 121.7,
-     "vsBase": 1.97,
+     "vsPeak": 121.8,
+     "vsBase": 1.98,
      "_rank": 84,
-     "_prev": null
+     "_prev": 84
     },
     {
      "key": "T10707",
@@ -4337,13 +4337,13 @@
      "url": "https://openalex.org/topics/T10707",
      "base": 1338,
      "peakYear": "2022",
-     "peak": 2155,
+     "peak": 2154,
      "last": 2622,
      "growth": 1.61,
      "vsPeak": 121.7,
      "vsBase": 1.96,
      "_rank": 85,
-     "_prev": null
+     "_prev": 85
     },
     {
      "key": "T10782",
@@ -4351,13 +4351,13 @@
      "url": "https://openalex.org/topics/T10782",
      "base": 2029,
      "peakYear": "2022",
-     "peak": 3240,
+     "peak": 3239,
      "last": 3902,
      "growth": 1.6,
-     "vsPeak": 120.4,
+     "vsPeak": 120.5,
      "vsBase": 1.92,
      "_rank": 86,
-     "_prev": null
+     "_prev": 86
     },
     {
      "key": "T11224",
@@ -4366,12 +4366,12 @@
      "base": 1405,
      "peakYear": "2022",
      "peak": 2254,
-     "last": 2967,
+     "last": 2968,
      "growth": 1.6,
-     "vsPeak": 131.6,
+     "vsPeak": 131.7,
      "vsBase": 2.11,
      "_rank": 87,
-     "_prev": null
+     "_prev": 87
     },
     {
      "key": "T10938",
@@ -4385,7 +4385,7 @@
      "vsPeak": 119.4,
      "vsBase": 1.9,
      "_rank": 88,
-     "_prev": null
+     "_prev": 88
     },
     {
      "key": "T10411",
@@ -4393,13 +4393,13 @@
      "url": "https://openalex.org/topics/T10411",
      "base": 1694,
      "peakYear": "2022",
-     "peak": 2684,
-     "last": 3577,
+     "peak": 2682,
+     "last": 3579,
      "growth": 1.58,
-     "vsPeak": 133.3,
+     "vsPeak": 133.4,
      "vsBase": 2.11,
      "_rank": 89,
-     "_prev": null
+     "_prev": 89
     },
     {
      "key": "T10664",
@@ -4408,26 +4408,12 @@
      "base": 1268,
      "peakYear": "2022",
      "peak": 2002,
-     "last": 2618,
+     "last": 2613,
      "growth": 1.58,
-     "vsPeak": 130.8,
+     "vsPeak": 130.5,
      "vsBase": 2.06,
      "_rank": 90,
-     "_prev": null
-    },
-    {
-     "key": "T11019",
-     "topic": "Image Enhancement Techniques",
-     "url": "https://openalex.org/topics/T11019",
-     "base": 763,
-     "peakYear": "2022",
-     "peak": 1195,
-     "last": 1696,
-     "growth": 1.57,
-     "vsPeak": 141.9,
-     "vsBase": 2.22,
-     "_rank": 91,
-     "_prev": null
+     "_prev": 90
     },
     {
      "key": "T11376",
@@ -4440,8 +4426,8 @@
      "growth": 1.57,
      "vsPeak": 78.2,
      "vsBase": 1.23,
-     "_rank": 92,
-     "_prev": null
+     "_rank": 91,
+     "_prev": 92
     },
     {
      "key": "T11384",
@@ -4454,50 +4440,50 @@
      "growth": 1.57,
      "vsPeak": 92.9,
      "vsBase": 1.46,
-     "_rank": 93,
-     "_prev": null
+     "_rank": 92,
+     "_prev": 93
     },
     {
      "key": "T10115",
      "topic": "Corporate Social Responsibility Reporting",
      "url": "https://openalex.org/topics/T10115",
-     "base": 1754,
+     "base": 1755,
      "peakYear": "2022",
-     "peak": 2734,
-     "last": 4424,
+     "peak": 2732,
+     "last": 4422,
      "growth": 1.56,
-     "vsPeak": 161.8,
+     "vsPeak": 161.9,
      "vsBase": 2.52,
-     "_rank": 94,
-     "_prev": null
+     "_rank": 93,
+     "_prev": 94
     },
     {
      "key": "T10771",
      "topic": "Wound Healing and Treatments",
      "url": "https://openalex.org/topics/T10771",
-     "base": 1826,
+     "base": 1829,
      "peakYear": "2022",
-     "peak": 2857,
-     "last": 3965,
+     "peak": 2854,
+     "last": 3967,
      "growth": 1.56,
-     "vsPeak": 138.8,
+     "vsPeak": 139,
      "vsBase": 2.17,
-     "_rank": 95,
-     "_prev": null
+     "_rank": 94,
+     "_prev": 95
     },
     {
-     "key": "T11017",
-     "topic": "Chaos-based Image/Signal Encryption",
-     "url": "https://openalex.org/topics/T11017",
-     "base": 787,
+     "key": "T11019",
+     "topic": "Image Enhancement Techniques",
+     "url": "https://openalex.org/topics/T11019",
+     "base": 764,
      "peakYear": "2022",
-     "peak": 1212,
-     "last": 1246,
-     "growth": 1.54,
-     "vsPeak": 102.8,
-     "vsBase": 1.58,
-     "_rank": 96,
-     "_prev": null
+     "peak": 1195,
+     "last": 1695,
+     "growth": 1.56,
+     "vsPeak": 141.8,
+     "vsBase": 2.22,
+     "_rank": 95,
+     "_prev": 91
     },
     {
      "key": "T11491",
@@ -4506,61 +4492,75 @@
      "base": 852,
      "peakYear": "2022",
      "peak": 1310,
-     "last": 1666,
+     "last": 1667,
      "growth": 1.54,
-     "vsPeak": 127.2,
+     "vsPeak": 127.3,
      "vsBase": 1.96,
-     "_rank": 97,
-     "_prev": null
+     "_rank": 96,
+     "_prev": 97
     },
     {
      "key": "T10068",
      "topic": "Technology Adoption and User Behaviour",
      "url": "https://openalex.org/topics/T10068",
-     "base": 1644,
+     "base": 1643,
      "peakYear": "2022",
-     "peak": 2511,
+     "peak": 2506,
      "last": 3078,
      "growth": 1.53,
-     "vsPeak": 122.6,
+     "vsPeak": 122.8,
      "vsBase": 1.87,
-     "_rank": 98,
-     "_prev": null
-    },
-    {
-     "key": "T10488",
-     "topic": "Nanocomposite Films for Food Packaging",
-     "url": "https://openalex.org/topics/T10488",
-     "base": 1483,
-     "peakYear": "2022",
-     "peak": 2263,
-     "last": 3076,
-     "growth": 1.53,
-     "vsPeak": 135.9,
-     "vsBase": 2.07,
-     "_rank": 99,
-     "_prev": null
+     "_rank": 97,
+     "_prev": 98
     },
     {
      "key": "T10843",
      "topic": "Diversity and Career in Medicine",
      "url": "https://openalex.org/topics/T10843",
-     "base": 1251,
+     "base": 1252,
      "peakYear": "2022",
      "peak": 1911,
      "last": 1948,
      "growth": 1.53,
      "vsPeak": 101.9,
      "vsBase": 1.56,
+     "_rank": 98,
+     "_prev": 100
+    },
+    {
+     "key": "T11017",
+     "topic": "Chaos-based Image/Signal Encryption",
+     "url": "https://openalex.org/topics/T11017",
+     "base": 788,
+     "peakYear": "2022",
+     "peak": 1208,
+     "last": 1244,
+     "growth": 1.53,
+     "vsPeak": 103,
+     "vsBase": 1.58,
+     "_rank": 99,
+     "_prev": 96
+    },
+    {
+     "key": "T10488",
+     "topic": "Nanocomposite Films for Food Packaging",
+     "url": "https://openalex.org/topics/T10488",
+     "base": 1484,
+     "peakYear": "2022",
+     "peak": 2263,
+     "last": 3076,
+     "growth": 1.52,
+     "vsPeak": 135.9,
+     "vsBase": 2.07,
      "_rank": 100,
-     "_prev": null
+     "_prev": 99
     }
    ],
    "sort": {
     "key": "growth",
     "dir": -1
    },
-   "hasPrev": false
+   "hasPrev": true
   }
  ]
 }

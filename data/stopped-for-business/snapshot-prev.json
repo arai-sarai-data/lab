@@ -1,0 +1,2257 @@
+{
+ "collectedAt": "2026-12-15T16:20:54.789Z",
+ "builtAt": "2026-12-16T16:55:33.944Z",
+ "period": {
+  "ja": "主要な評価の完了日 2017-12-15〜2025-12-15",
+  "en": "Primary completion 2017-12-15 to 2025-12-15",
+  "zh": "主要完成日期 2017-12-15至2025-12-15",
+  "ko": "주요 평가 완료일 2017-12-15~2025-12-15",
+  "es": "Finalización primaria del 2017-12-15 al 2025-12-15"
+ },
+ "stats": {
+  "trials": 4417,
+  "total": 4417,
+  "business": 28.3,
+  "safety": 4.4,
+  "efficacy": 13.8,
+  "recruit": 31.8,
+  "none": 2.2,
+  "other": 19.6,
+  "sponsors": 74
+ },
+ "headlines": {
+  "ja": [
+   "米国で途中で打ち切られた臨床試験4,417件のうち、止めた理由が資金・経営の都合なのは28.3%、安全性は4.4%、効果なしは13.8%、参加者不足は31.8%。",
+   "止めた理由の欄が空のままの試験が2.2%ある。",
+   "企業で資金・経営の都合で止めた割合が最も高いのは Shire（中止12件中75%）。",
+   "止めた理由が資金・経営の都合なのは、企業で40%、大学・病院などで17.8%。"
+  ],
+  "en": [
+   "Of 4,417 US clinical trials stopped early, 28.3% cite funding or business reasons, 4.4% safety, 13.8% lack of efficacy and 31.8% too few participants.",
+   "2.2% of stopped trials left the reason field empty.",
+   "Highest share stopped for funding or business among companies: Shire (75% of 12 terminated).",
+   "Stopped for funding or business: 40% for companies, 17.8% for universities and hospitals."
+  ],
+  "zh": [
+   "在美国提前终止的4,417项临床试验中，因资金或经营原因的占28.3%，安全性4.4%，无效13.8%，入组不足31.8%。",
+   "2.2%的终止试验没有填写原因。",
+   "企业中因资金或经营原因终止比例最高：Shire（12项终止试验中75%）。",
+   "因资金或经营原因终止：企业40%，大学和医院等17.8%。"
+  ],
+  "ko": [
+   "미국에서 중도에 끝난 임상시험 4,417건 중 자금·경영 사정 28.3%, 안전성 4.4%, 효과 없음 13.8%, 참가자 부족 31.8%.",
+   "중단 시험의 2.2%는 이유란이 비어 있다.",
+   "기업 중 자금·경영 사정으로 중단한 비율 1위: Shire(중단 12건 중 75%).",
+   "자금·경영 사정으로 중단: 기업 40%, 대학·병원 등 17.8%."
+  ],
+  "es": [
+   "De 4,417 ensayos de EE. UU. detenidos antes de tiempo, 28.3% citan financiación o negocio, 4.4% seguridad, 13.8% falta de eficacia y 31.8% pocos participantes.",
+   "El 2.2% de los ensayos detenidos dejó vacío el campo de motivo.",
+   "Mayor proporción detenida por financiación o negocio entre empresas: Shire (75% de 12 terminados).",
+   "Detenidos por financiación o negocio: 40% en empresas y 17.8% en universidades y hospitales."
+  ]
+ },
+ "views": [
+  {
+   "id": "industry",
+   "title": {
+    "ja": "企業：資金・経営の都合で止めた割合",
+    "en": "Companies: share stopped for funding or business",
+    "zh": "企业：因资金或经营原因终止的比例",
+    "ko": "기업: 자금·경영 사정으로 중단한 비율",
+    "es": "Empresas: proporción detenida por financiación o negocio"
+   },
+   "desc": {
+    "ja": "打ち切られた試験のうち、止めた理由が資金・経営の都合に分類されたものの割合（企業、中止試験12件以上）。 全体では、資金・経営の都合が28.3%。",
+    "en": "Share of terminated trials whose reason was classified as funding or business (companies with 12+ terminated trials). Overall, funding or business reasons account for 28.3%.",
+    "zh": "终止的试验中，原因被归为资金或经营的比例（企业，终止试验12项以上）。 整体中，资金或经营原因占 28.3%。",
+    "ko": "중단된 시험 중 이유가 자금·경영 사정으로 분류된 비율(기업, 중단 시험 12건 이상). 전체로는 자금·경영 사정이 28.3%.",
+    "es": "Proporción de ensayos terminados cuyo motivo se clasificó como financiación o negocio (empresas con 12+ ensayos terminados). En conjunto, los motivos de financiación o negocio suman el 28.3%."
+   },
+   "columns": [
+    {
+     "key": "name",
+     "type": "text",
+     "label": {
+      "ja": "実施者（lead sponsor）",
+      "en": "Lead sponsor",
+      "zh": "申办方",
+      "ko": "책임 기관",
+      "es": "Patrocinador"
+     }
+    },
+    {
+     "key": "cls",
+     "type": "i18n",
+     "label": {
+      "ja": "種類",
+      "en": "Type",
+      "zh": "类型",
+      "ko": "유형",
+      "es": "Tipo"
+     }
+    },
+    {
+     "key": "n",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "打ち切られた試験",
+      "en": "Terminated trials",
+      "zh": "终止的试验",
+      "ko": "중단된 시험",
+      "es": "Ensayos terminados"
+     }
+    },
+    {
+     "key": "business",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "資金・経営の都合",
+      "en": "Funding / business",
+      "zh": "资金或经营",
+      "ko": "자금·경영",
+      "es": "Financiación / negocio"
+     }
+    },
+    {
+     "key": "safety",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "安全性",
+      "en": "Safety",
+      "zh": "安全性",
+      "ko": "안전성",
+      "es": "Seguridad"
+     }
+    },
+    {
+     "key": "efficacy",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "効果なし",
+      "en": "No efficacy",
+      "zh": "无效",
+      "ko": "효과 없음",
+      "es": "Sin eficacia"
+     }
+    },
+    {
+     "key": "recruit",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "参加者不足",
+      "en": "Few participants",
+      "zh": "入组不足",
+      "ko": "참가자 부족",
+      "es": "Pocos participantes"
+     }
+    },
+    {
+     "key": "none",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "理由の記入なし",
+      "en": "No reason given",
+      "zh": "未填写原因",
+      "ko": "사유 미기재",
+      "es": "Sin motivo"
+     }
+    }
+   ],
+   "rows": [
+    {
+     "key": "Shire",
+     "name": "Shire",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 12,
+     "business": 75,
+     "safety": 0,
+     "efficacy": 16.7,
+     "recruit": 0,
+     "none": 0,
+     "_rank": 1,
+     "_prev": null
+    },
+    {
+     "key": "Sanofi",
+     "name": "Sanofi",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 44,
+     "business": 61.4,
+     "safety": 6.8,
+     "efficacy": 13.6,
+     "recruit": 13.6,
+     "none": 0,
+     "_rank": 2,
+     "_prev": null
+    },
+    {
+     "key": "Celgene",
+     "name": "Celgene",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 15,
+     "business": 60,
+     "safety": 6.7,
+     "efficacy": 0,
+     "recruit": 6.7,
+     "none": 6.7,
+     "_rank": 3,
+     "_prev": null
+    },
+    {
+     "key": "Merck Sharp & Dohme LLC",
+     "name": "Merck Sharp & Dohme LLC",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 24,
+     "business": 58.3,
+     "safety": 0,
+     "efficacy": 16.7,
+     "recruit": 4.2,
+     "none": 0,
+     "_rank": 4,
+     "_prev": null
+    },
+    {
+     "key": "Regeneron Pharmaceuticals",
+     "name": "Regeneron Pharmaceuticals",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 22,
+     "business": 54.5,
+     "safety": 9.1,
+     "efficacy": 13.6,
+     "recruit": 4.5,
+     "none": 0,
+     "_rank": 5,
+     "_prev": null
+    },
+    {
+     "key": "Bristol-Myers Squibb",
+     "name": "Bristol-Myers Squibb",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 35,
+     "business": 51.4,
+     "safety": 0,
+     "efficacy": 8.6,
+     "recruit": 25.7,
+     "none": 8.6,
+     "_rank": 6,
+     "_prev": null
+    },
+    {
+     "key": "Novartis Pharmaceuticals",
+     "name": "Novartis Pharmaceuticals",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 81,
+     "business": 50.6,
+     "safety": 7.4,
+     "efficacy": 13.6,
+     "recruit": 11.1,
+     "none": 6.2,
+     "_rank": 7,
+     "_prev": null
+    },
+    {
+     "key": "AbbVie",
+     "name": "AbbVie",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 30,
+     "business": 46.7,
+     "safety": 13.3,
+     "efficacy": 20,
+     "recruit": 6.7,
+     "none": 0,
+     "_rank": 8,
+     "_prev": null
+    },
+    {
+     "key": "Gilead Sciences",
+     "name": "Gilead Sciences",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 34,
+     "business": 41.2,
+     "safety": 2.9,
+     "efficacy": 17.6,
+     "recruit": 5.9,
+     "none": 20.6,
+     "_rank": 9,
+     "_prev": null
+    },
+    {
+     "key": "Jazz Pharmaceuticals",
+     "name": "Jazz Pharmaceuticals",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 17,
+     "business": 41.2,
+     "safety": 0,
+     "efficacy": 5.9,
+     "recruit": 52.9,
+     "none": 0,
+     "_rank": 10,
+     "_prev": null
+    },
+    {
+     "key": "Boehringer Ingelheim",
+     "name": "Boehringer Ingelheim",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 22,
+     "business": 40.9,
+     "safety": 0,
+     "efficacy": 0,
+     "recruit": 13.6,
+     "none": 27.3,
+     "_rank": 11,
+     "_prev": null
+    },
+    {
+     "key": "Bayer",
+     "name": "Bayer",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 15,
+     "business": 40,
+     "safety": 6.7,
+     "efficacy": 20,
+     "recruit": 13.3,
+     "none": 6.7,
+     "_rank": 12,
+     "_prev": null
+    },
+    {
+     "key": "Alexion Pharmaceuticals, Inc.",
+     "name": "Alexion Pharmaceuticals, Inc.",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 17,
+     "business": 35.3,
+     "safety": 0,
+     "efficacy": 29.4,
+     "recruit": 11.8,
+     "none": 11.8,
+     "_rank": 13,
+     "_prev": null
+    },
+    {
+     "key": "Amgen",
+     "name": "Amgen",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 26,
+     "business": 34.6,
+     "safety": 15.4,
+     "efficacy": 19.2,
+     "recruit": 7.7,
+     "none": 11.5,
+     "_rank": 14,
+     "_prev": null
+    },
+    {
+     "key": "Incyte Corporation",
+     "name": "Incyte Corporation",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 30,
+     "business": 33.3,
+     "safety": 3.3,
+     "efficacy": 16.7,
+     "recruit": 30,
+     "none": 10,
+     "_rank": 15,
+     "_prev": null
+    },
+    {
+     "key": "Pfizer",
+     "name": "Pfizer",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 70,
+     "business": 31.4,
+     "safety": 17.1,
+     "efficacy": 22.9,
+     "recruit": 14.3,
+     "none": 1.4,
+     "_rank": 16,
+     "_prev": null
+    },
+    {
+     "key": "Hoffmann-La Roche",
+     "name": "Hoffmann-La Roche",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 53,
+     "business": 30.2,
+     "safety": 15.1,
+     "efficacy": 37.7,
+     "recruit": 5.7,
+     "none": 5.7,
+     "_rank": 17,
+     "_prev": null
+    },
+    {
+     "key": "Janssen Research & Development, LLC",
+     "name": "Janssen Research & Development, LLC",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 27,
+     "business": 29.6,
+     "safety": 0,
+     "efficacy": 51.9,
+     "recruit": 7.4,
+     "none": 0,
+     "_rank": 18,
+     "_prev": null
+    },
+    {
+     "key": "Biogen",
+     "name": "Biogen",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 22,
+     "business": 27.3,
+     "safety": 13.6,
+     "efficacy": 31.8,
+     "recruit": 4.5,
+     "none": 0,
+     "_rank": 19,
+     "_prev": null
+    },
+    {
+     "key": "Takeda",
+     "name": "Takeda",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "country": "JP",
+     "n": 17,
+     "business": 23.5,
+     "safety": 17.6,
+     "efficacy": 23.5,
+     "recruit": 17.6,
+     "none": 0,
+     "_rank": 20,
+     "_prev": null
+    },
+    {
+     "key": "AstraZeneca",
+     "name": "AstraZeneca",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 28,
+     "business": 21.4,
+     "safety": 3.6,
+     "efficacy": 35.7,
+     "recruit": 17.9,
+     "none": 0,
+     "_rank": 21,
+     "_prev": null
+    },
+    {
+     "key": "Genentech, Inc.",
+     "name": "Genentech, Inc.",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 15,
+     "business": 20,
+     "safety": 0,
+     "efficacy": 33.3,
+     "recruit": 26.7,
+     "none": 0,
+     "_rank": 22,
+     "_prev": null
+    },
+    {
+     "key": "Eli Lilly and Company",
+     "name": "Eli Lilly and Company",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 29,
+     "business": 17.2,
+     "safety": 10.3,
+     "efficacy": 34.5,
+     "recruit": 13.8,
+     "none": 0,
+     "_rank": 23,
+     "_prev": null
+    },
+    {
+     "key": "GlaxoSmithKline",
+     "name": "GlaxoSmithKline",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 26,
+     "business": 15.4,
+     "safety": 0,
+     "efficacy": 38.5,
+     "recruit": 19.2,
+     "none": 0,
+     "_rank": 24,
+     "_prev": null
+    },
+    {
+     "key": "EMD Serono Research & Development Institute, Inc.",
+     "name": "EMD Serono Research & Development Institute, Inc.",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 12,
+     "business": 8.3,
+     "safety": 0,
+     "efficacy": 33.3,
+     "recruit": 16.7,
+     "none": 0,
+     "_rank": 25,
+     "_prev": null
+    }
+   ],
+   "sort": {
+    "key": "business",
+    "dir": -1
+   },
+   "highlight": "JP",
+   "hasPrev": false
+  },
+  {
+   "id": "academic",
+   "title": {
+    "ja": "大学・病院・公的機関：資金・経営の都合で止めた割合",
+    "en": "Universities, hospitals and public bodies: share stopped for funding or business",
+    "zh": "大学、医院和公共机构：因资金或经营原因终止的比例",
+    "ko": "대학·병원·공공기관: 자금·경영 사정으로 중단한 비율",
+    "es": "Universidades, hospitales y organismos públicos: proporción detenida por financiación o negocio"
+   },
+   "desc": {
+    "ja": "企業以外の実施者（中止試験12件以上）。 全体では、資金・経営の都合が28.3%。",
+    "en": "Non-industry sponsors with 12+ terminated trials. Overall, funding or business reasons account for 28.3%.",
+    "zh": "非企业申办方（终止试验12项以上）。 整体中，资金或经营原因占 28.3%。",
+    "ko": "기업이 아닌 책임 기관(중단 시험 12건 이상). 전체로는 자금·경영 사정이 28.3%.",
+    "es": "Patrocinadores no industriales con 12+ ensayos terminados. En conjunto, los motivos de financiación o negocio suman el 28.3%."
+   },
+   "columns": [
+    {
+     "key": "name",
+     "type": "text",
+     "label": {
+      "ja": "実施者（lead sponsor）",
+      "en": "Lead sponsor",
+      "zh": "申办方",
+      "ko": "책임 기관",
+      "es": "Patrocinador"
+     }
+    },
+    {
+     "key": "cls",
+     "type": "i18n",
+     "label": {
+      "ja": "種類",
+      "en": "Type",
+      "zh": "类型",
+      "ko": "유형",
+      "es": "Tipo"
+     }
+    },
+    {
+     "key": "n",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "打ち切られた試験",
+      "en": "Terminated trials",
+      "zh": "终止的试验",
+      "ko": "중단된 시험",
+      "es": "Ensayos terminados"
+     }
+    },
+    {
+     "key": "business",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "資金・経営の都合",
+      "en": "Funding / business",
+      "zh": "资金或经营",
+      "ko": "자금·경영",
+      "es": "Financiación / negocio"
+     }
+    },
+    {
+     "key": "safety",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "安全性",
+      "en": "Safety",
+      "zh": "安全性",
+      "ko": "안전성",
+      "es": "Seguridad"
+     }
+    },
+    {
+     "key": "efficacy",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "効果なし",
+      "en": "No efficacy",
+      "zh": "无效",
+      "ko": "효과 없음",
+      "es": "Sin eficacia"
+     }
+    },
+    {
+     "key": "recruit",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "参加者不足",
+      "en": "Few participants",
+      "zh": "入组不足",
+      "ko": "참가자 부족",
+      "es": "Pocos participantes"
+     }
+    },
+    {
+     "key": "none",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "理由の記入なし",
+      "en": "No reason given",
+      "zh": "未填写原因",
+      "ko": "사유 미기재",
+      "es": "Sin motivo"
+     }
+    }
+   ],
+   "rows": [
+    {
+     "key": "Washington University School of Medicine",
+     "name": "Washington University School of Medicine",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 44,
+     "business": 38.6,
+     "safety": 0,
+     "efficacy": 15.9,
+     "recruit": 34.1,
+     "none": 0,
+     "_rank": 1,
+     "_prev": null
+    },
+    {
+     "key": "Beth Israel Deaconess Medical Center",
+     "name": "Beth Israel Deaconess Medical Center",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 13,
+     "business": 38.5,
+     "safety": 0,
+     "efficacy": 7.7,
+     "recruit": 46.2,
+     "none": 0,
+     "_rank": 2,
+     "_prev": null
+    },
+    {
+     "key": "H. Lee Moffitt Cancer Center and Research Institute",
+     "name": "H. Lee Moffitt Cancer Center and Research Institute",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 13,
+     "business": 38.5,
+     "safety": 7.7,
+     "efficacy": 23.1,
+     "recruit": 7.7,
+     "none": 0,
+     "_rank": 3,
+     "_prev": null
+    },
+    {
+     "key": "New York State Psychiatric Institute",
+     "name": "New York State Psychiatric Institute",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 13,
+     "business": 38.5,
+     "safety": 0,
+     "efficacy": 0,
+     "recruit": 38.5,
+     "none": 0,
+     "_rank": 4,
+     "_prev": null
+    },
+    {
+     "key": "Stanford University",
+     "name": "Stanford University",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 18,
+     "business": 33.3,
+     "safety": 0,
+     "efficacy": 16.7,
+     "recruit": 38.9,
+     "none": 0,
+     "_rank": 5,
+     "_prev": null
+    },
+    {
+     "key": "University of Pennsylvania",
+     "name": "University of Pennsylvania",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 15,
+     "business": 33.3,
+     "safety": 0,
+     "efficacy": 0,
+     "recruit": 0,
+     "none": 13.3,
+     "_rank": 6,
+     "_prev": null
+    },
+    {
+     "key": "Fred Hutchinson Cancer Center",
+     "name": "Fred Hutchinson Cancer Center",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 22,
+     "business": 31.8,
+     "safety": 9.1,
+     "efficacy": 13.6,
+     "recruit": 40.9,
+     "none": 0,
+     "_rank": 7,
+     "_prev": null
+    },
+    {
+     "key": "Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins",
+     "name": "Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 16,
+     "business": 31.3,
+     "safety": 0,
+     "efficacy": 12.5,
+     "recruit": 43.8,
+     "none": 0,
+     "_rank": 8,
+     "_prev": null
+    },
+    {
+     "key": "University of Washington",
+     "name": "University of Washington",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 36,
+     "business": 30.6,
+     "safety": 0,
+     "efficacy": 11.1,
+     "recruit": 50,
+     "none": 0,
+     "_rank": 9,
+     "_prev": null
+    },
+    {
+     "key": "University of Michigan Rogel Cancer Center",
+     "name": "University of Michigan Rogel Cancer Center",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 14,
+     "business": 28.6,
+     "safety": 0,
+     "efficacy": 14.3,
+     "recruit": 14.3,
+     "none": 7.1,
+     "_rank": 10,
+     "_prev": null
+    },
+    {
+     "key": "University of California, San Francisco",
+     "name": "University of California, San Francisco",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 34,
+     "business": 26.5,
+     "safety": 0,
+     "efficacy": 11.8,
+     "recruit": 38.2,
+     "none": 0,
+     "_rank": 11,
+     "_prev": null
+    },
+    {
+     "key": "University of Texas Southwestern Medical Center",
+     "name": "University of Texas Southwestern Medical Center",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 27,
+     "business": 25.9,
+     "safety": 3.7,
+     "efficacy": 7.4,
+     "recruit": 29.6,
+     "none": 0,
+     "_rank": 12,
+     "_prev": null
+    },
+    {
+     "key": "Milton S. Hershey Medical Center",
+     "name": "Milton S. Hershey Medical Center",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 20,
+     "business": 25,
+     "safety": 0,
+     "efficacy": 0,
+     "recruit": 45,
+     "none": 5,
+     "_rank": 13,
+     "_prev": null
+    },
+    {
+     "key": "University of North Carolina, Chapel Hill",
+     "name": "University of North Carolina, Chapel Hill",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 12,
+     "business": 25,
+     "safety": 0,
+     "efficacy": 25,
+     "recruit": 16.7,
+     "none": 0,
+     "_rank": 14,
+     "_prev": null
+    },
+    {
+     "key": "VA Office of Research and Development",
+     "name": "VA Office of Research and Development",
+     "cls": {
+      "ja": "米国の連邦機関（NIH以外）",
+      "en": "Other US federal agencies",
+      "zh": "美国其他联邦机构",
+      "ko": "기타 미국 연방 기관",
+      "es": "Otras agencias federales de EE. UU."
+     },
+     "n": 25,
+     "business": 24,
+     "safety": 0,
+     "efficacy": 8,
+     "recruit": 40,
+     "none": 0,
+     "_rank": 15,
+     "_prev": null
+    },
+    {
+     "key": "Mayo Clinic",
+     "name": "Mayo Clinic",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 46,
+     "business": 23.9,
+     "safety": 2.2,
+     "efficacy": 8.7,
+     "recruit": 52.2,
+     "none": 2.2,
+     "_rank": 16,
+     "_prev": null
+    },
+    {
+     "key": "Johns Hopkins University",
+     "name": "Johns Hopkins University",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 18,
+     "business": 22.2,
+     "safety": 5.6,
+     "efficacy": 11.1,
+     "recruit": 50,
+     "none": 0,
+     "_rank": 17,
+     "_prev": null
+    },
+    {
+     "key": "Massachusetts General Hospital",
+     "name": "Massachusetts General Hospital",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 32,
+     "business": 21.9,
+     "safety": 0,
+     "efficacy": 15.6,
+     "recruit": 40.6,
+     "none": 0,
+     "_rank": 18,
+     "_prev": null
+    },
+    {
+     "key": "University of Maryland, Baltimore",
+     "name": "University of Maryland, Baltimore",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 20,
+     "business": 20,
+     "safety": 0,
+     "efficacy": 10,
+     "recruit": 60,
+     "none": 0,
+     "_rank": 19,
+     "_prev": null
+    },
+    {
+     "key": "Columbia University",
+     "name": "Columbia University",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 32,
+     "business": 18.8,
+     "safety": 3.1,
+     "efficacy": 6.3,
+     "recruit": 25,
+     "none": 0,
+     "_rank": 20,
+     "_prev": null
+    },
+    {
+     "key": "Dana-Farber Cancer Institute",
+     "name": "Dana-Farber Cancer Institute",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 22,
+     "business": 18.2,
+     "safety": 9.1,
+     "efficacy": 13.6,
+     "recruit": 36.4,
+     "none": 0,
+     "_rank": 21,
+     "_prev": null
+    },
+    {
+     "key": "Indiana University",
+     "name": "Indiana University",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 17,
+     "business": 17.6,
+     "safety": 0,
+     "efficacy": 0,
+     "recruit": 58.8,
+     "none": 0,
+     "_rank": 22,
+     "_prev": null
+    },
+    {
+     "key": "Duke University",
+     "name": "Duke University",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 23,
+     "business": 17.4,
+     "safety": 0,
+     "efficacy": 13,
+     "recruit": 56.5,
+     "none": 0,
+     "_rank": 23,
+     "_prev": null
+    },
+    {
+     "key": "University of Wisconsin, Madison",
+     "name": "University of Wisconsin, Madison",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 23,
+     "business": 17.4,
+     "safety": 0,
+     "efficacy": 0,
+     "recruit": 47.8,
+     "none": 0,
+     "_rank": 24,
+     "_prev": null
+    },
+    {
+     "key": "Rutgers, The State University of New Jersey",
+     "name": "Rutgers, The State University of New Jersey",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 12,
+     "business": 16.7,
+     "safety": 0,
+     "efficacy": 8.3,
+     "recruit": 41.7,
+     "none": 0,
+     "_rank": 25,
+     "_prev": null
+    },
+    {
+     "key": "University of California, Los Angeles",
+     "name": "University of California, Los Angeles",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 12,
+     "business": 16.7,
+     "safety": 0,
+     "efficacy": 16.7,
+     "recruit": 50,
+     "none": 0,
+     "_rank": 26,
+     "_prev": null
+    },
+    {
+     "key": "University of Florida",
+     "name": "University of Florida",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 19,
+     "business": 15.8,
+     "safety": 5.3,
+     "efficacy": 0,
+     "recruit": 57.9,
+     "none": 0,
+     "_rank": 27,
+     "_prev": null
+    },
+    {
+     "key": "Emory University",
+     "name": "Emory University",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 33,
+     "business": 15.2,
+     "safety": 6.1,
+     "efficacy": 6.1,
+     "recruit": 39.4,
+     "none": 6.1,
+     "_rank": 28,
+     "_prev": null
+    },
+    {
+     "key": "M.D. Anderson Cancer Center",
+     "name": "M.D. Anderson Cancer Center",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 102,
+     "business": 13.7,
+     "safety": 0,
+     "efficacy": 4.9,
+     "recruit": 34.3,
+     "none": 4.9,
+     "_rank": 29,
+     "_prev": null
+    },
+    {
+     "key": "Vanderbilt University Medical Center",
+     "name": "Vanderbilt University Medical Center",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 15,
+     "business": 13.3,
+     "safety": 0,
+     "efficacy": 0,
+     "recruit": 46.7,
+     "none": 6.7,
+     "_rank": 30,
+     "_prev": null
+    },
+    {
+     "key": "Northwestern University",
+     "name": "Northwestern University",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 23,
+     "business": 13,
+     "safety": 0,
+     "efficacy": 4.3,
+     "recruit": 65.2,
+     "none": 0,
+     "_rank": 31,
+     "_prev": null
+    },
+    {
+     "key": "University of Utah",
+     "name": "University of Utah",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 25,
+     "business": 12,
+     "safety": 0,
+     "efficacy": 0,
+     "recruit": 52,
+     "none": 0,
+     "_rank": 32,
+     "_prev": null
+    },
+    {
+     "key": "Icahn School of Medicine at Mount Sinai",
+     "name": "Icahn School of Medicine at Mount Sinai",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 18,
+     "business": 11.1,
+     "safety": 5.6,
+     "efficacy": 22.2,
+     "recruit": 44.4,
+     "none": 0,
+     "_rank": 33,
+     "_prev": null
+    },
+    {
+     "key": "Montefiore Medical Center",
+     "name": "Montefiore Medical Center",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 18,
+     "business": 11.1,
+     "safety": 0,
+     "efficacy": 5.6,
+     "recruit": 55.6,
+     "none": 0,
+     "_rank": 34,
+     "_prev": null
+    },
+    {
+     "key": "Weill Medical College of Cornell University",
+     "name": "Weill Medical College of Cornell University",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 28,
+     "business": 10.7,
+     "safety": 0,
+     "efficacy": 7.1,
+     "recruit": 78.6,
+     "none": 0,
+     "_rank": 35,
+     "_prev": null
+    },
+    {
+     "key": "University of Chicago",
+     "name": "University of Chicago",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 19,
+     "business": 10.5,
+     "safety": 5.3,
+     "efficacy": 5.3,
+     "recruit": 63.2,
+     "none": 0,
+     "_rank": 36,
+     "_prev": null
+    },
+    {
+     "key": "National Institute of Allergy and Infectious Diseases (NIAID)",
+     "name": "National Institute of Allergy and Infectious Diseases (NIAID)",
+     "cls": {
+      "ja": "米国立衛生研究所（NIH）",
+      "en": "US National Institutes of Health (NIH)",
+      "zh": "美国国立卫生研究院（NIH）",
+      "ko": "미국 국립보건원(NIH)",
+      "es": "Institutos Nacionales de Salud de EE. UU. (NIH)"
+     },
+     "n": 31,
+     "business": 9.7,
+     "safety": 9.7,
+     "efficacy": 16.1,
+     "recruit": 48.4,
+     "none": 3.2,
+     "_rank": 37,
+     "_prev": null
+    },
+    {
+     "key": "Memorial Sloan Kettering Cancer Center",
+     "name": "Memorial Sloan Kettering Cancer Center",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 22,
+     "business": 9.1,
+     "safety": 0,
+     "efficacy": 4.5,
+     "recruit": 63.6,
+     "none": 0,
+     "_rank": 38,
+     "_prev": null
+    },
+    {
+     "key": "University of Alabama at Birmingham",
+     "name": "University of Alabama at Birmingham",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 23,
+     "business": 8.7,
+     "safety": 4.3,
+     "efficacy": 17.4,
+     "recruit": 56.5,
+     "none": 0,
+     "_rank": 39,
+     "_prev": null
+    },
+    {
+     "key": "Brigham and Women's Hospital",
+     "name": "Brigham and Women's Hospital",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 12,
+     "business": 8.3,
+     "safety": 0,
+     "efficacy": 8.3,
+     "recruit": 66.7,
+     "none": 0,
+     "_rank": 40,
+     "_prev": null
+    },
+    {
+     "key": "Yale University",
+     "name": "Yale University",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 24,
+     "business": 8.3,
+     "safety": 0,
+     "efficacy": 8.3,
+     "recruit": 62.5,
+     "none": 0,
+     "_rank": 41,
+     "_prev": null
+    },
+    {
+     "key": "University of Michigan",
+     "name": "University of Michigan",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 14,
+     "business": 7.1,
+     "safety": 0,
+     "efficacy": 28.6,
+     "recruit": 42.9,
+     "none": 0,
+     "_rank": 42,
+     "_prev": null
+    },
+    {
+     "key": "Wake Forest University Health Sciences",
+     "name": "Wake Forest University Health Sciences",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 31,
+     "business": 6.5,
+     "safety": 3.2,
+     "efficacy": 3.2,
+     "recruit": 71,
+     "none": 0,
+     "_rank": 43,
+     "_prev": null
+    },
+    {
+     "key": "National Cancer Institute (NCI)",
+     "name": "National Cancer Institute (NCI)",
+     "cls": {
+      "ja": "米国立衛生研究所（NIH）",
+      "en": "US National Institutes of Health (NIH)",
+      "zh": "美国国立卫生研究院（NIH）",
+      "ko": "미국 국립보건원(NIH)",
+      "es": "Institutos Nacionales de Salud de EE. UU. (NIH)"
+     },
+     "n": 73,
+     "business": 5.5,
+     "safety": 5.5,
+     "efficacy": 4.1,
+     "recruit": 52.1,
+     "none": 6.8,
+     "_rank": 44,
+     "_prev": null
+    },
+    {
+     "key": "University of Miami",
+     "name": "University of Miami",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 19,
+     "business": 5.3,
+     "safety": 5.3,
+     "efficacy": 5.3,
+     "recruit": 47.4,
+     "none": 0,
+     "_rank": 45,
+     "_prev": null
+    },
+    {
+     "key": "NYU Langone Health",
+     "name": "NYU Langone Health",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 24,
+     "business": 4.2,
+     "safety": 4.2,
+     "efficacy": 8.3,
+     "recruit": 54.2,
+     "none": 0,
+     "_rank": 46,
+     "_prev": null
+    },
+    {
+     "key": "Cedars-Sinai Medical Center",
+     "name": "Cedars-Sinai Medical Center",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 13,
+     "business": 0,
+     "safety": 0,
+     "efficacy": 15.4,
+     "recruit": 69.2,
+     "none": 0,
+     "_rank": 47,
+     "_prev": null
+    },
+    {
+     "key": "The University of Texas Health Science Center, Houston",
+     "name": "The University of Texas Health Science Center, Houston",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 19,
+     "business": 0,
+     "safety": 0,
+     "efficacy": 0,
+     "recruit": 78.9,
+     "none": 0,
+     "_rank": 48,
+     "_prev": null
+    },
+    {
+     "key": "The University of Texas Medical Branch, Galveston",
+     "name": "The University of Texas Medical Branch, Galveston",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 13,
+     "business": 0,
+     "safety": 0,
+     "efficacy": 23.1,
+     "recruit": 30.8,
+     "none": 0,
+     "_rank": 49,
+     "_prev": null
+    }
+   ],
+   "minRows": 5,
+   "sort": {
+    "key": "business",
+    "dir": -1
+   },
+   "hasPrev": false
+  },
+  {
+   "id": "reasons",
+   "title": {
+    "ja": "止めた理由の内訳",
+    "en": "Reasons for stopping",
+    "zh": "终止原因构成",
+    "ko": "중단 이유의 내역",
+    "es": "Motivos de la detención"
+   },
+   "desc": {
+    "ja": "打ち切られた試験すべてを、理由欄の文面から分けた内訳。",
+    "en": "All terminated trials, split by what the reason field says.",
+    "zh": "全部终止试验按原因栏文字分类后的构成。",
+    "ko": "중단된 모든 시험을 이유란 문장에 따라 나눈 내역.",
+    "es": "Todos los ensayos terminados, según lo que dice el campo de motivo."
+   },
+   "columns": [
+    {
+     "key": "group",
+     "type": "i18n",
+     "label": {
+      "ja": "区分",
+      "en": "Group",
+      "zh": "分类",
+      "ko": "구분",
+      "es": "Grupo"
+     }
+    },
+    {
+     "key": "n",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "打ち切られた試験",
+      "en": "Terminated trials",
+      "zh": "终止的试验",
+      "ko": "중단된 시험",
+      "es": "Ensayos terminados"
+     }
+    },
+    {
+     "key": "share",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "割合",
+      "en": "Share",
+      "zh": "比例",
+      "ko": "비율",
+      "es": "Proporción"
+     }
+    }
+   ],
+   "minRows": 4,
+   "rows": [
+    {
+     "key": "recruit",
+     "group": {
+      "ja": "参加者が集まらない",
+      "en": "Could not enroll enough participants",
+      "zh": "入组不足",
+      "ko": "참가자 부족",
+      "es": "Reclutamiento insuficiente"
+     },
+     "n": 1405,
+     "share": 31.8,
+     "_rank": 1,
+     "_prev": null
+    },
+    {
+     "key": "business",
+     "group": {
+      "ja": "資金・経営・会社の判断",
+      "en": "Funding, business or company decision",
+      "zh": "资金、经营或公司决策",
+      "ko": "자금·경영·회사 판단",
+      "es": "Financiación, negocio o decisión de la empresa"
+     },
+     "n": 1249,
+     "share": 28.3,
+     "_rank": 2,
+     "_prev": null
+    },
+    {
+     "key": "other",
+     "group": {
+      "ja": "その他の理由",
+      "en": "Other reasons",
+      "zh": "其他原因",
+      "ko": "기타 사유",
+      "es": "Otros motivos"
+     },
+     "n": 865,
+     "share": 19.6,
+     "_rank": 3,
+     "_prev": null
+    },
+    {
+     "key": "efficacy",
+     "group": {
+      "ja": "効果なし・中間解析",
+      "en": "No efficacy / interim analysis",
+      "zh": "无效或中期分析",
+      "ko": "효과 없음·중간 분석",
+      "es": "Sin eficacia / análisis intermedio"
+     },
+     "n": 609,
+     "share": 13.8,
+     "_rank": 4,
+     "_prev": null
+    },
+    {
+     "key": "safety",
+     "group": {
+      "ja": "安全性の問題",
+      "en": "Safety concerns",
+      "zh": "安全性问题",
+      "ko": "안전성 문제",
+      "es": "Problemas de seguridad"
+     },
+     "n": 193,
+     "share": 4.4,
+     "_rank": 5,
+     "_prev": null
+    },
+    {
+     "key": "none",
+     "group": {
+      "ja": "理由の記入なし",
+      "en": "No reason given",
+      "zh": "未填写原因",
+      "ko": "사유 미기재",
+      "es": "Sin motivo indicado"
+     },
+     "n": 96,
+     "share": 2.2,
+     "_rank": 6,
+     "_prev": null
+    }
+   ],
+   "sort": {
+    "key": "share",
+    "dir": -1
+   },
+   "hasPrev": false
+  },
+  {
+   "id": "by-type",
+   "title": {
+    "ja": "実施者の種類別",
+    "en": "By type of sponsor",
+    "zh": "按申办方类型",
+    "ko": "책임 기관 유형별",
+    "es": "Por tipo de patrocinador"
+   },
+   "desc": {
+    "ja": "企業・大学・政府機関などで、止める理由はどう違うか。",
+    "en": "How reasons for stopping differ between companies, universities and government bodies.",
+    "zh": "企业、大学和政府机构终止试验的原因有何不同。",
+    "ko": "기업·대학·정부기관 등에서 중단 이유가 어떻게 다른가.",
+    "es": "Cómo difieren los motivos de detención entre empresas, universidades y organismos públicos."
+   },
+   "columns": [
+    {
+     "key": "group",
+     "type": "i18n",
+     "label": {
+      "ja": "区分",
+      "en": "Group",
+      "zh": "分类",
+      "ko": "구분",
+      "es": "Grupo"
+     }
+    },
+    {
+     "key": "n",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "打ち切られた試験",
+      "en": "Terminated trials",
+      "zh": "终止的试验",
+      "ko": "중단된 시험",
+      "es": "Ensayos terminados"
+     }
+    },
+    {
+     "key": "business",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "資金・経営の都合",
+      "en": "Funding / business",
+      "zh": "资金或经营",
+      "ko": "자금·경영",
+      "es": "Financiación / negocio"
+     }
+    },
+    {
+     "key": "safety",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "安全性",
+      "en": "Safety",
+      "zh": "安全性",
+      "ko": "안전성",
+      "es": "Seguridad"
+     }
+    },
+    {
+     "key": "efficacy",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "効果なし",
+      "en": "No efficacy",
+      "zh": "无效",
+      "ko": "효과 없음",
+      "es": "Sin eficacia"
+     }
+    },
+    {
+     "key": "recruit",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "参加者不足",
+      "en": "Few participants",
+      "zh": "入组不足",
+      "ko": "참가자 부족",
+      "es": "Pocos participantes"
+     }
+    },
+    {
+     "key": "none",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "理由の記入なし",
+      "en": "No reason given",
+      "zh": "未填写原因",
+      "ko": "사유 미기재",
+      "es": "Sin motivo"
+     }
+    }
+   ],
+   "minRows": 3,
+   "rows": [
+    {
+     "key": "INDUSTRY",
+     "group": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 2164,
+     "business": 40,
+     "safety": 6.5,
+     "efficacy": 19.5,
+     "recruit": 16,
+     "none": 2.8,
+     "_rank": 1,
+     "_prev": null
+    },
+    {
+     "key": "FED",
+     "group": {
+      "ja": "米国の連邦機関（NIH以外）",
+      "en": "Other US federal agencies",
+      "zh": "美国其他联邦机构",
+      "ko": "기타 미국 연방 기관",
+      "es": "Otras agencias federales de EE. UU."
+     },
+     "n": 42,
+     "business": 21.4,
+     "safety": 0,
+     "efficacy": 4.8,
+     "recruit": 38.1,
+     "none": 0,
+     "_rank": 2,
+     "_prev": null
+    },
+    {
+     "key": "OTHER",
+     "group": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 2064,
+     "business": 17.8,
+     "safety": 2.1,
+     "efficacy": 8.3,
+     "recruit": 46.8,
+     "none": 1.3,
+     "_rank": 3,
+     "_prev": null
+    },
+    {
+     "key": "NETWORK",
+     "group": {
+      "ja": "研究ネットワーク",
+      "en": "Research networks",
+      "zh": "研究网络",
+      "ko": "연구 네트워크",
+      "es": "Redes de investigación"
+     },
+     "n": 16,
+     "business": 6.3,
+     "safety": 0,
+     "efficacy": 18.8,
+     "recruit": 56.3,
+     "none": 12.5,
+     "_rank": 4,
+     "_prev": null
+    },
+    {
+     "key": "NIH",
+     "group": {
+      "ja": "米国立衛生研究所（NIH）",
+      "en": "US National Institutes of Health (NIH)",
+      "zh": "美国国立卫生研究院（NIH）",
+      "ko": "미국 국립보건원(NIH)",
+      "es": "Institutos Nacionales de Salud de EE. UU. (NIH)"
+     },
+     "n": 125,
+     "business": 5.6,
+     "safety": 6.4,
+     "efficacy": 8.8,
+     "recruit": 51.2,
+     "none": 6.4,
+     "_rank": 5,
+     "_prev": null
+    }
+   ],
+   "sort": {
+    "key": "business",
+    "dir": -1
+   },
+   "hasPrev": false
+  },
+  {
+   "id": "by-year",
+   "title": {
+    "ja": "完了した年別",
+    "en": "By year of completion",
+    "zh": "按完成年份",
+    "ko": "완료 연도별",
+    "es": "Por año de finalización"
+   },
+   "desc": {
+    "ja": "年ごとに、止める理由は変わってきたか。",
+    "en": "Have reasons for stopping changed over the years?",
+    "zh": "终止原因是否逐年变化？",
+    "ko": "해마다 중단 이유가 달라졌는가.",
+    "es": "¿Han cambiado los motivos con los años?"
+   },
+   "columns": [
+    {
+     "key": "year",
+     "type": "text",
+     "label": {
+      "ja": "主要な評価の完了年",
+      "en": "Primary completion year",
+      "zh": "主要完成年份",
+      "ko": "주요 평가 완료 연도",
+      "es": "Año de finalización primaria"
+     }
+    },
+    {
+     "key": "n",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "打ち切られた試験",
+      "en": "Terminated trials",
+      "zh": "终止的试验",
+      "ko": "중단된 시험",
+      "es": "Ensayos terminados"
+     }
+    },
+    {
+     "key": "business",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "資金・経営の都合",
+      "en": "Funding / business",
+      "zh": "资金或经营",
+      "ko": "자금·경영",
+      "es": "Financiación / negocio"
+     }
+    },
+    {
+     "key": "safety",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "安全性",
+      "en": "Safety",
+      "zh": "安全性",
+      "ko": "안전성",
+      "es": "Seguridad"
+     }
+    },
+    {
+     "key": "efficacy",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "効果なし",
+      "en": "No efficacy",
+      "zh": "无效",
+      "ko": "효과 없음",
+      "es": "Sin eficacia"
+     }
+    },
+    {
+     "key": "recruit",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "参加者不足",
+      "en": "Few participants",
+      "zh": "入组不足",
+      "ko": "참가자 부족",
+      "es": "Pocos participantes"
+     }
+    },
+    {
+     "key": "none",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "理由の記入なし",
+      "en": "No reason given",
+      "zh": "未填写原因",
+      "ko": "사유 미기재",
+      "es": "Sin motivo"
+     }
+    }
+   ],
+   "minRows": 4,
+   "rows": [
+    {
+     "key": "2018",
+     "year": "2018",
+     "n": 457,
+     "business": 17.1,
+     "safety": 4.6,
+     "efficacy": 13.6,
+     "recruit": 32.4,
+     "none": 10.5,
+     "_rank": 1,
+     "_prev": null
+    },
+    {
+     "key": "2019",
+     "year": "2019",
+     "n": 507,
+     "business": 22.1,
+     "safety": 4.5,
+     "efficacy": 14.6,
+     "recruit": 36.7,
+     "none": 3.2,
+     "_rank": 2,
+     "_prev": null
+    },
+    {
+     "key": "2020",
+     "year": "2020",
+     "n": 575,
+     "business": 23.8,
+     "safety": 4.5,
+     "efficacy": 14.3,
+     "recruit": 34.6,
+     "none": 1.2,
+     "_rank": 3,
+     "_prev": null
+    },
+    {
+     "key": "2021",
+     "year": "2021",
+     "n": 599,
+     "business": 24.4,
+     "safety": 3.7,
+     "efficacy": 13.2,
+     "recruit": 35.2,
+     "none": 0.7,
+     "_rank": 4,
+     "_prev": null
+    },
+    {
+     "key": "2022",
+     "year": "2022",
+     "n": 634,
+     "business": 28.9,
+     "safety": 4.6,
+     "efficacy": 12.5,
+     "recruit": 34.4,
+     "none": 0.8,
+     "_rank": 5,
+     "_prev": null
+    },
+    {
+     "key": "2023",
+     "year": "2023",
+     "n": 623,
+     "business": 33.2,
+     "safety": 3.9,
+     "efficacy": 14,
+     "recruit": 29.7,
+     "none": 0.5,
+     "_rank": 6,
+     "_prev": null
+    },
+    {
+     "key": "2024",
+     "year": "2024",
+     "n": 594,
+     "business": 37.2,
+     "safety": 4,
+     "efficacy": 14.5,
+     "recruit": 27.9,
+     "none": 0.3,
+     "_rank": 7,
+     "_prev": null
+    },
+    {
+     "key": "2025",
+     "year": "2025",
+     "n": 412,
+     "business": 39.8,
+     "safety": 5.8,
+     "efficacy": 14.6,
+     "recruit": 20.6,
+     "none": 1.9,
+     "_rank": 8,
+     "_prev": null
+    }
+   ],
+   "sort": {
+    "key": "year",
+    "dir": 1
+   },
+   "hasPrev": false
+  }
+ ]
+}

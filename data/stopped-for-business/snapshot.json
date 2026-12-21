@@ -1,54 +1,54 @@
 {
- "collectedAt": "2026-12-15T16:20:54.789Z",
- "builtAt": "2026-12-16T16:55:33.944Z",
+ "collectedAt": "2026-12-21T01:54:12.459Z",
+ "builtAt": "2026-12-21T01:55:45.290Z",
  "period": {
-  "ja": "主要な評価の完了日 2017-12-15〜2025-12-15",
-  "en": "Primary completion 2017-12-15 to 2025-12-15",
-  "zh": "主要完成日期 2017-12-15至2025-12-15",
-  "ko": "주요 평가 완료일 2017-12-15~2025-12-15",
-  "es": "Finalización primaria del 2017-12-15 al 2025-12-15"
+  "ja": "主要な評価の完了日 2017-12-21〜2025-12-21",
+  "en": "Primary completion 2017-12-21 to 2025-12-21",
+  "zh": "主要完成日期 2017-12-21至2025-12-21",
+  "ko": "주요 평가 완료일 2017-12-21~2025-12-21",
+  "es": "Finalización primaria del 2017-12-21 al 2025-12-21"
  },
  "stats": {
-  "trials": 4417,
-  "total": 4417,
+  "trials": 4418,
+  "total": 4418,
   "business": 28.3,
   "safety": 4.4,
   "efficacy": 13.8,
   "recruit": 31.8,
-  "none": 2.2,
+  "none": 2.1,
   "other": 19.6,
   "sponsors": 74
  },
  "headlines": {
   "ja": [
-   "米国で途中で打ち切られた臨床試験4,417件のうち、止めた理由が資金・経営の都合なのは28.3%、安全性は4.4%、効果なしは13.8%、参加者不足は31.8%。",
-   "止めた理由の欄が空のままの試験が2.2%ある。",
+   "米国で途中で打ち切られた臨床試験4,418件のうち、止めた理由が資金・経営の都合なのは28.3%、安全性は4.4%、効果なしは13.8%、参加者不足は31.8%。",
+   "止めた理由の欄が空のままの試験が2.1%ある。",
    "企業で資金・経営の都合で止めた割合が最も高いのは Shire（中止12件中75%）。",
-   "止めた理由が資金・経営の都合なのは、企業で40%、大学・病院などで17.8%。"
+   "止めた理由が資金・経営の都合なのは、企業で40.1%、大学・病院などで17.8%。"
   ],
   "en": [
-   "Of 4,417 US clinical trials stopped early, 28.3% cite funding or business reasons, 4.4% safety, 13.8% lack of efficacy and 31.8% too few participants.",
-   "2.2% of stopped trials left the reason field empty.",
+   "Of 4,418 US clinical trials stopped early, 28.3% cite funding or business reasons, 4.4% safety, 13.8% lack of efficacy and 31.8% too few participants.",
+   "2.1% of stopped trials left the reason field empty.",
    "Highest share stopped for funding or business among companies: Shire (75% of 12 terminated).",
-   "Stopped for funding or business: 40% for companies, 17.8% for universities and hospitals."
+   "Stopped for funding or business: 40.1% for companies, 17.8% for universities and hospitals."
   ],
   "zh": [
-   "在美国提前终止的4,417项临床试验中，因资金或经营原因的占28.3%，安全性4.4%，无效13.8%，入组不足31.8%。",
-   "2.2%的终止试验没有填写原因。",
+   "在美国提前终止的4,418项临床试验中，因资金或经营原因的占28.3%，安全性4.4%，无效13.8%，入组不足31.8%。",
+   "2.1%的终止试验没有填写原因。",
    "企业中因资金或经营原因终止比例最高：Shire（12项终止试验中75%）。",
-   "因资金或经营原因终止：企业40%，大学和医院等17.8%。"
+   "因资金或经营原因终止：企业40.1%，大学和医院等17.8%。"
   ],
   "ko": [
-   "미국에서 중도에 끝난 임상시험 4,417건 중 자금·경영 사정 28.3%, 안전성 4.4%, 효과 없음 13.8%, 참가자 부족 31.8%.",
-   "중단 시험의 2.2%는 이유란이 비어 있다.",
+   "미국에서 중도에 끝난 임상시험 4,418건 중 자금·경영 사정 28.3%, 안전성 4.4%, 효과 없음 13.8%, 참가자 부족 31.8%.",
+   "중단 시험의 2.1%는 이유란이 비어 있다.",
    "기업 중 자금·경영 사정으로 중단한 비율 1위: Shire(중단 12건 중 75%).",
-   "자금·경영 사정으로 중단: 기업 40%, 대학·병원 등 17.8%."
+   "자금·경영 사정으로 중단: 기업 40.1%, 대학·병원 등 17.8%."
   ],
   "es": [
-   "De 4,417 ensayos de EE. UU. detenidos antes de tiempo, 28.3% citan financiación o negocio, 4.4% seguridad, 13.8% falta de eficacia y 31.8% pocos participantes.",
-   "El 2.2% de los ensayos detenidos dejó vacío el campo de motivo.",
+   "De 4,418 ensayos de EE. UU. detenidos antes de tiempo, 28.3% citan financiación o negocio, 4.4% seguridad, 13.8% falta de eficacia y 31.8% pocos participantes.",
+   "El 2.1% de los ensayos detenidos dejó vacío el campo de motivo.",
    "Mayor proporción detenida por financiación o negocio entre empresas: Shire (75% de 12 terminados).",
-   "Detenidos por financiación o negocio: 40% en empresas y 17.8% en universidades y hospitales."
+   "Detenidos por financiación o negocio: 40.1% en empresas y 17.8% en universidades y hospitales."
   ]
  },
  "views": [
@@ -182,7 +182,7 @@
      "recruit": 0,
      "none": 0,
      "_rank": 1,
-     "_prev": null
+     "_prev": 1
     },
     {
      "key": "Sanofi",
@@ -201,7 +201,7 @@
      "recruit": 13.6,
      "none": 0,
      "_rank": 2,
-     "_prev": null
+     "_prev": 2
     },
     {
      "key": "Celgene",
@@ -220,7 +220,7 @@
      "recruit": 6.7,
      "none": 6.7,
      "_rank": 3,
-     "_prev": null
+     "_prev": 3
     },
     {
      "key": "Merck Sharp & Dohme LLC",
@@ -239,7 +239,7 @@
      "recruit": 4.2,
      "none": 0,
      "_rank": 4,
-     "_prev": null
+     "_prev": 4
     },
     {
      "key": "Regeneron Pharmaceuticals",
@@ -258,7 +258,7 @@
      "recruit": 4.5,
      "none": 0,
      "_rank": 5,
-     "_prev": null
+     "_prev": 5
     },
     {
      "key": "Bristol-Myers Squibb",
@@ -277,7 +277,7 @@
      "recruit": 25.7,
      "none": 8.6,
      "_rank": 6,
-     "_prev": null
+     "_prev": 6
     },
     {
      "key": "Novartis Pharmaceuticals",
@@ -296,7 +296,7 @@
      "recruit": 11.1,
      "none": 6.2,
      "_rank": 7,
-     "_prev": null
+     "_prev": 7
     },
     {
      "key": "AbbVie",
@@ -315,7 +315,7 @@
      "recruit": 6.7,
      "none": 0,
      "_rank": 8,
-     "_prev": null
+     "_prev": 8
     },
     {
      "key": "Gilead Sciences",
@@ -328,13 +328,13 @@
       "es": "Industria"
      },
      "n": 34,
-     "business": 41.2,
+     "business": 44.1,
      "safety": 2.9,
      "efficacy": 17.6,
      "recruit": 5.9,
-     "none": 20.6,
+     "none": 17.6,
      "_rank": 9,
-     "_prev": null
+     "_prev": 9
     },
     {
      "key": "Jazz Pharmaceuticals",
@@ -353,7 +353,7 @@
      "recruit": 52.9,
      "none": 0,
      "_rank": 10,
-     "_prev": null
+     "_prev": 10
     },
     {
      "key": "Boehringer Ingelheim",
@@ -372,7 +372,7 @@
      "recruit": 13.6,
      "none": 27.3,
      "_rank": 11,
-     "_prev": null
+     "_prev": 11
     },
     {
      "key": "Bayer",
@@ -391,7 +391,7 @@
      "recruit": 13.3,
      "none": 6.7,
      "_rank": 12,
-     "_prev": null
+     "_prev": 12
     },
     {
      "key": "Alexion Pharmaceuticals, Inc.",
@@ -410,7 +410,7 @@
      "recruit": 11.8,
      "none": 11.8,
      "_rank": 13,
-     "_prev": null
+     "_prev": 13
     },
     {
      "key": "Amgen",
@@ -429,7 +429,7 @@
      "recruit": 7.7,
      "none": 11.5,
      "_rank": 14,
-     "_prev": null
+     "_prev": 14
     },
     {
      "key": "Incyte Corporation",
@@ -448,7 +448,7 @@
      "recruit": 30,
      "none": 10,
      "_rank": 15,
-     "_prev": null
+     "_prev": 15
     },
     {
      "key": "Pfizer",
@@ -460,14 +460,14 @@
       "ko": "기업",
       "es": "Industria"
      },
-     "n": 70,
-     "business": 31.4,
-     "safety": 17.1,
-     "efficacy": 22.9,
-     "recruit": 14.3,
+     "n": 71,
+     "business": 32.4,
+     "safety": 16.9,
+     "efficacy": 22.5,
+     "recruit": 14.1,
      "none": 1.4,
      "_rank": 16,
-     "_prev": null
+     "_prev": 16
     },
     {
      "key": "Hoffmann-La Roche",
@@ -486,7 +486,7 @@
      "recruit": 5.7,
      "none": 5.7,
      "_rank": 17,
-     "_prev": null
+     "_prev": 17
     },
     {
      "key": "Janssen Research & Development, LLC",
@@ -505,7 +505,7 @@
      "recruit": 7.4,
      "none": 0,
      "_rank": 18,
-     "_prev": null
+     "_prev": 18
     },
     {
      "key": "Biogen",
@@ -524,7 +524,7 @@
      "recruit": 4.5,
      "none": 0,
      "_rank": 19,
-     "_prev": null
+     "_prev": 19
     },
     {
      "key": "Takeda",
@@ -544,7 +544,7 @@
      "recruit": 17.6,
      "none": 0,
      "_rank": 20,
-     "_prev": null
+     "_prev": 20
     },
     {
      "key": "AstraZeneca",
@@ -563,7 +563,7 @@
      "recruit": 17.9,
      "none": 0,
      "_rank": 21,
-     "_prev": null
+     "_prev": 21
     },
     {
      "key": "Genentech, Inc.",
@@ -582,7 +582,7 @@
      "recruit": 26.7,
      "none": 0,
      "_rank": 22,
-     "_prev": null
+     "_prev": 22
     },
     {
      "key": "Eli Lilly and Company",
@@ -601,7 +601,7 @@
      "recruit": 13.8,
      "none": 0,
      "_rank": 23,
-     "_prev": null
+     "_prev": 23
     },
     {
      "key": "GlaxoSmithKline",
@@ -620,7 +620,7 @@
      "recruit": 19.2,
      "none": 0,
      "_rank": 24,
-     "_prev": null
+     "_prev": 24
     },
     {
      "key": "EMD Serono Research & Development Institute, Inc.",
@@ -639,7 +639,7 @@
      "recruit": 16.7,
      "none": 0,
      "_rank": 25,
-     "_prev": null
+     "_prev": 25
     }
    ],
    "sort": {
@@ -647,7 +647,7 @@
     "dir": -1
    },
    "highlight": "JP",
-   "hasPrev": false
+   "hasPrev": true
   },
   {
    "id": "academic",
@@ -779,7 +779,7 @@
      "recruit": 34.1,
      "none": 0,
      "_rank": 1,
-     "_prev": null
+     "_prev": 1
     },
     {
      "key": "Beth Israel Deaconess Medical Center",
@@ -798,7 +798,7 @@
      "recruit": 46.2,
      "none": 0,
      "_rank": 2,
-     "_prev": null
+     "_prev": 2
     },
     {
      "key": "H. Lee Moffitt Cancer Center and Research Institute",
@@ -817,7 +817,7 @@
      "recruit": 7.7,
      "none": 0,
      "_rank": 3,
-     "_prev": null
+     "_prev": 3
     },
     {
      "key": "New York State Psychiatric Institute",
@@ -836,7 +836,7 @@
      "recruit": 38.5,
      "none": 0,
      "_rank": 4,
-     "_prev": null
+     "_prev": 4
     },
     {
      "key": "Stanford University",
@@ -855,7 +855,7 @@
      "recruit": 38.9,
      "none": 0,
      "_rank": 5,
-     "_prev": null
+     "_prev": 5
     },
     {
      "key": "University of Pennsylvania",
@@ -874,7 +874,7 @@
      "recruit": 0,
      "none": 13.3,
      "_rank": 6,
-     "_prev": null
+     "_prev": 6
     },
     {
      "key": "Fred Hutchinson Cancer Center",
@@ -893,7 +893,7 @@
      "recruit": 40.9,
      "none": 0,
      "_rank": 7,
-     "_prev": null
+     "_prev": 7
     },
     {
      "key": "Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins",
@@ -912,7 +912,7 @@
      "recruit": 43.8,
      "none": 0,
      "_rank": 8,
-     "_prev": null
+     "_prev": 8
     },
     {
      "key": "University of Washington",
@@ -931,7 +931,7 @@
      "recruit": 50,
      "none": 0,
      "_rank": 9,
-     "_prev": null
+     "_prev": 9
     },
     {
      "key": "University of Michigan Rogel Cancer Center",
@@ -950,7 +950,7 @@
      "recruit": 14.3,
      "none": 7.1,
      "_rank": 10,
-     "_prev": null
+     "_prev": 10
     },
     {
      "key": "University of California, San Francisco",
@@ -969,7 +969,7 @@
      "recruit": 38.2,
      "none": 0,
      "_rank": 11,
-     "_prev": null
+     "_prev": 11
     },
     {
      "key": "University of Texas Southwestern Medical Center",
@@ -988,7 +988,7 @@
      "recruit": 29.6,
      "none": 0,
      "_rank": 12,
-     "_prev": null
+     "_prev": 12
     },
     {
      "key": "Milton S. Hershey Medical Center",
@@ -1007,7 +1007,7 @@
      "recruit": 45,
      "none": 5,
      "_rank": 13,
-     "_prev": null
+     "_prev": 13
     },
     {
      "key": "University of North Carolina, Chapel Hill",
@@ -1026,7 +1026,7 @@
      "recruit": 16.7,
      "none": 0,
      "_rank": 14,
-     "_prev": null
+     "_prev": 14
     },
     {
      "key": "VA Office of Research and Development",
@@ -1045,7 +1045,7 @@
      "recruit": 40,
      "none": 0,
      "_rank": 15,
-     "_prev": null
+     "_prev": 15
     },
     {
      "key": "Mayo Clinic",
@@ -1064,7 +1064,7 @@
      "recruit": 52.2,
      "none": 2.2,
      "_rank": 16,
-     "_prev": null
+     "_prev": 16
     },
     {
      "key": "Johns Hopkins University",
@@ -1083,7 +1083,7 @@
      "recruit": 50,
      "none": 0,
      "_rank": 17,
-     "_prev": null
+     "_prev": 17
     },
     {
      "key": "Massachusetts General Hospital",
@@ -1102,7 +1102,7 @@
      "recruit": 40.6,
      "none": 0,
      "_rank": 18,
-     "_prev": null
+     "_prev": 18
     },
     {
      "key": "University of Maryland, Baltimore",
@@ -1121,7 +1121,7 @@
      "recruit": 60,
      "none": 0,
      "_rank": 19,
-     "_prev": null
+     "_prev": 19
     },
     {
      "key": "Columbia University",
@@ -1140,7 +1140,7 @@
      "recruit": 25,
      "none": 0,
      "_rank": 20,
-     "_prev": null
+     "_prev": 20
     },
     {
      "key": "Dana-Farber Cancer Institute",
@@ -1159,7 +1159,7 @@
      "recruit": 36.4,
      "none": 0,
      "_rank": 21,
-     "_prev": null
+     "_prev": 21
     },
     {
      "key": "Indiana University",
@@ -1178,7 +1178,7 @@
      "recruit": 58.8,
      "none": 0,
      "_rank": 22,
-     "_prev": null
+     "_prev": 22
     },
     {
      "key": "Duke University",
@@ -1197,7 +1197,7 @@
      "recruit": 56.5,
      "none": 0,
      "_rank": 23,
-     "_prev": null
+     "_prev": 23
     },
     {
      "key": "University of Wisconsin, Madison",
@@ -1216,7 +1216,7 @@
      "recruit": 47.8,
      "none": 0,
      "_rank": 24,
-     "_prev": null
+     "_prev": 24
     },
     {
      "key": "Rutgers, The State University of New Jersey",
@@ -1235,7 +1235,7 @@
      "recruit": 41.7,
      "none": 0,
      "_rank": 25,
-     "_prev": null
+     "_prev": 25
     },
     {
      "key": "University of California, Los Angeles",
@@ -1254,7 +1254,7 @@
      "recruit": 50,
      "none": 0,
      "_rank": 26,
-     "_prev": null
+     "_prev": 26
     },
     {
      "key": "University of Florida",
@@ -1273,7 +1273,7 @@
      "recruit": 57.9,
      "none": 0,
      "_rank": 27,
-     "_prev": null
+     "_prev": 27
     },
     {
      "key": "Emory University",
@@ -1292,7 +1292,7 @@
      "recruit": 39.4,
      "none": 6.1,
      "_rank": 28,
-     "_prev": null
+     "_prev": 28
     },
     {
      "key": "M.D. Anderson Cancer Center",
@@ -1304,14 +1304,14 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 102,
-     "business": 13.7,
+     "n": 101,
+     "business": 13.9,
      "safety": 0,
-     "efficacy": 4.9,
-     "recruit": 34.3,
-     "none": 4.9,
+     "efficacy": 5,
+     "recruit": 33.7,
+     "none": 5,
      "_rank": 29,
-     "_prev": null
+     "_prev": 29
     },
     {
      "key": "Vanderbilt University Medical Center",
@@ -1330,7 +1330,7 @@
      "recruit": 46.7,
      "none": 6.7,
      "_rank": 30,
-     "_prev": null
+     "_prev": 30
     },
     {
      "key": "Northwestern University",
@@ -1349,7 +1349,7 @@
      "recruit": 65.2,
      "none": 0,
      "_rank": 31,
-     "_prev": null
+     "_prev": 31
     },
     {
      "key": "University of Utah",
@@ -1368,7 +1368,7 @@
      "recruit": 52,
      "none": 0,
      "_rank": 32,
-     "_prev": null
+     "_prev": 32
     },
     {
      "key": "Icahn School of Medicine at Mount Sinai",
@@ -1387,7 +1387,7 @@
      "recruit": 44.4,
      "none": 0,
      "_rank": 33,
-     "_prev": null
+     "_prev": 33
     },
     {
      "key": "Montefiore Medical Center",
@@ -1406,7 +1406,7 @@
      "recruit": 55.6,
      "none": 0,
      "_rank": 34,
-     "_prev": null
+     "_prev": 34
     },
     {
      "key": "Weill Medical College of Cornell University",
@@ -1425,7 +1425,7 @@
      "recruit": 78.6,
      "none": 0,
      "_rank": 35,
-     "_prev": null
+     "_prev": 35
     },
     {
      "key": "University of Chicago",
@@ -1444,7 +1444,7 @@
      "recruit": 63.2,
      "none": 0,
      "_rank": 36,
-     "_prev": null
+     "_prev": 36
     },
     {
      "key": "National Institute of Allergy and Infectious Diseases (NIAID)",
@@ -1463,7 +1463,7 @@
      "recruit": 48.4,
      "none": 3.2,
      "_rank": 37,
-     "_prev": null
+     "_prev": 37
     },
     {
      "key": "Memorial Sloan Kettering Cancer Center",
@@ -1482,7 +1482,7 @@
      "recruit": 63.6,
      "none": 0,
      "_rank": 38,
-     "_prev": null
+     "_prev": 38
     },
     {
      "key": "University of Alabama at Birmingham",
@@ -1501,7 +1501,7 @@
      "recruit": 56.5,
      "none": 0,
      "_rank": 39,
-     "_prev": null
+     "_prev": 39
     },
     {
      "key": "Brigham and Women's Hospital",
@@ -1520,7 +1520,7 @@
      "recruit": 66.7,
      "none": 0,
      "_rank": 40,
-     "_prev": null
+     "_prev": 40
     },
     {
      "key": "Yale University",
@@ -1539,7 +1539,7 @@
      "recruit": 62.5,
      "none": 0,
      "_rank": 41,
-     "_prev": null
+     "_prev": 41
     },
     {
      "key": "University of Michigan",
@@ -1558,7 +1558,7 @@
      "recruit": 42.9,
      "none": 0,
      "_rank": 42,
-     "_prev": null
+     "_prev": 42
     },
     {
      "key": "Wake Forest University Health Sciences",
@@ -1577,7 +1577,7 @@
      "recruit": 71,
      "none": 0,
      "_rank": 43,
-     "_prev": null
+     "_prev": 43
     },
     {
      "key": "National Cancer Institute (NCI)",
@@ -1589,14 +1589,14 @@
       "ko": "미국 국립보건원(NIH)",
       "es": "Institutos Nacionales de Salud de EE. UU. (NIH)"
      },
-     "n": 73,
-     "business": 5.5,
-     "safety": 5.5,
-     "efficacy": 4.1,
-     "recruit": 52.1,
-     "none": 6.8,
+     "n": 72,
+     "business": 5.6,
+     "safety": 5.6,
+     "efficacy": 4.2,
+     "recruit": 52.8,
+     "none": 5.6,
      "_rank": 44,
-     "_prev": null
+     "_prev": 44
     },
     {
      "key": "University of Miami",
@@ -1615,7 +1615,7 @@
      "recruit": 47.4,
      "none": 0,
      "_rank": 45,
-     "_prev": null
+     "_prev": 45
     },
     {
      "key": "NYU Langone Health",
@@ -1634,7 +1634,7 @@
      "recruit": 54.2,
      "none": 0,
      "_rank": 46,
-     "_prev": null
+     "_prev": 46
     },
     {
      "key": "Cedars-Sinai Medical Center",
@@ -1653,7 +1653,7 @@
      "recruit": 69.2,
      "none": 0,
      "_rank": 47,
-     "_prev": null
+     "_prev": 47
     },
     {
      "key": "The University of Texas Health Science Center, Houston",
@@ -1672,7 +1672,7 @@
      "recruit": 78.9,
      "none": 0,
      "_rank": 48,
-     "_prev": null
+     "_prev": 48
     },
     {
      "key": "The University of Texas Medical Branch, Galveston",
@@ -1691,7 +1691,7 @@
      "recruit": 30.8,
      "none": 0,
      "_rank": 49,
-     "_prev": null
+     "_prev": 49
     }
    ],
    "minRows": 5,
@@ -1699,7 +1699,7 @@
     "key": "business",
     "dir": -1
    },
-   "hasPrev": false
+   "hasPrev": true
   },
   {
    "id": "reasons",
@@ -1765,10 +1765,10 @@
       "ko": "참가자 부족",
       "es": "Reclutamiento insuficiente"
      },
-     "n": 1405,
+     "n": 1404,
      "share": 31.8,
      "_rank": 1,
-     "_prev": null
+     "_prev": 1
     },
     {
      "key": "business",
@@ -1779,10 +1779,10 @@
       "ko": "자금·경영·회사 판단",
       "es": "Financiación, negocio o decisión de la empresa"
      },
-     "n": 1249,
+     "n": 1252,
      "share": 28.3,
      "_rank": 2,
-     "_prev": null
+     "_prev": 2
     },
     {
      "key": "other",
@@ -1796,7 +1796,7 @@
      "n": 865,
      "share": 19.6,
      "_rank": 3,
-     "_prev": null
+     "_prev": 3
     },
     {
      "key": "efficacy",
@@ -1807,10 +1807,10 @@
       "ko": "효과 없음·중간 분석",
       "es": "Sin eficacia / análisis intermedio"
      },
-     "n": 609,
+     "n": 610,
      "share": 13.8,
      "_rank": 4,
-     "_prev": null
+     "_prev": 4
     },
     {
      "key": "safety",
@@ -1824,7 +1824,7 @@
      "n": 193,
      "share": 4.4,
      "_rank": 5,
-     "_prev": null
+     "_prev": 5
     },
     {
      "key": "none",
@@ -1835,17 +1835,17 @@
       "ko": "사유 미기재",
       "es": "Sin motivo indicado"
      },
-     "n": 96,
-     "share": 2.2,
+     "n": 94,
+     "share": 2.1,
      "_rank": 6,
-     "_prev": null
+     "_prev": 6
     }
    ],
    "sort": {
     "key": "share",
     "dir": -1
    },
-   "hasPrev": false
+   "hasPrev": true
   },
   {
    "id": "by-type",
@@ -1959,14 +1959,14 @@
       "ko": "기업",
       "es": "Industria"
      },
-     "n": 2164,
-     "business": 40,
+     "n": 2167,
+     "business": 40.1,
      "safety": 6.5,
      "efficacy": 19.5,
      "recruit": 16,
-     "none": 2.8,
+     "none": 2.7,
      "_rank": 1,
-     "_prev": null
+     "_prev": 1
     },
     {
      "key": "FED",
@@ -1984,7 +1984,7 @@
      "recruit": 38.1,
      "none": 0,
      "_rank": 2,
-     "_prev": null
+     "_prev": 2
     },
     {
      "key": "OTHER",
@@ -1995,14 +1995,14 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 2064,
+     "n": 2063,
      "business": 17.8,
      "safety": 2.1,
      "efficacy": 8.3,
      "recruit": 46.8,
      "none": 1.3,
      "_rank": 3,
-     "_prev": null
+     "_prev": 3
     },
     {
      "key": "NETWORK",
@@ -2020,7 +2020,7 @@
      "recruit": 56.3,
      "none": 12.5,
      "_rank": 4,
-     "_prev": null
+     "_prev": 4
     },
     {
      "key": "NIH",
@@ -2031,21 +2031,21 @@
       "ko": "미국 국립보건원(NIH)",
       "es": "Institutos Nacionales de Salud de EE. UU. (NIH)"
      },
-     "n": 125,
+     "n": 124,
      "business": 5.6,
-     "safety": 6.4,
-     "efficacy": 8.8,
-     "recruit": 51.2,
-     "none": 6.4,
+     "safety": 6.5,
+     "efficacy": 8.9,
+     "recruit": 51.6,
+     "none": 5.6,
      "_rank": 5,
-     "_prev": null
+     "_prev": 5
     }
    ],
    "sort": {
     "key": "business",
     "dir": -1
    },
-   "hasPrev": false
+   "hasPrev": true
   },
   {
    "id": "by-year",
@@ -2160,7 +2160,7 @@
      "recruit": 32.4,
      "none": 10.5,
      "_rank": 1,
-     "_prev": null
+     "_prev": 1
     },
     {
      "key": "2019",
@@ -2172,7 +2172,7 @@
      "recruit": 36.7,
      "none": 3.2,
      "_rank": 2,
-     "_prev": null
+     "_prev": 2
     },
     {
      "key": "2020",
@@ -2184,7 +2184,7 @@
      "recruit": 34.6,
      "none": 1.2,
      "_rank": 3,
-     "_prev": null
+     "_prev": 3
     },
     {
      "key": "2021",
@@ -2196,7 +2196,7 @@
      "recruit": 35.2,
      "none": 0.7,
      "_rank": 4,
-     "_prev": null
+     "_prev": 4
     },
     {
      "key": "2022",
@@ -2208,7 +2208,7 @@
      "recruit": 34.4,
      "none": 0.8,
      "_rank": 5,
-     "_prev": null
+     "_prev": 5
     },
     {
      "key": "2023",
@@ -2220,7 +2220,7 @@
      "recruit": 29.7,
      "none": 0.5,
      "_rank": 6,
-     "_prev": null
+     "_prev": 6
     },
     {
      "key": "2024",
@@ -2232,26 +2232,26 @@
      "recruit": 27.9,
      "none": 0.3,
      "_rank": 7,
-     "_prev": null
+     "_prev": 7
     },
     {
      "key": "2025",
      "year": "2025",
-     "n": 412,
-     "business": 39.8,
-     "safety": 5.8,
+     "n": 418,
+     "business": 40,
+     "safety": 5.7,
      "efficacy": 14.6,
      "recruit": 20.6,
      "none": 1.9,
      "_rank": 8,
-     "_prev": null
+     "_prev": 8
     }
    ],
    "sort": {
     "key": "year",
     "dir": 1
    },
-   "hasPrev": false
+   "hasPrev": true
   }
  ]
 }

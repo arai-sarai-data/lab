@@ -1,55 +1,55 @@
 {
- "collectedAt": "2026-12-14T02:15:57.666Z",
- "builtAt": "2026-12-16T16:55:33.902Z",
+ "collectedAt": "2026-12-21T01:52:55.659Z",
+ "builtAt": "2026-12-21T01:55:45.203Z",
  "period": {
-  "ja": "主要な評価の完了日 2019-12-14〜2024-12-14",
-  "en": "Primary completion 2019-12-14 to 2024-12-14",
-  "zh": "主要完成日期 2019-12-14至2024-12-14",
-  "ko": "주요 평가 완료일 2019-12-14~2024-12-14",
-  "es": "Finalización primaria del 2019-12-14 al 2024-12-14"
+  "ja": "主要な評価の完了日 2019-12-21〜2024-12-21",
+  "en": "Primary completion 2019-12-21 to 2024-12-21",
+  "zh": "主要完成日期 2019-12-21至2024-12-21",
+  "ko": "주요 평가 완료일 2019-12-21~2024-12-21",
+  "es": "Finalización primaria del 2019-12-21 al 2024-12-21"
  },
  "stats": {
-  "trials": 8410,
-  "total": 8410,
-  "allMissing": 14.5,
-  "allOntime": 46.7,
-  "sponsors": 102
+  "trials": 8399,
+  "total": 8399,
+  "allMissing": 14.4,
+  "allOntime": 46.9,
+  "sponsors": 103
  },
  "headlines": {
   "ja": [
-   "米国内の臨床試験で、完了から2年以上たっても結果が未登録なのは、企業が15.1%、大学・病院などが14.2%。",
-   "試験が1〜4件の小さな実施者では28.8%が未登録。50件以上の大手は3.1%。",
+   "米国内の臨床試験で、完了から2年以上たっても結果が未登録なのは、企業が15%、大学・病院などが14.1%。",
+   "試験が1〜4件の小さな実施者では28.6%が未登録。50件以上の大手は3.1%。",
    "企業以外で未登録の割合が最も高いのは Thomas Jefferson University（15件中53.3%）。",
-   "企業で最も高いのは Ionis Pharmaceuticals, Inc.（17件中41.2%）。",
-   "期限の目安の1年以内に結果を提出したのは全体の46.7%。"
+   "企業で最も高いのは Ionis Pharmaceuticals, Inc.（18件中44.4%）。",
+   "期限の目安の1年以内に結果を提出したのは全体の46.9%。"
   ],
   "en": [
-   "US clinical trials still without results 2+ years after completion: 15.1% for companies, 14.2% for universities and hospitals.",
-   "Small sponsors (1–4 trials): 28.8% without results. Large sponsors (50+): 3.1%.",
+   "US clinical trials still without results 2+ years after completion: 15% for companies, 14.1% for universities and hospitals.",
+   "Small sponsors (1–4 trials): 28.6% without results. Large sponsors (50+): 3.1%.",
    "Highest share without results among non-industry sponsors: Thomas Jefferson University (53.3% of 15).",
-   "Highest among companies: Ionis Pharmaceuticals, Inc. (41.2% of 17).",
-   "46.7% submitted results within the one-year benchmark."
+   "Highest among companies: Ionis Pharmaceuticals, Inc. (44.4% of 18).",
+   "46.9% submitted results within the one-year benchmark."
   ],
   "zh": [
-   "美国临床试验完成2年以上仍未公布结果的比例：企业15.1%，大学和医院等14.2%。",
-   "小型申办方（1–4项）未公布结果28.8%，大型申办方（50项以上）3.1%。",
+   "美国临床试验完成2年以上仍未公布结果的比例：企业15%，大学和医院等14.1%。",
+   "小型申办方（1–4项）未公布结果28.6%，大型申办方（50项以上）3.1%。",
    "非企业申办方中未公布结果比例最高：Thomas Jefferson University（15项中53.3%）。",
-   "企业中最高：Ionis Pharmaceuticals, Inc.（17项中41.2%）。",
-   "在1年期限内提交结果的占46.7%。"
+   "企业中最高：Ionis Pharmaceuticals, Inc.（18项中44.4%）。",
+   "在1年期限内提交结果的占46.9%。"
   ],
   "ko": [
-   "미국 임상시험 중 완료 2년이 지나도 결과 미등록: 기업 15.1%, 대학·병원 등 14.2%.",
-   "시험 1~4건의 소규모 기관은 28.8%가 미등록, 50건 이상 대형 기관은 3.1%.",
+   "미국 임상시험 중 완료 2년이 지나도 결과 미등록: 기업 15%, 대학·병원 등 14.1%.",
+   "시험 1~4건의 소규모 기관은 28.6%가 미등록, 50건 이상 대형 기관은 3.1%.",
    "비기업 기관 중 결과 미등록 비율 1위: Thomas Jefferson University(15건 중 53.3%).",
-   "기업 중 1위: Ionis Pharmaceuticals, Inc.(17건 중 41.2%).",
-   "기한 기준인 1년 이내에 결과를 제출한 시험은 전체의 46.7%."
+   "기업 중 1위: Ionis Pharmaceuticals, Inc.(18건 중 44.4%).",
+   "기한 기준인 1년 이내에 결과를 제출한 시험은 전체의 46.9%."
   ],
   "es": [
-   "Ensayos en EE. UU. sin resultados 2+ años después de terminar: 15.1% en empresas y 14.2% en universidades y hospitales.",
-   "Patrocinadores pequeños (1–4 ensayos): 28.8% sin resultados. Grandes (50+): 3.1%.",
+   "Ensayos en EE. UU. sin resultados 2+ años después de terminar: 15% en empresas y 14.1% en universidades y hospitales.",
+   "Patrocinadores pequeños (1–4 ensayos): 28.6% sin resultados. Grandes (50+): 3.1%.",
    "Mayor proporción sin resultados entre no industriales: Thomas Jefferson University (53.3% de 15).",
-   "Mayor entre empresas: Ionis Pharmaceuticals, Inc. (41.2% de 17).",
-   "El 46.7% envió resultados en el plazo de referencia de un año."
+   "Mayor entre empresas: Ionis Pharmaceuticals, Inc. (44.4% de 18).",
+   "El 46.9% envió resultados en el plazo de referencia de un año."
   ]
  },
  "views": [
@@ -63,11 +63,11 @@
     "es": "Empresas: proporción sin resultados"
    },
    "desc": {
-    "ja": "完了から2年以上たっても ClinicalTrials.gov に結果が載っていない試験の割合（企業、試験15件以上）。全体では 14.5%。",
-    "en": "Share of trials with no results on ClinicalTrials.gov 2+ years after completion (companies with 15+ trials). Overall: 14.5%.",
-    "zh": "完成2年以上仍未在 ClinicalTrials.gov 公布结果的试验比例（企业，15项以上）。整体为 14.5%。",
-    "ko": "완료 후 2년 이상 지나도 ClinicalTrials.gov에 결과가 없는 시험 비율(기업, 15건 이상). 전체 14.5%.",
-    "es": "Proporción de ensayos sin resultados en ClinicalTrials.gov 2+ años después de terminar (empresas con 15+ ensayos). Total: 14.5%."
+    "ja": "完了から2年以上たっても ClinicalTrials.gov に結果が載っていない試験の割合（企業、試験15件以上）。全体では 14.4%。",
+    "en": "Share of trials with no results on ClinicalTrials.gov 2+ years after completion (companies with 15+ trials). Overall: 14.4%.",
+    "zh": "完成2年以上仍未在 ClinicalTrials.gov 公布结果的试验比例（企业，15项以上）。整体为 14.4%。",
+    "ko": "완료 후 2년 이상 지나도 ClinicalTrials.gov에 결과가 없는 시험 비율(기업, 15건 이상). 전체 14.4%.",
+    "es": "Proporción de ensayos sin resultados en ClinicalTrials.gov 2+ años después de terminar (empresas con 15+ ensayos). Total: 14.4%."
    },
    "columns": [
     {
@@ -140,8 +140,8 @@
       "ko": "기업",
       "es": "Industria"
      },
-     "n": 17,
-     "missing": 41.2,
+     "n": 18,
+     "missing": 44.4,
      "ontime": 0,
      "_rank": 1,
      "_prev": 1
@@ -188,28 +188,11 @@
       "ko": "기업",
       "es": "Industria"
      },
-     "n": 61,
-     "missing": 9.8,
-     "ontime": 49.2,
+     "n": 60,
+     "missing": 13.3,
+     "ontime": 45,
      "_rank": 4,
      "_prev": 4
-    },
-    {
-     "key": "Otsuka Pharmaceutical Development & Commercialization, Inc.",
-     "name": "Otsuka Pharmaceutical Development & Commercialization, Inc.",
-     "cls": {
-      "ja": "企業",
-      "en": "Industry",
-      "zh": "企业",
-      "ko": "기업",
-      "es": "Industria"
-     },
-     "country": "JP",
-     "n": 27,
-     "missing": 7.4,
-     "ontime": 18.5,
-     "_rank": 5,
-     "_prev": 5
     },
     {
      "key": "ModernaTX, Inc.",
@@ -224,7 +207,7 @@
      "n": 21,
      "missing": 4.8,
      "ontime": 81,
-     "_rank": 6,
+     "_rank": 5,
      "_prev": 6
     },
     {
@@ -240,7 +223,7 @@
      "n": 22,
      "missing": 4.5,
      "ontime": 36.4,
-     "_rank": 7,
+     "_rank": 6,
      "_prev": 7
     },
     {
@@ -256,7 +239,7 @@
      "n": 24,
      "missing": 4.2,
      "ontime": 58.3,
-     "_rank": 8,
+     "_rank": 7,
      "_prev": 8
     },
     {
@@ -272,8 +255,25 @@
      "n": 27,
      "missing": 3.7,
      "ontime": 22.2,
-     "_rank": 9,
+     "_rank": 8,
      "_prev": 9
+    },
+    {
+     "key": "Otsuka Pharmaceutical Development & Commercialization, Inc.",
+     "name": "Otsuka Pharmaceutical Development & Commercialization, Inc.",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "country": "JP",
+     "n": 27,
+     "missing": 3.7,
+     "ontime": 18.5,
+     "_rank": 9,
+     "_prev": 5
     },
     {
      "key": "Janssen Research & Development, LLC",
@@ -285,9 +285,9 @@
       "ko": "기업",
       "es": "Industria"
      },
-     "n": 58,
+     "n": 59,
      "missing": 3.4,
-     "ontime": 53.4,
+     "ontime": 52.5,
      "_rank": 10,
      "_prev": 10
     },
@@ -322,7 +322,7 @@
      "missing": 2.4,
      "ontime": 71.8,
      "_rank": 12,
-     "_prev": 17
+     "_prev": 12
     },
     {
      "key": "Amgen",
@@ -350,9 +350,9 @@
       "ko": "기업",
       "es": "Industria"
      },
-     "n": 52,
+     "n": 53,
      "missing": 1.9,
-     "ontime": 78.8,
+     "ontime": 79.2,
      "_rank": 14,
      "_prev": 14
     },
@@ -370,7 +370,7 @@
      "missing": 1.8,
      "ontime": 66.1,
      "_rank": 15,
-     "_prev": 12
+     "_prev": 15
     },
     {
      "key": "Novartis Pharmaceuticals",
@@ -386,7 +386,7 @@
      "missing": 1.7,
      "ontime": 68.9,
      "_rank": 16,
-     "_prev": 15
+     "_prev": 16
     },
     {
      "key": "AstraZeneca",
@@ -402,7 +402,7 @@
      "missing": 1.2,
      "ontime": 86.6,
      "_rank": 17,
-     "_prev": 16
+     "_prev": 17
     },
     {
      "key": "Bristol-Myers Squibb",
@@ -414,9 +414,9 @@
       "ko": "기업",
       "es": "Industria"
      },
-     "n": 92,
+     "n": 91,
      "missing": 1.1,
-     "ontime": 87,
+     "ontime": 87.9,
      "_rank": 18,
      "_prev": 18
     },
@@ -495,9 +495,9 @@
       "es": "Industria"
      },
      "country": "JP",
-     "n": 16,
+     "n": 17,
      "missing": 0,
-     "ontime": 75,
+     "ontime": 76.5,
      "_rank": 23,
      "_prev": 23
     },
@@ -543,9 +543,9 @@
       "ko": "기업",
       "es": "Industria"
      },
-     "n": 17,
+     "n": 18,
      "missing": 0,
-     "ontime": 52.9,
+     "ontime": 55.6,
      "_rank": 26,
      "_prev": 26
     },
@@ -559,9 +559,9 @@
       "ko": "기업",
       "es": "Industria"
      },
-     "n": 25,
+     "n": 26,
      "missing": 0,
-     "ontime": 84,
+     "ontime": 84.6,
      "_rank": 27,
      "_prev": 27
     },
@@ -672,9 +672,9 @@
       "ko": "기업",
       "es": "Industria"
      },
-     "n": 101,
+     "n": 98,
      "missing": 0,
-     "ontime": 93.1,
+     "ontime": 93.9,
      "_rank": 34,
      "_prev": 34
     },
@@ -688,9 +688,9 @@
       "ko": "기업",
       "es": "Industria"
      },
-     "n": 36,
+     "n": 35,
      "missing": 0,
-     "ontime": 63.9,
+     "ontime": 65.7,
      "_rank": 35,
      "_prev": 35
     },
@@ -704,9 +704,9 @@
       "ko": "기업",
       "es": "Industria"
      },
-     "n": 43,
+     "n": 44,
      "missing": 0,
-     "ontime": 74.4,
+     "ontime": 75,
      "_rank": 36,
      "_prev": 36
     },
@@ -720,9 +720,9 @@
       "ko": "기업",
       "es": "Industria"
      },
-     "n": 16,
+     "n": 15,
      "missing": 0,
-     "ontime": 93.8,
+     "ontime": 100,
      "_rank": 37,
      "_prev": 37
     }
@@ -744,11 +744,11 @@
     "es": "Universidades, hospitales y organismos públicos: proporción sin resultados"
    },
    "desc": {
-    "ja": "企業以外の実施者（試験15件以上）。全体では 14.5%。",
-    "en": "Non-industry sponsors with 15+ trials. Overall: 14.5%.",
-    "zh": "非企业申办方（15项以上）。整体为 14.5%。",
-    "ko": "기업이 아닌 책임 기관(15건 이상). 전체 14.5%.",
-    "es": "Patrocinadores no industriales con 15+ ensayos. Total: 14.5%."
+    "ja": "企業以外の実施者（試験15件以上）。全体では 14.4%。",
+    "en": "Non-industry sponsors with 15+ trials. Overall: 14.4%.",
+    "zh": "非企业申办方（15项以上）。整体为 14.4%。",
+    "ko": "기업이 아닌 책임 기관(15건 이상). 전체 14.4%.",
+    "es": "Patrocinadores no industriales con 15+ ensayos. Total: 14.4%."
    },
    "columns": [
     {
@@ -860,22 +860,6 @@
      "_prev": 3
     },
     {
-     "key": "Brigham and Women's Hospital",
-     "name": "Brigham and Women's Hospital",
-     "cls": {
-      "ja": "大学・病院など",
-      "en": "Universities, hospitals, etc.",
-      "zh": "大学、医院等",
-      "ko": "대학·병원 등",
-      "es": "Universidades, hospitales, etc."
-     },
-     "n": 48,
-     "missing": 22.9,
-     "ontime": 14.6,
-     "_rank": 4,
-     "_prev": 4
-    },
-    {
      "key": "Northwestern University",
      "name": "Northwestern University",
      "cls": {
@@ -885,11 +869,27 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 35,
-     "missing": 22.9,
-     "ontime": 25.7,
-     "_rank": 5,
+     "n": 34,
+     "missing": 23.5,
+     "ontime": 26.5,
+     "_rank": 4,
      "_prev": 5
+    },
+    {
+     "key": "Brigham and Women's Hospital",
+     "name": "Brigham and Women's Hospital",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 47,
+     "missing": 23.4,
+     "ontime": 14.9,
+     "_rank": 5,
+     "_prev": 4
     },
     {
      "key": "University of Colorado, Denver",
@@ -901,11 +901,27 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 47,
-     "missing": 21.3,
-     "ontime": 38.3,
+     "n": 48,
+     "missing": 20.8,
+     "ontime": 37.5,
      "_rank": 6,
      "_prev": 6
+    },
+    {
+     "key": "Northwell Health",
+     "name": "Northwell Health",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 15,
+     "missing": 20,
+     "ontime": 26.7,
+     "_rank": 7,
+     "_prev": null
     },
     {
      "key": "University of Utah",
@@ -920,7 +936,7 @@
      "n": 28,
      "missing": 17.9,
      "ontime": 25,
-     "_rank": 7,
+     "_rank": 8,
      "_prev": 7
     },
     {
@@ -936,7 +952,7 @@
      "n": 17,
      "missing": 17.6,
      "ontime": 23.5,
-     "_rank": 8,
+     "_rank": 9,
      "_prev": 8
     },
     {
@@ -952,7 +968,7 @@
      "n": 30,
      "missing": 16.7,
      "ontime": 36.7,
-     "_rank": 9,
+     "_rank": 10,
      "_prev": 9
     },
     {
@@ -968,7 +984,7 @@
      "n": 29,
      "missing": 13.8,
      "ontime": 31,
-     "_rank": 10,
+     "_rank": 11,
      "_prev": 10
     },
     {
@@ -984,8 +1000,24 @@
      "n": 23,
      "missing": 13,
      "ontime": 0,
-     "_rank": 11,
-     "_prev": 12
+     "_rank": 12,
+     "_prev": 11
+    },
+    {
+     "key": "University of Texas Southwestern Medical Center",
+     "name": "University of Texas Southwestern Medical Center",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 50,
+     "missing": 12,
+     "ontime": 70,
+     "_rank": 13,
+     "_prev": 13
     },
     {
      "key": "University of Michigan",
@@ -1000,24 +1032,8 @@
      "n": 34,
      "missing": 11.8,
      "ontime": 52.9,
-     "_rank": 12,
-     "_prev": 13
-    },
-    {
-     "key": "University of Texas Southwestern Medical Center",
-     "name": "University of Texas Southwestern Medical Center",
-     "cls": {
-      "ja": "大学・病院など",
-      "en": "Universities, hospitals, etc.",
-      "zh": "大学、医院等",
-      "ko": "대학·병원 등",
-      "es": "Universidades, hospitales, etc."
-     },
-     "n": 52,
-     "missing": 11.5,
-     "ontime": 67.3,
-     "_rank": 13,
-     "_prev": 11
+     "_rank": 14,
+     "_prev": 12
     },
     {
      "key": "University of Maryland, Baltimore",
@@ -1032,7 +1048,7 @@
      "n": 28,
      "missing": 10.7,
      "ontime": 17.9,
-     "_rank": 14,
+     "_rank": 15,
      "_prev": 14
     },
     {
@@ -1048,7 +1064,7 @@
      "n": 20,
      "missing": 10,
      "ontime": 10,
-     "_rank": 15,
+     "_rank": 16,
      "_prev": 15
     },
     {
@@ -1061,10 +1077,26 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 28,
-     "missing": 7.1,
-     "ontime": 35.7,
-     "_rank": 16,
+     "n": 27,
+     "missing": 7.4,
+     "ontime": 33.3,
+     "_rank": 17,
+     "_prev": 16
+    },
+    {
+     "key": "University of Wisconsin, Madison",
+     "name": "University of Wisconsin, Madison",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 41,
+     "missing": 7.3,
+     "ontime": 63.4,
+     "_rank": 18,
      "_prev": 18
     },
     {
@@ -1080,24 +1112,8 @@
      "n": 42,
      "missing": 7.1,
      "ontime": 45.2,
-     "_rank": 17,
+     "_rank": 19,
      "_prev": 17
-    },
-    {
-     "key": "University of Wisconsin, Madison",
-     "name": "University of Wisconsin, Madison",
-     "cls": {
-      "ja": "大学・病院など",
-      "en": "Universities, hospitals, etc.",
-      "zh": "大学、医院等",
-      "ko": "대학·병원 등",
-      "es": "Universidades, hospitales, etc."
-     },
-     "n": 42,
-     "missing": 7.1,
-     "ontime": 64.3,
-     "_rank": 18,
-     "_prev": 16
     },
     {
      "key": "Hospital for Special Surgery, New York",
@@ -1112,7 +1128,7 @@
      "n": 15,
      "missing": 6.7,
      "ontime": 6.7,
-     "_rank": 19,
+     "_rank": 20,
      "_prev": 19
     },
     {
@@ -1128,7 +1144,7 @@
      "n": 30,
      "missing": 6.7,
      "ontime": 73.3,
-     "_rank": 20,
+     "_rank": 21,
      "_prev": 20
     },
     {
@@ -1144,8 +1160,24 @@
      "n": 49,
      "missing": 6.1,
      "ontime": 69.4,
-     "_rank": 21,
+     "_rank": 22,
      "_prev": 21
+    },
+    {
+     "key": "Massachusetts General Hospital",
+     "name": "Massachusetts General Hospital",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 67,
+     "missing": 6,
+     "ontime": 32.8,
+     "_rank": 23,
+     "_prev": 24
     },
     {
      "key": "Baylor College of Medicine",
@@ -1160,7 +1192,7 @@
      "n": 17,
      "missing": 5.9,
      "ontime": 47.1,
-     "_rank": 22,
+     "_rank": 24,
      "_prev": 22
     },
     {
@@ -1176,24 +1208,8 @@
      "n": 17,
      "missing": 5.9,
      "ontime": 41.2,
-     "_rank": 23,
+     "_rank": 25,
      "_prev": 23
-    },
-    {
-     "key": "Massachusetts General Hospital",
-     "name": "Massachusetts General Hospital",
-     "cls": {
-      "ja": "大学・病院など",
-      "en": "Universities, hospitals, etc.",
-      "zh": "大学、医院等",
-      "ko": "대학·병원 등",
-      "es": "Universidades, hospitales, etc."
-     },
-     "n": 68,
-     "missing": 5.9,
-     "ontime": 32.4,
-     "_rank": 24,
-     "_prev": 24
     },
     {
      "key": "Fred Hutchinson Cancer Center",
@@ -1208,24 +1224,8 @@
      "n": 18,
      "missing": 5.6,
      "ontime": 94.4,
-     "_rank": 25,
-     "_prev": 25
-    },
-    {
-     "key": "Mayo Clinic",
-     "name": "Mayo Clinic",
-     "cls": {
-      "ja": "大学・病院など",
-      "en": "Universities, hospitals, etc.",
-      "zh": "大学、医院等",
-      "ko": "대학·병원 등",
-      "es": "Universidades, hospitales, etc."
-     },
-     "n": 107,
-     "missing": 5.6,
-     "ontime": 48.6,
      "_rank": 26,
-     "_prev": 26
+     "_prev": 25
     },
     {
      "key": "Memorial Sloan Kettering Cancer Center",
@@ -1237,7 +1237,7 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 109,
+     "n": 110,
      "missing": 5.5,
      "ontime": 92.7,
      "_rank": 27,
@@ -1285,11 +1285,27 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 164,
-     "missing": 4.9,
-     "ontime": 81.1,
+     "n": 165,
+     "missing": 4.8,
+     "ontime": 81.8,
      "_rank": 30,
      "_prev": 30
+    },
+    {
+     "key": "Mayo Clinic",
+     "name": "Mayo Clinic",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 107,
+     "missing": 4.7,
+     "ontime": 49.5,
+     "_rank": 31,
+     "_prev": 26
     },
     {
      "key": "Johns Hopkins University",
@@ -1301,10 +1317,10 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 51,
-     "missing": 3.9,
-     "ontime": 84.3,
-     "_rank": 31,
+     "n": 50,
+     "missing": 4,
+     "ontime": 84,
+     "_rank": 32,
      "_prev": 31
     },
     {
@@ -1317,10 +1333,10 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 26,
-     "missing": 3.8,
-     "ontime": 34.6,
-     "_rank": 32,
+     "n": 25,
+     "missing": 4,
+     "ontime": 36,
+     "_rank": 33,
      "_prev": 32
     },
     {
@@ -1336,24 +1352,8 @@
      "n": 28,
      "missing": 3.6,
      "ontime": 53.6,
-     "_rank": 33,
-     "_prev": 33
-    },
-    {
-     "key": "National Institute of Allergy and Infectious Diseases (NIAID)",
-     "name": "National Institute of Allergy and Infectious Diseases (NIAID)",
-     "cls": {
-      "ja": "米国立衛生研究所（NIH）",
-      "en": "US National Institutes of Health (NIH)",
-      "zh": "美国国立卫生研究院（NIH）",
-      "ko": "미국 국립보건원(NIH)",
-      "es": "Institutos Nacionales de Salud de EE. UU. (NIH)"
-     },
-     "n": 84,
-     "missing": 3.6,
-     "ontime": 67.9,
      "_rank": 34,
-     "_prev": 34
+     "_prev": 33
     },
     {
      "key": "Indiana University",
@@ -1413,11 +1413,27 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 73,
+     "n": 74,
      "missing": 2.7,
-     "ontime": 75.3,
+     "ontime": 75.7,
      "_rank": 38,
      "_prev": 38
+    },
+    {
+     "key": "National Institute of Allergy and Infectious Diseases (NIAID)",
+     "name": "National Institute of Allergy and Infectious Diseases (NIAID)",
+     "cls": {
+      "ja": "米国立衛生研究所（NIH）",
+      "en": "US National Institutes of Health (NIH)",
+      "zh": "美国国立卫生研究院（NIH）",
+      "ko": "미국 국립보건원(NIH)",
+      "es": "Institutos Nacionales de Salud de EE. UU. (NIH)"
+     },
+     "n": 81,
+     "missing": 2.5,
+     "ontime": 67.9,
+     "_rank": 39,
+     "_prev": 34
     },
     {
      "key": "University of Florida",
@@ -1429,10 +1445,10 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 38,
-     "missing": 2.6,
-     "ontime": 55.3,
-     "_rank": 39,
+     "n": 40,
+     "missing": 2.5,
+     "ontime": 55,
+     "_rank": 40,
      "_prev": 39
     },
     {
@@ -1448,7 +1464,7 @@
      "n": 124,
      "missing": 2.4,
      "ontime": 55.6,
-     "_rank": 40,
+     "_rank": 41,
      "_prev": 40
     },
     {
@@ -1464,7 +1480,7 @@
      "n": 45,
      "missing": 2.2,
      "ontime": 64.4,
-     "_rank": 41,
+     "_rank": 42,
      "_prev": 41
     },
     {
@@ -1477,10 +1493,10 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 50,
+     "n": 51,
      "missing": 2,
-     "ontime": 44,
-     "_rank": 42,
+     "ontime": 45.1,
+     "_rank": 43,
      "_prev": 42
     },
     {
@@ -1496,8 +1512,8 @@
      "n": 51,
      "missing": 2,
      "ontime": 45.1,
-     "_rank": 43,
-     "_prev": 44
+     "_rank": 44,
+     "_prev": 43
     },
     {
      "key": "Duke University",
@@ -1512,8 +1528,8 @@
      "n": 52,
      "missing": 1.9,
      "ontime": 88.5,
-     "_rank": 44,
-     "_prev": 43
+     "_rank": 45,
+     "_prev": 44
     },
     {
      "key": "University of California, San Francisco",
@@ -1528,7 +1544,7 @@
      "n": 52,
      "missing": 1.9,
      "ontime": 57.7,
-     "_rank": 45,
+     "_rank": 46,
      "_prev": 45
     },
     {
@@ -1541,10 +1557,10 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 60,
-     "missing": 1.7,
-     "ontime": 48.3,
-     "_rank": 46,
+     "n": 61,
+     "missing": 1.6,
+     "ontime": 49.2,
+     "_rank": 47,
      "_prev": 46
     },
     {
@@ -1560,7 +1576,7 @@
      "n": 15,
      "missing": 0,
      "ontime": 26.7,
-     "_rank": 47,
+     "_rank": 48,
      "_prev": 47
     },
     {
@@ -1576,7 +1592,7 @@
      "n": 24,
      "missing": 0,
      "ontime": 75,
-     "_rank": 48,
+     "_rank": 49,
      "_prev": 48
     },
     {
@@ -1589,10 +1605,10 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 24,
+     "n": 23,
      "missing": 0,
-     "ontime": 29.2,
-     "_rank": 49,
+     "ontime": 30.4,
+     "_rank": 50,
      "_prev": 49
     },
     {
@@ -1605,10 +1621,10 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 45,
+     "n": 44,
      "missing": 0,
-     "ontime": 64.4,
-     "_rank": 50,
+     "ontime": 65.9,
+     "_rank": 51,
      "_prev": 50
     },
     {
@@ -1624,7 +1640,7 @@
      "n": 20,
      "missing": 0,
      "ontime": 60,
-     "_rank": 51,
+     "_rank": 52,
      "_prev": 51
     },
     {
@@ -1640,7 +1656,7 @@
      "n": 41,
      "missing": 0,
      "ontime": 73.2,
-     "_rank": 52,
+     "_rank": 53,
      "_prev": 52
     },
     {
@@ -1656,7 +1672,7 @@
      "n": 17,
      "missing": 0,
      "ontime": 58.8,
-     "_rank": 53,
+     "_rank": 54,
      "_prev": 53
     },
     {
@@ -1672,7 +1688,7 @@
      "n": 20,
      "missing": 0,
      "ontime": 35,
-     "_rank": 54,
+     "_rank": 55,
      "_prev": 54
     },
     {
@@ -1688,7 +1704,7 @@
      "n": 20,
      "missing": 0,
      "ontime": 75,
-     "_rank": 55,
+     "_rank": 56,
      "_prev": 55
     },
     {
@@ -1704,7 +1720,7 @@
      "n": 21,
      "missing": 0,
      "ontime": 71.4,
-     "_rank": 56,
+     "_rank": 57,
      "_prev": 56
     },
     {
@@ -1720,7 +1736,7 @@
      "n": 16,
      "missing": 0,
      "ontime": 43.8,
-     "_rank": 57,
+     "_rank": 58,
      "_prev": 57
     },
     {
@@ -1733,10 +1749,10 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 37,
+     "n": 36,
      "missing": 0,
-     "ontime": 43.2,
-     "_rank": 58,
+     "ontime": 41.7,
+     "_rank": 59,
      "_prev": 58
     },
     {
@@ -1752,7 +1768,7 @@
      "n": 15,
      "missing": 0,
      "ontime": 13.3,
-     "_rank": 59,
+     "_rank": 60,
      "_prev": 59
     },
     {
@@ -1765,10 +1781,10 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 29,
+     "n": 30,
      "missing": 0,
-     "ontime": 93.1,
-     "_rank": 60,
+     "ontime": 93.3,
+     "_rank": 61,
      "_prev": 60
     },
     {
@@ -1784,7 +1800,7 @@
      "n": 16,
      "missing": 0,
      "ontime": 75,
-     "_rank": 61,
+     "_rank": 62,
      "_prev": 61
     },
     {
@@ -1797,10 +1813,10 @@
       "ko": "기타 미국 연방 기관",
       "es": "Otras agencias federales de EE. UU."
      },
-     "n": 39,
+     "n": 38,
      "missing": 0,
-     "ontime": 66.7,
-     "_rank": 62,
+     "ontime": 68.4,
+     "_rank": 63,
      "_prev": 62
     },
     {
@@ -1816,7 +1832,7 @@
      "n": 18,
      "missing": 0,
      "ontime": 61.1,
-     "_rank": 63,
+     "_rank": 64,
      "_prev": 63
     },
     {
@@ -1832,7 +1848,7 @@
      "n": 44,
      "missing": 0,
      "ontime": 52.3,
-     "_rank": 64,
+     "_rank": 65,
      "_prev": 64
     },
     {
@@ -1845,10 +1861,10 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 32,
+     "n": 31,
      "missing": 0,
-     "ontime": 81.3,
-     "_rank": 65,
+     "ontime": 80.6,
+     "_rank": 66,
      "_prev": 65
     }
    ],
@@ -1868,11 +1884,11 @@
     "es": "Resultados enviados en un año (de menor a mayor)"
    },
    "desc": {
-    "ja": "主要な評価の完了から365日以内に結果を提出した試験の割合。全体では 46.7%。",
-    "en": "Share of trials whose results were submitted within 365 days of primary completion. Overall: 46.7%.",
-    "zh": "自主要完成起365天内提交结果的试验比例。整体为 46.7%。",
-    "ko": "주요 평가 완료 후 365일 이내에 결과를 제출한 시험 비율. 전체 46.7%.",
-    "es": "Proporción de ensayos con resultados enviados en 365 días. Total: 46.7%."
+    "ja": "主要な評価の完了から365日以内に結果を提出した試験の割合。全体では 46.9%。",
+    "en": "Share of trials whose results were submitted within 365 days of primary completion. Overall: 46.9%.",
+    "zh": "自主要完成起365天内提交结果的试验比例。整体为 46.9%。",
+    "ko": "주요 평가 완료 후 365일 이내에 결과를 제출한 시험 비율. 전체 46.9%.",
+    "es": "Proporción de ensayos con resultados enviados en 365 días. Total: 46.9%."
    },
    "columns": [
     {
@@ -1977,8 +1993,8 @@
       "ko": "기업",
       "es": "Industria"
      },
-     "n": 17,
-     "missing": 41.2,
+     "n": 18,
+     "missing": 44.4,
      "ontime": 0,
      "_rank": 3,
      "_prev": 3
@@ -2057,9 +2073,9 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 48,
-     "missing": 22.9,
-     "ontime": 14.6,
+     "n": 47,
+     "missing": 23.4,
+     "ontime": 14.9,
      "_rank": 8,
      "_prev": 8
     },
@@ -2091,7 +2107,7 @@
      },
      "country": "JP",
      "n": 27,
-     "missing": 7.4,
+     "missing": 3.7,
      "ontime": 18.5,
      "_rank": 10,
      "_prev": 10
@@ -2154,9 +2170,9 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 35,
-     "missing": 22.9,
-     "ontime": 25.7,
+     "n": 34,
+     "missing": 23.5,
+     "ontime": 26.5,
      "_rank": 14,
      "_prev": 14
     },
@@ -2177,6 +2193,22 @@
      "_prev": 15
     },
     {
+     "key": "Northwell Health",
+     "name": "Northwell Health",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 15,
+     "missing": 20,
+     "ontime": 26.7,
+     "_rank": 16,
+     "_prev": null
+    },
+    {
      "key": "University of Cincinnati",
      "name": "University of Cincinnati",
      "cls": {
@@ -2189,7 +2221,7 @@
      "n": 15,
      "missing": 33.3,
      "ontime": 26.7,
-     "_rank": 16,
+     "_rank": 17,
      "_prev": 16
     },
     {
@@ -2205,7 +2237,7 @@
      "n": 43,
      "missing": 34.9,
      "ontime": 27.9,
-     "_rank": 17,
+     "_rank": 18,
      "_prev": 17
     },
     {
@@ -2218,10 +2250,10 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 24,
+     "n": 23,
      "missing": 0,
-     "ontime": 29.2,
-     "_rank": 18,
+     "ontime": 30.4,
+     "_rank": 19,
      "_prev": 18
     },
     {
@@ -2237,7 +2269,7 @@
      "n": 29,
      "missing": 13.8,
      "ontime": 31,
-     "_rank": 19,
+     "_rank": 20,
      "_prev": 19
     },
     {
@@ -2250,15 +2282,15 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 68,
-     "missing": 5.9,
-     "ontime": 32.4,
-     "_rank": 20,
+     "n": 67,
+     "missing": 6,
+     "ontime": 32.8,
+     "_rank": 21,
      "_prev": 20
     },
     {
-     "key": "The Cleveland Clinic",
-     "name": "The Cleveland Clinic",
+     "key": "Masonic Cancer Center, University of Minnesota",
+     "name": "Masonic Cancer Center, University of Minnesota",
      "cls": {
       "ja": "大学・病院など",
       "en": "Universities, hospitals, etc.",
@@ -2266,11 +2298,11 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 26,
-     "missing": 3.8,
-     "ontime": 34.6,
-     "_rank": 21,
-     "_prev": 21
+     "n": 27,
+     "missing": 7.4,
+     "ontime": 33.3,
+     "_rank": 22,
+     "_prev": 23
     },
     {
      "key": "The University of Texas Health Science Center at San Antonio",
@@ -2285,12 +2317,12 @@
      "n": 20,
      "missing": 0,
      "ontime": 35,
-     "_rank": 22,
+     "_rank": 23,
      "_prev": 22
     },
     {
-     "key": "Masonic Cancer Center, University of Minnesota",
-     "name": "Masonic Cancer Center, University of Minnesota",
+     "key": "The Cleveland Clinic",
+     "name": "The Cleveland Clinic",
      "cls": {
       "ja": "大学・病院など",
       "en": "Universities, hospitals, etc.",
@@ -2298,11 +2330,11 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 28,
-     "missing": 7.1,
-     "ontime": 35.7,
-     "_rank": 23,
-     "_prev": 26
+     "n": 25,
+     "missing": 4,
+     "ontime": 36,
+     "_rank": 24,
+     "_prev": 21
     },
     {
      "key": "UCB Biopharma SRL",
@@ -2317,8 +2349,8 @@
      "n": 22,
      "missing": 4.5,
      "ontime": 36.4,
-     "_rank": 24,
-     "_prev": 23
+     "_rank": 25,
+     "_prev": 24
     },
     {
      "key": "University of California, Los Angeles",
@@ -2333,8 +2365,8 @@
      "n": 30,
      "missing": 16.7,
      "ontime": 36.7,
-     "_rank": 25,
-     "_prev": 24
+     "_rank": 26,
+     "_prev": 25
     },
     {
      "key": "University of Colorado, Denver",
@@ -2346,11 +2378,11 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 47,
-     "missing": 21.3,
-     "ontime": 38.3,
-     "_rank": 26,
-     "_prev": 25
+     "n": 48,
+     "missing": 20.8,
+     "ontime": 37.5,
+     "_rank": 27,
+     "_prev": 26
     },
     {
      "key": "City of Hope Medical Center",
@@ -2365,7 +2397,7 @@
      "n": 17,
      "missing": 5.9,
      "ontime": 41.2,
-     "_rank": 27,
+     "_rank": 28,
      "_prev": 27
     },
     {
@@ -2378,10 +2410,10 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 37,
+     "n": 36,
      "missing": 0,
-     "ontime": 43.2,
-     "_rank": 28,
+     "ontime": 41.7,
+     "_rank": 29,
      "_prev": 28
     },
     {
@@ -2397,8 +2429,24 @@
      "n": 16,
      "missing": 0,
      "ontime": 43.8,
-     "_rank": 29,
+     "_rank": 30,
      "_prev": 29
+    },
+    {
+     "key": "Novo Nordisk A/S",
+     "name": "Novo Nordisk A/S",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 60,
+     "missing": 13.3,
+     "ontime": 45,
+     "_rank": 31,
+     "_prev": 37
     },
     {
      "key": "Dana-Farber Cancer Institute",
@@ -2410,10 +2458,10 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 50,
+     "n": 51,
      "missing": 2,
-     "ontime": 44,
-     "_rank": 30,
+     "ontime": 45.1,
+     "_rank": 32,
      "_prev": 30
     },
     {
@@ -2429,7 +2477,7 @@
      "n": 51,
      "missing": 2,
      "ontime": 45.1,
-     "_rank": 31,
+     "_rank": 33,
      "_prev": 31
     },
     {
@@ -2445,7 +2493,7 @@
      "n": 42,
      "missing": 7.1,
      "ontime": 45.2,
-     "_rank": 32,
+     "_rank": 34,
      "_prev": 32
     },
     {
@@ -2461,7 +2509,7 @@
      "n": 17,
      "missing": 5.9,
      "ontime": 47.1,
-     "_rank": 33,
+     "_rank": 35,
      "_prev": 33
     },
     {
@@ -2477,7 +2525,7 @@
      "n": 56,
      "missing": 5.4,
      "ontime": 48.2,
-     "_rank": 34,
+     "_rank": 36,
      "_prev": 34
     },
     {
@@ -2490,10 +2538,10 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 60,
-     "missing": 1.7,
-     "ontime": 48.3,
-     "_rank": 35,
+     "n": 61,
+     "missing": 1.6,
+     "ontime": 49.2,
+     "_rank": 37,
      "_prev": 35
     },
     {
@@ -2507,26 +2555,10 @@
       "es": "Universidades, hospitales, etc."
      },
      "n": 107,
-     "missing": 5.6,
-     "ontime": 48.6,
-     "_rank": 36,
+     "missing": 4.7,
+     "ontime": 49.5,
+     "_rank": 38,
      "_prev": 36
-    },
-    {
-     "key": "Novo Nordisk A/S",
-     "name": "Novo Nordisk A/S",
-     "cls": {
-      "ja": "企業",
-      "en": "Industry",
-      "zh": "企业",
-      "ko": "기업",
-      "es": "Industria"
-     },
-     "n": 61,
-     "missing": 9.8,
-     "ontime": 49.2,
-     "_rank": 37,
-     "_prev": 37
     },
     {
      "key": "Wake Forest University Health Sciences",
@@ -2541,12 +2573,12 @@
      "n": 44,
      "missing": 0,
      "ontime": 52.3,
-     "_rank": 38,
+     "_rank": 39,
      "_prev": 38
     },
     {
-     "key": "Biogen",
-     "name": "Biogen",
+     "key": "Janssen Research & Development, LLC",
+     "name": "Janssen Research & Development, LLC",
      "cls": {
       "ja": "企業",
       "en": "Industry",
@@ -2554,11 +2586,11 @@
       "ko": "기업",
       "es": "Industria"
      },
-     "n": 17,
-     "missing": 0,
-     "ontime": 52.9,
-     "_rank": 39,
-     "_prev": 39
+     "n": 59,
+     "missing": 3.4,
+     "ontime": 52.5,
+     "_rank": 40,
+     "_prev": 42
     },
     {
      "key": "University of Michigan",
@@ -2573,7 +2605,7 @@
      "n": 34,
      "missing": 11.8,
      "ontime": 52.9,
-     "_rank": 40,
+     "_rank": 41,
      "_prev": 40
     },
     {
@@ -2589,24 +2621,8 @@
      "n": 15,
      "missing": 0,
      "ontime": 53.3,
-     "_rank": 41,
-     "_prev": 41
-    },
-    {
-     "key": "Janssen Research & Development, LLC",
-     "name": "Janssen Research & Development, LLC",
-     "cls": {
-      "ja": "企業",
-      "en": "Industry",
-      "zh": "企业",
-      "ko": "기업",
-      "es": "Industria"
-     },
-     "n": 58,
-     "missing": 3.4,
-     "ontime": 53.4,
      "_rank": 42,
-     "_prev": 42
+     "_prev": 41
     },
     {
      "key": "Columbia University",
@@ -2650,11 +2666,27 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 38,
-     "missing": 2.6,
-     "ontime": 55.3,
+     "n": 40,
+     "missing": 2.5,
+     "ontime": 55,
      "_rank": 45,
      "_prev": 45
+    },
+    {
+     "key": "Biogen",
+     "name": "Biogen",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 18,
+     "missing": 0,
+     "ontime": 55.6,
+     "_rank": 46,
+     "_prev": 39
     },
     {
      "key": "National Cancer Institute (NCI)",
@@ -2669,8 +2701,8 @@
      "n": 124,
      "missing": 2.4,
      "ontime": 55.6,
-     "_rank": 46,
-     "_prev": 47
+     "_rank": 47,
+     "_prev": 46
     },
     {
      "key": "University of California, San Francisco",
@@ -2685,8 +2717,8 @@
      "n": 52,
      "missing": 1.9,
      "ontime": 57.7,
-     "_rank": 47,
-     "_prev": 48
+     "_rank": 48,
+     "_prev": 47
     },
     {
      "key": "NYU Langone Health",
@@ -2701,8 +2733,8 @@
      "n": 57,
      "missing": 5.3,
      "ontime": 57.9,
-     "_rank": 48,
-     "_prev": 49
+     "_rank": 49,
+     "_prev": 48
     },
     {
      "key": "Vertex Pharmaceuticals Incorporated",
@@ -2717,8 +2749,8 @@
      "n": 24,
      "missing": 4.2,
      "ontime": 58.3,
-     "_rank": 49,
-     "_prev": 46
+     "_rank": 50,
+     "_prev": 49
     },
     {
      "key": "Amgen",
@@ -2733,7 +2765,7 @@
      "n": 53,
      "missing": 1.9,
      "ontime": 58.5,
-     "_rank": 50,
+     "_rank": 51,
      "_prev": 50
     },
     {
@@ -2749,7 +2781,7 @@
      "n": 17,
      "missing": 0,
      "ontime": 58.8,
-     "_rank": 51,
+     "_rank": 52,
      "_prev": 51
     },
     {
@@ -2765,7 +2797,7 @@
      "n": 25,
      "missing": 0,
      "ontime": 60,
-     "_rank": 52,
+     "_rank": 53,
      "_prev": 52
     },
     {
@@ -2781,7 +2813,7 @@
      "n": 20,
      "missing": 0,
      "ontime": 60,
-     "_rank": 53,
+     "_rank": 54,
      "_prev": 53
     },
     {
@@ -2797,7 +2829,7 @@
      "n": 36,
      "missing": 2.8,
      "ontime": 61.1,
-     "_rank": 54,
+     "_rank": 55,
      "_prev": 54
     },
     {
@@ -2813,24 +2845,8 @@
      "n": 18,
      "missing": 0,
      "ontime": 61.1,
-     "_rank": 55,
-     "_prev": 55
-    },
-    {
-     "key": "Regeneron Pharmaceuticals",
-     "name": "Regeneron Pharmaceuticals",
-     "cls": {
-      "ja": "企業",
-      "en": "Industry",
-      "zh": "企业",
-      "ko": "기업",
-      "es": "Industria"
-     },
-     "n": 36,
-     "missing": 0,
-     "ontime": 63.9,
      "_rank": 56,
-     "_prev": 56
+     "_prev": 55
     },
     {
      "key": "University of Wisconsin, Madison",
@@ -2842,27 +2858,11 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 42,
-     "missing": 7.1,
-     "ontime": 64.3,
+     "n": 41,
+     "missing": 7.3,
+     "ontime": 63.4,
      "_rank": 57,
-     "_prev": 58
-    },
-    {
-     "key": "Medical University of South Carolina",
-     "name": "Medical University of South Carolina",
-     "cls": {
-      "ja": "大学・病院など",
-      "en": "Universities, hospitals, etc.",
-      "zh": "大学、医院等",
-      "ko": "대학·병원 등",
-      "es": "Universidades, hospitales, etc."
-     },
-     "n": 45,
-     "missing": 0,
-     "ontime": 64.4,
-     "_rank": 58,
-     "_prev": 59
+     "_prev": 57
     },
     {
      "key": "University of Washington",
@@ -2877,8 +2877,8 @@
      "n": 45,
      "missing": 2.2,
      "ontime": 64.4,
-     "_rank": 59,
-     "_prev": 60
+     "_rank": 58,
+     "_prev": 59
     },
     {
      "key": "Genentech, Inc.",
@@ -2893,8 +2893,8 @@
      "n": 17,
      "missing": 17.6,
      "ontime": 64.7,
-     "_rank": 60,
-     "_prev": 61
+     "_rank": 59,
+     "_prev": 60
     },
     {
      "key": "Sanofi Pasteur, a Sanofi Company",
@@ -2909,8 +2909,40 @@
      "n": 17,
      "missing": 17.6,
      "ontime": 64.7,
+     "_rank": 60,
+     "_prev": 61
+    },
+    {
+     "key": "Regeneron Pharmaceuticals",
+     "name": "Regeneron Pharmaceuticals",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 35,
+     "missing": 0,
+     "ontime": 65.7,
      "_rank": 61,
-     "_prev": 63
+     "_prev": 56
+    },
+    {
+     "key": "Medical University of South Carolina",
+     "name": "Medical University of South Carolina",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 44,
+     "missing": 0,
+     "ontime": 65.9,
+     "_rank": 62,
+     "_prev": 58
     },
     {
      "key": "AbbVie",
@@ -2925,40 +2957,8 @@
      "n": 109,
      "missing": 1.8,
      "ontime": 66.1,
-     "_rank": 62,
-     "_prev": 62
-    },
-    {
-     "key": "VA Office of Research and Development",
-     "name": "VA Office of Research and Development",
-     "cls": {
-      "ja": "米国の連邦機関（NIH以外）",
-      "en": "Other US federal agencies",
-      "zh": "美国其他联邦机构",
-      "ko": "기타 미국 연방 기관",
-      "es": "Otras agencias federales de EE. UU."
-     },
-     "n": 39,
-     "missing": 0,
-     "ontime": 66.7,
      "_rank": 63,
-     "_prev": 64
-    },
-    {
-     "key": "University of Texas Southwestern Medical Center",
-     "name": "University of Texas Southwestern Medical Center",
-     "cls": {
-      "ja": "大学・病院など",
-      "en": "Universities, hospitals, etc.",
-      "zh": "大学、医院等",
-      "ko": "대학·병원 등",
-      "es": "Universidades, hospitales, etc."
-     },
-     "n": 52,
-     "missing": 11.5,
-     "ontime": 67.3,
-     "_rank": 64,
-     "_prev": 65
+     "_prev": 62
     },
     {
      "key": "National Institute of Allergy and Infectious Diseases (NIAID)",
@@ -2970,11 +2970,27 @@
       "ko": "미국 국립보건원(NIH)",
       "es": "Institutos Nacionales de Salud de EE. UU. (NIH)"
      },
-     "n": 84,
-     "missing": 3.6,
+     "n": 81,
+     "missing": 2.5,
      "ontime": 67.9,
+     "_rank": 64,
+     "_prev": 65
+    },
+    {
+     "key": "VA Office of Research and Development",
+     "name": "VA Office of Research and Development",
+     "cls": {
+      "ja": "米国の連邦機関（NIH以外）",
+      "en": "Other US federal agencies",
+      "zh": "美国其他联邦机构",
+      "ko": "기타 미국 연방 기관",
+      "es": "Otras agencias federales de EE. UU."
+     },
+     "n": 38,
+     "missing": 0,
+     "ontime": 68.4,
      "_rank": 65,
-     "_prev": 66
+     "_prev": 63
     },
     {
      "key": "Alexion Pharmaceuticals, Inc.",
@@ -2990,7 +3006,7 @@
      "missing": 0,
      "ontime": 68.8,
      "_rank": 66,
-     "_prev": 57
+     "_prev": 66
     },
     {
      "key": "Novartis Pharmaceuticals",
@@ -3041,6 +3057,22 @@
      "_prev": 69
     },
     {
+     "key": "University of Texas Southwestern Medical Center",
+     "name": "University of Texas Southwestern Medical Center",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 50,
+     "missing": 12,
+     "ontime": 70,
+     "_rank": 70,
+     "_prev": 64
+    },
+    {
      "key": "Bayer",
      "name": "Bayer",
      "cls": {
@@ -3053,7 +3085,7 @@
      "n": 42,
      "missing": 0,
      "ontime": 71.4,
-     "_rank": 70,
+     "_rank": 71,
      "_prev": 70
     },
     {
@@ -3069,8 +3101,8 @@
      "n": 35,
      "missing": 2.9,
      "ontime": 71.4,
-     "_rank": 71,
-     "_prev": 72
+     "_rank": 72,
+     "_prev": 71
     },
     {
      "key": "University of Chicago",
@@ -3085,8 +3117,8 @@
      "n": 21,
      "missing": 0,
      "ontime": 71.4,
-     "_rank": 72,
-     "_prev": 73
+     "_rank": 73,
+     "_prev": 72
     },
     {
      "key": "Hoffmann-La Roche",
@@ -3101,8 +3133,8 @@
      "n": 85,
      "missing": 2.4,
      "ontime": 71.8,
-     "_rank": 73,
-     "_prev": 74
+     "_rank": 74,
+     "_prev": 73
     },
     {
      "key": "Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins",
@@ -3117,8 +3149,8 @@
      "n": 41,
      "missing": 0,
      "ontime": 73.2,
-     "_rank": 74,
-     "_prev": 71
+     "_rank": 75,
+     "_prev": 74
     },
     {
      "key": "University of Miami",
@@ -3133,41 +3165,8 @@
      "n": 30,
      "missing": 6.7,
      "ontime": 73.3,
-     "_rank": 75,
-     "_prev": 75
-    },
-    {
-     "key": "Sanofi",
-     "name": "Sanofi",
-     "cls": {
-      "ja": "企業",
-      "en": "Industry",
-      "zh": "企业",
-      "ko": "기업",
-      "es": "Industria"
-     },
-     "n": 43,
-     "missing": 0,
-     "ontime": 74.4,
      "_rank": 76,
-     "_prev": 76
-    },
-    {
-     "key": "Astellas Pharma Global Development, Inc.",
-     "name": "Astellas Pharma Global Development, Inc.",
-     "cls": {
-      "ja": "企業",
-      "en": "Industry",
-      "zh": "企业",
-      "ko": "기업",
-      "es": "Industria"
-     },
-     "country": "JP",
-     "n": 16,
-     "missing": 0,
-     "ontime": 75,
-     "_rank": 77,
-     "_prev": 77
+     "_prev": 75
     },
     {
      "key": "H. Lee Moffitt Cancer Center and Research Institute",
@@ -3182,8 +3181,24 @@
      "n": 24,
      "missing": 0,
      "ontime": 75,
-     "_rank": 78,
+     "_rank": 77,
      "_prev": 78
+    },
+    {
+     "key": "Sanofi",
+     "name": "Sanofi",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 44,
+     "missing": 0,
+     "ontime": 75,
+     "_rank": 78,
+     "_prev": 76
     },
     {
      "key": "UNC Lineberger Comprehensive Cancer Center",
@@ -3227,11 +3242,28 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 73,
+     "n": 74,
      "missing": 2.7,
-     "ontime": 75.3,
+     "ontime": 75.7,
      "_rank": 81,
      "_prev": 81
+    },
+    {
+     "key": "Astellas Pharma Global Development, Inc.",
+     "name": "Astellas Pharma Global Development, Inc.",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "country": "JP",
+     "n": 17,
+     "missing": 0,
+     "ontime": 76.5,
+     "_rank": 82,
+     "_prev": 77
     },
     {
      "key": "Boehringer Ingelheim",
@@ -3243,10 +3275,10 @@
       "ko": "기업",
       "es": "Industria"
      },
-     "n": 52,
+     "n": 53,
      "missing": 1.9,
-     "ontime": 78.8,
-     "_rank": 82,
+     "ontime": 79.2,
+     "_rank": 83,
      "_prev": 82
     },
     {
@@ -3262,8 +3294,24 @@
      "n": 67,
      "missing": 0,
      "ontime": 80.6,
-     "_rank": 83,
+     "_rank": 84,
      "_prev": 83
+    },
+    {
+     "key": "Weill Medical College of Cornell University",
+     "name": "Weill Medical College of Cornell University",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 31,
+     "missing": 0,
+     "ontime": 80.6,
+     "_rank": 85,
+     "_prev": 86
     },
     {
      "key": "ModernaTX, Inc.",
@@ -3278,40 +3326,8 @@
      "n": 21,
      "missing": 4.8,
      "ontime": 81,
-     "_rank": 84,
-     "_prev": 85
-    },
-    {
-     "key": "M.D. Anderson Cancer Center",
-     "name": "M.D. Anderson Cancer Center",
-     "cls": {
-      "ja": "大学・病院など",
-      "en": "Universities, hospitals, etc.",
-      "zh": "大学、医院等",
-      "ko": "대학·병원 등",
-      "es": "Universidades, hospitales, etc."
-     },
-     "n": 164,
-     "missing": 4.9,
-     "ontime": 81.1,
-     "_rank": 85,
-     "_prev": 84
-    },
-    {
-     "key": "Weill Medical College of Cornell University",
-     "name": "Weill Medical College of Cornell University",
-     "cls": {
-      "ja": "大学・病院など",
-      "en": "Universities, hospitals, etc.",
-      "zh": "大学、医院等",
-      "ko": "대학·병원 등",
-      "es": "Universidades, hospitales, etc."
-     },
-     "n": 32,
-     "missing": 0,
-     "ontime": 81.3,
      "_rank": 86,
-     "_prev": 86
+     "_prev": 84
     },
     {
      "key": "Gilead Sciences",
@@ -3330,6 +3346,22 @@
      "_prev": 87
     },
     {
+     "key": "M.D. Anderson Cancer Center",
+     "name": "M.D. Anderson Cancer Center",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 165,
+     "missing": 4.8,
+     "ontime": 81.8,
+     "_rank": 88,
+     "_prev": 85
+    },
+    {
      "key": "Eisai Inc.",
      "name": "Eisai Inc.",
      "cls": {
@@ -3343,24 +3375,8 @@
      "n": 18,
      "missing": 0,
      "ontime": 83.3,
-     "_rank": 88,
-     "_prev": 89
-    },
-    {
-     "key": "Celgene",
-     "name": "Celgene",
-     "cls": {
-      "ja": "企業",
-      "en": "Industry",
-      "zh": "企业",
-      "ko": "기업",
-      "es": "Industria"
-     },
-     "n": 25,
-     "missing": 0,
-     "ontime": 84,
      "_rank": 89,
-     "_prev": 90
+     "_prev": 88
     },
     {
      "key": "Johns Hopkins University",
@@ -3372,11 +3388,27 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 51,
-     "missing": 3.9,
-     "ontime": 84.3,
+     "n": 50,
+     "missing": 4,
+     "ontime": 84,
      "_rank": 90,
-     "_prev": 91
+     "_prev": 90
+    },
+    {
+     "key": "Celgene",
+     "name": "Celgene",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 26,
+     "missing": 0,
+     "ontime": 84.6,
+     "_rank": 91,
+     "_prev": 89
     },
     {
      "key": "Incyte Corporation",
@@ -3391,8 +3423,8 @@
      "n": 39,
      "missing": 0,
      "ontime": 84.6,
-     "_rank": 91,
-     "_prev": 88
+     "_rank": 92,
+     "_prev": 91
     },
     {
      "key": "AstraZeneca",
@@ -3407,22 +3439,6 @@
      "n": 82,
      "missing": 1.2,
      "ontime": 86.6,
-     "_rank": 92,
-     "_prev": 93
-    },
-    {
-     "key": "Bristol-Myers Squibb",
-     "name": "Bristol-Myers Squibb",
-     "cls": {
-      "ja": "企業",
-      "en": "Industry",
-      "zh": "企业",
-      "ko": "기업",
-      "es": "Industria"
-     },
-     "n": 92,
-     "missing": 1.1,
-     "ontime": 87,
      "_rank": 93,
      "_prev": 92
     },
@@ -3443,6 +3459,22 @@
      "_prev": 94
     },
     {
+     "key": "Bristol-Myers Squibb",
+     "name": "Bristol-Myers Squibb",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 91,
+     "missing": 1.1,
+     "ontime": 87.9,
+     "_rank": 95,
+     "_prev": 93
+    },
+    {
      "key": "Duke University",
      "name": "Duke University",
      "cls": {
@@ -3455,7 +3487,7 @@
      "n": 52,
      "missing": 1.9,
      "ontime": 88.5,
-     "_rank": 95,
+     "_rank": 96,
      "_prev": 95
     },
     {
@@ -3472,7 +3504,7 @@
      "n": 36,
      "missing": 2.8,
      "ontime": 91.7,
-     "_rank": 96,
+     "_rank": 97,
      "_prev": 96
     },
     {
@@ -3485,25 +3517,9 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 109,
+     "n": 110,
      "missing": 5.5,
      "ontime": 92.7,
-     "_rank": 97,
-     "_prev": 98
-    },
-    {
-     "key": "Pfizer",
-     "name": "Pfizer",
-     "cls": {
-      "ja": "企業",
-      "en": "Industry",
-      "zh": "企业",
-      "ko": "기업",
-      "es": "Industria"
-     },
-     "n": 101,
-     "missing": 0,
-     "ontime": 93.1,
      "_rank": 98,
      "_prev": 97
     },
@@ -3517,15 +3533,15 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 29,
+     "n": 30,
      "missing": 0,
-     "ontime": 93.1,
+     "ontime": 93.3,
      "_rank": 99,
      "_prev": 99
     },
     {
-     "key": "Shire",
-     "name": "Shire",
+     "key": "Pfizer",
+     "name": "Pfizer",
      "cls": {
       "ja": "企業",
       "en": "Industry",
@@ -3533,11 +3549,11 @@
       "ko": "기업",
       "es": "Industria"
      },
-     "n": 16,
+     "n": 98,
      "missing": 0,
-     "ontime": 93.8,
+     "ontime": 93.9,
      "_rank": 100,
-     "_prev": 100
+     "_prev": 98
     },
     {
      "key": "Fred Hutchinson Cancer Center",
@@ -3570,6 +3586,22 @@
      "ontime": 95.1,
      "_rank": 102,
      "_prev": 102
+    },
+    {
+     "key": "Shire",
+     "name": "Shire",
+     "cls": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 15,
+     "missing": 0,
+     "ontime": 100,
+     "_rank": 103,
+     "_prev": 100
     }
    ],
    "sort": {
@@ -3655,9 +3687,9 @@
       "ko": "기타 미국 연방 기관",
       "es": "Otras agencias federales de EE. UU."
      },
-     "n": 77,
-     "missing": 23.4,
-     "ontime": 41.6,
+     "n": 76,
+     "missing": 23.7,
+     "ontime": 42.1,
      "_rank": 1,
      "_prev": 1
     },
@@ -3685,9 +3717,9 @@
       "ko": "기업",
       "es": "Industria"
      },
-     "n": 4153,
-     "missing": 15.1,
-     "ontime": 46.5,
+     "n": 4148,
+     "missing": 15,
+     "ontime": 46.6,
      "_rank": 3,
      "_prev": 3
     },
@@ -3700,9 +3732,9 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 3834,
-     "missing": 14.2,
-     "ontime": 46.2,
+     "n": 3832,
+     "missing": 14.1,
+     "ontime": 46.4,
      "_rank": 4,
      "_prev": 4
     },
@@ -3715,8 +3747,8 @@
       "ko": "미국 국립보건원(NIH)",
       "es": "Institutos Nacionales de Salud de EE. UU. (NIH)"
      },
-     "n": 249,
-     "missing": 2.8,
+     "n": 246,
+     "missing": 2.4,
      "ontime": 61,
      "_rank": 5,
      "_prev": 5
@@ -3804,9 +3836,9 @@
       "ko": "1~4건",
       "es": "1–4 ensayos"
      },
-     "n": 2838,
-     "missing": 28.8,
-     "ontime": 27.7,
+     "n": 2837,
+     "missing": 28.6,
+     "ontime": 27.8,
      "_rank": 1,
      "_prev": 1
     },
@@ -3819,9 +3851,9 @@
       "ko": "5~14건",
       "es": "5–14 ensayos"
      },
-     "n": 1311,
-     "missing": 15.5,
-     "ontime": 37.5,
+     "n": 1294,
+     "missing": 15.2,
+     "ontime": 37.9,
      "_rank": 2,
      "_prev": 2
     },
@@ -3834,8 +3866,8 @@
       "ko": "15~49건",
       "es": "15–49 ensayos"
      },
-     "n": 1976,
-     "missing": 6.6,
+     "n": 1988,
+     "missing": 6.7,
      "ontime": 53,
      "_rank": 3,
      "_prev": 3
@@ -3849,9 +3881,9 @@
       "ko": "50건 이상",
       "es": "50+ ensayos"
      },
-     "n": 2285,
+     "n": 2280,
      "missing": 3.1,
-     "ontime": 70.2,
+     "ontime": 70.3,
      "_rank": 4,
      "_prev": 4
     }
@@ -3930,21 +3962,12 @@
    "minRows": 4,
    "rows": [
     {
-     "key": "2019",
-     "year": "2019",
-     "n": 105,
-     "missing": 11.4,
-     "ontime": 37.1,
-     "_rank": 1,
-     "_prev": 1
-    },
-    {
      "key": "2020",
      "year": "2020",
      "n": 1722,
-     "missing": 10,
+     "missing": 9.9,
      "ontime": 43.6,
-     "_rank": 2,
+     "_rank": 1,
      "_prev": 2
     },
     {
@@ -3953,7 +3976,7 @@
      "n": 1632,
      "missing": 11.1,
      "ontime": 45.7,
-     "_rank": 3,
+     "_rank": 2,
      "_prev": 3
     },
     {
@@ -3962,25 +3985,25 @@
      "n": 1726,
      "missing": 12.6,
      "ontime": 46.2,
-     "_rank": 4,
+     "_rank": 3,
      "_prev": 4
     },
     {
      "key": "2023",
      "year": "2023",
-     "n": 1727,
-     "missing": 16.4,
+     "n": 1729,
+     "missing": 16.2,
      "ontime": 45.9,
-     "_rank": 5,
+     "_rank": 4,
      "_prev": 5
     },
     {
      "key": "2024",
      "year": "2024",
-     "n": 1498,
-     "missing": 23.6,
-     "ontime": 53.6,
-     "_rank": 6,
+     "n": 1529,
+     "missing": 23.2,
+     "ontime": 53.9,
+     "_rank": 5,
      "_prev": 6
     }
    ],

@@ -1,0 +1,2520 @@
+{
+ "collectedAt": "2026-12-14T05:26:24.232Z",
+ "builtAt": "2026-12-16T16:55:33.916Z",
+ "period": {
+  "ja": "主要な評価の完了日 2019-12-14〜2024-12-14",
+  "en": "Primary completion 2019-12-14 to 2024-12-14",
+  "zh": "主要完成日期 2019-12-14至2024-12-14",
+  "ko": "주요 평가 완료일 2019-12-14~2024-12-14",
+  "es": "Finalización primaria del 2019-12-14 al 2024-12-14"
+ },
+ "stats": {
+  "trials": 18742,
+  "total": 18742,
+  "allNone": 34,
+  "allReg": 47,
+  "allPap": 41.9,
+  "multiNone": 11,
+  "countries": 41,
+  "sponsors": 130,
+  "unmapped": 4
+ },
+ "headlines": {
+  "ja": [
+   "ClinicalTrials.gov で完了した臨床試験 18,742 件のうち 34% は、登録簿にも結びついた論文にも結果が見当たらない。",
+   "国内だけで行われた試験で見ると、最も高いインドネシアは82.4%、アメリカ合衆国は13.2%。",
+   "日本国内だけの試験は260件で、結果が見当たらないのは26.9%（41か国中、高い方から39番目）。",
+   "企業の試験は25.9%、大学・病院などの試験は39.4%。登録簿に結果を載せた割合は企業62.6%に対し大学・病院など36%。"
+  ],
+  "en": [
+   "Of 18,742 completed trials on ClinicalTrials.gov, 34% have no results on the registry or in any linked paper.",
+   "For single-country trials, the highest is Indonesia at 82.4%; the United States is at 13.2%.",
+   "Japan: 260 single-country trials, 26.9% with no results anywhere (39 of 41, highest first).",
+   "Industry trials: 25.9% with no results anywhere; universities and hospitals: 39.4%. Results on the registry: 62.6% vs 36%."
+  ],
+  "zh": [
+   "ClinicalTrials.gov 上已完成的 18,742 项临床试验中，34% 在登记库和关联论文中都找不到结果。",
+   "仅在一国进行的试验中，最高的印度尼西亚为82.4%，美国为13.2%。",
+   "日本：仅在国内进行的试验260项，找不到结果的占26.9%（41国中由高到低第39）。",
+   "企业试验找不到结果的占25.9%，大学和医院等占39.4%。在登记库公布结果的比例为企业62.6%、大学和医院等36%。"
+  ],
+  "ko": [
+   "ClinicalTrials.gov에서 완료된 임상시험 18,742건 중 34%는 등록부에도 연결된 논문에도 결과가 없다.",
+   "한 나라에서만 한 시험 기준으로 가장 높은 곳은 인도네시아(82.4%), 미국은 13.2%.",
+   "일본: 국내만의 시험 260건, 결과 없음 26.9%(41개국 중 높은 쪽에서 39번째).",
+   "기업 시험 25.9%, 대학·병원 등 39.4%. 등록부 결과 게시 비율은 기업 62.6% 대 대학·병원 등 36%."
+  ],
+  "es": [
+   "De 18,742 ensayos completados en ClinicalTrials.gov, el 34% no tiene resultados ni en el registro ni en artículos vinculados.",
+   "En ensayos de un solo país, el más alto es Indonesia con 82.4%; Estados Unidos, 13.2%.",
+   "Japón: 260 ensayos nacionales, 26.9% sin resultados (puesto 39 de 41, de mayor a menor).",
+   "Ensayos de la industria: 25.9% sin resultados; universidades y hospitales: 39.4%. Con resultados en el registro: 62.6% frente a 36%."
+  ]
+ },
+ "views": [
+  {
+   "id": "countries",
+   "title": {
+    "ja": "国別：結果がどこにも見当たらない割合",
+    "en": "By country: share with no results anywhere",
+    "zh": "按国家：哪里都找不到结果的比例",
+    "ko": "나라별: 결과가 어디에도 없는 비율",
+    "es": "Por país: proporción sin resultados en ningún sitio"
+   },
+   "desc": {
+    "ja": "実施施設がすべて1か国にある試験（30件以上）。全体では 34%、多国籍の試験では 11%。米国以外は ClinicalTrials.gov への結果登録の義務がない場合が多く、自国の登録簿だけに結果を載せていることもある。",
+    "en": "Trials with all sites in one country (30+ trials). Overall: 34%; multinational trials: 11%. Outside the US there is often no duty to post results on ClinicalTrials.gov, and results may be on a national registry only.",
+    "zh": "所有试验点都在同一国家的试验（30项以上）。整体为 34%，多国试验为 11%。美国以外多无在 ClinicalTrials.gov 公布结果的义务，结果可能只在本国登记库。",
+    "ko": "시험 기관이 모두 한 나라에 있는 시험(30건 이상). 전체 34%, 다국적 시험 11%. 미국 밖은 ClinicalTrials.gov 결과 등록 의무가 없는 경우가 많고 자국 등록부에만 올렸을 수도 있습니다.",
+    "es": "Ensayos con todos los centros en un país (30+ ensayos). Total: 34%; multinacionales: 11%. Fuera de EE. UU. a menudo no hay obligación de publicar en ClinicalTrials.gov y los resultados pueden estar solo en un registro nacional."
+   },
+   "columns": [
+    {
+     "key": "country",
+     "type": "country",
+     "label": {
+      "ja": "国",
+      "en": "Country",
+      "zh": "国家",
+      "ko": "나라",
+      "es": "País"
+     }
+    },
+    {
+     "key": "none",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "どこにも結果なし",
+      "en": "No results anywhere",
+      "zh": "无任何结果",
+      "ko": "결과 없음",
+      "es": "Sin resultados"
+     }
+    },
+    {
+     "key": "n",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "試験数",
+      "en": "Trials",
+      "zh": "试验数",
+      "ko": "시험 수",
+      "es": "Ensayos"
+     }
+    },
+    {
+     "key": "reg",
+     "type": "pct",
+     "label": {
+      "ja": "登録簿に結果あり",
+      "en": "Results on registry",
+      "zh": "登记库有结果",
+      "ko": "등록부에 결과 있음",
+      "es": "Resultados en el registro"
+     }
+    },
+    {
+     "key": "pap",
+     "type": "pct",
+     "label": {
+      "ja": "論文あり",
+      "en": "Paper linked",
+      "zh": "有关联论文",
+      "ko": "논문 있음",
+      "es": "Artículo vinculado"
+     }
+    }
+   ],
+   "rows": [
+    {
+     "key": "ID",
+     "country": "ID",
+     "n": 131,
+     "none": 82.4,
+     "reg": 6.1,
+     "pap": 13,
+     "_rank": 1,
+     "_prev": null
+    },
+    {
+     "key": "PK",
+     "country": "PK",
+     "n": 184,
+     "none": 79.3,
+     "reg": 2.7,
+     "pap": 18.5,
+     "_rank": 2,
+     "_prev": null
+    },
+    {
+     "key": "EG",
+     "country": "EG",
+     "n": 884,
+     "none": 77.6,
+     "reg": 0.9,
+     "pap": 21.8,
+     "_rank": 3,
+     "_prev": null
+    },
+    {
+     "key": "HK",
+     "country": "HK",
+     "n": 60,
+     "none": 75,
+     "reg": 3.3,
+     "pap": 23.3,
+     "_rank": 4,
+     "_prev": null
+    },
+    {
+     "key": "IQ",
+     "country": "IQ",
+     "n": 32,
+     "none": 75,
+     "reg": 9.4,
+     "pap": 15.6,
+     "_rank": 5,
+     "_prev": null
+    },
+    {
+     "key": "TR",
+     "country": "TR",
+     "n": 165,
+     "none": 72.7,
+     "reg": 2.4,
+     "pap": 26.1,
+     "_rank": 6,
+     "_prev": null
+    },
+    {
+     "key": "IL",
+     "country": "IL",
+     "n": 66,
+     "none": 68.2,
+     "reg": 4.5,
+     "pap": 28.8,
+     "_rank": 7,
+     "_prev": null
+    },
+    {
+     "key": "GR",
+     "country": "GR",
+     "n": 41,
+     "none": 65.9,
+     "reg": 7.3,
+     "pap": 31.7,
+     "_rank": 8,
+     "_prev": null
+    },
+    {
+     "key": "SU",
+     "country": "SU",
+     "n": 167,
+     "none": 65.9,
+     "reg": 18.6,
+     "pap": 19.2,
+     "_rank": 9,
+     "_prev": null
+    },
+    {
+     "key": "SA",
+     "country": "SA",
+     "n": 38,
+     "none": 65.8,
+     "reg": 5.3,
+     "pap": 31.6,
+     "_rank": 10,
+     "_prev": null
+    },
+    {
+     "key": "SG",
+     "country": "SG",
+     "n": 32,
+     "none": 65.6,
+     "reg": 6.3,
+     "pap": 31.3,
+     "_rank": 11,
+     "_prev": null
+    },
+    {
+     "key": "BD",
+     "country": "BD",
+     "n": 46,
+     "none": 65.2,
+     "reg": 10.9,
+     "pap": 28.3,
+     "_rank": 12,
+     "_prev": null
+    },
+    {
+     "key": "MY",
+     "country": "MY",
+     "n": 41,
+     "none": 63.4,
+     "reg": 2.4,
+     "pap": 34.1,
+     "_rank": 13,
+     "_prev": null
+    },
+    {
+     "key": "TH",
+     "country": "TH",
+     "n": 93,
+     "none": 63.4,
+     "reg": 5.4,
+     "pap": 33.3,
+     "_rank": 14,
+     "_prev": null
+    },
+    {
+     "key": "KR",
+     "country": "KR",
+     "n": 484,
+     "none": 63,
+     "reg": 5.8,
+     "pap": 34.9,
+     "_rank": 15,
+     "_prev": null
+    },
+    {
+     "key": "TW",
+     "country": "TW",
+     "n": 139,
+     "none": 61.2,
+     "reg": 8.6,
+     "pap": 33.8,
+     "_rank": 16,
+     "_prev": null
+    },
+    {
+     "key": "IT",
+     "country": "IT",
+     "n": 246,
+     "none": 58.1,
+     "reg": 5.7,
+     "pap": 39.8,
+     "_rank": 17,
+     "_prev": null
+    },
+    {
+     "key": "MX",
+     "country": "MX",
+     "n": 111,
+     "none": 57.7,
+     "reg": 18.9,
+     "pap": 31.5,
+     "_rank": 18,
+     "_prev": null
+    },
+    {
+     "key": "CA",
+     "country": "CA",
+     "n": 423,
+     "none": 56.5,
+     "reg": 14.2,
+     "pap": 37.6,
+     "_rank": 19,
+     "_prev": null
+    },
+    {
+     "key": "NL",
+     "country": "NL",
+     "n": 151,
+     "none": 56.3,
+     "reg": 7.3,
+     "pap": 39.7,
+     "_rank": 20,
+     "_prev": null
+    },
+    {
+     "key": "ES",
+     "country": "ES",
+     "n": 284,
+     "none": 55.3,
+     "reg": 12,
+     "pap": 37,
+     "_rank": 21,
+     "_prev": null
+    },
+    {
+     "key": "CN",
+     "country": "CN",
+     "n": 1939,
+     "none": 55,
+     "reg": 9.9,
+     "pap": 39.5,
+     "_rank": 22,
+     "_prev": null
+    },
+    {
+     "key": "BR",
+     "country": "BR",
+     "n": 199,
+     "none": 54.8,
+     "reg": 7,
+     "pap": 42.2,
+     "_rank": 23,
+     "_prev": null
+    },
+    {
+     "key": "PL",
+     "country": "PL",
+     "n": 68,
+     "none": 54.4,
+     "reg": 11.8,
+     "pap": 41.2,
+     "_rank": 24,
+     "_prev": null
+    },
+    {
+     "key": "AU",
+     "country": "AU",
+     "n": 120,
+     "none": 54.2,
+     "reg": 15,
+     "pap": 36.7,
+     "_rank": 25,
+     "_prev": null
+    },
+    {
+     "key": "BE",
+     "country": "BE",
+     "n": 118,
+     "none": 50.8,
+     "reg": 13.6,
+     "pap": 44.1,
+     "_rank": 26,
+     "_prev": null
+    },
+    {
+     "key": "SE",
+     "country": "SE",
+     "n": 93,
+     "none": 50.5,
+     "reg": 12.9,
+     "pap": 43,
+     "_rank": 27,
+     "_prev": null
+    },
+    {
+     "key": "AR",
+     "country": "AR",
+     "n": 32,
+     "none": 50,
+     "reg": 9.4,
+     "pap": 43.8,
+     "_rank": 28,
+     "_prev": null
+    },
+    {
+     "key": "DE",
+     "country": "DE",
+     "n": 274,
+     "none": 50,
+     "reg": 11.3,
+     "pap": 44.5,
+     "_rank": 29,
+     "_prev": null
+    },
+    {
+     "key": "IR",
+     "country": "IR",
+     "n": 62,
+     "none": 50,
+     "reg": 4.8,
+     "pap": 48.4,
+     "_rank": 30,
+     "_prev": null
+    },
+    {
+     "key": "NO",
+     "country": "NO",
+     "n": 62,
+     "none": 50,
+     "reg": 8.1,
+     "pap": 50,
+     "_rank": 31,
+     "_prev": null
+    },
+    {
+     "key": "FX",
+     "country": "FX",
+     "n": 553,
+     "none": 49.5,
+     "reg": 5.2,
+     "pap": 48.5,
+     "_rank": 32,
+     "_prev": null
+    },
+    {
+     "key": "VN",
+     "country": "VN",
+     "n": 44,
+     "none": 47.7,
+     "reg": 11.4,
+     "pap": 50,
+     "_rank": 33,
+     "_prev": null
+    },
+    {
+     "key": "IN",
+     "country": "IN",
+     "n": 160,
+     "none": 46.9,
+     "reg": 30,
+     "pap": 30.6,
+     "_rank": 34,
+     "_prev": null
+    },
+    {
+     "key": "AT",
+     "country": "AT",
+     "n": 54,
+     "none": 42.6,
+     "reg": 13,
+     "pap": 48.1,
+     "_rank": 35,
+     "_prev": null
+    },
+    {
+     "key": "CH",
+     "country": "CH",
+     "n": 107,
+     "none": 40.2,
+     "reg": 6.5,
+     "pap": 57.9,
+     "_rank": 36,
+     "_prev": null
+    },
+    {
+     "key": "DK",
+     "country": "DK",
+     "n": 201,
+     "none": 37.8,
+     "reg": 9,
+     "pap": 59.2,
+     "_rank": 37,
+     "_prev": null
+    },
+    {
+     "key": "UK",
+     "country": "UK",
+     "n": 267,
+     "none": 35.6,
+     "reg": 36,
+     "pap": 46.4,
+     "_rank": 38,
+     "_prev": null
+    },
+    {
+     "key": "JP",
+     "country": "JP",
+     "n": 260,
+     "none": 26.9,
+     "reg": 52.7,
+     "pap": 48.5,
+     "_rank": 39,
+     "_prev": null
+    },
+    {
+     "key": "ZA",
+     "country": "ZA",
+     "n": 53,
+     "none": 20.8,
+     "reg": 45.3,
+     "pap": 62.3,
+     "_rank": 40,
+     "_prev": null
+    },
+    {
+     "key": "US",
+     "country": "US",
+     "n": 5637,
+     "none": 13.2,
+     "reg": 83.2,
+     "pap": 35.1,
+     "_rank": 41,
+     "_prev": null
+    }
+   ],
+   "sort": {
+    "key": "none",
+    "dir": -1
+   },
+   "highlight": "JP",
+   "hasPrev": false
+  },
+  {
+   "id": "industry",
+   "title": {
+    "ja": "企業：結果がどこにも見当たらない割合",
+    "en": "Companies: share with no results anywhere",
+    "zh": "企业：哪里都找不到结果的比例",
+    "ko": "기업: 결과가 어디에도 없는 비율",
+    "es": "Empresas: proporción sin resultados en ningún sitio"
+   },
+   "desc": {
+    "ja": "試験20件以上の企業。",
+    "en": "Companies with 20+ trials.",
+    "zh": "20项以上试验的企业。",
+    "ko": "시험 20건 이상 기업.",
+    "es": "Empresas con 20+ ensayos."
+   },
+   "columns": [
+    {
+     "key": "name",
+     "type": "text",
+     "label": {
+      "ja": "実施者（lead sponsor）",
+      "en": "Lead sponsor",
+      "zh": "申办方",
+      "ko": "책임 기관",
+      "es": "Patrocinador"
+     }
+    },
+    {
+     "key": "none",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "どこにも結果なし",
+      "en": "No results anywhere",
+      "zh": "无任何结果",
+      "ko": "결과 없음",
+      "es": "Sin resultados"
+     }
+    },
+    {
+     "key": "n",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "試験数",
+      "en": "Trials",
+      "zh": "试验数",
+      "ko": "시험 수",
+      "es": "Ensayos"
+     }
+    },
+    {
+     "key": "reg",
+     "type": "pct",
+     "label": {
+      "ja": "登録簿に結果あり",
+      "en": "Results on registry",
+      "zh": "登记库有结果",
+      "ko": "등록부에 결과 있음",
+      "es": "Resultados en el registro"
+     }
+    },
+    {
+     "key": "pap",
+     "type": "pct",
+     "label": {
+      "ja": "論文あり",
+      "en": "Paper linked",
+      "zh": "有关联论文",
+      "ko": "논문 있음",
+      "es": "Artículo vinculado"
+     }
+    }
+   ],
+   "rows": [
+    {
+     "key": "Colgate Palmolive",
+     "name": "Colgate Palmolive",
+     "n": 29,
+     "none": 82.8,
+     "reg": 3.4,
+     "pap": 13.8,
+     "_rank": 1,
+     "_prev": null
+    },
+    {
+     "key": "Akeso",
+     "name": "Akeso",
+     "n": 37,
+     "none": 67.6,
+     "reg": 0,
+     "pap": 32.4,
+     "_rank": 2,
+     "_prev": null
+    },
+    {
+     "key": "Jiangsu HengRui Medicine Co., Ltd.",
+     "name": "Jiangsu HengRui Medicine Co., Ltd.",
+     "n": 61,
+     "none": 44.3,
+     "reg": 14.8,
+     "pap": 54.1,
+     "_rank": 3,
+     "_prev": null
+    },
+    {
+     "key": "Haisco Pharmaceutical Group Co., Ltd.",
+     "name": "Haisco Pharmaceutical Group Co., Ltd.",
+     "n": 22,
+     "none": 40.9,
+     "reg": 0,
+     "pap": 59.1,
+     "_rank": 4,
+     "_prev": null
+    },
+    {
+     "key": "Innovent Biologics (Suzhou) Co. Ltd.",
+     "name": "Innovent Biologics (Suzhou) Co. Ltd.",
+     "n": 31,
+     "none": 35.5,
+     "reg": 9.7,
+     "pap": 61.3,
+     "_rank": 5,
+     "_prev": null
+    },
+    {
+     "key": "Allergan",
+     "name": "Allergan",
+     "n": 39,
+     "none": 20.5,
+     "reg": 79.5,
+     "pap": 25.6,
+     "_rank": 6,
+     "_prev": null
+    },
+    {
+     "key": "Sanofi Pasteur, a Sanofi Company",
+     "name": "Sanofi Pasteur, a Sanofi Company",
+     "n": 40,
+     "none": 15,
+     "reg": 80,
+     "pap": 60,
+     "_rank": 7,
+     "_prev": null
+    },
+    {
+     "key": "Sanofi",
+     "name": "Sanofi",
+     "n": 74,
+     "none": 10.8,
+     "reg": 73,
+     "pap": 59.5,
+     "_rank": 8,
+     "_prev": null
+    },
+    {
+     "key": "AbbVie",
+     "name": "AbbVie",
+     "n": 128,
+     "none": 8.6,
+     "reg": 89.1,
+     "pap": 55.5,
+     "_rank": 9,
+     "_prev": null
+    },
+    {
+     "key": "Bayer",
+     "name": "Bayer",
+     "n": 62,
+     "none": 8.1,
+     "reg": 82.3,
+     "pap": 54.8,
+     "_rank": 10,
+     "_prev": null
+    },
+    {
+     "key": "Galderma R&D",
+     "name": "Galderma R&D",
+     "n": 29,
+     "none": 6.9,
+     "reg": 93.1,
+     "pap": 31,
+     "_rank": 11,
+     "_prev": null
+    },
+    {
+     "key": "Hoffmann-La Roche",
+     "name": "Hoffmann-La Roche",
+     "n": 123,
+     "none": 6.5,
+     "reg": 89.4,
+     "pap": 70.7,
+     "_rank": 12,
+     "_prev": null
+    },
+    {
+     "key": "LEO Pharma",
+     "name": "LEO Pharma",
+     "n": 20,
+     "none": 5,
+     "reg": 95,
+     "pap": 60,
+     "_rank": 13,
+     "_prev": null
+    },
+    {
+     "key": "BeiGene",
+     "name": "BeiGene",
+     "n": 41,
+     "none": 4.9,
+     "reg": 95.1,
+     "pap": 61,
+     "_rank": 14,
+     "_prev": null
+    },
+    {
+     "key": "UCB Biopharma SRL",
+     "name": "UCB Biopharma SRL",
+     "n": 27,
+     "none": 3.7,
+     "reg": 92.6,
+     "pap": 85.2,
+     "_rank": 15,
+     "_prev": null
+    },
+    {
+     "key": "Celgene",
+     "name": "Celgene",
+     "n": 32,
+     "none": 3.1,
+     "reg": 93.8,
+     "pap": 50,
+     "_rank": 16,
+     "_prev": null
+    },
+    {
+     "key": "Otsuka Pharmaceutical Development & Commercialization, Inc.",
+     "name": "Otsuka Pharmaceutical Development & Commercialization, Inc.",
+     "n": 32,
+     "none": 3.1,
+     "reg": 93.8,
+     "pap": 59.4,
+     "_rank": 17,
+     "_prev": null
+    },
+    {
+     "key": "Novartis Pharmaceuticals",
+     "name": "Novartis Pharmaceuticals",
+     "n": 204,
+     "none": 2,
+     "reg": 96.1,
+     "pap": 55.9,
+     "_rank": 18,
+     "_prev": null
+    },
+    {
+     "key": "Amgen",
+     "name": "Amgen",
+     "n": 61,
+     "none": 1.6,
+     "reg": 98.4,
+     "pap": 47.5,
+     "_rank": 19,
+     "_prev": null
+    },
+    {
+     "key": "Janssen Research & Development, LLC",
+     "name": "Janssen Research & Development, LLC",
+     "n": 72,
+     "none": 1.4,
+     "reg": 91.7,
+     "pap": 63.9,
+     "_rank": 20,
+     "_prev": null
+    },
+    {
+     "key": "Takeda",
+     "name": "Takeda",
+     "n": 70,
+     "none": 1.4,
+     "reg": 98.6,
+     "pap": 52.9,
+     "_rank": 21,
+     "_prev": null
+    },
+    {
+     "key": "Novo Nordisk A/S",
+     "name": "Novo Nordisk A/S",
+     "n": 78,
+     "none": 1.3,
+     "reg": 92.3,
+     "pap": 75.6,
+     "_rank": 22,
+     "_prev": null
+    },
+    {
+     "key": "Bristol-Myers Squibb",
+     "name": "Bristol-Myers Squibb",
+     "n": 106,
+     "none": 0.9,
+     "reg": 98.1,
+     "pap": 57.5,
+     "_rank": 23,
+     "_prev": null
+    },
+    {
+     "key": "Eli Lilly and Company",
+     "name": "Eli Lilly and Company",
+     "n": 123,
+     "none": 0.8,
+     "reg": 99.2,
+     "pap": 76.4,
+     "_rank": 24,
+     "_prev": null
+    },
+    {
+     "key": "Alexion Pharmaceuticals, Inc.",
+     "name": "Alexion Pharmaceuticals, Inc.",
+     "n": 21,
+     "none": 0,
+     "reg": 100,
+     "pap": 71.4,
+     "_rank": 25,
+     "_prev": null
+    },
+    {
+     "key": "AstraZeneca",
+     "name": "AstraZeneca",
+     "n": 124,
+     "none": 0,
+     "reg": 99.2,
+     "pap": 61.3,
+     "_rank": 26,
+     "_prev": null
+    },
+    {
+     "key": "Boehringer Ingelheim",
+     "name": "Boehringer Ingelheim",
+     "n": 66,
+     "none": 0,
+     "reg": 98.5,
+     "pap": 57.6,
+     "_rank": 27,
+     "_prev": null
+    },
+    {
+     "key": "Gilead Sciences",
+     "name": "Gilead Sciences",
+     "n": 27,
+     "none": 0,
+     "reg": 96.3,
+     "pap": 74.1,
+     "_rank": 28,
+     "_prev": null
+    },
+    {
+     "key": "GlaxoSmithKline",
+     "name": "GlaxoSmithKline",
+     "n": 110,
+     "none": 0,
+     "reg": 100,
+     "pap": 58.2,
+     "_rank": 29,
+     "_prev": null
+    },
+    {
+     "key": "Incyte Corporation",
+     "name": "Incyte Corporation",
+     "n": 41,
+     "none": 0,
+     "reg": 97.6,
+     "pap": 48.8,
+     "_rank": 30,
+     "_prev": null
+    },
+    {
+     "key": "Janssen Vaccines & Prevention B.V.",
+     "name": "Janssen Vaccines & Prevention B.V.",
+     "n": 25,
+     "none": 0,
+     "reg": 96,
+     "pap": 68,
+     "_rank": 31,
+     "_prev": null
+    },
+    {
+     "key": "Merck Sharp & Dohme LLC",
+     "name": "Merck Sharp & Dohme LLC",
+     "n": 155,
+     "none": 0,
+     "reg": 100,
+     "pap": 83.2,
+     "_rank": 32,
+     "_prev": null
+    },
+    {
+     "key": "ModernaTX, Inc.",
+     "name": "ModernaTX, Inc.",
+     "n": 24,
+     "none": 0,
+     "reg": 95.8,
+     "pap": 87.5,
+     "_rank": 33,
+     "_prev": null
+    },
+    {
+     "key": "Pfizer",
+     "name": "Pfizer",
+     "n": 146,
+     "none": 0,
+     "reg": 100,
+     "pap": 74,
+     "_rank": 34,
+     "_prev": null
+    },
+    {
+     "key": "Regeneron Pharmaceuticals",
+     "name": "Regeneron Pharmaceuticals",
+     "n": 43,
+     "none": 0,
+     "reg": 100,
+     "pap": 65.1,
+     "_rank": 35,
+     "_prev": null
+    },
+    {
+     "key": "Shire",
+     "name": "Shire",
+     "n": 21,
+     "none": 0,
+     "reg": 100,
+     "pap": 61.9,
+     "_rank": 36,
+     "_prev": null
+    },
+    {
+     "key": "Vertex Pharmaceuticals Incorporated",
+     "name": "Vertex Pharmaceuticals Incorporated",
+     "n": 33,
+     "none": 0,
+     "reg": 97,
+     "pap": 75.8,
+     "_rank": 37,
+     "_prev": null
+    }
+   ],
+   "sort": {
+    "key": "none",
+    "dir": -1
+   },
+   "hasPrev": false
+  },
+  {
+   "id": "academic",
+   "title": {
+    "ja": "大学・病院・公的機関：結果がどこにも見当たらない割合",
+    "en": "Universities, hospitals and public bodies: no results anywhere",
+    "zh": "大学、医院和公共机构：哪里都找不到结果的比例",
+    "ko": "대학·병원·공공기관: 결과가 어디에도 없는 비율",
+    "es": "Universidades, hospitales y organismos públicos: sin resultados en ningún sitio"
+   },
+   "desc": {
+    "ja": "企業以外で試験20件以上の実施者。",
+    "en": "Non-industry sponsors with 20+ trials.",
+    "zh": "20项以上试验的非企业申办方。",
+    "ko": "기업이 아닌 시험 20건 이상 기관.",
+    "es": "Patrocinadores no industriales con 20+ ensayos."
+   },
+   "columns": [
+    {
+     "key": "name",
+     "type": "text",
+     "label": {
+      "ja": "実施者（lead sponsor）",
+      "en": "Lead sponsor",
+      "zh": "申办方",
+      "ko": "책임 기관",
+      "es": "Patrocinador"
+     }
+    },
+    {
+     "key": "none",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "どこにも結果なし",
+      "en": "No results anywhere",
+      "zh": "无任何结果",
+      "ko": "결과 없음",
+      "es": "Sin resultados"
+     }
+    },
+    {
+     "key": "n",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "試験数",
+      "en": "Trials",
+      "zh": "试验数",
+      "ko": "시험 수",
+      "es": "Ensayos"
+     }
+    },
+    {
+     "key": "reg",
+     "type": "pct",
+     "label": {
+      "ja": "登録簿に結果あり",
+      "en": "Results on registry",
+      "zh": "登记库有结果",
+      "ko": "등록부에 결과 있음",
+      "es": "Resultados en el registro"
+     }
+    },
+    {
+     "key": "pap",
+     "type": "pct",
+     "label": {
+      "ja": "論文あり",
+      "en": "Paper linked",
+      "zh": "有关联论文",
+      "ko": "논문 있음",
+      "es": "Artículo vinculado"
+     }
+    }
+   ],
+   "rows": [
+    {
+     "key": "Beni-Suef University",
+     "name": "Beni-Suef University",
+     "n": 23,
+     "none": 95.7,
+     "reg": 0,
+     "pap": 4.3,
+     "_rank": 1,
+     "_prev": null
+    },
+    {
+     "key": "Al-Azhar University",
+     "name": "Al-Azhar University",
+     "n": 22,
+     "none": 95.5,
+     "reg": 0,
+     "pap": 4.5,
+     "_rank": 2,
+     "_prev": null
+    },
+    {
+     "key": "Kasr El Aini Hospital",
+     "name": "Kasr El Aini Hospital",
+     "n": 23,
+     "none": 82.6,
+     "reg": 0,
+     "pap": 17.4,
+     "_rank": 3,
+     "_prev": null
+    },
+    {
+     "key": "Cairo University",
+     "name": "Cairo University",
+     "n": 89,
+     "none": 82,
+     "reg": 1.1,
+     "pap": 16.9,
+     "_rank": 4,
+     "_prev": null
+    },
+    {
+     "key": "Assiut University",
+     "name": "Assiut University",
+     "n": 76,
+     "none": 80.3,
+     "reg": 1.3,
+     "pap": 18.4,
+     "_rank": 5,
+     "_prev": null
+    },
+    {
+     "key": "Chinese University of Hong Kong",
+     "name": "Chinese University of Hong Kong",
+     "n": 29,
+     "none": 79.3,
+     "reg": 3.4,
+     "pap": 17.2,
+     "_rank": 6,
+     "_prev": null
+    },
+    {
+     "key": "Ain Shams University",
+     "name": "Ain Shams University",
+     "n": 172,
+     "none": 79.1,
+     "reg": 0.6,
+     "pap": 20.9,
+     "_rank": 7,
+     "_prev": null
+    },
+    {
+     "key": "Zagazig University",
+     "name": "Zagazig University",
+     "n": 30,
+     "none": 76.7,
+     "reg": 3.3,
+     "pap": 20,
+     "_rank": 8,
+     "_prev": null
+    },
+    {
+     "key": "University Health Network, Toronto",
+     "name": "University Health Network, Toronto",
+     "n": 43,
+     "none": 74.4,
+     "reg": 14,
+     "pap": 20.9,
+     "_rank": 9,
+     "_prev": null
+    },
+    {
+     "key": "Alexandria University",
+     "name": "Alexandria University",
+     "n": 66,
+     "none": 72.7,
+     "reg": 0,
+     "pap": 27.3,
+     "_rank": 10,
+     "_prev": null
+    },
+    {
+     "key": "Universitas Indonesia",
+     "name": "Universitas Indonesia",
+     "n": 29,
+     "none": 72.4,
+     "reg": 10.3,
+     "pap": 20.7,
+     "_rank": 11,
+     "_prev": null
+    },
+    {
+     "key": "University of Sao Paulo",
+     "name": "University of Sao Paulo",
+     "n": 21,
+     "none": 71.4,
+     "reg": 0,
+     "pap": 28.6,
+     "_rank": 12,
+     "_prev": null
+    },
+    {
+     "key": "Mansoura University",
+     "name": "Mansoura University",
+     "n": 31,
+     "none": 67.7,
+     "reg": 3.2,
+     "pap": 32.3,
+     "_rank": 13,
+     "_prev": null
+    },
+    {
+     "key": "Tanta University",
+     "name": "Tanta University",
+     "n": 74,
+     "none": 63.5,
+     "reg": 0,
+     "pap": 36.5,
+     "_rank": 14,
+     "_prev": null
+    },
+    {
+     "key": "Samsung Medical Center",
+     "name": "Samsung Medical Center",
+     "n": 21,
+     "none": 61.9,
+     "reg": 14.3,
+     "pap": 28.6,
+     "_rank": 15,
+     "_prev": null
+    },
+    {
+     "key": "Mahidol University",
+     "name": "Mahidol University",
+     "n": 23,
+     "none": 60.9,
+     "reg": 4.3,
+     "pap": 34.8,
+     "_rank": 16,
+     "_prev": null
+    },
+    {
+     "key": "The University of Hong Kong",
+     "name": "The University of Hong Kong",
+     "n": 29,
+     "none": 58.6,
+     "reg": 0,
+     "pap": 41.4,
+     "_rank": 17,
+     "_prev": null
+    },
+    {
+     "key": "University Hospital, Ghent",
+     "name": "University Hospital, Ghent",
+     "n": 29,
+     "none": 58.6,
+     "reg": 17.2,
+     "pap": 34.5,
+     "_rank": 18,
+     "_prev": null
+    },
+    {
+     "key": "Peking Union Medical College Hospital",
+     "name": "Peking Union Medical College Hospital",
+     "n": 31,
+     "none": 58.1,
+     "reg": 0,
+     "pap": 41.9,
+     "_rank": 19,
+     "_prev": null
+    },
+    {
+     "key": "University of Alberta",
+     "name": "University of Alberta",
+     "n": 31,
+     "none": 58.1,
+     "reg": 0,
+     "pap": 41.9,
+     "_rank": 20,
+     "_prev": null
+    },
+    {
+     "key": "Yonsei University",
+     "name": "Yonsei University",
+     "n": 34,
+     "none": 52.9,
+     "reg": 2.9,
+     "pap": 47.1,
+     "_rank": 21,
+     "_prev": null
+    },
+    {
+     "key": "Ottawa Hospital Research Institute",
+     "name": "Ottawa Hospital Research Institute",
+     "n": 25,
+     "none": 52,
+     "reg": 16,
+     "pap": 48,
+     "_rank": 22,
+     "_prev": null
+    },
+    {
+     "key": "Sun Yat-sen University",
+     "name": "Sun Yat-sen University",
+     "n": 63,
+     "none": 50.8,
+     "reg": 3.2,
+     "pap": 49.2,
+     "_rank": 23,
+     "_prev": null
+    },
+    {
+     "key": "Radboud University Medical Center",
+     "name": "Radboud University Medical Center",
+     "n": 36,
+     "none": 50,
+     "reg": 2.8,
+     "pap": 47.2,
+     "_rank": 24,
+     "_prev": null
+    },
+    {
+     "key": "Seoul National University Hospital",
+     "name": "Seoul National University Hospital",
+     "n": 39,
+     "none": 46.2,
+     "reg": 10.3,
+     "pap": 51.3,
+     "_rank": 25,
+     "_prev": null
+    },
+    {
+     "key": "Medical University of Vienna",
+     "name": "Medical University of Vienna",
+     "n": 24,
+     "none": 45.8,
+     "reg": 4.2,
+     "pap": 50,
+     "_rank": 26,
+     "_prev": null
+    },
+    {
+     "key": "Asan Medical Center",
+     "name": "Asan Medical Center",
+     "n": 33,
+     "none": 45.5,
+     "reg": 6.1,
+     "pap": 51.5,
+     "_rank": 27,
+     "_prev": null
+    },
+    {
+     "key": "Shanghai Junshi Bioscience Co., Ltd.",
+     "name": "Shanghai Junshi Bioscience Co., Ltd.",
+     "n": 22,
+     "none": 45.5,
+     "reg": 9.1,
+     "pap": 50,
+     "_rank": 28,
+     "_prev": null
+    },
+    {
+     "key": "Fudan University",
+     "name": "Fudan University",
+     "n": 35,
+     "none": 42.9,
+     "reg": 0,
+     "pap": 57.1,
+     "_rank": 29,
+     "_prev": null
+    },
+    {
+     "key": "Oslo University Hospital",
+     "name": "Oslo University Hospital",
+     "n": 33,
+     "none": 42.4,
+     "reg": 9.1,
+     "pap": 57.6,
+     "_rank": 30,
+     "_prev": null
+    },
+    {
+     "key": "Chang Gung Memorial Hospital",
+     "name": "Chang Gung Memorial Hospital",
+     "n": 20,
+     "none": 40,
+     "reg": 10,
+     "pap": 55,
+     "_rank": 31,
+     "_prev": null
+    },
+    {
+     "key": "Assistance Publique - Hôpitaux de Paris",
+     "name": "Assistance Publique - Hôpitaux de Paris",
+     "n": 104,
+     "none": 39.4,
+     "reg": 2.9,
+     "pap": 60.6,
+     "_rank": 32,
+     "_prev": null
+    },
+    {
+     "key": "AIO-Studien-gGmbH",
+     "name": "AIO-Studien-gGmbH",
+     "n": 24,
+     "none": 37.5,
+     "reg": 4.2,
+     "pap": 62.5,
+     "_rank": 33,
+     "_prev": null
+    },
+    {
+     "key": "University Hospital, Basel, Switzerland",
+     "name": "University Hospital, Basel, Switzerland",
+     "n": 20,
+     "none": 35,
+     "reg": 0,
+     "pap": 65,
+     "_rank": 34,
+     "_prev": null
+    },
+    {
+     "key": "Hospices Civils de Lyon",
+     "name": "Hospices Civils de Lyon",
+     "n": 24,
+     "none": 33.3,
+     "reg": 0,
+     "pap": 66.7,
+     "_rank": 35,
+     "_prev": null
+    },
+    {
+     "key": "University of Oxford",
+     "name": "University of Oxford",
+     "n": 39,
+     "none": 33.3,
+     "reg": 23.1,
+     "pap": 59,
+     "_rank": 36,
+     "_prev": null
+    },
+    {
+     "key": "Beijing Tiantan Hospital",
+     "name": "Beijing Tiantan Hospital",
+     "n": 23,
+     "none": 30.4,
+     "reg": 0,
+     "pap": 69.6,
+     "_rank": 37,
+     "_prev": null
+    },
+    {
+     "key": "UNICANCER",
+     "name": "UNICANCER",
+     "n": 23,
+     "none": 30.4,
+     "reg": 4.3,
+     "pap": 69.6,
+     "_rank": 38,
+     "_prev": null
+    },
+    {
+     "key": "University College, London",
+     "name": "University College, London",
+     "n": 20,
+     "none": 25,
+     "reg": 40,
+     "pap": 60,
+     "_rank": 39,
+     "_prev": null
+    },
+    {
+     "key": "Insel Gruppe AG, University Hospital Bern",
+     "name": "Insel Gruppe AG, University Hospital Bern",
+     "n": 27,
+     "none": 22.2,
+     "reg": 11.1,
+     "pap": 74.1,
+     "_rank": 40,
+     "_prev": null
+    },
+    {
+     "key": "London School of Hygiene and Tropical Medicine",
+     "name": "London School of Hygiene and Tropical Medicine",
+     "n": 23,
+     "none": 21.7,
+     "reg": 17.4,
+     "pap": 73.9,
+     "_rank": 41,
+     "_prev": null
+    },
+    {
+     "key": "University of California, San Diego",
+     "name": "University of California, San Diego",
+     "n": 43,
+     "none": 20.9,
+     "reg": 65.1,
+     "pap": 34.9,
+     "_rank": 42,
+     "_prev": null
+    },
+    {
+     "key": "Northwestern University",
+     "name": "Northwestern University",
+     "n": 36,
+     "none": 16.7,
+     "reg": 77.8,
+     "pap": 47.2,
+     "_rank": 43,
+     "_prev": null
+    },
+    {
+     "key": "University of Maryland, Baltimore",
+     "name": "University of Maryland, Baltimore",
+     "n": 32,
+     "none": 15.6,
+     "reg": 84.4,
+     "pap": 34.4,
+     "_rank": 44,
+     "_prev": null
+    },
+    {
+     "key": "Icahn School of Medicine at Mount Sinai",
+     "name": "Icahn School of Medicine at Mount Sinai",
+     "n": 29,
+     "none": 13.8,
+     "reg": 86.2,
+     "pap": 24.1,
+     "_rank": 45,
+     "_prev": null
+    },
+    {
+     "key": "University of Utah",
+     "name": "University of Utah",
+     "n": 29,
+     "none": 13.8,
+     "reg": 79.3,
+     "pap": 27.6,
+     "_rank": 46,
+     "_prev": null
+    },
+    {
+     "key": "University of California, Los Angeles",
+     "name": "University of California, Los Angeles",
+     "n": 33,
+     "none": 12.1,
+     "reg": 81.8,
+     "pap": 48.5,
+     "_rank": 47,
+     "_prev": null
+    },
+    {
+     "key": "University of Colorado, Denver",
+     "name": "University of Colorado, Denver",
+     "n": 47,
+     "none": 10.6,
+     "reg": 78.7,
+     "pap": 42.6,
+     "_rank": 48,
+     "_prev": null
+    },
+    {
+     "key": "Brigham and Women's Hospital",
+     "name": "Brigham and Women's Hospital",
+     "n": 48,
+     "none": 10.4,
+     "reg": 77.1,
+     "pap": 54.2,
+     "_rank": 49,
+     "_prev": null
+    },
+    {
+     "key": "Montefiore Medical Center",
+     "name": "Montefiore Medical Center",
+     "n": 20,
+     "none": 10,
+     "reg": 90,
+     "pap": 40,
+     "_rank": 50,
+     "_prev": null
+    },
+    {
+     "key": "University of Pennsylvania",
+     "name": "University of Pennsylvania",
+     "n": 43,
+     "none": 9.3,
+     "reg": 90.7,
+     "pap": 39.5,
+     "_rank": 51,
+     "_prev": null
+    },
+    {
+     "key": "Beth Israel Deaconess Medical Center",
+     "name": "Beth Israel Deaconess Medical Center",
+     "n": 23,
+     "none": 8.7,
+     "reg": 87,
+     "pap": 30.4,
+     "_rank": 52,
+     "_prev": null
+    },
+    {
+     "key": "University of Texas Southwestern Medical Center",
+     "name": "University of Texas Southwestern Medical Center",
+     "n": 52,
+     "none": 7.7,
+     "reg": 88.5,
+     "pap": 28.8,
+     "_rank": 53,
+     "_prev": null
+    },
+    {
+     "key": "Masonic Cancer Center, University of Minnesota",
+     "name": "Masonic Cancer Center, University of Minnesota",
+     "n": 28,
+     "none": 7.1,
+     "reg": 92.9,
+     "pap": 17.9,
+     "_rank": 54,
+     "_prev": null
+    },
+    {
+     "key": "Columbia University",
+     "name": "Columbia University",
+     "n": 31,
+     "none": 6.5,
+     "reg": 90.3,
+     "pap": 41.9,
+     "_rank": 55,
+     "_prev": null
+    },
+    {
+     "key": "University of Michigan",
+     "name": "University of Michigan",
+     "n": 34,
+     "none": 5.9,
+     "reg": 88.2,
+     "pap": 41.2,
+     "_rank": 56,
+     "_prev": null
+    },
+    {
+     "key": "Memorial Sloan Kettering Cancer Center",
+     "name": "Memorial Sloan Kettering Cancer Center",
+     "n": 109,
+     "none": 5.5,
+     "reg": 94.5,
+     "pap": 11,
+     "_rank": 57,
+     "_prev": null
+    },
+    {
+     "key": "NYU Langone Health",
+     "name": "NYU Langone Health",
+     "n": 57,
+     "none": 5.3,
+     "reg": 94.7,
+     "pap": 31.6,
+     "_rank": 58,
+     "_prev": null
+    },
+    {
+     "key": "M.D. Anderson Cancer Center",
+     "name": "M.D. Anderson Cancer Center",
+     "n": 164,
+     "none": 4.9,
+     "reg": 95.1,
+     "pap": 25.6,
+     "_rank": 59,
+     "_prev": null
+    },
+    {
+     "key": "University of Wisconsin, Madison",
+     "name": "University of Wisconsin, Madison",
+     "n": 42,
+     "none": 4.8,
+     "reg": 92.9,
+     "pap": 38.1,
+     "_rank": 60,
+     "_prev": null
+    },
+    {
+     "key": "Mayo Clinic",
+     "name": "Mayo Clinic",
+     "n": 107,
+     "none": 4.7,
+     "reg": 94.4,
+     "pap": 29.9,
+     "_rank": 61,
+     "_prev": null
+    },
+    {
+     "key": "Massachusetts General Hospital",
+     "name": "Massachusetts General Hospital",
+     "n": 71,
+     "none": 4.2,
+     "reg": 93,
+     "pap": 40.8,
+     "_rank": 62,
+     "_prev": null
+    },
+    {
+     "key": "Yale University",
+     "name": "Yale University",
+     "n": 49,
+     "none": 4.1,
+     "reg": 93.9,
+     "pap": 30.6,
+     "_rank": 63,
+     "_prev": null
+    },
+    {
+     "key": "The Cleveland Clinic",
+     "name": "The Cleveland Clinic",
+     "n": 26,
+     "none": 3.8,
+     "reg": 96.2,
+     "pap": 46.2,
+     "_rank": 64,
+     "_prev": null
+    },
+    {
+     "key": "Stanford University",
+     "name": "Stanford University",
+     "n": 56,
+     "none": 3.6,
+     "reg": 94.6,
+     "pap": 50,
+     "_rank": 65,
+     "_prev": null
+    },
+    {
+     "key": "University of Washington",
+     "name": "University of Washington",
+     "n": 55,
+     "none": 3.6,
+     "reg": 92.7,
+     "pap": 52.7,
+     "_rank": 66,
+     "_prev": null
+    },
+    {
+     "key": "Emory University",
+     "name": "Emory University",
+     "n": 62,
+     "none": 3.2,
+     "reg": 96.8,
+     "pap": 35.5,
+     "_rank": 67,
+     "_prev": null
+    },
+    {
+     "key": "University of Miami",
+     "name": "University of Miami",
+     "n": 31,
+     "none": 3.2,
+     "reg": 93.5,
+     "pap": 22.6,
+     "_rank": 68,
+     "_prev": null
+    },
+    {
+     "key": "Indiana University",
+     "name": "Indiana University",
+     "n": 32,
+     "none": 3.1,
+     "reg": 96.9,
+     "pap": 40.6,
+     "_rank": 69,
+     "_prev": null
+    },
+    {
+     "key": "University of Florida",
+     "name": "University of Florida",
+     "n": 38,
+     "none": 2.6,
+     "reg": 97.4,
+     "pap": 44.7,
+     "_rank": 70,
+     "_prev": null
+    },
+    {
+     "key": "Vanderbilt University Medical Center",
+     "name": "Vanderbilt University Medical Center",
+     "n": 39,
+     "none": 2.6,
+     "reg": 89.7,
+     "pap": 43.6,
+     "_rank": 71,
+     "_prev": null
+    },
+    {
+     "key": "Dana-Farber Cancer Institute",
+     "name": "Dana-Farber Cancer Institute",
+     "n": 50,
+     "none": 2,
+     "reg": 98,
+     "pap": 56,
+     "_rank": 72,
+     "_prev": null
+    },
+    {
+     "key": "Duke University",
+     "name": "Duke University",
+     "n": 53,
+     "none": 1.9,
+     "reg": 98.1,
+     "pap": 41.5,
+     "_rank": 73,
+     "_prev": null
+    },
+    {
+     "key": "National Institute of Allergy and Infectious Diseases (NIAID)",
+     "name": "National Institute of Allergy and Infectious Diseases (NIAID)",
+     "n": 107,
+     "none": 1.9,
+     "reg": 97.2,
+     "pap": 62.6,
+     "_rank": 74,
+     "_prev": null
+    },
+    {
+     "key": "University of Alabama at Birmingham",
+     "name": "University of Alabama at Birmingham",
+     "n": 53,
+     "none": 1.9,
+     "reg": 98.1,
+     "pap": 35.8,
+     "_rank": 75,
+     "_prev": null
+    },
+    {
+     "key": "National Cancer Institute (NCI)",
+     "name": "National Cancer Institute (NCI)",
+     "n": 125,
+     "none": 1.6,
+     "reg": 97.6,
+     "pap": 44.8,
+     "_rank": 76,
+     "_prev": null
+    },
+    {
+     "key": "Washington University School of Medicine",
+     "name": "Washington University School of Medicine",
+     "n": 76,
+     "none": 1.3,
+     "reg": 97.4,
+     "pap": 43.4,
+     "_rank": 77,
+     "_prev": null
+    },
+    {
+     "key": "H. Lee Moffitt Cancer Center and Research Institute",
+     "name": "H. Lee Moffitt Cancer Center and Research Institute",
+     "n": 24,
+     "none": 0,
+     "reg": 100,
+     "pap": 29.2,
+     "_rank": 78,
+     "_prev": null
+    },
+    {
+     "key": "Johns Hopkins University",
+     "name": "Johns Hopkins University",
+     "n": 56,
+     "none": 0,
+     "reg": 94.6,
+     "pap": 67.9,
+     "_rank": 79,
+     "_prev": null
+    },
+    {
+     "key": "Medical College of Wisconsin",
+     "name": "Medical College of Wisconsin",
+     "n": 24,
+     "none": 0,
+     "reg": 100,
+     "pap": 45.8,
+     "_rank": 80,
+     "_prev": null
+    },
+    {
+     "key": "Medical University of South Carolina",
+     "name": "Medical University of South Carolina",
+     "n": 45,
+     "none": 0,
+     "reg": 100,
+     "pap": 42.2,
+     "_rank": 81,
+     "_prev": null
+    },
+    {
+     "key": "New York State Psychiatric Institute",
+     "name": "New York State Psychiatric Institute",
+     "n": 20,
+     "none": 0,
+     "reg": 100,
+     "pap": 25,
+     "_rank": 82,
+     "_prev": null
+    },
+    {
+     "key": "Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins",
+     "name": "Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins",
+     "n": 41,
+     "none": 0,
+     "reg": 100,
+     "pap": 26.8,
+     "_rank": 83,
+     "_prev": null
+    },
+    {
+     "key": "The University of Texas Health Science Center at San Antonio",
+     "name": "The University of Texas Health Science Center at San Antonio",
+     "n": 20,
+     "none": 0,
+     "reg": 100,
+     "pap": 30,
+     "_rank": 84,
+     "_prev": null
+    },
+    {
+     "key": "The University of Texas Health Science Center, Houston",
+     "name": "The University of Texas Health Science Center, Houston",
+     "n": 35,
+     "none": 0,
+     "reg": 97.1,
+     "pap": 42.9,
+     "_rank": 85,
+     "_prev": null
+    },
+    {
+     "key": "UNC Lineberger Comprehensive Cancer Center",
+     "name": "UNC Lineberger Comprehensive Cancer Center",
+     "n": 22,
+     "none": 0,
+     "reg": 95.5,
+     "pap": 31.8,
+     "_rank": 86,
+     "_prev": null
+    },
+    {
+     "key": "University of California, San Francisco",
+     "name": "University of California, San Francisco",
+     "n": 68,
+     "none": 0,
+     "reg": 94.1,
+     "pap": 48.5,
+     "_rank": 87,
+     "_prev": null
+    },
+    {
+     "key": "University of Chicago",
+     "name": "University of Chicago",
+     "n": 21,
+     "none": 0,
+     "reg": 100,
+     "pap": 47.6,
+     "_rank": 88,
+     "_prev": null
+    },
+    {
+     "key": "University of Minnesota",
+     "name": "University of Minnesota",
+     "n": 39,
+     "none": 0,
+     "reg": 100,
+     "pap": 51.3,
+     "_rank": 89,
+     "_prev": null
+    },
+    {
+     "key": "University of North Carolina, Chapel Hill",
+     "name": "University of North Carolina, Chapel Hill",
+     "n": 33,
+     "none": 0,
+     "reg": 97,
+     "pap": 48.5,
+     "_rank": 90,
+     "_prev": null
+    },
+    {
+     "key": "VA Office of Research and Development",
+     "name": "VA Office of Research and Development",
+     "n": 39,
+     "none": 0,
+     "reg": 100,
+     "pap": 48.7,
+     "_rank": 91,
+     "_prev": null
+    },
+    {
+     "key": "Wake Forest University Health Sciences",
+     "name": "Wake Forest University Health Sciences",
+     "n": 44,
+     "none": 0,
+     "reg": 100,
+     "pap": 29.5,
+     "_rank": 92,
+     "_prev": null
+    },
+    {
+     "key": "Weill Medical College of Cornell University",
+     "name": "Weill Medical College of Cornell University",
+     "n": 33,
+     "none": 0,
+     "reg": 100,
+     "pap": 30.3,
+     "_rank": 93,
+     "_prev": null
+    }
+   ],
+   "sort": {
+    "key": "none",
+    "dir": -1
+   },
+   "hasPrev": false
+  },
+  {
+   "id": "by-type",
+   "title": {
+    "ja": "実施者の種類別",
+    "en": "By type of sponsor",
+    "zh": "按申办方类型",
+    "ko": "책임 기관 유형별",
+    "es": "Por tipo de patrocinador"
+   },
+   "desc": {
+    "ja": "登録簿と論文のどちらで結果を出しているかは、実施者の種類で大きく違う。",
+    "en": "Where results end up — registry or journal — differs sharply by type of sponsor.",
+    "zh": "结果发布在登记库还是论文，因申办方类型差别很大。",
+    "ko": "결과를 등록부와 논문 중 어디에 내는지는 기관 유형에 따라 크게 다릅니다.",
+    "es": "Dónde acaban los resultados —registro o revista— varía mucho según el tipo de patrocinador."
+   },
+   "columns": [
+    {
+     "key": "group",
+     "type": "i18n",
+     "label": {
+      "ja": "区分",
+      "en": "Group",
+      "zh": "分类",
+      "ko": "구분",
+      "es": "Grupo"
+     }
+    },
+    {
+     "key": "none",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "どこにも結果なし",
+      "en": "No results anywhere",
+      "zh": "无任何结果",
+      "ko": "결과 없음",
+      "es": "Sin resultados"
+     }
+    },
+    {
+     "key": "n",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "試験数",
+      "en": "Trials",
+      "zh": "试验数",
+      "ko": "시험 수",
+      "es": "Ensayos"
+     }
+    },
+    {
+     "key": "reg",
+     "type": "pct",
+     "label": {
+      "ja": "登録簿に結果あり",
+      "en": "Results on registry",
+      "zh": "登记库有结果",
+      "ko": "등록부에 결과 있음",
+      "es": "Resultados en el registro"
+     }
+    },
+    {
+     "key": "pap",
+     "type": "pct",
+     "label": {
+      "ja": "論文あり",
+      "en": "Paper linked",
+      "zh": "有关联论文",
+      "ko": "논문 있음",
+      "es": "Artículo vinculado"
+     }
+    }
+   ],
+   "rows": [
+    {
+     "key": "OTHER_GOV",
+     "group": {
+      "ja": "その他の政府機関",
+      "en": "Other government bodies",
+      "zh": "其他政府机构",
+      "ko": "기타 정부 기관",
+      "es": "Otros organismos públicos"
+     },
+     "n": 382,
+     "none": 68.1,
+     "reg": 5.2,
+     "pap": 29.6,
+     "_rank": 1,
+     "_prev": null
+    },
+    {
+     "key": "OTHER",
+     "group": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 10435,
+     "none": 39.4,
+     "reg": 36,
+     "pap": 38.9,
+     "_rank": 2,
+     "_prev": null
+    },
+    {
+     "key": "NETWORK",
+     "group": {
+      "ja": "研究ネットワーク",
+      "en": "Research networks",
+      "zh": "研究网络",
+      "ko": "연구 네트워크",
+      "es": "Redes de investigación"
+     },
+     "n": 193,
+     "none": 36.3,
+     "reg": 46.6,
+     "pap": 46.6,
+     "_rank": 3,
+     "_prev": null
+    },
+    {
+     "key": "INDUSTRY",
+     "group": {
+      "ja": "企業",
+      "en": "Industry",
+      "zh": "企业",
+      "ko": "기업",
+      "es": "Industria"
+     },
+     "n": 7357,
+     "none": 25.9,
+     "reg": 62.6,
+     "pap": 46.1,
+     "_rank": 4,
+     "_prev": null
+    },
+    {
+     "key": "FED",
+     "group": {
+      "ja": "米国の連邦機関（NIH以外）",
+      "en": "Other US federal agencies",
+      "zh": "美国其他联邦机构",
+      "ko": "기타 미국 연방 기관",
+      "es": "Otras agencias federales de EE. UU."
+     },
+     "n": 83,
+     "none": 14.5,
+     "reg": 73.5,
+     "pap": 47,
+     "_rank": 5,
+     "_prev": null
+    },
+    {
+     "key": "MULTI",
+     "group": {
+      "ja": "（参考）多国籍の試験",
+      "en": "(Ref.) Multinational trials",
+      "zh": "（参考）多国试验",
+      "ko": "(참고) 다국적 시험",
+      "es": "(Ref.) Ensayos multinacionales"
+     },
+     "n": 3901,
+     "none": 11,
+     "reg": 77.9,
+     "pap": 61.4,
+     "_rank": 6,
+     "_prev": null
+    },
+    {
+     "key": "NIH",
+     "group": {
+      "ja": "米国立衛生研究所（NIH）",
+      "en": "US National Institutes of Health (NIH)",
+      "zh": "美国国立卫生研究院（NIH）",
+      "ko": "미국 국립보건원(NIH)",
+      "es": "Institutos Nacionales de Salud de EE. UU. (NIH)"
+     },
+     "n": 273,
+     "none": 1.5,
+     "reg": 97.4,
+     "pap": 52.7,
+     "_rank": 7,
+     "_prev": null
+    }
+   ],
+   "sort": {
+    "key": "none",
+    "dir": -1
+   },
+   "minRows": 4,
+   "hasPrev": false
+  },
+  {
+   "id": "by-phase",
+   "title": {
+    "ja": "試験の段階別",
+    "en": "By trial phase",
+    "zh": "按试验分期",
+    "ko": "시험 단계별",
+    "es": "Por fase del ensayo"
+   },
+   "desc": {
+    "ja": "承認後の第4相は、結果が見当たらない割合が高いか。",
+    "en": "Are post-approval Phase 4 trials less likely to report?",
+    "zh": "上市后的4期试验是否更少公布结果？",
+    "ko": "승인 후 4상은 결과가 없는 비율이 높은가.",
+    "es": "¿Publican menos los ensayos de fase 4 posautorización?"
+   },
+   "columns": [
+    {
+     "key": "group",
+     "type": "i18n",
+     "label": {
+      "ja": "区分",
+      "en": "Group",
+      "zh": "分类",
+      "ko": "구분",
+      "es": "Grupo"
+     }
+    },
+    {
+     "key": "none",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "どこにも結果なし",
+      "en": "No results anywhere",
+      "zh": "无任何结果",
+      "ko": "결과 없음",
+      "es": "Sin resultados"
+     }
+    },
+    {
+     "key": "n",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "試験数",
+      "en": "Trials",
+      "zh": "试验数",
+      "ko": "시험 수",
+      "es": "Ensayos"
+     }
+    },
+    {
+     "key": "reg",
+     "type": "pct",
+     "label": {
+      "ja": "登録簿に結果あり",
+      "en": "Results on registry",
+      "zh": "登记库有结果",
+      "ko": "등록부에 결과 있음",
+      "es": "Resultados en el registro"
+     }
+    },
+    {
+     "key": "pap",
+     "type": "pct",
+     "label": {
+      "ja": "論文あり",
+      "en": "Paper linked",
+      "zh": "有关联论文",
+      "ko": "논문 있음",
+      "es": "Artículo vinculado"
+     }
+    }
+   ],
+   "rows": [
+    {
+     "key": "PHASE4",
+     "group": {
+      "ja": "第4相（承認後）",
+      "en": "Phase 4 (post-approval)",
+      "zh": "4期（上市后）",
+      "ko": "4상(승인 후)",
+      "es": "Fase 4 (posautorización)"
+     },
+     "n": 4039,
+     "none": 43.9,
+     "reg": 33.6,
+     "pap": 35.6,
+     "_rank": 1,
+     "_prev": null
+    },
+    {
+     "key": "PHASE2/PHASE3",
+     "group": {
+      "ja": "第2/3相",
+      "en": "Phase 2/3",
+      "zh": "2/3期",
+      "ko": "2/3상",
+      "es": "Fase 2/3"
+     },
+     "n": 882,
+     "none": 42.9,
+     "reg": 33.4,
+     "pap": 42,
+     "_rank": 2,
+     "_prev": null
+    },
+    {
+     "key": "PHASE1/PHASE2",
+     "group": {
+      "ja": "第1/2相",
+      "en": "Phase 1/2",
+      "zh": "1/2期",
+      "ko": "1/2상",
+      "es": "Fase 1/2"
+     },
+     "n": 1933,
+     "none": 35.4,
+     "reg": 48.3,
+     "pap": 35.1,
+     "_rank": 3,
+     "_prev": null
+    },
+    {
+     "key": "PHASE2",
+     "group": {
+      "ja": "第2相",
+      "en": "Phase 2",
+      "zh": "2期",
+      "ko": "2상",
+      "es": "Fase 2"
+     },
+     "n": 7174,
+     "none": 30.4,
+     "reg": 53.4,
+     "pap": 39.5,
+     "_rank": 4,
+     "_prev": null
+    },
+    {
+     "key": "PHASE3",
+     "group": {
+      "ja": "第3相",
+      "en": "Phase 3",
+      "zh": "3期",
+      "ko": "3상",
+      "es": "Fase 3"
+     },
+     "n": 4714,
+     "none": 28.7,
+     "reg": 50.7,
+     "pap": 53.5,
+     "_rank": 5,
+     "_prev": null
+    }
+   ],
+   "sort": {
+    "key": "none",
+    "dir": -1
+   },
+   "minRows": 4,
+   "hasPrev": false
+  },
+  {
+   "id": "by-year",
+   "title": {
+    "ja": "完了した年別",
+    "en": "By year of completion",
+    "zh": "按完成年份",
+    "ko": "완료 연도별",
+    "es": "Por año de finalización"
+   },
+   "desc": {
+    "ja": "新しい試験ほど論文が出るまでの時間が短いので、論文の割合は低く出やすい。",
+    "en": "Recent trials have had less time to publish, so their paper share tends to be lower.",
+    "zh": "越新的试验发表论文的时间越短，论文比例往往偏低。",
+    "ko": "최근 시험일수록 논문이 나올 시간이 짧아 논문 비율이 낮게 나오기 쉽습니다.",
+    "es": "Los ensayos recientes han tenido menos tiempo para publicar, así que su proporción de artículos suele ser menor."
+   },
+   "columns": [
+    {
+     "key": "year",
+     "type": "text",
+     "label": {
+      "ja": "主要な評価の完了年",
+      "en": "Primary completion year",
+      "zh": "主要完成年份",
+      "ko": "주요 평가 완료 연도",
+      "es": "Año de finalización primaria"
+     }
+    },
+    {
+     "key": "none",
+     "type": "pct",
+     "bar": true,
+     "label": {
+      "ja": "どこにも結果なし",
+      "en": "No results anywhere",
+      "zh": "无任何结果",
+      "ko": "결과 없음",
+      "es": "Sin resultados"
+     }
+    },
+    {
+     "key": "n",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "試験数",
+      "en": "Trials",
+      "zh": "试验数",
+      "ko": "시험 수",
+      "es": "Ensayos"
+     }
+    },
+    {
+     "key": "reg",
+     "type": "pct",
+     "label": {
+      "ja": "登録簿に結果あり",
+      "en": "Results on registry",
+      "zh": "登记库有结果",
+      "ko": "등록부에 결과 있음",
+      "es": "Resultados en el registro"
+     }
+    },
+    {
+     "key": "pap",
+     "type": "pct",
+     "label": {
+      "ja": "論文あり",
+      "en": "Paper linked",
+      "zh": "有关联论文",
+      "ko": "논문 있음",
+      "es": "Artículo vinculado"
+     }
+    }
+   ],
+   "rows": [
+    {
+     "key": "2019",
+     "year": "2019",
+     "n": 271,
+     "none": 29.5,
+     "reg": 43.9,
+     "pap": 52.4,
+     "_rank": 1,
+     "_prev": null
+    },
+    {
+     "key": "2020",
+     "year": "2020",
+     "n": 3677,
+     "none": 28.3,
+     "reg": 51.4,
+     "pap": 48.5,
+     "_rank": 2,
+     "_prev": null
+    },
+    {
+     "key": "2021",
+     "year": "2021",
+     "n": 3768,
+     "none": 31.2,
+     "reg": 48,
+     "pap": 46.7,
+     "_rank": 3,
+     "_prev": null
+    },
+    {
+     "key": "2022",
+     "year": "2022",
+     "n": 3838,
+     "none": 32.8,
+     "reg": 48.2,
+     "pap": 42.9,
+     "_rank": 4,
+     "_prev": null
+    },
+    {
+     "key": "2023",
+     "year": "2023",
+     "n": 3792,
+     "none": 34.8,
+     "reg": 46.1,
+     "pap": 39.5,
+     "_rank": 5,
+     "_prev": null
+    },
+    {
+     "key": "2024",
+     "year": "2024",
+     "n": 3396,
+     "none": 44.1,
+     "reg": 41.1,
+     "pap": 29.9,
+     "_rank": 6,
+     "_prev": null
+    }
+   ],
+   "sort": {
+    "key": "year",
+    "dir": 1
+   },
+   "minRows": 4,
+   "hasPrev": false
+  }
+ ]
+}
