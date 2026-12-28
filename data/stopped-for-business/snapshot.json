@@ -1,54 +1,54 @@
 {
- "collectedAt": "2026-12-21T01:54:12.459Z",
- "builtAt": "2026-12-21T01:55:45.290Z",
+ "collectedAt": "2026-12-28T01:42:08.253Z",
+ "builtAt": "2026-12-28T01:43:42.568Z",
  "period": {
-  "ja": "主要な評価の完了日 2017-12-21〜2025-12-21",
-  "en": "Primary completion 2017-12-21 to 2025-12-21",
-  "zh": "主要完成日期 2017-12-21至2025-12-21",
-  "ko": "주요 평가 완료일 2017-12-21~2025-12-21",
-  "es": "Finalización primaria del 2017-12-21 al 2025-12-21"
+  "ja": "主要な評価の完了日 2017-12-28〜2025-12-28",
+  "en": "Primary completion 2017-12-28 to 2025-12-28",
+  "zh": "主要完成日期 2017-12-28至2025-12-28",
+  "ko": "주요 평가 완료일 2017-12-28~2025-12-28",
+  "es": "Finalización primaria del 2017-12-28 al 2025-12-28"
  },
  "stats": {
-  "trials": 4418,
-  "total": 4418,
-  "business": 28.3,
+  "trials": 4421,
+  "total": 4421,
+  "business": 28.4,
   "safety": 4.4,
   "efficacy": 13.8,
-  "recruit": 31.8,
+  "recruit": 31.7,
   "none": 2.1,
   "other": 19.6,
   "sponsors": 74
  },
  "headlines": {
   "ja": [
-   "米国で途中で打ち切られた臨床試験4,418件のうち、止めた理由が資金・経営の都合なのは28.3%、安全性は4.4%、効果なしは13.8%、参加者不足は31.8%。",
+   "米国で途中で打ち切られた臨床試験4,421件のうち、止めた理由が資金・経営の都合なのは28.4%、安全性は4.4%、効果なしは13.8%、参加者不足は31.7%。",
    "止めた理由の欄が空のままの試験が2.1%ある。",
    "企業で資金・経営の都合で止めた割合が最も高いのは Shire（中止12件中75%）。",
-   "止めた理由が資金・経営の都合なのは、企業で40.1%、大学・病院などで17.8%。"
+   "止めた理由が資金・経営の都合なのは、企業で40.2%、大学・病院などで17.8%。"
   ],
   "en": [
-   "Of 4,418 US clinical trials stopped early, 28.3% cite funding or business reasons, 4.4% safety, 13.8% lack of efficacy and 31.8% too few participants.",
+   "Of 4,421 US clinical trials stopped early, 28.4% cite funding or business reasons, 4.4% safety, 13.8% lack of efficacy and 31.7% too few participants.",
    "2.1% of stopped trials left the reason field empty.",
    "Highest share stopped for funding or business among companies: Shire (75% of 12 terminated).",
-   "Stopped for funding or business: 40.1% for companies, 17.8% for universities and hospitals."
+   "Stopped for funding or business: 40.2% for companies, 17.8% for universities and hospitals."
   ],
   "zh": [
-   "在美国提前终止的4,418项临床试验中，因资金或经营原因的占28.3%，安全性4.4%，无效13.8%，入组不足31.8%。",
+   "在美国提前终止的4,421项临床试验中，因资金或经营原因的占28.4%，安全性4.4%，无效13.8%，入组不足31.7%。",
    "2.1%的终止试验没有填写原因。",
    "企业中因资金或经营原因终止比例最高：Shire（12项终止试验中75%）。",
-   "因资金或经营原因终止：企业40.1%，大学和医院等17.8%。"
+   "因资金或经营原因终止：企业40.2%，大学和医院等17.8%。"
   ],
   "ko": [
-   "미국에서 중도에 끝난 임상시험 4,418건 중 자금·경영 사정 28.3%, 안전성 4.4%, 효과 없음 13.8%, 참가자 부족 31.8%.",
+   "미국에서 중도에 끝난 임상시험 4,421건 중 자금·경영 사정 28.4%, 안전성 4.4%, 효과 없음 13.8%, 참가자 부족 31.7%.",
    "중단 시험의 2.1%는 이유란이 비어 있다.",
    "기업 중 자금·경영 사정으로 중단한 비율 1위: Shire(중단 12건 중 75%).",
-   "자금·경영 사정으로 중단: 기업 40.1%, 대학·병원 등 17.8%."
+   "자금·경영 사정으로 중단: 기업 40.2%, 대학·병원 등 17.8%."
   ],
   "es": [
-   "De 4,418 ensayos de EE. UU. detenidos antes de tiempo, 28.3% citan financiación o negocio, 4.4% seguridad, 13.8% falta de eficacia y 31.8% pocos participantes.",
+   "De 4,421 ensayos de EE. UU. detenidos antes de tiempo, 28.4% citan financiación o negocio, 4.4% seguridad, 13.8% falta de eficacia y 31.7% pocos participantes.",
    "El 2.1% de los ensayos detenidos dejó vacío el campo de motivo.",
    "Mayor proporción detenida por financiación o negocio entre empresas: Shire (75% de 12 terminados).",
-   "Detenidos por financiación o negocio: 40.1% en empresas y 17.8% en universidades y hospitales."
+   "Detenidos por financiación o negocio: 40.2% en empresas y 17.8% en universidades y hospitales."
   ]
  },
  "views": [
@@ -62,11 +62,11 @@
     "es": "Empresas: proporción detenida por financiación o negocio"
    },
    "desc": {
-    "ja": "打ち切られた試験のうち、止めた理由が資金・経営の都合に分類されたものの割合（企業、中止試験12件以上）。 全体では、資金・経営の都合が28.3%。",
-    "en": "Share of terminated trials whose reason was classified as funding or business (companies with 12+ terminated trials). Overall, funding or business reasons account for 28.3%.",
-    "zh": "终止的试验中，原因被归为资金或经营的比例（企业，终止试验12项以上）。 整体中，资金或经营原因占 28.3%。",
-    "ko": "중단된 시험 중 이유가 자금·경영 사정으로 분류된 비율(기업, 중단 시험 12건 이상). 전체로는 자금·경영 사정이 28.3%.",
-    "es": "Proporción de ensayos terminados cuyo motivo se clasificó como financiación o negocio (empresas con 12+ ensayos terminados). En conjunto, los motivos de financiación o negocio suman el 28.3%."
+    "ja": "打ち切られた試験のうち、止めた理由が資金・経営の都合に分類されたものの割合（企業、中止試験12件以上）。 全体では、資金・経営の都合が28.4%。",
+    "en": "Share of terminated trials whose reason was classified as funding or business (companies with 12+ terminated trials). Overall, funding or business reasons account for 28.4%.",
+    "zh": "终止的试验中，原因被归为资金或经营的比例（企业，终止试验12项以上）。 整体中，资金或经营原因占 28.4%。",
+    "ko": "중단된 시험 중 이유가 자금·경영 사정으로 분류된 비율(기업, 중단 시험 12건 이상). 전체로는 자금·경영 사정이 28.4%.",
+    "es": "Proporción de ensayos terminados cuyo motivo se clasificó como financiación o negocio (empresas con 12+ ensayos terminados). En conjunto, los motivos de financiación o negocio suman el 28.4%."
    },
    "columns": [
     {
@@ -194,11 +194,11 @@
       "ko": "기업",
       "es": "Industria"
      },
-     "n": 44,
-     "business": 61.4,
-     "safety": 6.8,
-     "efficacy": 13.6,
-     "recruit": 13.6,
+     "n": 45,
+     "business": 62.2,
+     "safety": 6.7,
+     "efficacy": 13.3,
+     "recruit": 13.3,
      "none": 0,
      "_rank": 2,
      "_prev": 2
@@ -460,11 +460,11 @@
       "ko": "기업",
       "es": "Industria"
      },
-     "n": 71,
-     "business": 32.4,
-     "safety": 16.9,
-     "efficacy": 22.5,
-     "recruit": 14.1,
+     "n": 70,
+     "business": 32.9,
+     "safety": 17.1,
+     "efficacy": 22.9,
+     "recruit": 12.9,
      "none": 1.4,
      "_rank": 16,
      "_prev": 16
@@ -659,11 +659,11 @@
     "es": "Universidades, hospitales y organismos públicos: proporción detenida por financiación o negocio"
    },
    "desc": {
-    "ja": "企業以外の実施者（中止試験12件以上）。 全体では、資金・経営の都合が28.3%。",
-    "en": "Non-industry sponsors with 12+ terminated trials. Overall, funding or business reasons account for 28.3%.",
-    "zh": "非企业申办方（终止试验12项以上）。 整体中，资金或经营原因占 28.3%。",
-    "ko": "기업이 아닌 책임 기관(중단 시험 12건 이상). 전체로는 자금·경영 사정이 28.3%.",
-    "es": "Patrocinadores no industriales con 12+ ensayos terminados. En conjunto, los motivos de financiación o negocio suman el 28.3%."
+    "ja": "企業以外の実施者（中止試験12件以上）。 全体では、資金・経営の都合が28.4%。",
+    "en": "Non-industry sponsors with 12+ terminated trials. Overall, funding or business reasons account for 28.4%.",
+    "zh": "非企业申办方（终止试验12项以上）。 整体中，资金或经营原因占 28.4%。",
+    "ko": "기업이 아닌 책임 기관(중단 시험 12건 이상). 전체로는 자금·경영 사정이 28.4%.",
+    "es": "Patrocinadores no industriales con 12+ ensayos terminados. En conjunto, los motivos de financiación o negocio suman el 28.4%."
    },
    "columns": [
     {
@@ -839,6 +839,25 @@
      "_prev": 4
     },
     {
+     "key": "Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins",
+     "name": "Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 17,
+     "business": 35.3,
+     "safety": 0,
+     "efficacy": 11.8,
+     "recruit": 41.2,
+     "none": 0,
+     "_rank": 5,
+     "_prev": 8
+    },
+    {
      "key": "Stanford University",
      "name": "Stanford University",
      "cls": {
@@ -854,7 +873,7 @@
      "efficacy": 16.7,
      "recruit": 38.9,
      "none": 0,
-     "_rank": 5,
+     "_rank": 6,
      "_prev": 5
     },
     {
@@ -873,7 +892,7 @@
      "efficacy": 0,
      "recruit": 0,
      "none": 13.3,
-     "_rank": 6,
+     "_rank": 7,
      "_prev": 6
     },
     {
@@ -892,27 +911,8 @@
      "efficacy": 13.6,
      "recruit": 40.9,
      "none": 0,
-     "_rank": 7,
-     "_prev": 7
-    },
-    {
-     "key": "Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins",
-     "name": "Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins",
-     "cls": {
-      "ja": "大学・病院など",
-      "en": "Universities, hospitals, etc.",
-      "zh": "大学、医院等",
-      "ko": "대학·병원 등",
-      "es": "Universidades, hospitales, etc."
-     },
-     "n": 16,
-     "business": 31.3,
-     "safety": 0,
-     "efficacy": 12.5,
-     "recruit": 43.8,
-     "none": 0,
      "_rank": 8,
-     "_prev": 8
+     "_prev": 7
     },
     {
      "key": "University of Washington",
@@ -1304,11 +1304,11 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 101,
-     "business": 13.9,
+     "n": 100,
+     "business": 14,
      "safety": 0,
      "efficacy": 5,
-     "recruit": 33.7,
+     "recruit": 33,
      "none": 5,
      "_rank": 29,
      "_prev": 29
@@ -1409,25 +1409,6 @@
      "_prev": 34
     },
     {
-     "key": "Weill Medical College of Cornell University",
-     "name": "Weill Medical College of Cornell University",
-     "cls": {
-      "ja": "大学・病院など",
-      "en": "Universities, hospitals, etc.",
-      "zh": "大学、医院等",
-      "ko": "대학·병원 등",
-      "es": "Universidades, hospitales, etc."
-     },
-     "n": 28,
-     "business": 10.7,
-     "safety": 0,
-     "efficacy": 7.1,
-     "recruit": 78.6,
-     "none": 0,
-     "_rank": 35,
-     "_prev": 35
-    },
-    {
      "key": "University of Chicago",
      "name": "University of Chicago",
      "cls": {
@@ -1443,8 +1424,27 @@
      "efficacy": 5.3,
      "recruit": 63.2,
      "none": 0,
-     "_rank": 36,
+     "_rank": 35,
      "_prev": 36
+    },
+    {
+     "key": "Weill Medical College of Cornell University",
+     "name": "Weill Medical College of Cornell University",
+     "cls": {
+      "ja": "大学・病院など",
+      "en": "Universities, hospitals, etc.",
+      "zh": "大学、医院等",
+      "ko": "대학·병원 등",
+      "es": "Universidades, hospitales, etc."
+     },
+     "n": 29,
+     "business": 10.3,
+     "safety": 0,
+     "efficacy": 6.9,
+     "recruit": 79.3,
+     "none": 0,
+     "_rank": 36,
+     "_prev": 35
     },
     {
      "key": "National Institute of Allergy and Infectious Diseases (NIAID)",
@@ -1684,11 +1684,11 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 13,
+     "n": 14,
      "business": 0,
      "safety": 0,
-     "efficacy": 23.1,
-     "recruit": 30.8,
+     "efficacy": 21.4,
+     "recruit": 28.6,
      "none": 0,
      "_rank": 49,
      "_prev": 49
@@ -1765,8 +1765,8 @@
       "ko": "참가자 부족",
       "es": "Reclutamiento insuficiente"
      },
-     "n": 1404,
-     "share": 31.8,
+     "n": 1402,
+     "share": 31.7,
      "_rank": 1,
      "_prev": 1
     },
@@ -1779,8 +1779,8 @@
       "ko": "자금·경영·회사 판단",
       "es": "Financiación, negocio o decisión de la empresa"
      },
-     "n": 1252,
-     "share": 28.3,
+     "n": 1256,
+     "share": 28.4,
      "_rank": 2,
      "_prev": 2
     },
@@ -1793,7 +1793,7 @@
       "ko": "기타 사유",
       "es": "Otros motivos"
      },
-     "n": 865,
+     "n": 866,
      "share": 19.6,
      "_rank": 3,
      "_prev": 3
@@ -1959,11 +1959,11 @@
       "ko": "기업",
       "es": "Industria"
      },
-     "n": 2167,
-     "business": 40.1,
+     "n": 2168,
+     "business": 40.2,
      "safety": 6.5,
      "efficacy": 19.5,
-     "recruit": 16,
+     "recruit": 15.9,
      "none": 2.7,
      "_rank": 1,
      "_prev": 1
@@ -1995,11 +1995,11 @@
       "ko": "대학·병원 등",
       "es": "Universidades, hospitales, etc."
      },
-     "n": 2063,
+     "n": 2065,
      "business": 17.8,
      "safety": 2.1,
      "efficacy": 8.3,
-     "recruit": 46.8,
+     "recruit": 46.7,
      "none": 1.3,
      "_rank": 3,
      "_prev": 3
@@ -2237,11 +2237,11 @@
     {
      "key": "2025",
      "year": "2025",
-     "n": 418,
-     "business": 40,
-     "safety": 5.7,
-     "efficacy": 14.6,
-     "recruit": 20.6,
+     "n": 426,
+     "business": 40.4,
+     "safety": 5.6,
+     "efficacy": 14.3,
+     "recruit": 20.7,
      "none": 1.9,
      "_rank": 8,
      "_prev": 8

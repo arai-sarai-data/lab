@@ -1,6 +1,6 @@
 {
- "collectedAt": "2026-12-21T01:53:59.910Z",
- "builtAt": "2026-12-21T01:55:45.279Z",
+ "collectedAt": "2026-12-28T01:41:55.870Z",
+ "builtAt": "2026-12-28T01:43:42.563Z",
  "period": {
   "ja": "2024年の論文",
   "en": "Papers from 2024",
@@ -9,25 +9,25 @@
   "es": "Artículos de 2024"
  },
  "stats": {
-  "countries": 81,
+  "countries": 82,
   "world": 3.5,
   "Y": 2024
  },
  "headlines": {
   "ja": [
-   "企業の著者がいる論文の割合：日本は9.2%で81か国中5位（1位はベルギー）。世界全体は3.5%。"
+   "企業の著者がいる論文の割合：日本は9.2%で82か国中5位（1位はベルギー）。世界全体は3.5%。"
   ],
   "en": [
-   "Papers with a company author: Japan 9.2%, ranked 5 of 81 (No. 1: Belgium). World: 3.5%."
+   "Papers with a company author: Japan 9.2%, ranked 5 of 82 (No. 1: Belgium). World: 3.5%."
   ],
   "zh": [
-   "含企业作者的论文比例：日本为9.2%，在81个国家中排第5（第1名：比利时）。全球为3.5%。"
+   "含企业作者的论文比例：日本为9.2%，在82个国家中排第5（第1名：比利时）。全球为3.5%。"
   ],
   "ko": [
-   "기업 저자 포함 논문 비율: 일본 9.2%로 81개국 중 5위(1위 벨기에). 세계 전체 3.5%."
+   "기업 저자 포함 논문 비율: 일본 9.2%로 82개국 중 5위(1위 벨기에). 세계 전체 3.5%."
   ],
   "es": [
-   "Artículos con autor de empresa: Japón 9.2%, puesto 5 de 81 (n.º 1: Bélgica). Mundo: 3.5%."
+   "Artículos con autor de empresa: Japón 9.2%, puesto 5 de 82 (n.º 1: Bélgica). Mundo: 3.5%."
   ]
  },
  "views": [
@@ -100,8 +100,8 @@
     {
      "key": "BE",
      "country": "BE",
-     "papers": 31662,
-     "company": 3568,
+     "papers": 31638,
+     "company": 3566,
      "share": 11.3,
      "_rank": 1,
      "_prev": 1
@@ -109,8 +109,8 @@
     {
      "key": "CH",
      "country": "CH",
-     "papers": 43997,
-     "company": 4854,
+     "papers": 43980,
+     "company": 4858,
      "share": 11,
      "_rank": 2,
      "_prev": 2
@@ -118,8 +118,8 @@
     {
      "key": "AT",
      "country": "AT",
-     "papers": 24970,
-     "company": 2677,
+     "papers": 24963,
+     "company": 2679,
      "share": 10.7,
      "_rank": 3,
      "_prev": 3
@@ -127,8 +127,8 @@
     {
      "key": "DK",
      "country": "DK",
-     "papers": 27343,
-     "company": 2637,
+     "papers": 27320,
+     "company": 2633,
      "share": 9.6,
      "_rank": 4,
      "_prev": 4
@@ -136,8 +136,8 @@
     {
      "key": "JP",
      "country": "JP",
-     "papers": 111093,
-     "company": 10211,
+     "papers": 111128,
+     "company": 10224,
      "share": 9.2,
      "_rank": 5,
      "_prev": 5
@@ -145,8 +145,8 @@
     {
      "key": "NL",
      "country": "NL",
-     "papers": 54879,
-     "company": 4997,
+     "papers": 54815,
+     "company": 4995,
      "share": 9.1,
      "_rank": 6,
      "_prev": 6
@@ -154,8 +154,8 @@
     {
      "key": "SE",
      "country": "SE",
-     "papers": 38736,
-     "company": 3380,
+     "papers": 38715,
+     "company": 3377,
      "share": 8.7,
      "_rank": 7,
      "_prev": 7
@@ -163,17 +163,17 @@
     {
      "key": "FR",
      "country": "FR",
-     "papers": 92194,
-     "company": 7864,
-     "share": 8.5,
+     "papers": 91841,
+     "company": 7863,
+     "share": 8.6,
      "_rank": 8,
      "_prev": 8
     },
     {
      "key": "DE",
      "country": "DE",
-     "papers": 143269,
-     "company": 11459,
+     "papers": 143260,
+     "company": 11454,
      "share": 8,
      "_rank": 9,
      "_prev": 9
@@ -181,8 +181,8 @@
     {
      "key": "NO",
      "country": "NO",
-     "papers": 22327,
-     "company": 1757,
+     "papers": 22323,
+     "company": 1756,
      "share": 7.9,
      "_rank": 10,
      "_prev": 10
@@ -190,8 +190,8 @@
     {
      "key": "GB",
      "country": "GB",
-     "papers": 179107,
-     "company": 12692,
+     "papers": 179007,
+     "company": 12667,
      "share": 7.1,
      "_rank": 11,
      "_prev": 11
@@ -199,7 +199,7 @@
     {
      "key": "EE",
      "country": "EE",
-     "papers": 3017,
+     "papers": 3019,
      "company": 210,
      "share": 7,
      "_rank": 12,
@@ -208,8 +208,8 @@
     {
      "key": "FI",
      "country": "FI",
-     "papers": 19568,
-     "company": 1367,
+     "papers": 19567,
+     "company": 1368,
      "share": 7,
      "_rank": 13,
      "_prev": 13
@@ -217,8 +217,8 @@
     {
      "key": "US",
      "country": "US",
-     "papers": 547776,
-     "company": 37202,
+     "papers": 547540,
+     "company": 37186,
      "share": 6.8,
      "_rank": 14,
      "_prev": 14
@@ -226,8 +226,8 @@
     {
      "key": "IE",
      "country": "IE",
-     "papers": 15345,
-     "company": 1002,
+     "papers": 15336,
+     "company": 999,
      "share": 6.5,
      "_rank": 15,
      "_prev": 15
@@ -235,7 +235,7 @@
     {
      "key": "CZ",
      "country": "CZ",
-     "papers": 18558,
+     "papers": 18560,
      "company": 1187,
      "share": 6.4,
      "_rank": 16,
@@ -244,8 +244,8 @@
     {
      "key": "CA",
      "country": "CA",
-     "papers": 96888,
-     "company": 6024,
+     "papers": 96849,
+     "company": 6019,
      "share": 6.2,
      "_rank": 17,
      "_prev": 17
@@ -253,8 +253,8 @@
     {
      "key": "SG",
      "country": "SG",
-     "papers": 22200,
-     "company": 1360,
+     "papers": 22189,
+     "company": 1359,
      "share": 6.1,
      "_rank": 18,
      "_prev": 18
@@ -262,17 +262,17 @@
     {
      "key": "SI",
      "country": "SI",
-     "papers": 5862,
-     "company": 355,
-     "share": 6.1,
+     "papers": 5858,
+     "company": 354,
+     "share": 6,
      "_rank": 19,
      "_prev": 19
     },
     {
      "key": "HU",
      "country": "HU",
-     "papers": 11866,
-     "company": 692,
+     "papers": 11876,
+     "company": 693,
      "share": 5.8,
      "_rank": 20,
      "_prev": 20
@@ -280,8 +280,8 @@
     {
      "key": "ES",
      "country": "ES",
-     "papers": 90981,
-     "company": 4937,
+     "papers": 90971,
+     "company": 4934,
      "share": 5.4,
      "_rank": 21,
      "_prev": 21
@@ -289,8 +289,8 @@
     {
      "key": "IT",
      "country": "IT",
-     "papers": 106718,
-     "company": 5588,
+     "papers": 106623,
+     "company": 5590,
      "share": 5.2,
      "_rank": 22,
      "_prev": 22
@@ -298,34 +298,34 @@
     {
      "key": "KR",
      "country": "KR",
-     "papers": 85980,
-     "company": 4467,
+     "papers": 85987,
+     "company": 4469,
      "share": 5.2,
      "_rank": 23,
-     "_prev": 25
+     "_prev": 23
     },
     {
      "key": "NZ",
      "country": "NZ",
-     "papers": 13015,
+     "papers": 13010,
      "company": 642,
      "share": 4.9,
      "_rank": 24,
-     "_prev": 23
+     "_prev": 24
     },
     {
      "key": "GR",
      "country": "GR",
-     "papers": 18891,
-     "company": 907,
+     "papers": 18888,
+     "company": 905,
      "share": 4.8,
      "_rank": 25,
-     "_prev": 24
+     "_prev": 25
     },
     {
      "key": "IL",
      "country": "IL",
-     "papers": 19663,
+     "papers": 19660,
      "company": 895,
      "share": 4.6,
      "_rank": 26,
@@ -334,8 +334,8 @@
     {
      "key": "AU",
      "country": "AU",
-     "papers": 90217,
-     "company": 3877,
+     "papers": 90170,
+     "company": 3865,
      "share": 4.3,
      "_rank": 27,
      "_prev": 27
@@ -343,8 +343,8 @@
     {
      "key": "BG",
      "country": "BG",
-     "papers": 4408,
-     "company": 184,
+     "papers": 4409,
+     "company": 183,
      "share": 4.2,
      "_rank": 28,
      "_prev": 28
@@ -352,8 +352,8 @@
     {
      "key": "HK",
      "country": "HK",
-     "papers": 32164,
-     "company": 1311,
+     "papers": 32169,
+     "company": 1310,
      "share": 4.1,
      "_rank": 29,
      "_prev": 29
@@ -361,8 +361,8 @@
     {
      "key": "PT",
      "country": "PT",
-     "papers": 26323,
-     "company": 1083,
+     "papers": 26315,
+     "company": 1081,
      "share": 4.1,
      "_rank": 30,
      "_prev": 30
@@ -370,8 +370,8 @@
     {
      "key": "CN",
      "country": "CN",
-     "papers": 901703,
-     "company": 36363,
+     "papers": 902630,
+     "company": 36355,
      "share": 4,
      "_rank": 31,
      "_prev": 31
@@ -379,8 +379,8 @@
     {
      "key": "UA",
      "country": "UA",
-     "papers": 8173,
-     "company": 328,
+     "papers": 8196,
+     "company": 327,
      "share": 4,
      "_rank": 32,
      "_prev": 32
@@ -388,7 +388,7 @@
     {
      "key": "SK",
      "country": "SK",
-     "papers": 5964,
+     "papers": 5962,
      "company": 216,
      "share": 3.6,
      "_rank": 33,
@@ -397,7 +397,7 @@
     {
      "key": "CY",
      "country": "CY",
-     "papers": 5043,
+     "papers": 5045,
      "company": 179,
      "share": 3.5,
      "_rank": 34,
@@ -406,8 +406,8 @@
     {
      "key": "AR",
      "country": "AR",
-     "papers": 12037,
-     "company": 413,
+     "papers": 12043,
+     "company": 412,
      "share": 3.4,
      "_rank": 35,
      "_prev": 35
@@ -415,8 +415,8 @@
     {
      "key": "HR",
      "country": "HR",
-     "papers": 6347,
-     "company": 217,
+     "papers": 6346,
+     "company": 216,
      "share": 3.4,
      "_rank": 36,
      "_prev": 36
@@ -424,34 +424,34 @@
     {
      "key": "AE",
      "country": "AE",
-     "papers": 14460,
+     "papers": 14459,
      "company": 472,
      "share": 3.3,
      "_rank": 37,
-     "_prev": 39
+     "_prev": 37
     },
     {
      "key": "PL",
      "country": "PL",
-     "papers": 42990,
-     "company": 1433,
+     "papers": 43005,
+     "company": 1431,
      "share": 3.3,
      "_rank": 38,
-     "_prev": 37
+     "_prev": 38
     },
     {
      "key": "TW",
      "country": "TW",
-     "papers": 34106,
-     "company": 1061,
+     "papers": 34122,
+     "company": 1060,
      "share": 3.1,
      "_rank": 39,
-     "_prev": 38
+     "_prev": 39
     },
     {
      "key": "LT",
      "country": "LT",
-     "papers": 4234,
+     "papers": 4237,
      "company": 124,
      "share": 2.9,
      "_rank": 40,
@@ -460,7 +460,7 @@
     {
      "key": "RS",
      "country": "RS",
-     "papers": 7543,
+     "papers": 7542,
      "company": 221,
      "share": 2.9,
      "_rank": 41,
@@ -469,35 +469,35 @@
     {
      "key": "BR",
      "country": "BR",
-     "papers": 72514,
+     "papers": 72505,
      "company": 1994,
-     "share": 2.7,
+     "share": 2.8,
      "_rank": 42,
      "_prev": 42
-    },
-    {
-     "key": "KE",
-     "country": "KE",
-     "papers": 6125,
-     "company": 167,
-     "share": 2.7,
-     "_rank": 43,
-     "_prev": 43
     },
     {
      "key": "UG",
      "country": "UG",
      "papers": 3633,
-     "company": 99,
+     "company": 100,
+     "share": 2.8,
+     "_rank": 43,
+     "_prev": 44
+    },
+    {
+     "key": "KE",
+     "country": "KE",
+     "papers": 6127,
+     "company": 167,
      "share": 2.7,
      "_rank": 44,
-     "_prev": 44
+     "_prev": 43
     },
     {
      "key": "ZA",
      "country": "ZA",
      "papers": 24648,
-     "company": 669,
+     "company": 670,
      "share": 2.7,
      "_rank": 45,
      "_prev": 45
@@ -505,7 +505,7 @@
     {
      "key": "QA",
      "country": "QA",
-     "papers": 4971,
+     "papers": 4978,
      "company": 121,
      "share": 2.4,
      "_rank": 46,
@@ -523,7 +523,7 @@
     {
      "key": "CO",
      "country": "CO",
-     "papers": 12279,
+     "papers": 12293,
      "company": 276,
      "share": 2.2,
      "_rank": 48,
@@ -532,7 +532,7 @@
     {
      "key": "MO",
      "country": "MO",
-     "papers": 6766,
+     "papers": 6767,
      "company": 152,
      "share": 2.2,
      "_rank": 49,
@@ -541,7 +541,7 @@
     {
      "key": "CL",
      "country": "CL",
-     "papers": 15125,
+     "papers": 15136,
      "company": 317,
      "share": 2.1,
      "_rank": 50,
@@ -550,7 +550,7 @@
     {
      "key": "KW",
      "country": "KW",
-     "papers": 3749,
+     "papers": 3747,
      "company": 80,
      "share": 2.1,
      "_rank": 51,
@@ -559,7 +559,7 @@
     {
      "key": "PE",
      "country": "PE",
-     "papers": 5618,
+     "papers": 5670,
      "company": 118,
      "share": 2.1,
      "_rank": 52,
@@ -568,8 +568,8 @@
     {
      "key": "TZ",
      "country": "TZ",
-     "papers": 3571,
-     "company": 71,
+     "papers": 3569,
+     "company": 70,
      "share": 2,
      "_rank": 53,
      "_prev": 53
@@ -577,20 +577,11 @@
     {
      "key": "VN",
      "country": "VN",
-     "papers": 15130,
+     "papers": 15142,
      "company": 296,
      "share": 2,
      "_rank": 54,
      "_prev": 54
-    },
-    {
-     "key": "RU",
-     "country": "RU",
-     "papers": 38105,
-     "company": 717,
-     "share": 1.9,
-     "_rank": 55,
-     "_prev": 61
     },
     {
      "key": "CM",
@@ -598,94 +589,103 @@
      "papers": 3675,
      "company": 65,
      "share": 1.8,
-     "_rank": 56,
-     "_prev": 55
+     "_rank": 55,
+     "_prev": 56
     },
     {
      "key": "KZ",
      "country": "KZ",
-     "papers": 4927,
-     "company": 91,
+     "papers": 4930,
+     "company": 90,
      "share": 1.8,
-     "_rank": 57,
-     "_prev": 56
+     "_rank": 56,
+     "_prev": 57
     },
     {
      "key": "LB",
      "country": "LB",
-     "papers": 6017,
-     "company": 109,
+     "papers": 6018,
+     "company": 110,
      "share": 1.8,
-     "_rank": 58,
-     "_prev": 57
+     "_rank": 57,
+     "_prev": 58
     },
     {
      "key": "MX",
      "country": "MX",
-     "papers": 25353,
+     "papers": 25366,
      "company": 460,
      "share": 1.8,
-     "_rank": 59,
-     "_prev": 58
+     "_rank": 58,
+     "_prev": 59
     },
     {
      "key": "OM",
      "country": "OM",
-     "papers": 4090,
+     "papers": 4093,
      "company": 75,
      "share": 1.8,
-     "_rank": 60,
+     "_rank": 59,
      "_prev": 60
+    },
+    {
+     "key": "RU",
+     "country": "RU",
+     "papers": 38757,
+     "company": 717,
+     "share": 1.8,
+     "_rank": 60,
+     "_prev": 55
     },
     {
      "key": "EC",
      "country": "EC",
-     "papers": 4816,
+     "papers": 4841,
      "company": 82,
      "share": 1.7,
      "_rank": 61,
-     "_prev": 62
+     "_prev": 61
     },
     {
      "key": "MY",
      "country": "MY",
-     "papers": 30917,
-     "company": 531,
+     "papers": 31011,
+     "company": 532,
      "share": 1.7,
      "_rank": 62,
-     "_prev": 63
+     "_prev": 62
     },
     {
      "key": "NG",
      "country": "NG",
-     "papers": 19534,
-     "company": 341,
+     "papers": 19538,
+     "company": 340,
      "share": 1.7,
      "_rank": 63,
-     "_prev": 59
-    },
-    {
-     "key": "SA",
-     "country": "SA",
-     "papers": 63419,
-     "company": 1081,
-     "share": 1.7,
-     "_rank": 64,
-     "_prev": 64
+     "_prev": 63
     },
     {
      "key": "NP",
      "country": "NP",
-     "papers": 3893,
-     "company": 64,
-     "share": 1.6,
-     "_rank": 65,
+     "papers": 3896,
+     "company": 65,
+     "share": 1.7,
+     "_rank": 64,
      "_prev": 65
+    },
+    {
+     "key": "SA",
+     "country": "SA",
+     "papers": 63723,
+     "company": 1081,
+     "share": 1.7,
+     "_rank": 65,
+     "_prev": 64
     },
     {
      "key": "PH",
      "country": "PH",
-     "papers": 7761,
+     "papers": 7808,
      "company": 127,
      "share": 1.6,
      "_rank": 66,
@@ -694,7 +694,7 @@
     {
      "key": "TH",
      "country": "TH",
-     "papers": 22290,
+     "papers": 22325,
      "company": 362,
      "share": 1.6,
      "_rank": 67,
@@ -703,127 +703,136 @@
     {
      "key": "TR",
      "country": "TR",
-     "papers": 61329,
-     "company": 941,
+     "papers": 61301,
+     "company": 942,
      "share": 1.5,
      "_rank": 68,
      "_prev": 68
     },
     {
-     "key": "GH",
-     "country": "GH",
-     "papers": 6845,
-     "company": 96,
+     "key": "AZ",
+     "country": "AZ",
+     "papers": 3002,
+     "company": 42,
      "share": 1.4,
      "_rank": 69,
+     "_prev": null
+    },
+    {
+     "key": "GH",
+     "country": "GH",
+     "papers": 6844,
+     "company": 96,
+     "share": 1.4,
+     "_rank": 70,
      "_prev": 69
     },
     {
      "key": "IN",
      "country": "IN",
-     "papers": 252813,
-     "company": 3404,
+     "papers": 254465,
+     "company": 3410,
      "share": 1.3,
-     "_rank": 70,
+     "_rank": 71,
      "_prev": 70
     },
     {
      "key": "BD",
      "country": "BD",
-     "papers": 13175,
-     "company": 161,
+     "papers": 13195,
+     "company": 160,
      "share": 1.2,
-     "_rank": 71,
+     "_rank": 72,
      "_prev": 71
     },
     {
      "key": "EG",
      "country": "EG",
-     "papers": 35044,
+     "papers": 35093,
      "company": 424,
      "share": 1.2,
-     "_rank": 72,
+     "_rank": 73,
      "_prev": 72
     },
     {
      "key": "DZ",
      "country": "DZ",
-     "papers": 9231,
-     "company": 92,
+     "papers": 9249,
+     "company": 91,
      "share": 1,
-     "_rank": 73,
+     "_rank": 74,
      "_prev": 73
     },
     {
      "key": "MA",
      "country": "MA",
-     "papers": 13035,
+     "papers": 13041,
      "company": 133,
      "share": 1,
-     "_rank": 74,
+     "_rank": 75,
      "_prev": 74
     },
     {
      "key": "ID",
      "country": "ID",
-     "papers": 30179,
-     "company": 273,
+     "papers": 30362,
+     "company": 272,
      "share": 0.9,
-     "_rank": 75,
+     "_rank": 76,
      "_prev": 75
     },
     {
      "key": "JO",
      "country": "JO",
-     "papers": 10131,
-     "company": 94,
+     "papers": 10156,
+     "company": 93,
      "share": 0.9,
-     "_rank": 76,
+     "_rank": 77,
      "_prev": 76
     },
     {
      "key": "PK",
      "country": "PK",
-     "papers": 34754,
-     "company": 309,
+     "papers": 34735,
+     "company": 306,
      "share": 0.9,
-     "_rank": 77,
+     "_rank": 78,
      "_prev": 77
     },
     {
      "key": "TN",
      "country": "TN",
-     "papers": 8539,
+     "papers": 8537,
      "company": 80,
      "share": 0.9,
-     "_rank": 78,
+     "_rank": 79,
      "_prev": 78
     },
     {
      "key": "IR",
      "country": "IR",
-     "papers": 53949,
-     "company": 405,
-     "share": 0.8,
-     "_rank": 79,
+     "papers": 53974,
+     "company": 404,
+     "share": 0.7,
+     "_rank": 80,
      "_prev": 79
     },
     {
      "key": "ET",
      "country": "ET",
-     "papers": 11410,
+     "papers": 11408,
      "company": 71,
      "share": 0.6,
-     "_rank": 80,
+     "_rank": 81,
      "_prev": 80
     },
     {
      "key": "IQ",
      "country": "IQ",
-     "papers": 15263,
-     "company": 83,
+     "papers": 15416,
+     "company": 82,
      "share": 0.5,
-     "_rank": 81,
+     "_rank": 82,
      "_prev": 81
     }
    ],
@@ -903,8 +912,8 @@
     {
      "key": "US",
      "country": "US",
-     "papers": 547776,
-     "company": 37202,
+     "papers": 547540,
+     "company": 37186,
      "share": 6.8,
      "_rank": 1,
      "_prev": 1
@@ -912,8 +921,8 @@
     {
      "key": "CN",
      "country": "CN",
-     "papers": 901703,
-     "company": 36363,
+     "papers": 902630,
+     "company": 36355,
      "share": 4,
      "_rank": 2,
      "_prev": 2
@@ -921,8 +930,8 @@
     {
      "key": "GB",
      "country": "GB",
-     "papers": 179107,
-     "company": 12692,
+     "papers": 179007,
+     "company": 12667,
      "share": 7.1,
      "_rank": 3,
      "_prev": 3
@@ -930,8 +939,8 @@
     {
      "key": "DE",
      "country": "DE",
-     "papers": 143269,
-     "company": 11459,
+     "papers": 143260,
+     "company": 11454,
      "share": 8,
      "_rank": 4,
      "_prev": 4
@@ -939,8 +948,8 @@
     {
      "key": "JP",
      "country": "JP",
-     "papers": 111093,
-     "company": 10211,
+     "papers": 111128,
+     "company": 10224,
      "share": 9.2,
      "_rank": 5,
      "_prev": 5
@@ -948,17 +957,17 @@
     {
      "key": "FR",
      "country": "FR",
-     "papers": 92194,
-     "company": 7864,
-     "share": 8.5,
+     "papers": 91841,
+     "company": 7863,
+     "share": 8.6,
      "_rank": 6,
      "_prev": 6
     },
     {
      "key": "CA",
      "country": "CA",
-     "papers": 96888,
-     "company": 6024,
+     "papers": 96849,
+     "company": 6019,
      "share": 6.2,
      "_rank": 7,
      "_prev": 7
@@ -966,8 +975,8 @@
     {
      "key": "IT",
      "country": "IT",
-     "papers": 106718,
-     "company": 5588,
+     "papers": 106623,
+     "company": 5590,
      "share": 5.2,
      "_rank": 8,
      "_prev": 8
@@ -975,8 +984,8 @@
     {
      "key": "NL",
      "country": "NL",
-     "papers": 54879,
-     "company": 4997,
+     "papers": 54815,
+     "company": 4995,
      "share": 9.1,
      "_rank": 9,
      "_prev": 9
@@ -984,8 +993,8 @@
     {
      "key": "ES",
      "country": "ES",
-     "papers": 90981,
-     "company": 4937,
+     "papers": 90971,
+     "company": 4934,
      "share": 5.4,
      "_rank": 10,
      "_prev": 10
@@ -993,8 +1002,8 @@
     {
      "key": "CH",
      "country": "CH",
-     "papers": 43997,
-     "company": 4854,
+     "papers": 43980,
+     "company": 4858,
      "share": 11,
      "_rank": 11,
      "_prev": 11
@@ -1002,8 +1011,8 @@
     {
      "key": "KR",
      "country": "KR",
-     "papers": 85980,
-     "company": 4467,
+     "papers": 85987,
+     "company": 4469,
      "share": 5.2,
      "_rank": 12,
      "_prev": 12
@@ -1011,8 +1020,8 @@
     {
      "key": "AU",
      "country": "AU",
-     "papers": 90217,
-     "company": 3877,
+     "papers": 90170,
+     "company": 3865,
      "share": 4.3,
      "_rank": 13,
      "_prev": 13
@@ -1020,8 +1029,8 @@
     {
      "key": "BE",
      "country": "BE",
-     "papers": 31662,
-     "company": 3568,
+     "papers": 31638,
+     "company": 3566,
      "share": 11.3,
      "_rank": 14,
      "_prev": 14
@@ -1029,8 +1038,8 @@
     {
      "key": "IN",
      "country": "IN",
-     "papers": 252813,
-     "company": 3404,
+     "papers": 254465,
+     "company": 3410,
      "share": 1.3,
      "_rank": 15,
      "_prev": 15
@@ -1038,8 +1047,8 @@
     {
      "key": "SE",
      "country": "SE",
-     "papers": 38736,
-     "company": 3380,
+     "papers": 38715,
+     "company": 3377,
      "share": 8.7,
      "_rank": 16,
      "_prev": 16
@@ -1047,8 +1056,8 @@
     {
      "key": "AT",
      "country": "AT",
-     "papers": 24970,
-     "company": 2677,
+     "papers": 24963,
+     "company": 2679,
      "share": 10.7,
      "_rank": 17,
      "_prev": 17
@@ -1056,8 +1065,8 @@
     {
      "key": "DK",
      "country": "DK",
-     "papers": 27343,
-     "company": 2637,
+     "papers": 27320,
+     "company": 2633,
      "share": 9.6,
      "_rank": 18,
      "_prev": 18
@@ -1065,17 +1074,17 @@
     {
      "key": "BR",
      "country": "BR",
-     "papers": 72514,
+     "papers": 72505,
      "company": 1994,
-     "share": 2.7,
+     "share": 2.8,
      "_rank": 19,
      "_prev": 19
     },
     {
      "key": "NO",
      "country": "NO",
-     "papers": 22327,
-     "company": 1757,
+     "papers": 22323,
+     "company": 1756,
      "share": 7.9,
      "_rank": 20,
      "_prev": 20
@@ -1083,8 +1092,8 @@
     {
      "key": "PL",
      "country": "PL",
-     "papers": 42990,
-     "company": 1433,
+     "papers": 43005,
+     "company": 1431,
      "share": 3.3,
      "_rank": 21,
      "_prev": 21
@@ -1092,8 +1101,8 @@
     {
      "key": "FI",
      "country": "FI",
-     "papers": 19568,
-     "company": 1367,
+     "papers": 19567,
+     "company": 1368,
      "share": 7,
      "_rank": 22,
      "_prev": 22
@@ -1101,8 +1110,8 @@
     {
      "key": "SG",
      "country": "SG",
-     "papers": 22200,
-     "company": 1360,
+     "papers": 22189,
+     "company": 1359,
      "share": 6.1,
      "_rank": 23,
      "_prev": 23
@@ -1110,8 +1119,8 @@
     {
      "key": "HK",
      "country": "HK",
-     "papers": 32164,
-     "company": 1311,
+     "papers": 32169,
+     "company": 1310,
      "share": 4.1,
      "_rank": 24,
      "_prev": 24
@@ -1119,7 +1128,7 @@
     {
      "key": "CZ",
      "country": "CZ",
-     "papers": 18558,
+     "papers": 18560,
      "company": 1187,
      "share": 6.4,
      "_rank": 25,
@@ -1128,8 +1137,8 @@
     {
      "key": "PT",
      "country": "PT",
-     "papers": 26323,
-     "company": 1083,
+     "papers": 26315,
+     "company": 1081,
      "share": 4.1,
      "_rank": 26,
      "_prev": 26
@@ -1137,7 +1146,7 @@
     {
      "key": "SA",
      "country": "SA",
-     "papers": 63419,
+     "papers": 63723,
      "company": 1081,
      "share": 1.7,
      "_rank": 27,
@@ -1146,8 +1155,8 @@
     {
      "key": "TW",
      "country": "TW",
-     "papers": 34106,
-     "company": 1061,
+     "papers": 34122,
+     "company": 1060,
      "share": 3.1,
      "_rank": 28,
      "_prev": 28
@@ -1155,8 +1164,8 @@
     {
      "key": "IE",
      "country": "IE",
-     "papers": 15345,
-     "company": 1002,
+     "papers": 15336,
+     "company": 999,
      "share": 6.5,
      "_rank": 29,
      "_prev": 29
@@ -1164,8 +1173,8 @@
     {
      "key": "TR",
      "country": "TR",
-     "papers": 61329,
-     "company": 941,
+     "papers": 61301,
+     "company": 942,
      "share": 1.5,
      "_rank": 30,
      "_prev": 30
@@ -1173,8 +1182,8 @@
     {
      "key": "GR",
      "country": "GR",
-     "papers": 18891,
-     "company": 907,
+     "papers": 18888,
+     "company": 905,
      "share": 4.8,
      "_rank": 31,
      "_prev": 31
@@ -1182,7 +1191,7 @@
     {
      "key": "IL",
      "country": "IL",
-     "papers": 19663,
+     "papers": 19660,
      "company": 895,
      "share": 4.6,
      "_rank": 32,
@@ -1191,17 +1200,17 @@
     {
      "key": "RU",
      "country": "RU",
-     "papers": 38105,
+     "papers": 38757,
      "company": 717,
-     "share": 1.9,
+     "share": 1.8,
      "_rank": 33,
      "_prev": 33
     },
     {
      "key": "HU",
      "country": "HU",
-     "papers": 11866,
-     "company": 692,
+     "papers": 11876,
+     "company": 693,
      "share": 5.8,
      "_rank": 34,
      "_prev": 34
@@ -1210,7 +1219,7 @@
      "key": "ZA",
      "country": "ZA",
      "papers": 24648,
-     "company": 669,
+     "company": 670,
      "share": 2.7,
      "_rank": 35,
      "_prev": 35
@@ -1218,7 +1227,7 @@
     {
      "key": "NZ",
      "country": "NZ",
-     "papers": 13015,
+     "papers": 13010,
      "company": 642,
      "share": 4.9,
      "_rank": 36,
@@ -1227,8 +1236,8 @@
     {
      "key": "MY",
      "country": "MY",
-     "papers": 30917,
-     "company": 531,
+     "papers": 31011,
+     "company": 532,
      "share": 1.7,
      "_rank": 37,
      "_prev": 37
@@ -1236,25 +1245,25 @@
     {
      "key": "AE",
      "country": "AE",
-     "papers": 14460,
+     "papers": 14459,
      "company": 472,
      "share": 3.3,
      "_rank": 38,
-     "_prev": 39
+     "_prev": 38
     },
     {
      "key": "MX",
      "country": "MX",
-     "papers": 25353,
+     "papers": 25366,
      "company": 460,
      "share": 1.8,
      "_rank": 39,
-     "_prev": 38
+     "_prev": 39
     },
     {
      "key": "EG",
      "country": "EG",
-     "papers": 35044,
+     "papers": 35093,
      "company": 424,
      "share": 1.2,
      "_rank": 40,
@@ -1263,8 +1272,8 @@
     {
      "key": "AR",
      "country": "AR",
-     "papers": 12037,
-     "company": 413,
+     "papers": 12043,
+     "company": 412,
      "share": 3.4,
      "_rank": 41,
      "_prev": 41
@@ -1272,16 +1281,16 @@
     {
      "key": "IR",
      "country": "IR",
-     "papers": 53949,
-     "company": 405,
-     "share": 0.8,
+     "papers": 53974,
+     "company": 404,
+     "share": 0.7,
      "_rank": 42,
      "_prev": 42
     },
     {
      "key": "TH",
      "country": "TH",
-     "papers": 22290,
+     "papers": 22325,
      "company": 362,
      "share": 1.6,
      "_rank": 43,
@@ -1290,17 +1299,17 @@
     {
      "key": "SI",
      "country": "SI",
-     "papers": 5862,
-     "company": 355,
-     "share": 6.1,
+     "papers": 5858,
+     "company": 354,
+     "share": 6,
      "_rank": 44,
      "_prev": 44
     },
     {
      "key": "NG",
      "country": "NG",
-     "papers": 19534,
-     "company": 341,
+     "papers": 19538,
+     "company": 340,
      "share": 1.7,
      "_rank": 45,
      "_prev": 45
@@ -1308,8 +1317,8 @@
     {
      "key": "UA",
      "country": "UA",
-     "papers": 8173,
-     "company": 328,
+     "papers": 8196,
+     "company": 327,
      "share": 4,
      "_rank": 46,
      "_prev": 46
@@ -1317,7 +1326,7 @@
     {
      "key": "CL",
      "country": "CL",
-     "papers": 15125,
+     "papers": 15136,
      "company": 317,
      "share": 2.1,
      "_rank": 47,
@@ -1326,8 +1335,8 @@
     {
      "key": "PK",
      "country": "PK",
-     "papers": 34754,
-     "company": 309,
+     "papers": 34735,
+     "company": 306,
      "share": 0.9,
      "_rank": 48,
      "_prev": 48
@@ -1344,7 +1353,7 @@
     {
      "key": "VN",
      "country": "VN",
-     "papers": 15130,
+     "papers": 15142,
      "company": 296,
      "share": 2,
      "_rank": 50,
@@ -1353,7 +1362,7 @@
     {
      "key": "CO",
      "country": "CO",
-     "papers": 12279,
+     "papers": 12293,
      "company": 276,
      "share": 2.2,
      "_rank": 51,
@@ -1362,8 +1371,8 @@
     {
      "key": "ID",
      "country": "ID",
-     "papers": 30179,
-     "company": 273,
+     "papers": 30362,
+     "company": 272,
      "share": 0.9,
      "_rank": 52,
      "_prev": 52
@@ -1371,7 +1380,7 @@
     {
      "key": "RS",
      "country": "RS",
-     "papers": 7543,
+     "papers": 7542,
      "company": 221,
      "share": 2.9,
      "_rank": 53,
@@ -1380,8 +1389,8 @@
     {
      "key": "HR",
      "country": "HR",
-     "papers": 6347,
-     "company": 217,
+     "papers": 6346,
+     "company": 216,
      "share": 3.4,
      "_rank": 54,
      "_prev": 54
@@ -1389,7 +1398,7 @@
     {
      "key": "SK",
      "country": "SK",
-     "papers": 5964,
+     "papers": 5962,
      "company": 216,
      "share": 3.6,
      "_rank": 55,
@@ -1398,7 +1407,7 @@
     {
      "key": "EE",
      "country": "EE",
-     "papers": 3017,
+     "papers": 3019,
      "company": 210,
      "share": 7,
      "_rank": 56,
@@ -1407,8 +1416,8 @@
     {
      "key": "BG",
      "country": "BG",
-     "papers": 4408,
-     "company": 184,
+     "papers": 4409,
+     "company": 183,
      "share": 4.2,
      "_rank": 57,
      "_prev": 57
@@ -1416,7 +1425,7 @@
     {
      "key": "CY",
      "country": "CY",
-     "papers": 5043,
+     "papers": 5045,
      "company": 179,
      "share": 3.5,
      "_rank": 58,
@@ -1425,7 +1434,7 @@
     {
      "key": "KE",
      "country": "KE",
-     "papers": 6125,
+     "papers": 6127,
      "company": 167,
      "share": 2.7,
      "_rank": 59,
@@ -1434,8 +1443,8 @@
     {
      "key": "BD",
      "country": "BD",
-     "papers": 13175,
-     "company": 161,
+     "papers": 13195,
+     "company": 160,
      "share": 1.2,
      "_rank": 60,
      "_prev": 60
@@ -1443,7 +1452,7 @@
     {
      "key": "MO",
      "country": "MO",
-     "papers": 6766,
+     "papers": 6767,
      "company": 152,
      "share": 2.2,
      "_rank": 61,
@@ -1452,7 +1461,7 @@
     {
      "key": "MA",
      "country": "MA",
-     "papers": 13035,
+     "papers": 13041,
      "company": 133,
      "share": 1,
      "_rank": 62,
@@ -1461,7 +1470,7 @@
     {
      "key": "PH",
      "country": "PH",
-     "papers": 7761,
+     "papers": 7808,
      "company": 127,
      "share": 1.6,
      "_rank": 63,
@@ -1470,7 +1479,7 @@
     {
      "key": "LT",
      "country": "LT",
-     "papers": 4234,
+     "papers": 4237,
      "company": 124,
      "share": 2.9,
      "_rank": 64,
@@ -1479,7 +1488,7 @@
     {
      "key": "QA",
      "country": "QA",
-     "papers": 4971,
+     "papers": 4978,
      "company": 121,
      "share": 2.4,
      "_rank": 65,
@@ -1488,7 +1497,7 @@
     {
      "key": "PE",
      "country": "PE",
-     "papers": 5618,
+     "papers": 5670,
      "company": 118,
      "share": 2.1,
      "_rank": 66,
@@ -1497,8 +1506,8 @@
     {
      "key": "LB",
      "country": "LB",
-     "papers": 6017,
-     "company": 109,
+     "papers": 6018,
+     "company": 110,
      "share": 1.8,
      "_rank": 67,
      "_prev": 67
@@ -1507,15 +1516,15 @@
      "key": "UG",
      "country": "UG",
      "papers": 3633,
-     "company": 99,
-     "share": 2.7,
+     "company": 100,
+     "share": 2.8,
      "_rank": 68,
      "_prev": 68
     },
     {
      "key": "GH",
      "country": "GH",
-     "papers": 6845,
+     "papers": 6844,
      "company": 96,
      "share": 1.4,
      "_rank": 69,
@@ -1524,8 +1533,8 @@
     {
      "key": "JO",
      "country": "JO",
-     "papers": 10131,
-     "company": 94,
+     "papers": 10156,
+     "company": 93,
      "share": 0.9,
      "_rank": 70,
      "_prev": 70
@@ -1533,8 +1542,8 @@
     {
      "key": "DZ",
      "country": "DZ",
-     "papers": 9231,
-     "company": 92,
+     "papers": 9249,
+     "company": 91,
      "share": 1,
      "_rank": 71,
      "_prev": 71
@@ -1542,34 +1551,34 @@
     {
      "key": "KZ",
      "country": "KZ",
-     "papers": 4927,
-     "company": 91,
+     "papers": 4930,
+     "company": 90,
      "share": 1.8,
      "_rank": 72,
      "_prev": 72
     },
     {
-     "key": "IQ",
-     "country": "IQ",
-     "papers": 15263,
-     "company": 83,
-     "share": 0.5,
+     "key": "EC",
+     "country": "EC",
+     "papers": 4841,
+     "company": 82,
+     "share": 1.7,
      "_rank": 73,
      "_prev": 74
     },
     {
-     "key": "EC",
-     "country": "EC",
-     "papers": 4816,
+     "key": "IQ",
+     "country": "IQ",
+     "papers": 15416,
      "company": 82,
-     "share": 1.7,
+     "share": 0.5,
      "_rank": 74,
      "_prev": 73
     },
     {
      "key": "KW",
      "country": "KW",
-     "papers": 3749,
+     "papers": 3747,
      "company": 80,
      "share": 2.1,
      "_rank": 75,
@@ -1578,7 +1587,7 @@
     {
      "key": "TN",
      "country": "TN",
-     "papers": 8539,
+     "papers": 8537,
      "company": 80,
      "share": 0.9,
      "_rank": 76,
@@ -1587,7 +1596,7 @@
     {
      "key": "OM",
      "country": "OM",
-     "papers": 4090,
+     "papers": 4093,
      "company": 75,
      "share": 1.8,
      "_rank": 77,
@@ -1596,7 +1605,7 @@
     {
      "key": "ET",
      "country": "ET",
-     "papers": 11410,
+     "papers": 11408,
      "company": 71,
      "share": 0.6,
      "_rank": 78,
@@ -1605,8 +1614,8 @@
     {
      "key": "TZ",
      "country": "TZ",
-     "papers": 3571,
-     "company": 71,
+     "papers": 3569,
+     "company": 70,
      "share": 2,
      "_rank": 79,
      "_prev": 79
@@ -1623,11 +1632,20 @@
     {
      "key": "NP",
      "country": "NP",
-     "papers": 3893,
-     "company": 64,
-     "share": 1.6,
+     "papers": 3896,
+     "company": 65,
+     "share": 1.7,
      "_rank": 81,
      "_prev": 81
+    },
+    {
+     "key": "AZ",
+     "country": "AZ",
+     "papers": 3002,
+     "company": 42,
+     "share": 1.4,
+     "_rank": 82,
+     "_prev": null
     }
    ],
    "sort": {
@@ -1758,7 +1776,7 @@
      "US": 6.6,
      "CN": 3.6,
      "DE": 7.8,
-     "GB": 7,
+     "GB": 6.9,
      "KR": 4.9,
      "_rank": 2,
      "_prev": 2
@@ -1767,7 +1785,7 @@
      "key": "2018",
      "year": "2018",
      "JP": 9.2,
-     "US": 6.5,
+     "US": 6.4,
      "CN": 2.9,
      "DE": 7.7,
      "GB": 6.9,
@@ -1778,11 +1796,11 @@
     {
      "key": "2015",
      "year": "2015",
-     "JP": 9.5,
+     "JP": 9.6,
      "US": 6.6,
      "CN": 2.7,
      "DE": 7.4,
-     "GB": 6.6,
+     "GB": 6.5,
      "KR": 5.1,
      "_rank": 4,
      "_prev": 4
@@ -1791,10 +1809,10 @@
      "key": "2012",
      "year": "2012",
      "JP": 9.7,
-     "US": 6.4,
+     "US": 6.3,
      "CN": 2.4,
      "DE": 6.8,
-     "GB": 6,
+     "GB": 5.9,
      "KR": 5.4,
      "_rank": 5,
      "_prev": 5

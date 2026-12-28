@@ -1,6 +1,6 @@
 {
- "collectedAt": "2026-12-21T01:52:51.700Z",
- "builtAt": "2026-12-21T01:55:45.190Z",
+ "collectedAt": "2026-12-28T01:40:47.115Z",
+ "builtAt": "2026-12-28T01:43:42.530Z",
  "period": {
   "ja": "論文は2024年、被引用は2023年の論文",
   "en": "Papers from 2024; citations for 2023 papers",
@@ -168,9 +168,9 @@
     {
      "key": "IR",
      "country": "IR",
-     "papers": 53949,
+     "papers": 53974,
      "perMillion": 584,
-     "perBillionRD": 17795,
+     "perBillionRD": 17804,
      "per100Researchers": 26.1,
      "rdPct": 0.68,
      "top10": 15.3,
@@ -185,12 +185,12 @@
     {
      "key": "CL",
      "country": "CL",
-     "papers": 15125,
+     "papers": 15136,
      "perMillion": 762,
-     "perBillionRD": 10791,
-     "per100Researchers": 107.7,
+     "perBillionRD": 10799,
+     "per100Researchers": 107.8,
      "rdPct": 0.39,
-     "top10": 20.5,
+     "top10": 20.4,
      "oaRate": 76.3,
      "years": {
       "rd": 2022,
@@ -202,36 +202,36 @@
     {
      "key": "EG",
      "country": "EG",
-     "papers": 35044,
+     "papers": 35093,
      "perMillion": 296,
-     "perBillionRD": 9429,
-     "per100Researchers": 26.4,
+     "perBillionRD": 9442,
+     "per100Researchers": 26.5,
      "rdPct": 1.02,
      "top10": 21.8,
-     "oaRate": 64.8,
+     "oaRate": 64.9,
      "years": {
       "rd": 2024,
       "res": 2024
      },
      "_rank": 3,
-     "_prev": 4
+     "_prev": 3
     },
     {
      "key": "CO",
      "country": "CO",
-     "papers": 12279,
+     "papers": 12293,
      "perMillion": 230,
-     "perBillionRD": 9282,
+     "perBillionRD": 9293,
      "per100Researchers": null,
      "rdPct": 0.29,
      "top10": 17.9,
-     "oaRate": 81.9,
+     "oaRate": 82,
      "years": {
       "rd": 2020,
       "res": 2017
      },
      "_rank": 4,
-     "_prev": 6
+     "_prev": 4
     },
     {
      "key": "ZA",
@@ -241,7 +241,7 @@
      "perBillionRD": 8931,
      "per100Researchers": 85.7,
      "rdPct": 0.61,
-     "top10": 24.7,
+     "top10": 24.8,
      "oaRate": 85.2,
      "years": {
       "rd": 2022,
@@ -253,47 +253,47 @@
     {
      "key": "SA",
      "country": "SA",
-     "papers": 63419,
-     "perMillion": 1715,
-     "perBillionRD": 7944,
-     "per100Researchers": 138.9,
+     "papers": 63723,
+     "perMillion": 1723,
+     "perBillionRD": 7983,
+     "per100Researchers": 139.6,
      "rdPct": 0.63,
-     "top10": 24.2,
-     "oaRate": 66.5,
+     "top10": 24.3,
+     "oaRate": 66.6,
      "years": {
       "rd": 2024,
       "res": 2024
      },
      "_rank": 6,
-     "_prev": 7
+     "_prev": 6
     },
     {
      "key": "IN",
      "country": "IN",
-     "papers": 252813,
-     "perMillion": 173,
-     "perBillionRD": 7916,
-     "per100Researchers": 66.6,
+     "papers": 254465,
+     "perMillion": 174,
+     "perBillionRD": 7968,
+     "per100Researchers": 67,
      "rdPct": 0.82,
-     "top10": 11.3,
-     "oaRate": 60.2,
+     "top10": 11.2,
+     "oaRate": 60.5,
      "years": {
       "rd": 2022,
       "res": 2020
      },
      "_rank": 7,
-     "_prev": 3
+     "_prev": 7
     },
     {
      "key": "ID",
      "country": "ID",
-     "papers": 30179,
+     "papers": 30362,
      "perMillion": 106,
-     "perBillionRD": 7438,
-     "per100Researchers": 26.7,
+     "perBillionRD": 7483,
+     "per100Researchers": 26.9,
      "rdPct": 0.28,
      "top10": 19.8,
-     "oaRate": 83.4,
+     "oaRate": 83.6,
      "years": {
       "rd": 2020,
       "res": 2020
@@ -304,13 +304,13 @@
     {
      "key": "DZ",
      "country": "DZ",
-     "papers": 9231,
+     "papers": 9249,
      "perMillion": 195,
-     "perBillionRD": 7401,
-     "per100Researchers": 11,
+     "perBillionRD": 7415,
+     "per100Researchers": 11.1,
      "rdPct": 0.43,
      "top10": 11.7,
-     "oaRate": 55.7,
+     "oaRate": 55.8,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -321,13 +321,13 @@
     {
      "key": "VN",
      "country": "VN",
-     "papers": 15130,
+     "papers": 15142,
      "perMillion": 149,
-     "perBillionRD": 7090,
+     "perBillionRD": 7096,
      "per100Researchers": 17.8,
      "rdPct": 0.41,
      "top10": 19.1,
-     "oaRate": 63.4,
+     "oaRate": 63,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -338,13 +338,13 @@
     {
      "key": "HK",
      "country": "HK",
-     "papers": 32164,
-     "perMillion": 4289,
-     "perBillionRD": 6710,
+     "papers": 32169,
+     "perMillion": 4290,
+     "perBillionRD": 6711,
      "per100Researchers": 73,
      "rdPct": 1.12,
-     "top10": 33.4,
-     "oaRate": 59.8,
+     "top10": 33.5,
+     "oaRate": 60.2,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -355,13 +355,13 @@
     {
      "key": "MY",
      "country": "MY",
-     "papers": 30917,
-     "perMillion": 859,
-     "perBillionRD": 6465,
-     "per100Researchers": 70.5,
+     "papers": 31011,
+     "perMillion": 862,
+     "perBillionRD": 6485,
+     "per100Researchers": 70.7,
      "rdPct": 1.01,
      "top10": 22.7,
-     "oaRate": 70.8,
+     "oaRate": 70.9,
      "years": {
       "rd": 2022,
       "res": 2022
@@ -377,42 +377,42 @@
      "perBillionRD": 5666,
      "per100Researchers": 61.9,
      "rdPct": 0.52,
-     "top10": 21.4,
+     "top10": 21.2,
      "oaRate": 87.1,
      "years": {
       "rd": 2023,
       "res": 2023
      },
      "_rank": 13,
-     "_prev": 14
+     "_prev": 13
     },
     {
      "key": "MX",
      "country": "MX",
-     "papers": 25353,
+     "papers": 25366,
      "perMillion": 192,
-     "perBillionRD": 5380,
-     "per100Researchers": 43.8,
+     "perBillionRD": 5383,
+     "per100Researchers": 43.9,
      "rdPct": 0.26,
-     "top10": 13,
+     "top10": 12.9,
      "oaRate": 73.4,
      "years": {
       "rd": 2024,
       "res": 2024
      },
      "_rank": 14,
-     "_prev": 16
+     "_prev": 14
     },
     {
      "key": "KE",
      "country": "KE",
-     "papers": 6125,
+     "papers": 6127,
      "perMillion": 106,
-     "perBillionRD": 5375,
+     "perBillionRD": 5376,
      "per100Researchers": 27.7,
      "rdPct": 0.84,
-     "top10": 23.7,
-     "oaRate": 88.5,
+     "top10": 23.8,
+     "oaRate": 88.6,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -423,9 +423,9 @@
     {
      "key": "GR",
      "country": "GR",
-     "papers": 18891,
+     "papers": 18888,
      "perMillion": 1822,
-     "perBillionRD": 4495,
+     "perBillionRD": 4494,
      "per100Researchers": 34.5,
      "rdPct": 1.5,
      "top10": 22.6,
@@ -435,14 +435,14 @@
       "res": 2023
      },
      "_rank": 16,
-     "_prev": 17
+     "_prev": 16
     },
     {
      "key": "PT",
      "country": "PT",
-     "papers": 26323,
-     "perMillion": 2308,
-     "perBillionRD": 4495,
+     "papers": 26315,
+     "perMillion": 2307,
+     "perBillionRD": 4494,
      "per100Researchers": 38.6,
      "rdPct": 1.68,
      "top10": 22.2,
@@ -452,65 +452,65 @@
       "res": 2023
      },
      "_rank": 17,
-     "_prev": 18
+     "_prev": 17
     },
     {
      "key": "HR",
      "country": "HR",
-     "papers": 6347,
+     "papers": 6346,
      "perMillion": 1638,
      "perBillionRD": 4372,
      "per100Researchers": 67.1,
      "rdPct": 1.37,
-     "top10": 19.2,
-     "oaRate": 82.6,
+     "top10": 19.1,
+     "oaRate": 82.9,
      "years": {
       "rd": 2023,
       "res": 2023
      },
      "_rank": 18,
-     "_prev": 19
+     "_prev": 18
     },
     {
      "key": "LT",
      "country": "LT",
-     "papers": 4234,
-     "perMillion": 1465,
-     "perBillionRD": 4223,
+     "papers": 4237,
+     "perMillion": 1467,
+     "perBillionRD": 4226,
      "per100Researchers": 39.6,
      "rdPct": 1.04,
-     "top10": 24.5,
-     "oaRate": 82.5,
+     "top10": 24.3,
+     "oaRate": 82.6,
      "years": {
       "rd": 2023,
       "res": 2023
      },
      "_rank": 19,
-     "_prev": null
+     "_prev": 19
     },
     {
      "key": "TH",
      "country": "TH",
-     "papers": 22290,
-     "perMillion": 311,
-     "perBillionRD": 4135,
-     "per100Researchers": 19.5,
+     "papers": 22325,
+     "perMillion": 312,
+     "perBillionRD": 4142,
+     "per100Researchers": 19.6,
      "rdPct": 0.93,
-     "top10": 18.3,
-     "oaRate": 73.1,
+     "top10": 18.2,
+     "oaRate": 73.2,
      "years": {
       "rd": 2023,
       "res": 2023
      },
      "_rank": 20,
-     "_prev": 21
+     "_prev": 20
     },
     {
      "key": "SK",
      "country": "SK",
-     "papers": 5964,
-     "perMillion": 1102,
-     "perBillionRD": 3725,
+     "papers": 5962,
+     "perMillion": 1101,
+     "perBillionRD": 3724,
      "per100Researchers": 31.4,
      "rdPct": 1.04,
      "top10": 17.2,
@@ -520,14 +520,14 @@
       "res": 2023
      },
      "_rank": 21,
-     "_prev": 22
+     "_prev": 21
     },
     {
      "key": "HU",
      "country": "HU",
-     "papers": 11866,
-     "perMillion": 1247,
-     "perBillionRD": 3479,
+     "papers": 11876,
+     "perMillion": 1248,
+     "perBillionRD": 3481,
      "per100Researchers": 27.3,
      "rdPct": 1.38,
      "top10": 22.3,
@@ -537,48 +537,48 @@
       "res": 2023
      },
      "_rank": 22,
-     "_prev": 23
+     "_prev": 22
     },
     {
      "key": "SI",
      "country": "SI",
-     "papers": 5862,
-     "perMillion": 2748,
-     "perBillionRD": 3421,
+     "papers": 5858,
+     "perMillion": 2746,
+     "perBillionRD": 3419,
      "per100Researchers": 48.9,
      "rdPct": 2.13,
-     "top10": 24.4,
+     "top10": 24.3,
      "oaRate": 89.6,
      "years": {
       "rd": 2023,
       "res": 2023
      },
      "_rank": 23,
-     "_prev": 24
+     "_prev": 23
     },
     {
      "key": "QA",
      "country": "QA",
-     "papers": 4971,
-     "perMillion": 1730,
-     "perBillionRD": 3388,
+     "papers": 4978,
+     "perMillion": 1732,
+     "perBillionRD": 3393,
      "per100Researchers": null,
      "rdPct": 0.68,
      "top10": 29.3,
-     "oaRate": 78.1,
+     "oaRate": 78.2,
      "years": {
       "rd": 2021,
       "res": 2021
      },
      "_rank": 24,
-     "_prev": 25
+     "_prev": 24
     },
     {
      "key": "NZ",
      "country": "NZ",
-     "papers": 13015,
-     "perMillion": 2444,
-     "perBillionRD": 3198,
+     "papers": 13010,
+     "perMillion": 2443,
+     "perBillionRD": 3196,
      "per100Researchers": 45,
      "rdPct": 1.54,
      "top10": 26.5,
@@ -588,18 +588,18 @@
       "res": 2023
      },
      "_rank": 25,
-     "_prev": 27
+     "_prev": 25
     },
     {
      "key": "ES",
      "country": "ES",
-     "papers": 90981,
+     "papers": 90971,
      "perMillion": 1843,
-     "perBillionRD": 3189,
+     "perBillionRD": 3188,
      "per100Researchers": 50.4,
      "rdPct": 1.49,
-     "top10": 23.5,
-     "oaRate": 85.2,
+     "top10": 23.6,
+     "oaRate": 85.3,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -610,64 +610,64 @@
     {
      "key": "IT",
      "country": "IT",
-     "papers": 106718,
-     "perMillion": 1811,
-     "perBillionRD": 3039,
+     "papers": 106623,
+     "perMillion": 1809,
+     "perBillionRD": 3036,
      "per100Researchers": 63.4,
      "rdPct": 1.37,
      "top10": 23.3,
-     "oaRate": 83.2,
+     "oaRate": 83.3,
      "years": {
       "rd": 2023,
       "res": 2023
      },
      "_rank": 27,
-     "_prev": 28
+     "_prev": 27
     },
     {
      "key": "AR",
      "country": "AR",
-     "papers": 12037,
+     "papers": 12043,
      "perMillion": 263,
-     "perBillionRD": 2938,
+     "perBillionRD": 2939,
      "per100Researchers": 20,
      "rdPct": 0.6,
-     "top10": 15.6,
-     "oaRate": 78.7,
+     "top10": 15.5,
+     "oaRate": 78.8,
      "years": {
       "rd": 2023,
       "res": 2023
      },
      "_rank": 28,
-     "_prev": 29
+     "_prev": 28
     },
     {
      "key": "TR",
      "country": "TR",
-     "papers": 61329,
+     "papers": 61301,
      "perMillion": 714,
-     "perBillionRD": 2746,
+     "perBillionRD": 2744,
      "per100Researchers": 27,
      "rdPct": 1.39,
      "top10": 17.4,
-     "oaRate": 65.3,
+     "oaRate": 65.4,
      "years": {
       "rd": 2023,
       "res": 2023
      },
      "_rank": 29,
-     "_prev": 31
+     "_prev": 29
     },
     {
      "key": "AU",
      "country": "AU",
-     "papers": 90217,
-     "perMillion": 3267,
-     "perBillionRD": 2697,
+     "papers": 90170,
+     "perMillion": 3266,
+     "perBillionRD": 2696,
      "per100Researchers": null,
      "rdPct": 1.85,
-     "top10": 28.2,
-     "oaRate": 77.6,
+     "top10": 28.3,
+     "oaRate": 77.7,
      "years": {
       "rd": 2021,
       "res": 2010
@@ -678,29 +678,29 @@
     {
      "key": "BR",
      "country": "BR",
-     "papers": 72514,
+     "papers": 72505,
      "perMillion": 341,
      "perBillionRD": 2664,
      "per100Researchers": null,
      "rdPct": 1.19,
-     "top10": 14,
+     "top10": 13.9,
      "oaRate": 70.1,
      "years": {
       "rd": 2023,
       "res": 2014
      },
      "_rank": 31,
-     "_prev": 33
+     "_prev": 31
     },
     {
      "key": "PL",
      "country": "PL",
-     "papers": 42990,
+     "papers": 43005,
      "perMillion": 1181,
-     "perBillionRD": 2655,
+     "perBillionRD": 2656,
      "per100Researchers": 32.1,
      "rdPct": 1.56,
-     "top10": 17.5,
+     "top10": 17.4,
      "oaRate": 83.7,
      "years": {
       "rd": 2023,
@@ -712,47 +712,47 @@
     {
      "key": "CZ",
      "country": "CZ",
-     "papers": 18558,
+     "papers": 18560,
      "perMillion": 1701,
      "perBillionRD": 2602,
      "per100Researchers": 37.8,
      "rdPct": 1.82,
-     "top10": 20.8,
-     "oaRate": 80.1,
+     "top10": 20.7,
+     "oaRate": 80,
      "years": {
       "rd": 2023,
       "res": 2023
      },
      "_rank": 33,
-     "_prev": 34
+     "_prev": 33
     },
     {
      "key": "NO",
      "country": "NO",
-     "papers": 22327,
+     "papers": 22323,
      "perMillion": 3979,
-     "perBillionRD": 2363,
+     "perBillionRD": 2362,
      "per100Researchers": 53.4,
      "rdPct": 1.78,
-     "top10": 32.4,
+     "top10": 32.5,
      "oaRate": 90.4,
      "years": {
       "rd": 2023,
       "res": 2023
      },
      "_rank": 34,
-     "_prev": 36
+     "_prev": 34
     },
     {
      "key": "CA",
      "country": "CA",
-     "papers": 96888,
-     "perMillion": 2326,
-     "perBillionRD": 2361,
-     "per100Researchers": 41.4,
+     "papers": 96849,
+     "perMillion": 2325,
+     "perBillionRD": 2360,
+     "per100Researchers": 41.3,
      "rdPct": 1.77,
      "top10": 23.6,
-     "oaRate": 74.3,
+     "oaRate": 74.4,
      "years": {
       "rd": 2024,
       "res": 2022
@@ -763,30 +763,30 @@
     {
      "key": "BG",
      "country": "BG",
-     "papers": 4408,
+     "papers": 4409,
      "perMillion": 686,
-     "perBillionRD": 2161,
+     "perBillionRD": 2162,
      "per100Researchers": 28.6,
      "rdPct": 1.55,
-     "top10": 15.9,
-     "oaRate": 88.4,
+     "top10": 15.8,
+     "oaRate": 88.5,
      "years": {
       "rd": 2023,
       "res": 2023
      },
      "_rank": 36,
-     "_prev": 20
+     "_prev": 36
     },
     {
      "key": "SG",
      "country": "SG",
-     "papers": 22200,
-     "perMillion": 3633,
-     "perBillionRD": 2054,
-     "per100Researchers": 41.4,
+     "papers": 22189,
+     "perMillion": 3631,
+     "perBillionRD": 2053,
+     "per100Researchers": 41.3,
      "rdPct": 1.79,
-     "top10": 30.5,
-     "oaRate": 61.7,
+     "top10": 30.6,
+     "oaRate": 61.8,
      "years": {
       "rd": 2022,
       "res": 2022
@@ -797,9 +797,9 @@
     {
      "key": "LU",
      "country": "LU",
-     "papers": 2143,
-     "perMillion": 3122,
-     "perBillionRD": 2006,
+     "papers": 2141,
+     "perMillion": 3119,
+     "perBillionRD": 2005,
      "per100Researchers": null,
      "rdPct": 1.06,
      "top10": 27.8,
@@ -809,35 +809,35 @@
       "res": 2023
      },
      "_rank": 38,
-     "_prev": 39
+     "_prev": 38
     },
     {
      "key": "FI",
      "country": "FI",
-     "papers": 19568,
+     "papers": 19567,
      "perMillion": 3467,
      "perBillionRD": 1988,
      "per100Researchers": 41.7,
      "rdPct": 3.09,
-     "top10": 31.5,
+     "top10": 31.6,
      "oaRate": 91.7,
      "years": {
       "rd": 2023,
       "res": 2023
      },
      "_rank": 39,
-     "_prev": 38
+     "_prev": 39
     },
     {
      "key": "DK",
      "country": "DK",
-     "papers": 27343,
-     "perMillion": 4550,
-     "perBillionRD": 1893,
-     "per100Researchers": 51.5,
+     "papers": 27320,
+     "perMillion": 4546,
+     "perBillionRD": 1892,
+     "per100Researchers": 51.4,
      "rdPct": 3.07,
-     "top10": 30.5,
-     "oaRate": 86.8,
+     "top10": 30.6,
+     "oaRate": 86.9,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -848,13 +848,13 @@
     {
      "key": "NL",
      "country": "NL",
-     "papers": 54879,
-     "perMillion": 3034,
-     "perBillionRD": 1800,
+     "papers": 54815,
+     "perMillion": 3031,
+     "perBillionRD": 1798,
      "per100Researchers": 46.2,
      "rdPct": 2.3,
      "top10": 31.2,
-     "oaRate": 94.7,
+     "oaRate": 94.8,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -865,13 +865,13 @@
     {
      "key": "CN",
      "country": "CN",
-     "papers": 901703,
-     "perMillion": 641,
-     "perBillionRD": 1794,
-     "per100Researchers": 30.4,
+     "papers": 902630,
+     "perMillion": 642,
+     "perBillionRD": 1796,
+     "per100Researchers": 30.5,
      "rdPct": 2.58,
      "top10": 19.3,
-     "oaRate": 51.8,
+     "oaRate": 51.9,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -882,9 +882,9 @@
     {
      "key": "GB",
      "country": "GB",
-     "papers": 179107,
-     "perMillion": 2577,
-     "perBillionRD": 1695,
+     "papers": 179007,
+     "perMillion": 2576,
+     "perBillionRD": 1694,
      "per100Researchers": null,
      "rdPct": 2.64,
      "top10": 28.1,
@@ -894,68 +894,68 @@
       "res": 2017
      },
      "_rank": 43,
-     "_prev": 44
-    },
-    {
-     "key": "AE",
-     "country": "AE",
-     "papers": 14460,
-     "perMillion": 1256,
-     "perBillionRD": 1602,
-     "per100Researchers": 48.2,
-     "rdPct": 1.47,
-     "top10": 30.1,
-     "oaRate": 70.3,
-     "years": {
-      "rd": 2021,
-      "res": 2021
-     },
-     "_rank": 44,
      "_prev": 43
     },
     {
      "key": "RU",
      "country": "RU",
-     "papers": 38105,
-     "perMillion": 266,
-     "perBillionRD": 1597,
-     "per100Researchers": 10.1,
+     "papers": 38757,
+     "perMillion": 270,
+     "perBillionRD": 1624,
+     "per100Researchers": 10.2,
      "rdPct": 0.93,
      "top10": 8.8,
-     "oaRate": 50.1,
+     "oaRate": 50.9,
      "years": {
       "rd": 2024,
       "res": 2024
      },
+     "_rank": 44,
+     "_prev": 45
+    },
+    {
+     "key": "AE",
+     "country": "AE",
+     "papers": 14459,
+     "perMillion": 1256,
+     "perBillionRD": 1602,
+     "per100Researchers": 48.2,
+     "rdPct": 1.47,
+     "top10": 30,
+     "oaRate": 70.3,
+     "years": {
+      "rd": 2021,
+      "res": 2021
+     },
      "_rank": 45,
-     "_prev": 46
+     "_prev": 44
     },
     {
      "key": "SE",
      "country": "SE",
-     "papers": 38736,
-     "perMillion": 3656,
-     "perBillionRD": 1573,
+     "papers": 38715,
+     "perMillion": 3654,
+     "perBillionRD": 1572,
      "per100Researchers": 41,
      "rdPct": 3.64,
-     "top10": 29.8,
+     "top10": 29.9,
      "oaRate": 89.4,
      "years": {
       "rd": 2023,
       "res": 2023
      },
      "_rank": 46,
-     "_prev": 45
+     "_prev": 46
     },
     {
      "key": "IE",
      "country": "IE",
-     "papers": 15345,
-     "perMillion": 2803,
-     "perBillionRD": 1460,
+     "papers": 15336,
+     "perMillion": 2801,
+     "perBillionRD": 1459,
      "per100Researchers": 48.7,
      "rdPct": 1.54,
-     "top10": 27.9,
+     "top10": 28,
      "oaRate": 82.8,
      "years": {
       "rd": 2023,
@@ -967,26 +967,26 @@
     {
      "key": "CH",
      "country": "CH",
-     "papers": 43997,
-     "perMillion": 4841,
+     "papers": 43980,
+     "perMillion": 4840,
      "perBillionRD": 1358,
-     "per100Researchers": 79.3,
+     "per100Researchers": 79.2,
      "rdPct": 3.1,
-     "top10": 30.2,
+     "top10": 30.3,
      "oaRate": 89.8,
      "years": {
       "rd": 2023,
       "res": 2023
      },
      "_rank": 48,
-     "_prev": 50
+     "_prev": 48
     },
     {
      "key": "BE",
      "country": "BE",
-     "papers": 31662,
-     "perMillion": 2656,
-     "perBillionRD": 1346,
+     "papers": 31638,
+     "perMillion": 2654,
+     "perBillionRD": 1345,
      "per100Researchers": 44.3,
      "rdPct": 3.24,
      "top10": 27.6,
@@ -996,32 +996,32 @@
       "res": 2023
      },
      "_rank": 49,
-     "_prev": 48
+     "_prev": 49
     },
     {
      "key": "AT",
      "country": "AT",
-     "papers": 24970,
-     "perMillion": 2712,
-     "perBillionRD": 1323,
+     "papers": 24963,
+     "perMillion": 2711,
+     "perBillionRD": 1322,
      "per100Researchers": 40.9,
      "rdPct": 3.22,
-     "top10": 26,
+     "top10": 26.1,
      "oaRate": 87.2,
      "years": {
       "rd": 2023,
       "res": 2023
      },
      "_rank": 50,
-     "_prev": 49
+     "_prev": 50
     },
     {
      "key": "FR",
      "country": "FR",
-     "papers": 92194,
-     "perMillion": 1336,
-     "perBillionRD": 1254,
-     "per100Researchers": 24.9,
+     "papers": 91841,
+     "perMillion": 1331,
+     "perBillionRD": 1249,
+     "per100Researchers": 24.8,
      "rdPct": 2.18,
      "top10": 21.6,
      "oaRate": 82.4,
@@ -1035,13 +1035,13 @@
     {
      "key": "KR",
      "country": "KR",
-     "papers": 85980,
+     "papers": 85987,
      "perMillion": 1664,
      "perBillionRD": 924,
      "per100Researchers": 17.6,
      "rdPct": 4.94,
      "top10": 17.7,
-     "oaRate": 63.6,
+     "oaRate": 63.7,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -1052,12 +1052,12 @@
     {
      "key": "DE",
      "country": "DE",
-     "papers": 143269,
+     "papers": 143260,
      "perMillion": 1715,
      "perBillionRD": 895,
      "per100Researchers": 28.9,
      "rdPct": 3.13,
-     "top10": 23.6,
+     "top10": 23.7,
      "oaRate": 85.2,
      "years": {
       "rd": 2023,
@@ -1069,13 +1069,13 @@
     {
      "key": "JP",
      "country": "JP",
-     "papers": 111093,
+     "papers": 111128,
      "perMillion": 901,
      "perBillionRD": 758,
      "per100Researchers": 16.1,
      "rdPct": 3.31,
      "top10": 12.1,
-     "oaRate": 76,
+     "oaRate": 76.1,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -1086,13 +1086,13 @@
     {
      "key": "US",
      "country": "US",
-     "papers": 547776,
-     "perMillion": 1603,
+     "papers": 547540,
+     "perMillion": 1602,
      "perBillionRD": 518,
-     "per100Researchers": 32.5,
+     "per100Researchers": 32.4,
      "rdPct": 3.44,
      "top10": 20.7,
-     "oaRate": 71.8,
+     "oaRate": 71.9,
      "years": {
       "rd": 2023,
       "res": 2022
@@ -1103,7 +1103,7 @@
     {
      "key": "IL",
      "country": "IL",
-     "papers": 19663,
+     "papers": 19660,
      "perMillion": 1942,
      "perBillionRD": 504,
      "per100Researchers": null,
@@ -1243,12 +1243,12 @@
     {
      "key": "NG",
      "country": "NG",
-     "papers": 19534,
+     "papers": 19538,
      "perMillion": 82,
      "perBillionRD": null,
-     "per100Researchers": 371.8,
+     "per100Researchers": 371.9,
      "rdPct": 0.2,
-     "top10": 17.2,
+     "top10": 17.3,
      "oaRate": 81.8,
      "years": {
       "rd": 2019,
@@ -1260,13 +1260,13 @@
     {
      "key": "IQ",
      "country": "IQ",
-     "papers": 15263,
-     "perMillion": 325,
+     "papers": 15416,
+     "perMillion": 328,
      "perBillionRD": null,
-     "per100Researchers": 197.6,
+     "per100Researchers": 199.6,
      "rdPct": 0.04,
-     "top10": 16.1,
-     "oaRate": 70.5,
+     "top10": 15.9,
+     "oaRate": 70.7,
      "years": {
       "rd": 2021,
       "res": 2021
@@ -1277,13 +1277,13 @@
     {
      "key": "SA",
      "country": "SA",
-     "papers": 63419,
-     "perMillion": 1715,
-     "perBillionRD": 7944,
-     "per100Researchers": 138.9,
+     "papers": 63723,
+     "perMillion": 1723,
+     "perBillionRD": 7983,
+     "per100Researchers": 139.6,
      "rdPct": 0.63,
-     "top10": 24.2,
-     "oaRate": 66.5,
+     "top10": 24.3,
+     "oaRate": 66.6,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -1294,12 +1294,12 @@
     {
      "key": "CL",
      "country": "CL",
-     "papers": 15125,
+     "papers": 15136,
      "perMillion": 762,
-     "perBillionRD": 10791,
-     "per100Researchers": 107.7,
+     "perBillionRD": 10799,
+     "per100Researchers": 107.8,
      "rdPct": 0.39,
-     "top10": 20.5,
+     "top10": 20.4,
      "oaRate": 76.3,
      "years": {
       "rd": 2022,
@@ -1316,7 +1316,7 @@
      "perBillionRD": 8931,
      "per100Researchers": 85.7,
      "rdPct": 0.61,
-     "top10": 24.7,
+     "top10": 24.8,
      "oaRate": 85.2,
      "years": {
       "rd": 2022,
@@ -1328,12 +1328,12 @@
     {
      "key": "CH",
      "country": "CH",
-     "papers": 43997,
-     "perMillion": 4841,
+     "papers": 43980,
+     "perMillion": 4840,
      "perBillionRD": 1358,
-     "per100Researchers": 79.3,
+     "per100Researchers": 79.2,
      "rdPct": 3.1,
-     "top10": 30.2,
+     "top10": 30.3,
      "oaRate": 89.8,
      "years": {
       "rd": 2023,
@@ -1345,13 +1345,13 @@
     {
      "key": "HK",
      "country": "HK",
-     "papers": 32164,
-     "perMillion": 4289,
-     "perBillionRD": 6710,
+     "papers": 32169,
+     "perMillion": 4290,
+     "perBillionRD": 6711,
      "per100Researchers": 73,
      "rdPct": 1.12,
-     "top10": 33.4,
-     "oaRate": 59.8,
+     "top10": 33.5,
+     "oaRate": 60.2,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -1362,13 +1362,13 @@
     {
      "key": "MY",
      "country": "MY",
-     "papers": 30917,
-     "perMillion": 859,
-     "perBillionRD": 6465,
-     "per100Researchers": 70.5,
+     "papers": 31011,
+     "perMillion": 862,
+     "perBillionRD": 6485,
+     "per100Researchers": 70.7,
      "rdPct": 1.01,
      "top10": 22.7,
-     "oaRate": 70.8,
+     "oaRate": 70.9,
      "years": {
       "rd": 2022,
       "res": 2022
@@ -1379,13 +1379,13 @@
     {
      "key": "HR",
      "country": "HR",
-     "papers": 6347,
+     "papers": 6346,
      "perMillion": 1638,
      "perBillionRD": 4372,
      "per100Researchers": 67.1,
      "rdPct": 1.37,
-     "top10": 19.2,
-     "oaRate": 82.6,
+     "top10": 19.1,
+     "oaRate": 82.9,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -1396,13 +1396,13 @@
     {
      "key": "IN",
      "country": "IN",
-     "papers": 252813,
-     "perMillion": 173,
-     "perBillionRD": 7916,
-     "per100Researchers": 66.6,
+     "papers": 254465,
+     "perMillion": 174,
+     "perBillionRD": 7968,
+     "per100Researchers": 67,
      "rdPct": 0.82,
-     "top10": 11.3,
-     "oaRate": 60.2,
+     "top10": 11.2,
+     "oaRate": 60.5,
      "years": {
       "rd": 2022,
       "res": 2020
@@ -1413,13 +1413,13 @@
     {
      "key": "IT",
      "country": "IT",
-     "papers": 106718,
-     "perMillion": 1811,
-     "perBillionRD": 3039,
+     "papers": 106623,
+     "perMillion": 1809,
+     "perBillionRD": 3036,
      "per100Researchers": 63.4,
      "rdPct": 1.37,
      "top10": 23.3,
-     "oaRate": 83.2,
+     "oaRate": 83.3,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -1435,7 +1435,7 @@
      "perBillionRD": 5666,
      "per100Researchers": 61.9,
      "rdPct": 0.52,
-     "top10": 21.4,
+     "top10": 21.2,
      "oaRate": 87.1,
      "years": {
       "rd": 2023,
@@ -1447,12 +1447,12 @@
     {
      "key": "NO",
      "country": "NO",
-     "papers": 22327,
+     "papers": 22323,
      "perMillion": 3979,
-     "perBillionRD": 2363,
+     "perBillionRD": 2362,
      "per100Researchers": 53.4,
      "rdPct": 1.78,
-     "top10": 32.4,
+     "top10": 32.5,
      "oaRate": 90.4,
      "years": {
       "rd": 2023,
@@ -1464,13 +1464,13 @@
     {
      "key": "DK",
      "country": "DK",
-     "papers": 27343,
-     "perMillion": 4550,
-     "perBillionRD": 1893,
-     "per100Researchers": 51.5,
+     "papers": 27320,
+     "perMillion": 4546,
+     "perBillionRD": 1892,
+     "per100Researchers": 51.4,
      "rdPct": 3.07,
-     "top10": 30.5,
-     "oaRate": 86.8,
+     "top10": 30.6,
+     "oaRate": 86.9,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -1481,13 +1481,13 @@
     {
      "key": "ES",
      "country": "ES",
-     "papers": 90981,
+     "papers": 90971,
      "perMillion": 1843,
-     "perBillionRD": 3189,
+     "perBillionRD": 3188,
      "per100Researchers": 50.4,
      "rdPct": 1.49,
-     "top10": 23.5,
-     "oaRate": 85.2,
+     "top10": 23.6,
+     "oaRate": 85.3,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -1498,12 +1498,12 @@
     {
      "key": "SI",
      "country": "SI",
-     "papers": 5862,
-     "perMillion": 2748,
-     "perBillionRD": 3421,
+     "papers": 5858,
+     "perMillion": 2746,
+     "perBillionRD": 3419,
      "per100Researchers": 48.9,
      "rdPct": 2.13,
-     "top10": 24.4,
+     "top10": 24.3,
      "oaRate": 89.6,
      "years": {
       "rd": 2023,
@@ -1515,12 +1515,12 @@
     {
      "key": "IE",
      "country": "IE",
-     "papers": 15345,
-     "perMillion": 2803,
-     "perBillionRD": 1460,
+     "papers": 15336,
+     "perMillion": 2801,
+     "perBillionRD": 1459,
      "per100Researchers": 48.7,
      "rdPct": 1.54,
-     "top10": 27.9,
+     "top10": 28,
      "oaRate": 82.8,
      "years": {
       "rd": 2023,
@@ -1532,12 +1532,12 @@
     {
      "key": "AE",
      "country": "AE",
-     "papers": 14460,
+     "papers": 14459,
      "perMillion": 1256,
      "perBillionRD": 1602,
      "per100Researchers": 48.2,
      "rdPct": 1.47,
-     "top10": 30.1,
+     "top10": 30,
      "oaRate": 70.3,
      "years": {
       "rd": 2021,
@@ -1549,13 +1549,13 @@
     {
      "key": "NL",
      "country": "NL",
-     "papers": 54879,
-     "perMillion": 3034,
-     "perBillionRD": 1800,
+     "papers": 54815,
+     "perMillion": 3031,
+     "perBillionRD": 1798,
      "per100Researchers": 46.2,
      "rdPct": 2.3,
      "top10": 31.2,
-     "oaRate": 94.7,
+     "oaRate": 94.8,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -1566,10 +1566,10 @@
     {
      "key": "EE",
      "country": "EE",
-     "papers": 3017,
-     "perMillion": 2210,
+     "papers": 3019,
+     "perMillion": 2211,
      "perBillionRD": null,
-     "per100Researchers": 46,
+     "per100Researchers": 46.1,
      "rdPct": 1.83,
      "top10": 30.3,
      "oaRate": 81.2,
@@ -1583,9 +1583,9 @@
     {
      "key": "NZ",
      "country": "NZ",
-     "papers": 13015,
-     "perMillion": 2444,
-     "perBillionRD": 3198,
+     "papers": 13010,
+     "perMillion": 2443,
+     "perBillionRD": 3196,
      "per100Researchers": 45,
      "rdPct": 1.54,
      "top10": 26.5,
@@ -1600,9 +1600,9 @@
     {
      "key": "BE",
      "country": "BE",
-     "papers": 31662,
-     "perMillion": 2656,
-     "perBillionRD": 1346,
+     "papers": 31638,
+     "perMillion": 2654,
+     "perBillionRD": 1345,
      "per100Researchers": 44.3,
      "rdPct": 3.24,
      "top10": 27.6,
@@ -1617,12 +1617,12 @@
     {
      "key": "MX",
      "country": "MX",
-     "papers": 25353,
+     "papers": 25366,
      "perMillion": 192,
-     "perBillionRD": 5380,
-     "per100Researchers": 43.8,
+     "perBillionRD": 5383,
+     "per100Researchers": 43.9,
      "rdPct": 0.26,
-     "top10": 13,
+     "top10": 12.9,
      "oaRate": 73.4,
      "years": {
       "rd": 2024,
@@ -1634,8 +1634,8 @@
     {
      "key": "RS",
      "country": "RS",
-     "papers": 7543,
-     "perMillion": 1152,
+     "papers": 7542,
+     "perMillion": 1151,
      "perBillionRD": null,
      "per100Researchers": 42.2,
      "rdPct": 0.91,
@@ -1651,12 +1651,12 @@
     {
      "key": "FI",
      "country": "FI",
-     "papers": 19568,
+     "papers": 19567,
      "perMillion": 3467,
      "perBillionRD": 1988,
      "per100Researchers": 41.7,
      "rdPct": 3.09,
-     "top10": 31.5,
+     "top10": 31.6,
      "oaRate": 91.7,
      "years": {
       "rd": 2023,
@@ -1668,13 +1668,13 @@
     {
      "key": "TN",
      "country": "TN",
-     "papers": 8539,
+     "papers": 8537,
      "perMillion": 691,
      "perBillionRD": null,
      "per100Researchers": 41.5,
      "rdPct": 0.75,
      "top10": 14.5,
-     "oaRate": 57.2,
+     "oaRate": 57.3,
      "years": {
       "rd": 2019,
       "res": 2024
@@ -1685,13 +1685,13 @@
     {
      "key": "CA",
      "country": "CA",
-     "papers": 96888,
-     "perMillion": 2326,
-     "perBillionRD": 2361,
-     "per100Researchers": 41.4,
+     "papers": 96849,
+     "perMillion": 2325,
+     "perBillionRD": 2360,
+     "per100Researchers": 41.3,
      "rdPct": 1.77,
      "top10": 23.6,
-     "oaRate": 74.3,
+     "oaRate": 74.4,
      "years": {
       "rd": 2024,
       "res": 2022
@@ -1702,13 +1702,13 @@
     {
      "key": "SG",
      "country": "SG",
-     "papers": 22200,
-     "perMillion": 3633,
-     "perBillionRD": 2054,
-     "per100Researchers": 41.4,
+     "papers": 22189,
+     "perMillion": 3631,
+     "perBillionRD": 2053,
+     "per100Researchers": 41.3,
      "rdPct": 1.79,
-     "top10": 30.5,
-     "oaRate": 61.7,
+     "top10": 30.6,
+     "oaRate": 61.8,
      "years": {
       "rd": 2022,
       "res": 2022
@@ -1719,12 +1719,12 @@
     {
      "key": "SE",
      "country": "SE",
-     "papers": 38736,
-     "perMillion": 3656,
-     "perBillionRD": 1573,
+     "papers": 38715,
+     "perMillion": 3654,
+     "perBillionRD": 1572,
      "per100Researchers": 41,
      "rdPct": 3.64,
-     "top10": 29.8,
+     "top10": 29.9,
      "oaRate": 89.4,
      "years": {
       "rd": 2023,
@@ -1736,12 +1736,12 @@
     {
      "key": "AT",
      "country": "AT",
-     "papers": 24970,
-     "perMillion": 2712,
-     "perBillionRD": 1323,
+     "papers": 24963,
+     "perMillion": 2711,
+     "perBillionRD": 1322,
      "per100Researchers": 40.9,
      "rdPct": 3.22,
-     "top10": 26,
+     "top10": 26.1,
      "oaRate": 87.2,
      "years": {
       "rd": 2023,
@@ -1753,26 +1753,26 @@
     {
      "key": "LT",
      "country": "LT",
-     "papers": 4234,
-     "perMillion": 1465,
-     "perBillionRD": 4223,
+     "papers": 4237,
+     "perMillion": 1467,
+     "perBillionRD": 4226,
      "per100Researchers": 39.6,
      "rdPct": 1.04,
-     "top10": 24.5,
-     "oaRate": 82.5,
+     "top10": 24.3,
+     "oaRate": 82.6,
      "years": {
       "rd": 2023,
       "res": 2023
      },
      "_rank": 31,
-     "_prev": 32
+     "_prev": 31
     },
     {
      "key": "PT",
      "country": "PT",
-     "papers": 26323,
-     "perMillion": 2308,
-     "perBillionRD": 4495,
+     "papers": 26315,
+     "perMillion": 2307,
+     "perBillionRD": 4494,
      "per100Researchers": 38.6,
      "rdPct": 1.68,
      "top10": 22.2,
@@ -1782,18 +1782,18 @@
       "res": 2023
      },
      "_rank": 32,
-     "_prev": 31
+     "_prev": 32
     },
     {
      "key": "CZ",
      "country": "CZ",
-     "papers": 18558,
+     "papers": 18560,
      "perMillion": 1701,
      "perBillionRD": 2602,
      "per100Researchers": 37.8,
      "rdPct": 1.82,
-     "top10": 20.8,
-     "oaRate": 80.1,
+     "top10": 20.7,
+     "oaRate": 80,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -1804,12 +1804,12 @@
     {
      "key": "UA",
      "country": "UA",
-     "papers": 8173,
+     "papers": 8196,
      "perMillion": 210,
      "perBillionRD": null,
-     "per100Researchers": 35.8,
+     "per100Researchers": 35.9,
      "rdPct": 0.37,
-     "top10": 16.2,
+     "top10": 16.3,
      "oaRate": 75.9,
      "years": {
       "rd": 2024,
@@ -1821,9 +1821,9 @@
     {
      "key": "GR",
      "country": "GR",
-     "papers": 18891,
+     "papers": 18888,
      "perMillion": 1822,
-     "perBillionRD": 4495,
+     "perBillionRD": 4494,
      "per100Researchers": 34.5,
      "rdPct": 1.5,
      "top10": 22.6,
@@ -1838,13 +1838,13 @@
     {
      "key": "US",
      "country": "US",
-     "papers": 547776,
-     "perMillion": 1603,
+     "papers": 547540,
+     "perMillion": 1602,
      "perBillionRD": 518,
-     "per100Researchers": 32.5,
+     "per100Researchers": 32.4,
      "rdPct": 3.44,
      "top10": 20.7,
-     "oaRate": 71.8,
+     "oaRate": 71.9,
      "years": {
       "rd": 2023,
       "res": 2022
@@ -1855,12 +1855,12 @@
     {
      "key": "PL",
      "country": "PL",
-     "papers": 42990,
+     "papers": 43005,
      "perMillion": 1181,
-     "perBillionRD": 2655,
+     "perBillionRD": 2656,
      "per100Researchers": 32.1,
      "rdPct": 1.56,
-     "top10": 17.5,
+     "top10": 17.4,
      "oaRate": 83.7,
      "years": {
       "rd": 2023,
@@ -1872,9 +1872,9 @@
     {
      "key": "SK",
      "country": "SK",
-     "papers": 5964,
-     "perMillion": 1102,
-     "perBillionRD": 3725,
+     "papers": 5962,
+     "perMillion": 1101,
+     "perBillionRD": 3724,
      "per100Researchers": 31.4,
      "rdPct": 1.04,
      "top10": 17.2,
@@ -1889,13 +1889,13 @@
     {
      "key": "KZ",
      "country": "KZ",
-     "papers": 4927,
-     "perMillion": 236,
+     "papers": 4930,
+     "perMillion": 237,
      "perBillionRD": null,
      "per100Researchers": 31.2,
      "rdPct": 0.16,
      "top10": 18.9,
-     "oaRate": 78.3,
+     "oaRate": 78.4,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -1906,13 +1906,13 @@
     {
      "key": "CN",
      "country": "CN",
-     "papers": 901703,
-     "perMillion": 641,
-     "perBillionRD": 1794,
-     "per100Researchers": 30.4,
+     "papers": 902630,
+     "perMillion": 642,
+     "perBillionRD": 1796,
+     "per100Researchers": 30.5,
      "rdPct": 2.58,
      "top10": 19.3,
-     "oaRate": 51.8,
+     "oaRate": 51.9,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -1923,12 +1923,12 @@
     {
      "key": "DE",
      "country": "DE",
-     "papers": 143269,
+     "papers": 143260,
      "perMillion": 1715,
      "perBillionRD": 895,
      "per100Researchers": 28.9,
      "rdPct": 3.13,
-     "top10": 23.6,
+     "top10": 23.7,
      "oaRate": 85.2,
      "years": {
       "rd": 2023,
@@ -1940,43 +1940,43 @@
     {
      "key": "BG",
      "country": "BG",
-     "papers": 4408,
+     "papers": 4409,
      "perMillion": 686,
-     "perBillionRD": 2161,
+     "perBillionRD": 2162,
      "per100Researchers": 28.6,
      "rdPct": 1.55,
-     "top10": 15.9,
-     "oaRate": 88.4,
+     "top10": 15.8,
+     "oaRate": 88.5,
      "years": {
       "rd": 2023,
       "res": 2023
      },
      "_rank": 42,
-     "_prev": 43
+     "_prev": 42
     },
     {
      "key": "KE",
      "country": "KE",
-     "papers": 6125,
+     "papers": 6127,
      "perMillion": 106,
-     "perBillionRD": 5375,
+     "perBillionRD": 5376,
      "per100Researchers": 27.7,
      "rdPct": 0.84,
-     "top10": 23.7,
-     "oaRate": 88.5,
+     "top10": 23.8,
+     "oaRate": 88.6,
      "years": {
       "rd": 2024,
       "res": 2024
      },
      "_rank": 43,
-     "_prev": 44
+     "_prev": 43
     },
     {
      "key": "HU",
      "country": "HU",
-     "papers": 11866,
-     "perMillion": 1247,
-     "perBillionRD": 3479,
+     "papers": 11876,
+     "perMillion": 1248,
+     "perBillionRD": 3481,
      "per100Researchers": 27.3,
      "rdPct": 1.38,
      "top10": 22.3,
@@ -1986,65 +1986,65 @@
       "res": 2023
      },
      "_rank": 44,
-     "_prev": 45
+     "_prev": 44
     },
     {
      "key": "TR",
      "country": "TR",
-     "papers": 61329,
+     "papers": 61301,
      "perMillion": 714,
-     "perBillionRD": 2746,
+     "perBillionRD": 2744,
      "per100Researchers": 27,
      "rdPct": 1.39,
      "top10": 17.4,
-     "oaRate": 65.3,
+     "oaRate": 65.4,
      "years": {
       "rd": 2023,
       "res": 2023
      },
      "_rank": 45,
-     "_prev": 46
+     "_prev": 45
     },
     {
      "key": "ID",
      "country": "ID",
-     "papers": 30179,
+     "papers": 30362,
      "perMillion": 106,
-     "perBillionRD": 7438,
-     "per100Researchers": 26.7,
+     "perBillionRD": 7483,
+     "per100Researchers": 26.9,
      "rdPct": 0.28,
      "top10": 19.8,
-     "oaRate": 83.4,
+     "oaRate": 83.6,
      "years": {
       "rd": 2020,
       "res": 2020
      },
      "_rank": 46,
-     "_prev": 47
+     "_prev": 46
     },
     {
      "key": "EG",
      "country": "EG",
-     "papers": 35044,
+     "papers": 35093,
      "perMillion": 296,
-     "perBillionRD": 9429,
-     "per100Researchers": 26.4,
+     "perBillionRD": 9442,
+     "per100Researchers": 26.5,
      "rdPct": 1.02,
      "top10": 21.8,
-     "oaRate": 64.8,
+     "oaRate": 64.9,
      "years": {
       "rd": 2024,
       "res": 2024
      },
      "_rank": 47,
-     "_prev": 48
+     "_prev": 47
     },
     {
      "key": "IR",
      "country": "IR",
-     "papers": 53949,
+     "papers": 53974,
      "perMillion": 584,
-     "perBillionRD": 17795,
+     "perBillionRD": 17804,
      "per100Researchers": 26.1,
      "rdPct": 0.68,
      "top10": 15.3,
@@ -2054,32 +2054,32 @@
       "res": 2021
      },
      "_rank": 48,
-     "_prev": 49
+     "_prev": 48
     },
     {
      "key": "PH",
      "country": "PH",
-     "papers": 7761,
-     "perMillion": 66,
+     "papers": 7808,
+     "perMillion": 67,
      "perBillionRD": null,
-     "per100Researchers": 25,
+     "per100Researchers": 25.2,
      "rdPct": 0.19,
-     "top10": 17.2,
-     "oaRate": 81,
+     "top10": 17.1,
+     "oaRate": 81.1,
      "years": {
       "rd": 2022,
       "res": 2022
      },
      "_rank": 49,
-     "_prev": 51
+     "_prev": 49
     },
     {
      "key": "FR",
      "country": "FR",
-     "papers": 92194,
-     "perMillion": 1336,
-     "perBillionRD": 1254,
-     "per100Researchers": 24.9,
+     "papers": 91841,
+     "perMillion": 1331,
+     "perBillionRD": 1249,
+     "per100Researchers": 24.8,
      "rdPct": 2.18,
      "top10": 21.6,
      "oaRate": 82.4,
@@ -2093,7 +2093,7 @@
     {
      "key": "PK",
      "country": "PK",
-     "papers": 34754,
+     "papers": 34735,
      "perMillion": 136,
      "perBillionRD": null,
      "per100Researchers": 21.4,
@@ -2105,18 +2105,18 @@
       "res": 2025
      },
      "_rank": 51,
-     "_prev": 42
+     "_prev": 51
     },
     {
      "key": "AR",
      "country": "AR",
-     "papers": 12037,
+     "papers": 12043,
      "perMillion": 263,
-     "perBillionRD": 2938,
+     "perBillionRD": 2939,
      "per100Researchers": 20,
      "rdPct": 0.6,
-     "top10": 15.6,
-     "oaRate": 78.7,
+     "top10": 15.5,
+     "oaRate": 78.8,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -2127,13 +2127,13 @@
     {
      "key": "TH",
      "country": "TH",
-     "papers": 22290,
-     "perMillion": 311,
-     "perBillionRD": 4135,
-     "per100Researchers": 19.5,
+     "papers": 22325,
+     "perMillion": 312,
+     "perBillionRD": 4142,
+     "per100Researchers": 19.6,
      "rdPct": 0.93,
-     "top10": 18.3,
-     "oaRate": 73.1,
+     "top10": 18.2,
+     "oaRate": 73.2,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -2144,13 +2144,13 @@
     {
      "key": "VN",
      "country": "VN",
-     "papers": 15130,
+     "papers": 15142,
      "perMillion": 149,
-     "perBillionRD": 7090,
+     "perBillionRD": 7096,
      "per100Researchers": 17.8,
      "rdPct": 0.41,
      "top10": 19.1,
-     "oaRate": 63.4,
+     "oaRate": 63,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -2161,13 +2161,13 @@
     {
      "key": "AZ",
      "country": "AZ",
-     "papers": 2996,
-     "perMillion": 292,
+     "papers": 3002,
+     "perMillion": 293,
      "perBillionRD": null,
      "per100Researchers": 17.6,
      "rdPct": 0.23,
-     "top10": 24.2,
-     "oaRate": 58.5,
+     "top10": 24,
+     "oaRate": 58.6,
      "years": {
       "rd": 2025,
       "res": 2025
@@ -2178,13 +2178,13 @@
     {
      "key": "KR",
      "country": "KR",
-     "papers": 85980,
+     "papers": 85987,
      "perMillion": 1664,
      "perBillionRD": 924,
      "per100Researchers": 17.6,
      "rdPct": 4.94,
      "top10": 17.7,
-     "oaRate": 63.6,
+     "oaRate": 63.7,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -2195,13 +2195,13 @@
     {
      "key": "JP",
      "country": "JP",
-     "papers": 111093,
+     "papers": 111128,
      "perMillion": 901,
      "perBillionRD": 758,
      "per100Researchers": 16.1,
      "rdPct": 3.31,
      "top10": 12.1,
-     "oaRate": 76,
+     "oaRate": 76.1,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -2212,13 +2212,13 @@
     {
      "key": "UZ",
      "country": "UZ",
-     "papers": 2920,
+     "papers": 2943,
      "perMillion": 79,
      "perBillionRD": null,
-     "per100Researchers": 12.3,
+     "per100Researchers": 12.4,
      "rdPct": 0.1,
      "top10": 20.5,
-     "oaRate": 64.2,
+     "oaRate": 64.5,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -2229,13 +2229,13 @@
     {
      "key": "DZ",
      "country": "DZ",
-     "papers": 9231,
+     "papers": 9249,
      "perMillion": 195,
-     "perBillionRD": 7401,
-     "per100Researchers": 11,
+     "perBillionRD": 7415,
+     "per100Researchers": 11.1,
      "rdPct": 0.43,
      "top10": 11.7,
-     "oaRate": 55.7,
+     "oaRate": 55.8,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -2246,13 +2246,13 @@
     {
      "key": "RU",
      "country": "RU",
-     "papers": 38105,
-     "perMillion": 266,
-     "perBillionRD": 1597,
-     "per100Researchers": 10.1,
+     "papers": 38757,
+     "perMillion": 270,
+     "perBillionRD": 1624,
+     "per100Researchers": 10.2,
      "rdPct": 0.93,
      "top10": 8.8,
-     "oaRate": 50.1,
+     "oaRate": 50.9,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -2386,13 +2386,13 @@
     {
      "key": "HK",
      "country": "HK",
-     "papers": 32164,
-     "perMillion": 4289,
-     "perBillionRD": 6710,
+     "papers": 32169,
+     "perMillion": 4290,
+     "perBillionRD": 6711,
      "per100Researchers": 73,
      "rdPct": 1.12,
-     "top10": 33.4,
-     "oaRate": 59.8,
+     "top10": 33.5,
+     "oaRate": 60.2,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -2403,12 +2403,12 @@
     {
      "key": "NO",
      "country": "NO",
-     "papers": 22327,
+     "papers": 22323,
      "perMillion": 3979,
-     "perBillionRD": 2363,
+     "perBillionRD": 2362,
      "per100Researchers": 53.4,
      "rdPct": 1.78,
-     "top10": 32.4,
+     "top10": 32.5,
      "oaRate": 90.4,
      "years": {
       "rd": 2023,
@@ -2420,12 +2420,12 @@
     {
      "key": "CY",
      "country": "CY",
-     "papers": 5043,
-     "perMillion": 3679,
+     "papers": 5045,
+     "perMillion": 3680,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.66,
-     "top10": 31.9,
+     "top10": 31.8,
      "oaRate": 77.8,
      "years": {
       "rd": 2023,
@@ -2437,12 +2437,12 @@
     {
      "key": "FI",
      "country": "FI",
-     "papers": 19568,
+     "papers": 19567,
      "perMillion": 3467,
      "perBillionRD": 1988,
      "per100Researchers": 41.7,
      "rdPct": 3.09,
-     "top10": 31.5,
+     "top10": 31.6,
      "oaRate": 91.7,
      "years": {
       "rd": 2023,
@@ -2454,13 +2454,13 @@
     {
      "key": "LB",
      "country": "LB",
-     "papers": 6017,
+     "papers": 6018,
      "perMillion": 1029,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": null,
      "top10": 31.2,
-     "oaRate": 67.3,
+     "oaRate": 67.4,
      "years": {
       "rd": null,
       "res": null
@@ -2471,13 +2471,13 @@
     {
      "key": "NL",
      "country": "NL",
-     "papers": 54879,
-     "perMillion": 3034,
-     "perBillionRD": 1800,
+     "papers": 54815,
+     "perMillion": 3031,
+     "perBillionRD": 1798,
      "per100Researchers": 46.2,
      "rdPct": 2.3,
      "top10": 31.2,
-     "oaRate": 94.7,
+     "oaRate": 94.8,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -2488,44 +2488,61 @@
     {
      "key": "DK",
      "country": "DK",
-     "papers": 27343,
-     "perMillion": 4550,
-     "perBillionRD": 1893,
-     "per100Researchers": 51.5,
+     "papers": 27320,
+     "perMillion": 4546,
+     "perBillionRD": 1892,
+     "per100Researchers": 51.4,
      "rdPct": 3.07,
-     "top10": 30.5,
-     "oaRate": 86.8,
+     "top10": 30.6,
+     "oaRate": 86.9,
      "years": {
       "rd": 2023,
       "res": 2023
      },
      "_rank": 7,
-     "_prev": 9
+     "_prev": 7
     },
     {
      "key": "SG",
      "country": "SG",
-     "papers": 22200,
-     "perMillion": 3633,
-     "perBillionRD": 2054,
-     "per100Researchers": 41.4,
+     "papers": 22189,
+     "perMillion": 3631,
+     "perBillionRD": 2053,
+     "per100Researchers": 41.3,
      "rdPct": 1.79,
-     "top10": 30.5,
-     "oaRate": 61.7,
+     "top10": 30.6,
+     "oaRate": 61.8,
      "years": {
       "rd": 2022,
       "res": 2022
      },
      "_rank": 8,
-     "_prev": 7
+     "_prev": 8
+    },
+    {
+     "key": "CH",
+     "country": "CH",
+     "papers": 43980,
+     "perMillion": 4840,
+     "perBillionRD": 1358,
+     "per100Researchers": 79.2,
+     "rdPct": 3.1,
+     "top10": 30.3,
+     "oaRate": 89.8,
+     "years": {
+      "rd": 2023,
+      "res": 2023
+     },
+     "_rank": 9,
+     "_prev": 10
     },
     {
      "key": "EE",
      "country": "EE",
-     "papers": 3017,
-     "perMillion": 2210,
+     "papers": 3019,
+     "perMillion": 2211,
      "perBillionRD": null,
-     "per100Researchers": 46,
+     "per100Researchers": 46.1,
      "rdPct": 1.83,
      "top10": 30.3,
      "oaRate": 81.2,
@@ -2533,31 +2550,14 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 9,
-     "_prev": 8
-    },
-    {
-     "key": "CH",
-     "country": "CH",
-     "papers": 43997,
-     "perMillion": 4841,
-     "perBillionRD": 1358,
-     "per100Researchers": 79.3,
-     "rdPct": 3.1,
-     "top10": 30.2,
-     "oaRate": 89.8,
-     "years": {
-      "rd": 2023,
-      "res": 2023
-     },
      "_rank": 10,
-     "_prev": 11
+     "_prev": 9
     },
     {
      "key": "MO",
      "country": "MO",
-     "papers": 6766,
-     "perMillion": 9864,
+     "papers": 6767,
+     "perMillion": 9866,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.32,
@@ -2568,34 +2568,34 @@
       "res": 2024
      },
      "_rank": 11,
-     "_prev": 12
+     "_prev": 11
     },
     {
      "key": "AE",
      "country": "AE",
-     "papers": 14460,
+     "papers": 14459,
      "perMillion": 1256,
      "perBillionRD": 1602,
      "per100Researchers": 48.2,
      "rdPct": 1.47,
-     "top10": 30.1,
+     "top10": 30,
      "oaRate": 70.3,
      "years": {
       "rd": 2021,
       "res": 2021
      },
      "_rank": 12,
-     "_prev": 10
+     "_prev": 12
     },
     {
      "key": "SE",
      "country": "SE",
-     "papers": 38736,
-     "perMillion": 3656,
-     "perBillionRD": 1573,
+     "papers": 38715,
+     "perMillion": 3654,
+     "perBillionRD": 1572,
      "per100Researchers": 41,
      "rdPct": 3.64,
-     "top10": 29.8,
+     "top10": 29.9,
      "oaRate": 89.4,
      "years": {
       "rd": 2023,
@@ -2607,13 +2607,13 @@
     {
      "key": "QA",
      "country": "QA",
-     "papers": 4971,
-     "perMillion": 1730,
-     "perBillionRD": 3388,
+     "papers": 4978,
+     "perMillion": 1732,
+     "perBillionRD": 3393,
      "per100Researchers": null,
      "rdPct": 0.68,
      "top10": 29.3,
-     "oaRate": 78.1,
+     "oaRate": 78.2,
      "years": {
       "rd": 2021,
       "res": 2021
@@ -2624,13 +2624,13 @@
     {
      "key": "AU",
      "country": "AU",
-     "papers": 90217,
-     "perMillion": 3267,
-     "perBillionRD": 2697,
+     "papers": 90170,
+     "perMillion": 3266,
+     "perBillionRD": 2696,
      "per100Researchers": null,
      "rdPct": 1.85,
-     "top10": 28.2,
-     "oaRate": 77.6,
+     "top10": 28.3,
+     "oaRate": 77.7,
      "years": {
       "rd": 2021,
       "res": 2010
@@ -2641,9 +2641,9 @@
     {
      "key": "GB",
      "country": "GB",
-     "papers": 179107,
-     "perMillion": 2577,
-     "perBillionRD": 1695,
+     "papers": 179007,
+     "perMillion": 2576,
+     "perBillionRD": 1694,
      "per100Researchers": null,
      "rdPct": 2.64,
      "top10": 28.1,
@@ -2656,45 +2656,45 @@
      "_prev": 16
     },
     {
-     "key": "GH",
-     "country": "GH",
-     "papers": 6845,
-     "perMillion": 195,
-     "perBillionRD": null,
-     "per100Researchers": null,
-     "rdPct": 0.38,
-     "top10": 27.9,
-     "oaRate": 77.5,
-     "years": {
-      "rd": 2010,
-      "res": 2015
-     },
-     "_rank": 17,
-     "_prev": 20
-    },
-    {
      "key": "IE",
      "country": "IE",
-     "papers": 15345,
-     "perMillion": 2803,
-     "perBillionRD": 1460,
+     "papers": 15336,
+     "perMillion": 2801,
+     "perBillionRD": 1459,
      "per100Researchers": 48.7,
      "rdPct": 1.54,
-     "top10": 27.9,
+     "top10": 28,
      "oaRate": 82.8,
      "years": {
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 18,
+     "_rank": 17,
      "_prev": 18
+    },
+    {
+     "key": "GH",
+     "country": "GH",
+     "papers": 6844,
+     "perMillion": 195,
+     "perBillionRD": null,
+     "per100Researchers": null,
+     "rdPct": 0.38,
+     "top10": 27.8,
+     "oaRate": 77.5,
+     "years": {
+      "rd": 2010,
+      "res": 2015
+     },
+     "_rank": 18,
+     "_prev": 17
     },
     {
      "key": "LU",
      "country": "LU",
-     "papers": 2143,
-     "perMillion": 3122,
-     "perBillionRD": 2006,
+     "papers": 2141,
+     "perMillion": 3119,
+     "perBillionRD": 2005,
      "per100Researchers": null,
      "rdPct": 1.06,
      "top10": 27.8,
@@ -2704,14 +2704,14 @@
       "res": 2023
      },
      "_rank": 19,
-     "_prev": 17
+     "_prev": 19
     },
     {
      "key": "BE",
      "country": "BE",
-     "papers": 31662,
-     "perMillion": 2656,
-     "perBillionRD": 1346,
+     "papers": 31638,
+     "perMillion": 2654,
+     "perBillionRD": 1345,
      "per100Researchers": 44.3,
      "rdPct": 3.24,
      "top10": 27.6,
@@ -2721,18 +2721,18 @@
       "res": 2023
      },
      "_rank": 20,
-     "_prev": 19
+     "_prev": 20
     },
     {
      "key": "BD",
      "country": "BD",
-     "papers": 13175,
+     "papers": 13195,
      "perMillion": 75,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": null,
-     "top10": 26.9,
-     "oaRate": 75.9,
+     "top10": 27,
+     "oaRate": 76,
      "years": {
       "rd": null,
       "res": null
@@ -2743,9 +2743,9 @@
     {
      "key": "NZ",
      "country": "NZ",
-     "papers": 13015,
-     "perMillion": 2444,
-     "perBillionRD": 3198,
+     "papers": 13010,
+     "perMillion": 2443,
+     "perBillionRD": 3196,
      "per100Researchers": 45,
      "rdPct": 1.54,
      "top10": 26.5,
@@ -2760,12 +2760,12 @@
     {
      "key": "AT",
      "country": "AT",
-     "papers": 24970,
-     "perMillion": 2712,
-     "perBillionRD": 1323,
+     "papers": 24963,
+     "perMillion": 2711,
+     "perBillionRD": 1322,
      "per100Researchers": 40.9,
      "rdPct": 3.22,
-     "top10": 26,
+     "top10": 26.1,
      "oaRate": 87.2,
      "years": {
       "rd": 2023,
@@ -2777,13 +2777,13 @@
     {
      "key": "JO",
      "country": "JO",
-     "papers": 10131,
-     "perMillion": 879,
+     "papers": 10156,
+     "perMillion": 882,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.64,
-     "top10": 25.6,
-     "oaRate": 70.4,
+     "top10": 25.8,
+     "oaRate": 70.5,
      "years": {
       "rd": 2016,
       "res": 2017
@@ -2794,12 +2794,12 @@
     {
      "key": "ET",
      "country": "ET",
-     "papers": 11410,
+     "papers": 11408,
      "perMillion": 84,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.27,
-     "top10": 25.5,
+     "top10": 25.4,
      "oaRate": 86,
      "years": {
       "rd": 2017,
@@ -2811,8 +2811,8 @@
     {
      "key": "OM",
      "country": "OM",
-     "papers": 4090,
-     "perMillion": 744,
+     "papers": 4093,
+     "perMillion": 745,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.39,
@@ -2840,12 +2840,12 @@
       "res": 2023
      },
      "_rank": 27,
-     "_prev": 28
+     "_prev": 27
     },
     {
      "key": "PK",
      "country": "PK",
-     "papers": 34754,
+     "papers": 34735,
      "perMillion": 136,
      "perBillionRD": null,
      "per100Researchers": 21.4,
@@ -2857,7 +2857,7 @@
       "res": 2025
      },
      "_rank": 28,
-     "_prev": 27
+     "_prev": 28
     },
     {
      "key": "ZA",
@@ -2867,7 +2867,7 @@
      "perBillionRD": 8931,
      "per100Researchers": 85.7,
      "rdPct": 0.61,
-     "top10": 24.7,
+     "top10": 24.8,
      "oaRate": 85.2,
      "years": {
       "rd": 2022,
@@ -2879,13 +2879,13 @@
     {
      "key": "LT",
      "country": "LT",
-     "papers": 4234,
-     "perMillion": 1465,
-     "perBillionRD": 4223,
+     "papers": 4237,
+     "perMillion": 1467,
+     "perBillionRD": 4226,
      "per100Researchers": 39.6,
      "rdPct": 1.04,
-     "top10": 24.5,
-     "oaRate": 82.5,
+     "top10": 24.3,
+     "oaRate": 82.6,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -2894,151 +2894,151 @@
      "_prev": 30
     },
     {
+     "key": "SA",
+     "country": "SA",
+     "papers": 63723,
+     "perMillion": 1723,
+     "perBillionRD": 7983,
+     "per100Researchers": 139.6,
+     "rdPct": 0.63,
+     "top10": 24.3,
+     "oaRate": 66.6,
+     "years": {
+      "rd": 2024,
+      "res": 2024
+     },
+     "_rank": 31,
+     "_prev": 33
+    },
+    {
      "key": "SI",
      "country": "SI",
-     "papers": 5862,
-     "perMillion": 2748,
-     "perBillionRD": 3421,
+     "papers": 5858,
+     "perMillion": 2746,
+     "perBillionRD": 3419,
      "per100Researchers": 48.9,
      "rdPct": 2.13,
-     "top10": 24.4,
+     "top10": 24.3,
      "oaRate": 89.6,
      "years": {
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 31,
-     "_prev": 32
+     "_rank": 32,
+     "_prev": 31
     },
     {
      "key": "AZ",
      "country": "AZ",
-     "papers": 2996,
-     "perMillion": 292,
+     "papers": 3002,
+     "perMillion": 293,
      "perBillionRD": null,
      "per100Researchers": 17.6,
      "rdPct": 0.23,
-     "top10": 24.2,
-     "oaRate": 58.5,
+     "top10": 24,
+     "oaRate": 58.6,
      "years": {
       "rd": 2025,
       "res": 2025
      },
-     "_rank": 32,
-     "_prev": 33
-    },
-    {
-     "key": "SA",
-     "country": "SA",
-     "papers": 63419,
-     "perMillion": 1715,
-     "perBillionRD": 7944,
-     "per100Researchers": 138.9,
-     "rdPct": 0.63,
-     "top10": 24.2,
-     "oaRate": 66.5,
-     "years": {
-      "rd": 2024,
-      "res": 2024
-     },
      "_rank": 33,
-     "_prev": 31
-    },
-    {
-     "key": "KE",
-     "country": "KE",
-     "papers": 6125,
-     "perMillion": 106,
-     "perBillionRD": 5375,
-     "per100Researchers": 27.7,
-     "rdPct": 0.84,
-     "top10": 23.7,
-     "oaRate": 88.5,
-     "years": {
-      "rd": 2024,
-      "res": 2024
-     },
-     "_rank": 34,
-     "_prev": 37
+     "_prev": 32
     },
     {
      "key": "TZ",
      "country": "TZ",
-     "papers": 3571,
+     "papers": 3569,
      "perMillion": 51,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.51,
-     "top10": 23.7,
+     "top10": 23.9,
      "oaRate": 82.7,
      "years": {
       "rd": 2013,
       "res": 2013
      },
-     "_rank": 35,
-     "_prev": 38
+     "_rank": 34,
+     "_prev": 35
     },
     {
-     "key": "CA",
-     "country": "CA",
-     "papers": 96888,
-     "perMillion": 2326,
-     "perBillionRD": 2361,
-     "per100Researchers": 41.4,
-     "rdPct": 1.77,
-     "top10": 23.6,
-     "oaRate": 74.3,
+     "key": "KE",
+     "country": "KE",
+     "papers": 6127,
+     "perMillion": 106,
+     "perBillionRD": 5376,
+     "per100Researchers": 27.7,
+     "rdPct": 0.84,
+     "top10": 23.8,
+     "oaRate": 88.6,
      "years": {
       "rd": 2024,
-      "res": 2022
+      "res": 2024
      },
-     "_rank": 36,
+     "_rank": 35,
      "_prev": 34
     },
     {
      "key": "DE",
      "country": "DE",
-     "papers": 143269,
+     "papers": 143260,
      "perMillion": 1715,
      "perBillionRD": 895,
      "per100Researchers": 28.9,
      "rdPct": 3.13,
-     "top10": 23.6,
+     "top10": 23.7,
      "oaRate": 85.2,
      "years": {
       "rd": 2023,
       "res": 2023
      },
+     "_rank": 36,
+     "_prev": 37
+    },
+    {
+     "key": "CA",
+     "country": "CA",
+     "papers": 96849,
+     "perMillion": 2325,
+     "perBillionRD": 2360,
+     "per100Researchers": 41.3,
+     "rdPct": 1.77,
+     "top10": 23.6,
+     "oaRate": 74.4,
+     "years": {
+      "rd": 2024,
+      "res": 2022
+     },
      "_rank": 37,
-     "_prev": 35
+     "_prev": 36
     },
     {
      "key": "ES",
      "country": "ES",
-     "papers": 90981,
+     "papers": 90971,
      "perMillion": 1843,
-     "perBillionRD": 3189,
+     "perBillionRD": 3188,
      "per100Researchers": 50.4,
      "rdPct": 1.49,
-     "top10": 23.5,
-     "oaRate": 85.2,
+     "top10": 23.6,
+     "oaRate": 85.3,
      "years": {
       "rd": 2023,
       "res": 2023
      },
      "_rank": 38,
-     "_prev": 36
+     "_prev": 38
     },
     {
      "key": "IT",
      "country": "IT",
-     "papers": 106718,
-     "perMillion": 1811,
-     "perBillionRD": 3039,
+     "papers": 106623,
+     "perMillion": 1809,
+     "perBillionRD": 3036,
      "per100Researchers": 63.4,
      "rdPct": 1.37,
      "top10": 23.3,
-     "oaRate": 83.2,
+     "oaRate": 83.3,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -3049,13 +3049,13 @@
     {
      "key": "MY",
      "country": "MY",
-     "papers": 30917,
-     "perMillion": 859,
-     "perBillionRD": 6465,
-     "per100Researchers": 70.5,
+     "papers": 31011,
+     "perMillion": 862,
+     "perBillionRD": 6485,
+     "per100Researchers": 70.7,
      "rdPct": 1.01,
      "top10": 22.7,
-     "oaRate": 70.8,
+     "oaRate": 70.9,
      "years": {
       "rd": 2022,
       "res": 2022
@@ -3066,9 +3066,9 @@
     {
      "key": "GR",
      "country": "GR",
-     "papers": 18891,
+     "papers": 18888,
      "perMillion": 1822,
-     "perBillionRD": 4495,
+     "perBillionRD": 4494,
      "per100Researchers": 34.5,
      "rdPct": 1.5,
      "top10": 22.6,
@@ -3078,12 +3078,12 @@
       "res": 2023
      },
      "_rank": 41,
-     "_prev": 43
+     "_prev": 41
     },
     {
      "key": "IL",
      "country": "IL",
-     "papers": 19663,
+     "papers": 19660,
      "perMillion": 1942,
      "perBillionRD": 504,
      "per100Researchers": null,
@@ -3100,8 +3100,8 @@
     {
      "key": "KW",
      "country": "KW",
-     "papers": 3749,
-     "perMillion": 771,
+     "papers": 3747,
+     "perMillion": 770,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.09,
@@ -3112,14 +3112,14 @@
       "res": 2024
      },
      "_rank": 43,
-     "_prev": 41
+     "_prev": 43
     },
     {
      "key": "HU",
      "country": "HU",
-     "papers": 11866,
-     "perMillion": 1247,
-     "perBillionRD": 3479,
+     "papers": 11876,
+     "perMillion": 1248,
+     "perBillionRD": 3481,
      "per100Researchers": 27.3,
      "rdPct": 1.38,
      "top10": 22.3,
@@ -3134,9 +3134,9 @@
     {
      "key": "PT",
      "country": "PT",
-     "papers": 26323,
-     "perMillion": 2308,
-     "perBillionRD": 4495,
+     "papers": 26315,
+     "perMillion": 2307,
+     "perBillionRD": 4494,
      "per100Researchers": 38.6,
      "rdPct": 1.68,
      "top10": 22.2,
@@ -3151,13 +3151,13 @@
     {
      "key": "EC",
      "country": "EC",
-     "papers": 4816,
-     "perMillion": 263,
+     "papers": 4841,
+     "perMillion": 265,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.44,
      "top10": 21.9,
-     "oaRate": 82.6,
+     "oaRate": 82.7,
      "years": {
       "rd": 2014,
       "res": 2014
@@ -3168,13 +3168,13 @@
     {
      "key": "EG",
      "country": "EG",
-     "papers": 35044,
+     "papers": 35093,
      "perMillion": 296,
-     "perBillionRD": 9429,
-     "per100Researchers": 26.4,
+     "perBillionRD": 9442,
+     "per100Researchers": 26.5,
      "rdPct": 1.02,
      "top10": 21.8,
-     "oaRate": 64.8,
+     "oaRate": 64.9,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -3185,10 +3185,10 @@
     {
      "key": "FR",
      "country": "FR",
-     "papers": 92194,
-     "perMillion": 1336,
-     "perBillionRD": 1254,
-     "per100Researchers": 24.9,
+     "papers": 91841,
+     "perMillion": 1331,
+     "perBillionRD": 1249,
+     "per100Researchers": 24.8,
      "rdPct": 2.18,
      "top10": 21.6,
      "oaRate": 82.4,
@@ -3207,7 +3207,7 @@
      "perBillionRD": 5666,
      "per100Researchers": 61.9,
      "rdPct": 0.52,
-     "top10": 21.4,
+     "top10": 21.2,
      "oaRate": 87.1,
      "years": {
       "rd": 2023,
@@ -3219,13 +3219,13 @@
     {
      "key": "CZ",
      "country": "CZ",
-     "papers": 18558,
+     "papers": 18560,
      "perMillion": 1701,
      "perBillionRD": 2602,
      "per100Researchers": 37.8,
      "rdPct": 1.82,
-     "top10": 20.8,
-     "oaRate": 80.1,
+     "top10": 20.7,
+     "oaRate": 80,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -3236,13 +3236,13 @@
     {
      "key": "US",
      "country": "US",
-     "papers": 547776,
-     "perMillion": 1603,
+     "papers": 547540,
+     "perMillion": 1602,
      "perBillionRD": 518,
-     "per100Researchers": 32.5,
+     "per100Researchers": 32.4,
      "rdPct": 3.44,
      "top10": 20.7,
-     "oaRate": 71.8,
+     "oaRate": 71.9,
      "years": {
       "rd": 2023,
       "res": 2022
@@ -3251,38 +3251,38 @@
      "_prev": 51
     },
     {
+     "key": "UZ",
+     "country": "UZ",
+     "papers": 2943,
+     "perMillion": 79,
+     "perBillionRD": null,
+     "per100Researchers": 12.4,
+     "rdPct": 0.1,
+     "top10": 20.5,
+     "oaRate": 64.5,
+     "years": {
+      "rd": 2024,
+      "res": 2024
+     },
+     "_rank": 52,
+     "_prev": 53
+    },
+    {
      "key": "CL",
      "country": "CL",
-     "papers": 15125,
+     "papers": 15136,
      "perMillion": 762,
-     "perBillionRD": 10791,
-     "per100Researchers": 107.7,
+     "perBillionRD": 10799,
+     "per100Researchers": 107.8,
      "rdPct": 0.39,
-     "top10": 20.5,
+     "top10": 20.4,
      "oaRate": 76.3,
      "years": {
       "rd": 2022,
       "res": 2022
      },
-     "_rank": 52,
-     "_prev": 52
-    },
-    {
-     "key": "UZ",
-     "country": "UZ",
-     "papers": 2920,
-     "perMillion": 79,
-     "perBillionRD": null,
-     "per100Researchers": 12.3,
-     "rdPct": 0.1,
-     "top10": 20.5,
-     "oaRate": 64.2,
-     "years": {
-      "rd": 2024,
-      "res": 2024
-     },
      "_rank": 53,
-     "_prev": 55
+     "_prev": 52
     },
     {
      "key": "LK",
@@ -3299,7 +3299,41 @@
       "res": 2024
      },
      "_rank": 54,
-     "_prev": 53
+     "_prev": 54
+    },
+    {
+     "key": "PE",
+     "country": "PE",
+     "papers": 5670,
+     "perMillion": 164,
+     "perBillionRD": null,
+     "per100Researchers": null,
+     "rdPct": 0.18,
+     "top10": 19.9,
+     "oaRate": 83.3,
+     "years": {
+      "rd": 2023,
+      "res": null
+     },
+     "_rank": 55,
+     "_prev": 57
+    },
+    {
+     "key": "ID",
+     "country": "ID",
+     "papers": 30362,
+     "perMillion": 106,
+     "perBillionRD": 7483,
+     "per100Researchers": 26.9,
+     "rdPct": 0.28,
+     "top10": 19.8,
+     "oaRate": 83.6,
+     "years": {
+      "rd": 2020,
+      "res": 2020
+     },
+     "_rank": 56,
+     "_prev": 56
     },
     {
      "key": "LV",
@@ -3309,54 +3343,20 @@
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.82,
-     "top10": 20,
-     "oaRate": 85.1,
+     "top10": 19.8,
+     "oaRate": 85.2,
      "years": {
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 55,
-     "_prev": 54
-    },
-    {
-     "key": "ID",
-     "country": "ID",
-     "papers": 30179,
-     "perMillion": 106,
-     "perBillionRD": 7438,
-     "per100Researchers": 26.7,
-     "rdPct": 0.28,
-     "top10": 19.8,
-     "oaRate": 83.4,
-     "years": {
-      "rd": 2020,
-      "res": 2020
-     },
-     "_rank": 56,
-     "_prev": 56
-    },
-    {
-     "key": "PE",
-     "country": "PE",
-     "papers": 5618,
-     "perMillion": 162,
-     "perBillionRD": null,
-     "per100Researchers": null,
-     "rdPct": 0.18,
-     "top10": 19.8,
-     "oaRate": 83.1,
-     "years": {
-      "rd": 2023,
-      "res": null
-     },
      "_rank": 57,
-     "_prev": 58
+     "_prev": 55
     },
     {
      "key": "RS",
      "country": "RS",
-     "papers": 7543,
-     "perMillion": 1152,
+     "papers": 7542,
+     "perMillion": 1151,
      "perBillionRD": null,
      "per100Researchers": 42.2,
      "rdPct": 0.91,
@@ -3367,35 +3367,35 @@
       "res": 2025
      },
      "_rank": 58,
-     "_prev": 59
+     "_prev": 58
     },
     {
      "key": "CN",
      "country": "CN",
-     "papers": 901703,
-     "perMillion": 641,
-     "perBillionRD": 1794,
-     "per100Researchers": 30.4,
+     "papers": 902630,
+     "perMillion": 642,
+     "perBillionRD": 1796,
+     "per100Researchers": 30.5,
      "rdPct": 2.58,
      "top10": 19.3,
-     "oaRate": 51.8,
+     "oaRate": 51.9,
      "years": {
       "rd": 2023,
       "res": 2023
      },
      "_rank": 59,
-     "_prev": 57
+     "_prev": 59
     },
     {
      "key": "HR",
      "country": "HR",
-     "papers": 6347,
+     "papers": 6346,
      "perMillion": 1638,
      "perBillionRD": 4372,
      "per100Researchers": 67.1,
      "rdPct": 1.37,
-     "top10": 19.2,
-     "oaRate": 82.6,
+     "top10": 19.1,
+     "oaRate": 82.9,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -3406,13 +3406,13 @@
     {
      "key": "VN",
      "country": "VN",
-     "papers": 15130,
+     "papers": 15142,
      "perMillion": 149,
-     "perBillionRD": 7090,
+     "perBillionRD": 7096,
      "per100Researchers": 17.8,
      "rdPct": 0.41,
      "top10": 19.1,
-     "oaRate": 63.4,
+     "oaRate": 63,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -3423,13 +3423,13 @@
     {
      "key": "KZ",
      "country": "KZ",
-     "papers": 4927,
-     "perMillion": 236,
+     "papers": 4930,
+     "perMillion": 237,
      "perBillionRD": null,
      "per100Researchers": 31.2,
      "rdPct": 0.16,
      "top10": 18.9,
-     "oaRate": 78.3,
+     "oaRate": 78.4,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -3440,47 +3440,47 @@
     {
      "key": "TH",
      "country": "TH",
-     "papers": 22290,
-     "perMillion": 311,
-     "perBillionRD": 4135,
-     "per100Researchers": 19.5,
+     "papers": 22325,
+     "perMillion": 312,
+     "perBillionRD": 4142,
+     "per100Researchers": 19.6,
      "rdPct": 0.93,
-     "top10": 18.3,
-     "oaRate": 73.1,
+     "top10": 18.2,
+     "oaRate": 73.2,
      "years": {
       "rd": 2023,
       "res": 2023
      },
      "_rank": 63,
-     "_prev": 64
+     "_prev": 63
     },
     {
      "key": "TW",
      "country": "TW",
-     "papers": 34106,
+     "papers": 34122,
      "perMillion": null,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": null,
      "top10": 18.2,
-     "oaRate": 60.7,
+     "oaRate": 60.8,
      "years": {
       "rd": null,
       "res": null
      },
      "_rank": 64,
-     "_prev": 63
+     "_prev": 64
     },
     {
      "key": "CO",
      "country": "CO",
-     "papers": 12279,
+     "papers": 12293,
      "perMillion": 230,
-     "perBillionRD": 9282,
+     "perBillionRD": 9293,
      "per100Researchers": null,
      "rdPct": 0.29,
      "top10": 17.9,
-     "oaRate": 81.9,
+     "oaRate": 82,
      "years": {
       "rd": 2020,
       "res": 2017
@@ -3491,13 +3491,13 @@
     {
      "key": "KR",
      "country": "KR",
-     "papers": 85980,
+     "papers": 85987,
      "perMillion": 1664,
      "perBillionRD": 924,
      "per100Researchers": 17.6,
      "rdPct": 4.94,
      "top10": 17.7,
-     "oaRate": 63.6,
+     "oaRate": 63.7,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -3508,12 +3508,12 @@
     {
      "key": "PL",
      "country": "PL",
-     "papers": 42990,
+     "papers": 43005,
      "perMillion": 1181,
-     "perBillionRD": 2655,
+     "perBillionRD": 2656,
      "per100Researchers": 32.1,
      "rdPct": 1.56,
-     "top10": 17.5,
+     "top10": 17.4,
      "oaRate": 83.7,
      "years": {
       "rd": 2023,
@@ -3525,13 +3525,13 @@
     {
      "key": "TR",
      "country": "TR",
-     "papers": 61329,
+     "papers": 61301,
      "perMillion": 714,
-     "perBillionRD": 2746,
+     "perBillionRD": 2744,
      "per100Researchers": 27,
      "rdPct": 1.39,
      "top10": 17.4,
-     "oaRate": 65.3,
+     "oaRate": 65.4,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -3542,25 +3542,25 @@
     {
      "key": "NG",
      "country": "NG",
-     "papers": 19534,
+     "papers": 19538,
      "perMillion": 82,
      "perBillionRD": null,
-     "per100Researchers": 371.8,
+     "per100Researchers": 371.9,
      "rdPct": 0.2,
-     "top10": 17.2,
+     "top10": 17.3,
      "oaRate": 81.8,
      "years": {
       "rd": 2019,
       "res": 2019
      },
      "_rank": 69,
-     "_prev": 72
+     "_prev": 69
     },
     {
      "key": "NP",
      "country": "NP",
-     "papers": 3893,
-     "perMillion": 131,
+     "papers": 3896,
+     "perMillion": 132,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.3,
@@ -3571,31 +3571,14 @@
       "res": 2002
      },
      "_rank": 70,
-     "_prev": 69
-    },
-    {
-     "key": "PH",
-     "country": "PH",
-     "papers": 7761,
-     "perMillion": 66,
-     "perBillionRD": null,
-     "per100Researchers": 25,
-     "rdPct": 0.19,
-     "top10": 17.2,
-     "oaRate": 81,
-     "years": {
-      "rd": 2022,
-      "res": 2022
-     },
-     "_rank": 71,
-     "_prev": 71
+     "_prev": 70
     },
     {
      "key": "SK",
      "country": "SK",
-     "papers": 5964,
-     "perMillion": 1102,
-     "perBillionRD": 3725,
+     "papers": 5962,
+     "perMillion": 1101,
+     "perBillionRD": 3724,
      "per100Researchers": 31.4,
      "rdPct": 1.04,
      "top10": 17.2,
@@ -3604,18 +3587,35 @@
       "rd": 2023,
       "res": 2023
      },
+     "_rank": 71,
+     "_prev": 72
+    },
+    {
+     "key": "PH",
+     "country": "PH",
+     "papers": 7808,
+     "perMillion": 67,
+     "perBillionRD": null,
+     "per100Researchers": 25.2,
+     "rdPct": 0.19,
+     "top10": 17.1,
+     "oaRate": 81.1,
+     "years": {
+      "rd": 2022,
+      "res": 2022
+     },
      "_rank": 72,
-     "_prev": 70
+     "_prev": 71
     },
     {
      "key": "UA",
      "country": "UA",
-     "papers": 8173,
+     "papers": 8196,
      "perMillion": 210,
      "perBillionRD": null,
-     "per100Researchers": 35.8,
+     "per100Researchers": 35.9,
      "rdPct": 0.37,
-     "top10": 16.2,
+     "top10": 16.3,
      "oaRate": 75.9,
      "years": {
       "rd": 2024,
@@ -3625,49 +3625,49 @@
      "_prev": 73
     },
     {
-     "key": "IQ",
-     "country": "IQ",
-     "papers": 15263,
-     "perMillion": 325,
-     "perBillionRD": null,
-     "per100Researchers": 197.6,
-     "rdPct": 0.04,
-     "top10": 16.1,
-     "oaRate": 70.5,
-     "years": {
-      "rd": 2021,
-      "res": 2021
-     },
-     "_rank": 74,
-     "_prev": 74
-    },
-    {
      "key": "MA",
      "country": "MA",
-     "papers": 13035,
+     "papers": 13041,
      "perMillion": 339,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.66,
-     "top10": 16.1,
+     "top10": 16,
      "oaRate": 65,
      "years": {
       "rd": 2010,
       "res": 2016
      },
-     "_rank": 75,
+     "_rank": 74,
      "_prev": 75
+    },
+    {
+     "key": "IQ",
+     "country": "IQ",
+     "papers": 15416,
+     "perMillion": 328,
+     "perBillionRD": null,
+     "per100Researchers": 199.6,
+     "rdPct": 0.04,
+     "top10": 15.9,
+     "oaRate": 70.7,
+     "years": {
+      "rd": 2021,
+      "res": 2021
+     },
+     "_rank": 75,
+     "_prev": 74
     },
     {
      "key": "BG",
      "country": "BG",
-     "papers": 4408,
+     "papers": 4409,
      "perMillion": 686,
-     "perBillionRD": 2161,
+     "perBillionRD": 2162,
      "per100Researchers": 28.6,
      "rdPct": 1.55,
-     "top10": 15.9,
-     "oaRate": 88.4,
+     "top10": 15.8,
+     "oaRate": 88.5,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -3678,26 +3678,26 @@
     {
      "key": "AR",
      "country": "AR",
-     "papers": 12037,
+     "papers": 12043,
      "perMillion": 263,
-     "perBillionRD": 2938,
+     "perBillionRD": 2939,
      "per100Researchers": 20,
      "rdPct": 0.6,
-     "top10": 15.6,
-     "oaRate": 78.7,
+     "top10": 15.5,
+     "oaRate": 78.8,
      "years": {
       "rd": 2023,
       "res": 2023
      },
      "_rank": 77,
-     "_prev": 78
+     "_prev": 77
     },
     {
      "key": "IR",
      "country": "IR",
-     "papers": 53949,
+     "papers": 53974,
      "perMillion": 584,
-     "perBillionRD": 17795,
+     "perBillionRD": 17804,
      "per100Researchers": 26.1,
      "rdPct": 0.68,
      "top10": 15.3,
@@ -3707,18 +3707,18 @@
       "res": 2021
      },
      "_rank": 78,
-     "_prev": 77
+     "_prev": 78
     },
     {
      "key": "TN",
      "country": "TN",
-     "papers": 8539,
+     "papers": 8537,
      "perMillion": 691,
      "perBillionRD": null,
      "per100Researchers": 41.5,
      "rdPct": 0.75,
      "top10": 14.5,
-     "oaRate": 57.2,
+     "oaRate": 57.3,
      "years": {
       "rd": 2019,
       "res": 2024
@@ -3729,12 +3729,12 @@
     {
      "key": "BR",
      "country": "BR",
-     "papers": 72514,
+     "papers": 72505,
      "perMillion": 341,
      "perBillionRD": 2664,
      "per100Researchers": null,
      "rdPct": 1.19,
-     "top10": 14,
+     "top10": 13.9,
      "oaRate": 70.1,
      "years": {
       "rd": 2023,
@@ -3763,12 +3763,12 @@
     {
      "key": "MX",
      "country": "MX",
-     "papers": 25353,
+     "papers": 25366,
      "perMillion": 192,
-     "perBillionRD": 5380,
-     "per100Researchers": 43.8,
+     "perBillionRD": 5383,
+     "per100Researchers": 43.9,
      "rdPct": 0.26,
-     "top10": 13,
+     "top10": 12.9,
      "oaRate": 73.4,
      "years": {
       "rd": 2024,
@@ -3780,13 +3780,13 @@
     {
      "key": "JP",
      "country": "JP",
-     "papers": 111093,
+     "papers": 111128,
      "perMillion": 901,
      "perBillionRD": 758,
      "per100Researchers": 16.1,
      "rdPct": 3.31,
      "top10": 12.1,
-     "oaRate": 76,
+     "oaRate": 76.1,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -3797,13 +3797,13 @@
     {
      "key": "DZ",
      "country": "DZ",
-     "papers": 9231,
+     "papers": 9249,
      "perMillion": 195,
-     "perBillionRD": 7401,
-     "per100Researchers": 11,
+     "perBillionRD": 7415,
+     "per100Researchers": 11.1,
      "rdPct": 0.43,
      "top10": 11.7,
-     "oaRate": 55.7,
+     "oaRate": 55.8,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -3814,13 +3814,13 @@
     {
      "key": "IN",
      "country": "IN",
-     "papers": 252813,
-     "perMillion": 173,
-     "perBillionRD": 7916,
-     "per100Researchers": 66.6,
+     "papers": 254465,
+     "perMillion": 174,
+     "perBillionRD": 7968,
+     "per100Researchers": 67,
      "rdPct": 0.82,
-     "top10": 11.3,
-     "oaRate": 60.2,
+     "top10": 11.2,
+     "oaRate": 60.5,
      "years": {
       "rd": 2022,
       "res": 2020
@@ -3831,13 +3831,13 @@
     {
      "key": "RU",
      "country": "RU",
-     "papers": 38105,
-     "perMillion": 266,
-     "perBillionRD": 1597,
-     "per100Researchers": 10.1,
+     "papers": 38757,
+     "perMillion": 270,
+     "perBillionRD": 1624,
+     "per100Researchers": 10.2,
      "rdPct": 0.93,
      "top10": 8.8,
-     "oaRate": 50.1,
+     "oaRate": 50.9,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -3971,13 +3971,13 @@
     {
      "key": "NL",
      "country": "NL",
-     "papers": 54879,
-     "perMillion": 3034,
-     "perBillionRD": 1800,
+     "papers": 54815,
+     "perMillion": 3031,
+     "perBillionRD": 1798,
      "per100Researchers": 46.2,
      "rdPct": 2.3,
      "top10": 31.2,
-     "oaRate": 94.7,
+     "oaRate": 94.8,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -3988,12 +3988,12 @@
     {
      "key": "FI",
      "country": "FI",
-     "papers": 19568,
+     "papers": 19567,
      "perMillion": 3467,
      "perBillionRD": 1988,
      "per100Researchers": 41.7,
      "rdPct": 3.09,
-     "top10": 31.5,
+     "top10": 31.6,
      "oaRate": 91.7,
      "years": {
       "rd": 2023,
@@ -4022,46 +4022,46 @@
     {
      "key": "NO",
      "country": "NO",
-     "papers": 22327,
+     "papers": 22323,
      "perMillion": 3979,
-     "perBillionRD": 2363,
+     "perBillionRD": 2362,
      "per100Researchers": 53.4,
      "rdPct": 1.78,
-     "top10": 32.4,
+     "top10": 32.5,
      "oaRate": 90.4,
      "years": {
       "rd": 2023,
       "res": 2023
      },
      "_rank": 4,
-     "_prev": 5
+     "_prev": 4
     },
     {
      "key": "CH",
      "country": "CH",
-     "papers": 43997,
-     "perMillion": 4841,
+     "papers": 43980,
+     "perMillion": 4840,
      "perBillionRD": 1358,
-     "per100Researchers": 79.3,
+     "per100Researchers": 79.2,
      "rdPct": 3.1,
-     "top10": 30.2,
+     "top10": 30.3,
      "oaRate": 89.8,
      "years": {
       "rd": 2023,
       "res": 2023
      },
      "_rank": 5,
-     "_prev": 4
+     "_prev": 5
     },
     {
      "key": "SI",
      "country": "SI",
-     "papers": 5862,
-     "perMillion": 2748,
-     "perBillionRD": 3421,
+     "papers": 5858,
+     "perMillion": 2746,
+     "perBillionRD": 3419,
      "per100Researchers": 48.9,
      "rdPct": 2.13,
-     "top10": 24.4,
+     "top10": 24.3,
      "oaRate": 89.6,
      "years": {
       "rd": 2023,
@@ -4073,12 +4073,12 @@
     {
      "key": "SE",
      "country": "SE",
-     "papers": 38736,
-     "perMillion": 3656,
-     "perBillionRD": 1573,
+     "papers": 38715,
+     "perMillion": 3654,
+     "perBillionRD": 1572,
      "per100Researchers": 41,
      "rdPct": 3.64,
-     "top10": 29.8,
+     "top10": 29.9,
      "oaRate": 89.4,
      "years": {
       "rd": 2023,
@@ -4090,9 +4090,9 @@
     {
      "key": "HU",
      "country": "HU",
-     "papers": 11866,
-     "perMillion": 1247,
-     "perBillionRD": 3479,
+     "papers": 11876,
+     "perMillion": 1248,
+     "perBillionRD": 3481,
      "per100Researchers": 27.3,
      "rdPct": 1.38,
      "top10": 22.3,
@@ -4107,13 +4107,13 @@
     {
      "key": "KE",
      "country": "KE",
-     "papers": 6125,
+     "papers": 6127,
      "perMillion": 106,
-     "perBillionRD": 5375,
+     "perBillionRD": 5376,
      "per100Researchers": 27.7,
      "rdPct": 0.84,
-     "top10": 23.7,
-     "oaRate": 88.5,
+     "top10": 23.8,
+     "oaRate": 88.6,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -4124,13 +4124,13 @@
     {
      "key": "BG",
      "country": "BG",
-     "papers": 4408,
+     "papers": 4409,
      "perMillion": 686,
-     "perBillionRD": 2161,
+     "perBillionRD": 2162,
      "per100Researchers": 28.6,
      "rdPct": 1.55,
-     "top10": 15.9,
-     "oaRate": 88.4,
+     "top10": 15.8,
+     "oaRate": 88.5,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -4141,9 +4141,9 @@
     {
      "key": "LU",
      "country": "LU",
-     "papers": 2143,
-     "perMillion": 3122,
-     "perBillionRD": 2006,
+     "papers": 2141,
+     "perMillion": 3119,
+     "perBillionRD": 2005,
      "per100Researchers": null,
      "rdPct": 1.06,
      "top10": 27.8,
@@ -4158,12 +4158,12 @@
     {
      "key": "AT",
      "country": "AT",
-     "papers": 24970,
-     "perMillion": 2712,
-     "perBillionRD": 1323,
+     "papers": 24963,
+     "perMillion": 2711,
+     "perBillionRD": 1322,
      "per100Researchers": 40.9,
      "rdPct": 3.22,
-     "top10": 26,
+     "top10": 26.1,
      "oaRate": 87.2,
      "years": {
       "rd": 2023,
@@ -4180,7 +4180,7 @@
      "perBillionRD": 5666,
      "per100Researchers": 61.9,
      "rdPct": 0.52,
-     "top10": 21.4,
+     "top10": 21.2,
      "oaRate": 87.1,
      "years": {
       "rd": 2023,
@@ -4192,9 +4192,9 @@
     {
      "key": "BE",
      "country": "BE",
-     "papers": 31662,
-     "perMillion": 2656,
-     "perBillionRD": 1346,
+     "papers": 31638,
+     "perMillion": 2654,
+     "perBillionRD": 1345,
      "per100Researchers": 44.3,
      "rdPct": 3.24,
      "top10": 27.6,
@@ -4209,13 +4209,13 @@
     {
      "key": "DK",
      "country": "DK",
-     "papers": 27343,
-     "perMillion": 4550,
-     "perBillionRD": 1893,
-     "per100Researchers": 51.5,
+     "papers": 27320,
+     "perMillion": 4546,
+     "perBillionRD": 1892,
+     "per100Researchers": 51.4,
      "rdPct": 3.07,
-     "top10": 30.5,
-     "oaRate": 86.8,
+     "top10": 30.6,
+     "oaRate": 86.9,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -4226,12 +4226,12 @@
     {
      "key": "ET",
      "country": "ET",
-     "papers": 11410,
+     "papers": 11408,
      "perMillion": 84,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.27,
-     "top10": 25.5,
+     "top10": 25.4,
      "oaRate": 86,
      "years": {
       "rd": 2017,
@@ -4243,9 +4243,9 @@
     {
      "key": "GB",
      "country": "GB",
-     "papers": 179107,
-     "perMillion": 2577,
-     "perBillionRD": 1695,
+     "papers": 179007,
+     "perMillion": 2576,
+     "perBillionRD": 1694,
      "per100Researchers": null,
      "rdPct": 2.64,
      "top10": 28.1,
@@ -4258,15 +4258,15 @@
      "_prev": 17
     },
     {
-     "key": "DE",
-     "country": "DE",
-     "papers": 143269,
-     "perMillion": 1715,
-     "perBillionRD": 895,
-     "per100Researchers": 28.9,
-     "rdPct": 3.13,
+     "key": "ES",
+     "country": "ES",
+     "papers": 90971,
+     "perMillion": 1843,
+     "perBillionRD": 3188,
+     "per100Researchers": 50.4,
+     "rdPct": 1.49,
      "top10": 23.6,
-     "oaRate": 85.2,
+     "oaRate": 85.3,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -4275,14 +4275,14 @@
      "_prev": 19
     },
     {
-     "key": "ES",
-     "country": "ES",
-     "papers": 90981,
-     "perMillion": 1843,
-     "perBillionRD": 3189,
-     "per100Researchers": 50.4,
-     "rdPct": 1.49,
-     "top10": 23.5,
+     "key": "DE",
+     "country": "DE",
+     "papers": 143260,
+     "perMillion": 1715,
+     "perBillionRD": 895,
+     "per100Researchers": 28.9,
+     "rdPct": 3.13,
+     "top10": 23.7,
      "oaRate": 85.2,
      "years": {
       "rd": 2023,
@@ -4292,23 +4292,6 @@
      "_prev": 18
     },
     {
-     "key": "ZA",
-     "country": "ZA",
-     "papers": 24648,
-     "perMillion": 381,
-     "perBillionRD": 8931,
-     "per100Researchers": 85.7,
-     "rdPct": 0.61,
-     "top10": 24.7,
-     "oaRate": 85.2,
-     "years": {
-      "rd": 2022,
-      "res": 2022
-     },
-     "_rank": 20,
-     "_prev": 20
-    },
-    {
      "key": "LV",
      "country": "LV",
      "papers": 2054,
@@ -4316,20 +4299,37 @@
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.82,
-     "top10": 20,
-     "oaRate": 85.1,
+     "top10": 19.8,
+     "oaRate": 85.2,
      "years": {
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 21,
+     "_rank": 20,
      "_prev": 21
+    },
+    {
+     "key": "ZA",
+     "country": "ZA",
+     "papers": 24648,
+     "perMillion": 381,
+     "perBillionRD": 8931,
+     "per100Researchers": 85.7,
+     "rdPct": 0.61,
+     "top10": 24.8,
+     "oaRate": 85.2,
+     "years": {
+      "rd": 2022,
+      "res": 2022
+     },
+     "_rank": 21,
+     "_prev": 20
     },
     {
      "key": "NP",
      "country": "NP",
-     "papers": 3893,
-     "perMillion": 131,
+     "papers": 3896,
+     "perMillion": 132,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.3,
@@ -4345,12 +4345,12 @@
     {
      "key": "PL",
      "country": "PL",
-     "papers": 42990,
+     "papers": 43005,
      "perMillion": 1181,
-     "perBillionRD": 2655,
+     "perBillionRD": 2656,
      "per100Researchers": 32.1,
      "rdPct": 1.56,
-     "top10": 17.5,
+     "top10": 17.4,
      "oaRate": 83.7,
      "years": {
       "rd": 2023,
@@ -4360,11 +4360,28 @@
      "_prev": 23
     },
     {
+     "key": "ID",
+     "country": "ID",
+     "papers": 30362,
+     "perMillion": 106,
+     "perBillionRD": 7483,
+     "per100Researchers": 26.9,
+     "rdPct": 0.28,
+     "top10": 19.8,
+     "oaRate": 83.6,
+     "years": {
+      "rd": 2020,
+      "res": 2020
+     },
+     "_rank": 24,
+     "_prev": 25
+    },
+    {
      "key": "PT",
      "country": "PT",
-     "papers": 26323,
-     "perMillion": 2308,
-     "perBillionRD": 4495,
+     "papers": 26315,
+     "perMillion": 2307,
+     "perBillionRD": 4494,
      "per100Researchers": 38.6,
      "rdPct": 1.68,
      "top10": 22.2,
@@ -4373,66 +4390,49 @@
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 24,
-     "_prev": 24
-    },
-    {
-     "key": "ID",
-     "country": "ID",
-     "papers": 30179,
-     "perMillion": 106,
-     "perBillionRD": 7438,
-     "per100Researchers": 26.7,
-     "rdPct": 0.28,
-     "top10": 19.8,
-     "oaRate": 83.4,
-     "years": {
-      "rd": 2020,
-      "res": 2020
-     },
      "_rank": 25,
-     "_prev": 25
+     "_prev": 24
     },
     {
      "key": "IT",
      "country": "IT",
-     "papers": 106718,
-     "perMillion": 1811,
-     "perBillionRD": 3039,
+     "papers": 106623,
+     "perMillion": 1809,
+     "perBillionRD": 3036,
      "per100Researchers": 63.4,
      "rdPct": 1.37,
      "top10": 23.3,
-     "oaRate": 83.2,
+     "oaRate": 83.3,
      "years": {
       "rd": 2023,
       "res": 2023
      },
      "_rank": 26,
-     "_prev": 27
+     "_prev": 26
     },
     {
      "key": "PE",
      "country": "PE",
-     "papers": 5618,
-     "perMillion": 162,
+     "papers": 5670,
+     "perMillion": 164,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.18,
-     "top10": 19.8,
-     "oaRate": 83.1,
+     "top10": 19.9,
+     "oaRate": 83.3,
      "years": {
       "rd": 2023,
       "res": null
      },
      "_rank": 27,
-     "_prev": 26
+     "_prev": 27
     },
     {
      "key": "SK",
      "country": "SK",
-     "papers": 5964,
-     "perMillion": 1102,
-     "perBillionRD": 3725,
+     "papers": 5962,
+     "perMillion": 1101,
+     "perBillionRD": 3724,
      "per100Researchers": 31.4,
      "rdPct": 1.04,
      "top10": 17.2,
@@ -4445,49 +4445,49 @@
      "_prev": 28
     },
     {
-     "key": "IE",
-     "country": "IE",
-     "papers": 15345,
-     "perMillion": 2803,
-     "perBillionRD": 1460,
-     "per100Researchers": 48.7,
-     "rdPct": 1.54,
-     "top10": 27.9,
-     "oaRate": 82.8,
+     "key": "HR",
+     "country": "HR",
+     "papers": 6346,
+     "perMillion": 1638,
+     "perBillionRD": 4372,
+     "per100Researchers": 67.1,
+     "rdPct": 1.37,
+     "top10": 19.1,
+     "oaRate": 82.9,
      "years": {
       "rd": 2023,
       "res": 2023
      },
      "_rank": 29,
-     "_prev": 29
+     "_prev": 32
     },
     {
-     "key": "TZ",
-     "country": "TZ",
-     "papers": 3571,
-     "perMillion": 51,
-     "perBillionRD": null,
-     "per100Researchers": null,
-     "rdPct": 0.51,
-     "top10": 23.7,
-     "oaRate": 82.7,
+     "key": "IE",
+     "country": "IE",
+     "papers": 15336,
+     "perMillion": 2801,
+     "perBillionRD": 1459,
+     "per100Researchers": 48.7,
+     "rdPct": 1.54,
+     "top10": 28,
+     "oaRate": 82.8,
      "years": {
-      "rd": 2013,
-      "res": 2013
+      "rd": 2023,
+      "res": 2023
      },
      "_rank": 30,
-     "_prev": 30
+     "_prev": 29
     },
     {
      "key": "EC",
      "country": "EC",
-     "papers": 4816,
-     "perMillion": 263,
+     "papers": 4841,
+     "perMillion": 265,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.44,
      "top10": 21.9,
-     "oaRate": 82.6,
+     "oaRate": 82.7,
      "years": {
       "rd": 2014,
       "res": 2014
@@ -4496,46 +4496,46 @@
      "_prev": 31
     },
     {
-     "key": "HR",
-     "country": "HR",
-     "papers": 6347,
-     "perMillion": 1638,
-     "perBillionRD": 4372,
-     "per100Researchers": 67.1,
-     "rdPct": 1.37,
-     "top10": 19.2,
+     "key": "TZ",
+     "country": "TZ",
+     "papers": 3569,
+     "perMillion": 51,
+     "perBillionRD": null,
+     "per100Researchers": null,
+     "rdPct": 0.51,
+     "top10": 23.9,
+     "oaRate": 82.7,
+     "years": {
+      "rd": 2013,
+      "res": 2013
+     },
+     "_rank": 32,
+     "_prev": 30
+    },
+    {
+     "key": "LT",
+     "country": "LT",
+     "papers": 4237,
+     "perMillion": 1467,
+     "perBillionRD": 4226,
+     "per100Researchers": 39.6,
+     "rdPct": 1.04,
+     "top10": 24.3,
      "oaRate": 82.6,
      "years": {
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 32,
-     "_prev": 32
-    },
-    {
-     "key": "LT",
-     "country": "LT",
-     "papers": 4234,
-     "perMillion": 1465,
-     "perBillionRD": 4223,
-     "per100Researchers": 39.6,
-     "rdPct": 1.04,
-     "top10": 24.5,
-     "oaRate": 82.5,
-     "years": {
-      "rd": 2023,
-      "res": 2023
-     },
      "_rank": 33,
-     "_prev": 34
+     "_prev": 33
     },
     {
      "key": "FR",
      "country": "FR",
-     "papers": 92194,
-     "perMillion": 1336,
-     "perBillionRD": 1254,
-     "per100Researchers": 24.9,
+     "papers": 91841,
+     "perMillion": 1331,
+     "perBillionRD": 1249,
+     "per100Researchers": 24.8,
      "rdPct": 2.18,
      "top10": 21.6,
      "oaRate": 82.4,
@@ -4544,18 +4544,18 @@
       "res": 2023
      },
      "_rank": 34,
-     "_prev": 33
+     "_prev": 34
     },
     {
      "key": "CO",
      "country": "CO",
-     "papers": 12279,
+     "papers": 12293,
      "perMillion": 230,
-     "perBillionRD": 9282,
+     "perBillionRD": 9293,
      "per100Researchers": null,
      "rdPct": 0.29,
      "top10": 17.9,
-     "oaRate": 81.9,
+     "oaRate": 82,
      "years": {
       "rd": 2020,
       "res": 2017
@@ -4566,12 +4566,12 @@
     {
      "key": "NG",
      "country": "NG",
-     "papers": 19534,
+     "papers": 19538,
      "perMillion": 82,
      "perBillionRD": null,
-     "per100Researchers": 371.8,
+     "per100Researchers": 371.9,
      "rdPct": 0.2,
-     "top10": 17.2,
+     "top10": 17.3,
      "oaRate": 81.8,
      "years": {
       "rd": 2019,
@@ -4583,10 +4583,10 @@
     {
      "key": "EE",
      "country": "EE",
-     "papers": 3017,
-     "perMillion": 2210,
+     "papers": 3019,
+     "perMillion": 2211,
      "perBillionRD": null,
-     "per100Researchers": 46,
+     "per100Researchers": 46.1,
      "rdPct": 1.83,
      "top10": 30.3,
      "oaRate": 81.2,
@@ -4600,13 +4600,13 @@
     {
      "key": "PH",
      "country": "PH",
-     "papers": 7761,
-     "perMillion": 66,
+     "papers": 7808,
+     "perMillion": 67,
      "perBillionRD": null,
-     "per100Researchers": 25,
+     "per100Researchers": 25.2,
      "rdPct": 0.19,
-     "top10": 17.2,
-     "oaRate": 81,
+     "top10": 17.1,
+     "oaRate": 81.1,
      "years": {
       "rd": 2022,
       "res": 2022
@@ -4617,13 +4617,13 @@
     {
      "key": "CZ",
      "country": "CZ",
-     "papers": 18558,
+     "papers": 18560,
      "perMillion": 1701,
      "perBillionRD": 2602,
      "per100Researchers": 37.8,
      "rdPct": 1.82,
-     "top10": 20.8,
-     "oaRate": 80.1,
+     "top10": 20.7,
+     "oaRate": 80,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -4634,13 +4634,13 @@
     {
      "key": "AR",
      "country": "AR",
-     "papers": 12037,
+     "papers": 12043,
      "perMillion": 263,
-     "perBillionRD": 2938,
+     "perBillionRD": 2939,
      "per100Researchers": 20,
      "rdPct": 0.6,
-     "top10": 15.6,
-     "oaRate": 78.7,
+     "top10": 15.5,
+     "oaRate": 78.8,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -4651,9 +4651,9 @@
     {
      "key": "GR",
      "country": "GR",
-     "papers": 18891,
+     "papers": 18888,
      "perMillion": 1822,
-     "perBillionRD": 4495,
+     "perBillionRD": 4494,
      "per100Researchers": 34.5,
      "rdPct": 1.5,
      "top10": 22.6,
@@ -4663,31 +4663,31 @@
       "res": 2023
      },
      "_rank": 41,
-     "_prev": 42
+     "_prev": 41
     },
     {
      "key": "KZ",
      "country": "KZ",
-     "papers": 4927,
-     "perMillion": 236,
+     "papers": 4930,
+     "perMillion": 237,
      "perBillionRD": null,
      "per100Researchers": 31.2,
      "rdPct": 0.16,
      "top10": 18.9,
-     "oaRate": 78.3,
+     "oaRate": 78.4,
      "years": {
       "rd": 2024,
       "res": 2024
      },
      "_rank": 42,
-     "_prev": 41
+     "_prev": 42
     },
     {
      "key": "NZ",
      "country": "NZ",
-     "papers": 13015,
-     "perMillion": 2444,
-     "perBillionRD": 3198,
+     "papers": 13010,
+     "perMillion": 2443,
+     "perBillionRD": 3196,
      "per100Researchers": 45,
      "rdPct": 1.54,
      "top10": 26.5,
@@ -4700,10 +4700,27 @@
      "_prev": 43
     },
     {
+     "key": "QA",
+     "country": "QA",
+     "papers": 4978,
+     "perMillion": 1732,
+     "perBillionRD": 3393,
+     "per100Researchers": null,
+     "rdPct": 0.68,
+     "top10": 29.3,
+     "oaRate": 78.2,
+     "years": {
+      "rd": 2021,
+      "res": 2021
+     },
+     "_rank": 44,
+     "_prev": 45
+    },
+    {
      "key": "RS",
      "country": "RS",
-     "papers": 7543,
-     "perMillion": 1152,
+     "papers": 7542,
+     "perMillion": 1151,
      "perBillionRD": null,
      "per100Researchers": 42.2,
      "rdPct": 0.91,
@@ -4713,35 +4730,18 @@
       "rd": 2025,
       "res": 2025
      },
-     "_rank": 44,
-     "_prev": 44
-    },
-    {
-     "key": "QA",
-     "country": "QA",
-     "papers": 4971,
-     "perMillion": 1730,
-     "perBillionRD": 3388,
-     "per100Researchers": null,
-     "rdPct": 0.68,
-     "top10": 29.3,
-     "oaRate": 78.1,
-     "years": {
-      "rd": 2021,
-      "res": 2021
-     },
      "_rank": 45,
-     "_prev": 45
+     "_prev": 44
     },
     {
      "key": "CY",
      "country": "CY",
-     "papers": 5043,
-     "perMillion": 3679,
+     "papers": 5045,
+     "perMillion": 3680,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.66,
-     "top10": 31.9,
+     "top10": 31.8,
      "oaRate": 77.8,
      "years": {
       "rd": 2023,
@@ -4753,13 +4753,13 @@
     {
      "key": "AU",
      "country": "AU",
-     "papers": 90217,
-     "perMillion": 3267,
-     "perBillionRD": 2697,
+     "papers": 90170,
+     "perMillion": 3266,
+     "perBillionRD": 2696,
      "per100Researchers": null,
      "rdPct": 1.85,
-     "top10": 28.2,
-     "oaRate": 77.6,
+     "top10": 28.3,
+     "oaRate": 77.7,
      "years": {
       "rd": 2021,
       "res": 2010
@@ -4770,12 +4770,12 @@
     {
      "key": "GH",
      "country": "GH",
-     "papers": 6845,
+     "papers": 6844,
      "perMillion": 195,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.38,
-     "top10": 27.9,
+     "top10": 27.8,
      "oaRate": 77.5,
      "years": {
       "rd": 2010,
@@ -4787,12 +4787,12 @@
     {
      "key": "CL",
      "country": "CL",
-     "papers": 15125,
+     "papers": 15136,
      "perMillion": 762,
-     "perBillionRD": 10791,
-     "per100Researchers": 107.7,
+     "perBillionRD": 10799,
+     "per100Researchers": 107.8,
      "rdPct": 0.39,
-     "top10": 20.5,
+     "top10": 20.4,
      "oaRate": 76.3,
      "years": {
       "rd": 2022,
@@ -4804,13 +4804,13 @@
     {
      "key": "JP",
      "country": "JP",
-     "papers": 111093,
+     "papers": 111128,
      "perMillion": 901,
      "perBillionRD": 758,
      "per100Researchers": 16.1,
      "rdPct": 3.31,
      "top10": 12.1,
-     "oaRate": 76,
+     "oaRate": 76.1,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -4821,29 +4821,29 @@
     {
      "key": "BD",
      "country": "BD",
-     "papers": 13175,
+     "papers": 13195,
      "perMillion": 75,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": null,
-     "top10": 26.9,
-     "oaRate": 75.9,
+     "top10": 27,
+     "oaRate": 76,
      "years": {
       "rd": null,
       "res": null
      },
      "_rank": 51,
-     "_prev": 55
+     "_prev": 51
     },
     {
      "key": "UA",
      "country": "UA",
-     "papers": 8173,
+     "papers": 8196,
      "perMillion": 210,
      "perBillionRD": null,
-     "per100Researchers": 35.8,
+     "per100Researchers": 35.9,
      "rdPct": 0.37,
-     "top10": 16.2,
+     "top10": 16.3,
      "oaRate": 75.9,
      "years": {
       "rd": 2024,
@@ -4867,12 +4867,12 @@
       "res": null
      },
      "_rank": 53,
-     "_prev": 51
+     "_prev": 53
     },
     {
      "key": "IL",
      "country": "IL",
-     "papers": 19663,
+     "papers": 19660,
      "perMillion": 1942,
      "perBillionRD": 504,
      "per100Researchers": null,
@@ -4884,7 +4884,7 @@
       "res": null
      },
      "_rank": 54,
-     "_prev": 53
+     "_prev": 54
     },
     {
      "key": "LK",
@@ -4901,18 +4901,18 @@
       "res": 2024
      },
      "_rank": 55,
-     "_prev": 54
+     "_prev": 55
     },
     {
      "key": "CA",
      "country": "CA",
-     "papers": 96888,
-     "perMillion": 2326,
-     "perBillionRD": 2361,
-     "per100Researchers": 41.4,
+     "papers": 96849,
+     "perMillion": 2325,
+     "perBillionRD": 2360,
+     "per100Researchers": 41.3,
      "rdPct": 1.77,
      "top10": 23.6,
-     "oaRate": 74.3,
+     "oaRate": 74.4,
      "years": {
       "rd": 2024,
       "res": 2022
@@ -4923,12 +4923,12 @@
     {
      "key": "MX",
      "country": "MX",
-     "papers": 25353,
+     "papers": 25366,
      "perMillion": 192,
-     "perBillionRD": 5380,
-     "per100Researchers": 43.8,
+     "perBillionRD": 5383,
+     "per100Researchers": 43.9,
      "rdPct": 0.26,
-     "top10": 13,
+     "top10": 12.9,
      "oaRate": 73.4,
      "years": {
       "rd": 2024,
@@ -4940,13 +4940,13 @@
     {
      "key": "TH",
      "country": "TH",
-     "papers": 22290,
-     "perMillion": 311,
-     "perBillionRD": 4135,
-     "per100Researchers": 19.5,
+     "papers": 22325,
+     "perMillion": 312,
+     "perBillionRD": 4142,
+     "per100Researchers": 19.6,
      "rdPct": 0.93,
-     "top10": 18.3,
-     "oaRate": 73.1,
+     "top10": 18.2,
+     "oaRate": 73.2,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -4957,13 +4957,13 @@
     {
      "key": "US",
      "country": "US",
-     "papers": 547776,
-     "perMillion": 1603,
+     "papers": 547540,
+     "perMillion": 1602,
      "perBillionRD": 518,
-     "per100Researchers": 32.5,
+     "per100Researchers": 32.4,
      "rdPct": 3.44,
      "top10": 20.7,
-     "oaRate": 71.8,
+     "oaRate": 71.9,
      "years": {
       "rd": 2023,
       "res": 2022
@@ -4974,13 +4974,13 @@
     {
      "key": "MY",
      "country": "MY",
-     "papers": 30917,
-     "perMillion": 859,
-     "perBillionRD": 6465,
-     "per100Researchers": 70.5,
+     "papers": 31011,
+     "perMillion": 862,
+     "perBillionRD": 6485,
+     "per100Researchers": 70.7,
      "rdPct": 1.01,
      "top10": 22.7,
-     "oaRate": 70.8,
+     "oaRate": 70.9,
      "years": {
       "rd": 2022,
       "res": 2022
@@ -4991,13 +4991,13 @@
     {
      "key": "IQ",
      "country": "IQ",
-     "papers": 15263,
-     "perMillion": 325,
+     "papers": 15416,
+     "perMillion": 328,
      "perBillionRD": null,
-     "per100Researchers": 197.6,
+     "per100Researchers": 199.6,
      "rdPct": 0.04,
-     "top10": 16.1,
-     "oaRate": 70.5,
+     "top10": 15.9,
+     "oaRate": 70.7,
      "years": {
       "rd": 2021,
       "res": 2021
@@ -5008,13 +5008,13 @@
     {
      "key": "JO",
      "country": "JO",
-     "papers": 10131,
-     "perMillion": 879,
+     "papers": 10156,
+     "perMillion": 882,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.64,
-     "top10": 25.6,
-     "oaRate": 70.4,
+     "top10": 25.8,
+     "oaRate": 70.5,
      "years": {
       "rd": 2016,
       "res": 2017
@@ -5025,12 +5025,12 @@
     {
      "key": "AE",
      "country": "AE",
-     "papers": 14460,
+     "papers": 14459,
      "perMillion": 1256,
      "perBillionRD": 1602,
      "per100Researchers": 48.2,
      "rdPct": 1.47,
-     "top10": 30.1,
+     "top10": 30,
      "oaRate": 70.3,
      "years": {
       "rd": 2021,
@@ -5042,12 +5042,12 @@
     {
      "key": "BR",
      "country": "BR",
-     "papers": 72514,
+     "papers": 72505,
      "perMillion": 341,
      "perBillionRD": 2664,
      "per100Researchers": null,
      "rdPct": 1.19,
-     "top10": 14,
+     "top10": 13.9,
      "oaRate": 70.1,
      "years": {
       "rd": 2023,
@@ -5059,13 +5059,13 @@
     {
      "key": "LB",
      "country": "LB",
-     "papers": 6017,
+     "papers": 6018,
      "perMillion": 1029,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": null,
      "top10": 31.2,
-     "oaRate": 67.3,
+     "oaRate": 67.4,
      "years": {
       "rd": null,
       "res": null
@@ -5076,13 +5076,13 @@
     {
      "key": "SA",
      "country": "SA",
-     "papers": 63419,
-     "perMillion": 1715,
-     "perBillionRD": 7944,
-     "per100Researchers": 138.9,
+     "papers": 63723,
+     "perMillion": 1723,
+     "perBillionRD": 7983,
+     "per100Researchers": 139.6,
      "rdPct": 0.63,
-     "top10": 24.2,
-     "oaRate": 66.5,
+     "top10": 24.3,
+     "oaRate": 66.6,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -5093,8 +5093,8 @@
     {
      "key": "OM",
      "country": "OM",
-     "papers": 4090,
-     "perMillion": 744,
+     "papers": 4093,
+     "perMillion": 745,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.39,
@@ -5110,8 +5110,8 @@
     {
      "key": "KW",
      "country": "KW",
-     "papers": 3749,
-     "perMillion": 771,
+     "papers": 3747,
+     "perMillion": 770,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.09,
@@ -5127,13 +5127,13 @@
     {
      "key": "TR",
      "country": "TR",
-     "papers": 61329,
+     "papers": 61301,
      "perMillion": 714,
-     "perBillionRD": 2746,
+     "perBillionRD": 2744,
      "per100Researchers": 27,
      "rdPct": 1.39,
      "top10": 17.4,
-     "oaRate": 65.3,
+     "oaRate": 65.4,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -5144,12 +5144,12 @@
     {
      "key": "MA",
      "country": "MA",
-     "papers": 13035,
+     "papers": 13041,
      "perMillion": 339,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.66,
-     "top10": 16.1,
+     "top10": 16,
      "oaRate": 65,
      "years": {
       "rd": 2010,
@@ -5161,13 +5161,13 @@
     {
      "key": "EG",
      "country": "EG",
-     "papers": 35044,
+     "papers": 35093,
      "perMillion": 296,
-     "perBillionRD": 9429,
-     "per100Researchers": 26.4,
+     "perBillionRD": 9442,
+     "per100Researchers": 26.5,
      "rdPct": 1.02,
      "top10": 21.8,
-     "oaRate": 64.8,
+     "oaRate": 64.9,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -5178,13 +5178,13 @@
     {
      "key": "UZ",
      "country": "UZ",
-     "papers": 2920,
+     "papers": 2943,
      "perMillion": 79,
      "perBillionRD": null,
-     "per100Researchers": 12.3,
+     "per100Researchers": 12.4,
      "rdPct": 0.1,
      "top10": 20.5,
-     "oaRate": 64.2,
+     "oaRate": 64.5,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -5195,13 +5195,13 @@
     {
      "key": "KR",
      "country": "KR",
-     "papers": 85980,
+     "papers": 85987,
      "perMillion": 1664,
      "perBillionRD": 924,
      "per100Researchers": 17.6,
      "rdPct": 4.94,
      "top10": 17.7,
-     "oaRate": 63.6,
+     "oaRate": 63.7,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -5212,13 +5212,13 @@
     {
      "key": "VN",
      "country": "VN",
-     "papers": 15130,
+     "papers": 15142,
      "perMillion": 149,
-     "perBillionRD": 7090,
+     "perBillionRD": 7096,
      "per100Researchers": 17.8,
      "rdPct": 0.41,
      "top10": 19.1,
-     "oaRate": 63.4,
+     "oaRate": 63,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -5229,7 +5229,7 @@
     {
      "key": "PK",
      "country": "PK",
-     "papers": 34754,
+     "papers": 34735,
      "perMillion": 136,
      "perBillionRD": null,
      "per100Researchers": 21.4,
@@ -5246,13 +5246,13 @@
     {
      "key": "SG",
      "country": "SG",
-     "papers": 22200,
-     "perMillion": 3633,
-     "perBillionRD": 2054,
-     "per100Researchers": 41.4,
+     "papers": 22189,
+     "perMillion": 3631,
+     "perBillionRD": 2053,
+     "per100Researchers": 41.3,
      "rdPct": 1.79,
-     "top10": 30.5,
-     "oaRate": 61.7,
+     "top10": 30.6,
+     "oaRate": 61.8,
      "years": {
       "rd": 2022,
       "res": 2022
@@ -5263,13 +5263,13 @@
     {
      "key": "TW",
      "country": "TW",
-     "papers": 34106,
+     "papers": 34122,
      "perMillion": null,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": null,
      "top10": 18.2,
-     "oaRate": 60.7,
+     "oaRate": 60.8,
      "years": {
       "rd": null,
       "res": null
@@ -5280,13 +5280,13 @@
     {
      "key": "IN",
      "country": "IN",
-     "papers": 252813,
-     "perMillion": 173,
-     "perBillionRD": 7916,
-     "per100Researchers": 66.6,
+     "papers": 254465,
+     "perMillion": 174,
+     "perBillionRD": 7968,
+     "per100Researchers": 67,
      "rdPct": 0.82,
-     "top10": 11.3,
-     "oaRate": 60.2,
+     "top10": 11.2,
+     "oaRate": 60.5,
      "years": {
       "rd": 2022,
       "res": 2020
@@ -5297,13 +5297,13 @@
     {
      "key": "HK",
      "country": "HK",
-     "papers": 32164,
-     "perMillion": 4289,
-     "perBillionRD": 6710,
+     "papers": 32169,
+     "perMillion": 4290,
+     "perBillionRD": 6711,
      "per100Researchers": 73,
      "rdPct": 1.12,
-     "top10": 33.4,
-     "oaRate": 59.8,
+     "top10": 33.5,
+     "oaRate": 60.2,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -5314,13 +5314,13 @@
     {
      "key": "AZ",
      "country": "AZ",
-     "papers": 2996,
-     "perMillion": 292,
+     "papers": 3002,
+     "perMillion": 293,
      "perBillionRD": null,
      "per100Researchers": 17.6,
      "rdPct": 0.23,
-     "top10": 24.2,
-     "oaRate": 58.5,
+     "top10": 24,
+     "oaRate": 58.6,
      "years": {
       "rd": 2025,
       "res": 2025
@@ -5331,13 +5331,13 @@
     {
      "key": "TN",
      "country": "TN",
-     "papers": 8539,
+     "papers": 8537,
      "perMillion": 691,
      "perBillionRD": null,
      "per100Researchers": 41.5,
      "rdPct": 0.75,
      "top10": 14.5,
-     "oaRate": 57.2,
+     "oaRate": 57.3,
      "years": {
       "rd": 2019,
       "res": 2024
@@ -5348,13 +5348,13 @@
     {
      "key": "DZ",
      "country": "DZ",
-     "papers": 9231,
+     "papers": 9249,
      "perMillion": 195,
-     "perBillionRD": 7401,
-     "per100Researchers": 11,
+     "perBillionRD": 7415,
+     "per100Researchers": 11.1,
      "rdPct": 0.43,
      "top10": 11.7,
-     "oaRate": 55.7,
+     "oaRate": 55.8,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -5365,9 +5365,9 @@
     {
      "key": "IR",
      "country": "IR",
-     "papers": 53949,
+     "papers": 53974,
      "perMillion": 584,
-     "perBillionRD": 17795,
+     "perBillionRD": 17804,
      "per100Researchers": 26.1,
      "rdPct": 0.68,
      "top10": 15.3,
@@ -5382,13 +5382,13 @@
     {
      "key": "CN",
      "country": "CN",
-     "papers": 901703,
-     "perMillion": 641,
-     "perBillionRD": 1794,
-     "per100Researchers": 30.4,
+     "papers": 902630,
+     "perMillion": 642,
+     "perBillionRD": 1796,
+     "per100Researchers": 30.5,
      "rdPct": 2.58,
      "top10": 19.3,
-     "oaRate": 51.8,
+     "oaRate": 51.9,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -5399,8 +5399,8 @@
     {
      "key": "MO",
      "country": "MO",
-     "papers": 6766,
-     "perMillion": 9864,
+     "papers": 6767,
+     "perMillion": 9866,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.32,
@@ -5416,13 +5416,13 @@
     {
      "key": "RU",
      "country": "RU",
-     "papers": 38105,
-     "perMillion": 266,
-     "perBillionRD": 1597,
-     "per100Researchers": 10.1,
+     "papers": 38757,
+     "perMillion": 270,
+     "perBillionRD": 1624,
+     "per100Researchers": 10.2,
      "rdPct": 0.93,
      "top10": 8.8,
-     "oaRate": 50.1,
+     "oaRate": 50.9,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -5556,8 +5556,8 @@
     {
      "key": "MO",
      "country": "MO",
-     "papers": 6766,
-     "perMillion": 9864,
+     "papers": 6767,
+     "perMillion": 9866,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.32,
@@ -5573,12 +5573,12 @@
     {
      "key": "CH",
      "country": "CH",
-     "papers": 43997,
-     "perMillion": 4841,
+     "papers": 43980,
+     "perMillion": 4840,
      "perBillionRD": 1358,
-     "per100Researchers": 79.3,
+     "per100Researchers": 79.2,
      "rdPct": 3.1,
-     "top10": 30.2,
+     "top10": 30.3,
      "oaRate": 89.8,
      "years": {
       "rd": 2023,
@@ -5590,13 +5590,13 @@
     {
      "key": "DK",
      "country": "DK",
-     "papers": 27343,
-     "perMillion": 4550,
-     "perBillionRD": 1893,
-     "per100Researchers": 51.5,
+     "papers": 27320,
+     "perMillion": 4546,
+     "perBillionRD": 1892,
+     "per100Researchers": 51.4,
      "rdPct": 3.07,
-     "top10": 30.5,
-     "oaRate": 86.8,
+     "top10": 30.6,
+     "oaRate": 86.9,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -5607,13 +5607,13 @@
     {
      "key": "HK",
      "country": "HK",
-     "papers": 32164,
-     "perMillion": 4289,
-     "perBillionRD": 6710,
+     "papers": 32169,
+     "perMillion": 4290,
+     "perBillionRD": 6711,
      "per100Researchers": 73,
      "rdPct": 1.12,
-     "top10": 33.4,
-     "oaRate": 59.8,
+     "top10": 33.5,
+     "oaRate": 60.2,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -5624,12 +5624,12 @@
     {
      "key": "NO",
      "country": "NO",
-     "papers": 22327,
+     "papers": 22323,
      "perMillion": 3979,
-     "perBillionRD": 2363,
+     "perBillionRD": 2362,
      "per100Researchers": 53.4,
      "rdPct": 1.78,
-     "top10": 32.4,
+     "top10": 32.5,
      "oaRate": 90.4,
      "years": {
       "rd": 2023,
@@ -5641,12 +5641,12 @@
     {
      "key": "CY",
      "country": "CY",
-     "papers": 5043,
-     "perMillion": 3679,
+     "papers": 5045,
+     "perMillion": 3680,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.66,
-     "top10": 31.9,
+     "top10": 31.8,
      "oaRate": 77.8,
      "years": {
       "rd": 2023,
@@ -5658,12 +5658,12 @@
     {
      "key": "SE",
      "country": "SE",
-     "papers": 38736,
-     "perMillion": 3656,
-     "perBillionRD": 1573,
+     "papers": 38715,
+     "perMillion": 3654,
+     "perBillionRD": 1572,
      "per100Researchers": 41,
      "rdPct": 3.64,
-     "top10": 29.8,
+     "top10": 29.9,
      "oaRate": 89.4,
      "years": {
       "rd": 2023,
@@ -5675,13 +5675,13 @@
     {
      "key": "SG",
      "country": "SG",
-     "papers": 22200,
-     "perMillion": 3633,
-     "perBillionRD": 2054,
-     "per100Researchers": 41.4,
+     "papers": 22189,
+     "perMillion": 3631,
+     "perBillionRD": 2053,
+     "per100Researchers": 41.3,
      "rdPct": 1.79,
-     "top10": 30.5,
-     "oaRate": 61.7,
+     "top10": 30.6,
+     "oaRate": 61.8,
      "years": {
       "rd": 2022,
       "res": 2022
@@ -5692,12 +5692,12 @@
     {
      "key": "FI",
      "country": "FI",
-     "papers": 19568,
+     "papers": 19567,
      "perMillion": 3467,
      "perBillionRD": 1988,
      "per100Researchers": 41.7,
      "rdPct": 3.09,
-     "top10": 31.5,
+     "top10": 31.6,
      "oaRate": 91.7,
      "years": {
       "rd": 2023,
@@ -5709,13 +5709,13 @@
     {
      "key": "AU",
      "country": "AU",
-     "papers": 90217,
-     "perMillion": 3267,
-     "perBillionRD": 2697,
+     "papers": 90170,
+     "perMillion": 3266,
+     "perBillionRD": 2696,
      "per100Researchers": null,
      "rdPct": 1.85,
-     "top10": 28.2,
-     "oaRate": 77.6,
+     "top10": 28.3,
+     "oaRate": 77.7,
      "years": {
       "rd": 2021,
       "res": 2010
@@ -5726,9 +5726,9 @@
     {
      "key": "LU",
      "country": "LU",
-     "papers": 2143,
-     "perMillion": 3122,
-     "perBillionRD": 2006,
+     "papers": 2141,
+     "perMillion": 3119,
+     "perBillionRD": 2005,
      "per100Researchers": null,
      "rdPct": 1.06,
      "top10": 27.8,
@@ -5743,13 +5743,13 @@
     {
      "key": "NL",
      "country": "NL",
-     "papers": 54879,
-     "perMillion": 3034,
-     "perBillionRD": 1800,
+     "papers": 54815,
+     "perMillion": 3031,
+     "perBillionRD": 1798,
      "per100Researchers": 46.2,
      "rdPct": 2.3,
      "top10": 31.2,
-     "oaRate": 94.7,
+     "oaRate": 94.8,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -5760,12 +5760,12 @@
     {
      "key": "IE",
      "country": "IE",
-     "papers": 15345,
-     "perMillion": 2803,
-     "perBillionRD": 1460,
+     "papers": 15336,
+     "perMillion": 2801,
+     "perBillionRD": 1459,
      "per100Researchers": 48.7,
      "rdPct": 1.54,
-     "top10": 27.9,
+     "top10": 28,
      "oaRate": 82.8,
      "years": {
       "rd": 2023,
@@ -5777,12 +5777,12 @@
     {
      "key": "SI",
      "country": "SI",
-     "papers": 5862,
-     "perMillion": 2748,
-     "perBillionRD": 3421,
+     "papers": 5858,
+     "perMillion": 2746,
+     "perBillionRD": 3419,
      "per100Researchers": 48.9,
      "rdPct": 2.13,
-     "top10": 24.4,
+     "top10": 24.3,
      "oaRate": 89.6,
      "years": {
       "rd": 2023,
@@ -5794,12 +5794,12 @@
     {
      "key": "AT",
      "country": "AT",
-     "papers": 24970,
-     "perMillion": 2712,
-     "perBillionRD": 1323,
+     "papers": 24963,
+     "perMillion": 2711,
+     "perBillionRD": 1322,
      "per100Researchers": 40.9,
      "rdPct": 3.22,
-     "top10": 26,
+     "top10": 26.1,
      "oaRate": 87.2,
      "years": {
       "rd": 2023,
@@ -5811,9 +5811,9 @@
     {
      "key": "BE",
      "country": "BE",
-     "papers": 31662,
-     "perMillion": 2656,
-     "perBillionRD": 1346,
+     "papers": 31638,
+     "perMillion": 2654,
+     "perBillionRD": 1345,
      "per100Researchers": 44.3,
      "rdPct": 3.24,
      "top10": 27.6,
@@ -5828,9 +5828,9 @@
     {
      "key": "GB",
      "country": "GB",
-     "papers": 179107,
-     "perMillion": 2577,
-     "perBillionRD": 1695,
+     "papers": 179007,
+     "perMillion": 2576,
+     "perBillionRD": 1694,
      "per100Researchers": null,
      "rdPct": 2.64,
      "top10": 28.1,
@@ -5845,9 +5845,9 @@
     {
      "key": "NZ",
      "country": "NZ",
-     "papers": 13015,
-     "perMillion": 2444,
-     "perBillionRD": 3198,
+     "papers": 13010,
+     "perMillion": 2443,
+     "perBillionRD": 3196,
      "per100Researchers": 45,
      "rdPct": 1.54,
      "top10": 26.5,
@@ -5862,26 +5862,26 @@
     {
      "key": "CA",
      "country": "CA",
-     "papers": 96888,
-     "perMillion": 2326,
-     "perBillionRD": 2361,
-     "per100Researchers": 41.4,
+     "papers": 96849,
+     "perMillion": 2325,
+     "perBillionRD": 2360,
+     "per100Researchers": 41.3,
      "rdPct": 1.77,
      "top10": 23.6,
-     "oaRate": 74.3,
+     "oaRate": 74.4,
      "years": {
       "rd": 2024,
       "res": 2022
      },
      "_rank": 19,
-     "_prev": 20
+     "_prev": 19
     },
     {
      "key": "PT",
      "country": "PT",
-     "papers": 26323,
-     "perMillion": 2308,
-     "perBillionRD": 4495,
+     "papers": 26315,
+     "perMillion": 2307,
+     "perBillionRD": 4494,
      "per100Researchers": 38.6,
      "rdPct": 1.68,
      "top10": 22.2,
@@ -5891,15 +5891,15 @@
       "res": 2023
      },
      "_rank": 20,
-     "_prev": 19
+     "_prev": 20
     },
     {
      "key": "EE",
      "country": "EE",
-     "papers": 3017,
-     "perMillion": 2210,
+     "papers": 3019,
+     "perMillion": 2211,
      "perBillionRD": null,
-     "per100Researchers": 46,
+     "per100Researchers": 46.1,
      "rdPct": 1.83,
      "top10": 30.3,
      "oaRate": 81.2,
@@ -5913,7 +5913,7 @@
     {
      "key": "IL",
      "country": "IL",
-     "papers": 19663,
+     "papers": 19660,
      "perMillion": 1942,
      "perBillionRD": 504,
      "per100Researchers": null,
@@ -5930,13 +5930,13 @@
     {
      "key": "ES",
      "country": "ES",
-     "papers": 90981,
+     "papers": 90971,
      "perMillion": 1843,
-     "perBillionRD": 3189,
+     "perBillionRD": 3188,
      "per100Researchers": 50.4,
      "rdPct": 1.49,
-     "top10": 23.5,
-     "oaRate": 85.2,
+     "top10": 23.6,
+     "oaRate": 85.3,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -5947,9 +5947,9 @@
     {
      "key": "GR",
      "country": "GR",
-     "papers": 18891,
+     "papers": 18888,
      "perMillion": 1822,
-     "perBillionRD": 4495,
+     "perBillionRD": 4494,
      "per100Researchers": 34.5,
      "rdPct": 1.5,
      "top10": 22.6,
@@ -5964,13 +5964,13 @@
     {
      "key": "IT",
      "country": "IT",
-     "papers": 106718,
-     "perMillion": 1811,
-     "perBillionRD": 3039,
+     "papers": 106623,
+     "perMillion": 1809,
+     "perBillionRD": 3036,
      "per100Researchers": 63.4,
      "rdPct": 1.37,
      "top10": 23.3,
-     "oaRate": 83.2,
+     "oaRate": 83.3,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -5981,50 +5981,50 @@
     {
      "key": "QA",
      "country": "QA",
-     "papers": 4971,
-     "perMillion": 1730,
-     "perBillionRD": 3388,
+     "papers": 4978,
+     "perMillion": 1732,
+     "perBillionRD": 3393,
      "per100Researchers": null,
      "rdPct": 0.68,
      "top10": 29.3,
-     "oaRate": 78.1,
+     "oaRate": 78.2,
      "years": {
       "rd": 2021,
       "res": 2021
      },
      "_rank": 26,
-     "_prev": 29
-    },
-    {
-     "key": "DE",
-     "country": "DE",
-     "papers": 143269,
-     "perMillion": 1715,
-     "perBillionRD": 895,
-     "per100Researchers": 28.9,
-     "rdPct": 3.13,
-     "top10": 23.6,
-     "oaRate": 85.2,
-     "years": {
-      "rd": 2023,
-      "res": 2023
-     },
-     "_rank": 27,
      "_prev": 26
     },
     {
      "key": "SA",
      "country": "SA",
-     "papers": 63419,
-     "perMillion": 1715,
-     "perBillionRD": 7944,
-     "per100Researchers": 138.9,
+     "papers": 63723,
+     "perMillion": 1723,
+     "perBillionRD": 7983,
+     "per100Researchers": 139.6,
      "rdPct": 0.63,
-     "top10": 24.2,
-     "oaRate": 66.5,
+     "top10": 24.3,
+     "oaRate": 66.6,
      "years": {
       "rd": 2024,
       "res": 2024
+     },
+     "_rank": 27,
+     "_prev": 28
+    },
+    {
+     "key": "DE",
+     "country": "DE",
+     "papers": 143260,
+     "perMillion": 1715,
+     "perBillionRD": 895,
+     "per100Researchers": 28.9,
+     "rdPct": 3.13,
+     "top10": 23.7,
+     "oaRate": 85.2,
+     "years": {
+      "rd": 2023,
+      "res": 2023
      },
      "_rank": 28,
      "_prev": 27
@@ -6032,30 +6032,30 @@
     {
      "key": "CZ",
      "country": "CZ",
-     "papers": 18558,
+     "papers": 18560,
      "perMillion": 1701,
      "perBillionRD": 2602,
      "per100Researchers": 37.8,
      "rdPct": 1.82,
-     "top10": 20.8,
-     "oaRate": 80.1,
+     "top10": 20.7,
+     "oaRate": 80,
      "years": {
       "rd": 2023,
       "res": 2023
      },
      "_rank": 29,
-     "_prev": 28
+     "_prev": 29
     },
     {
      "key": "KR",
      "country": "KR",
-     "papers": 85980,
+     "papers": 85987,
      "perMillion": 1664,
      "perBillionRD": 924,
      "per100Researchers": 17.6,
      "rdPct": 4.94,
      "top10": 17.7,
-     "oaRate": 63.6,
+     "oaRate": 63.7,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -6066,13 +6066,13 @@
     {
      "key": "HR",
      "country": "HR",
-     "papers": 6347,
+     "papers": 6346,
      "perMillion": 1638,
      "perBillionRD": 4372,
      "per100Researchers": 67.1,
      "rdPct": 1.37,
-     "top10": 19.2,
-     "oaRate": 82.6,
+     "top10": 19.1,
+     "oaRate": 82.9,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -6083,13 +6083,13 @@
     {
      "key": "US",
      "country": "US",
-     "papers": 547776,
-     "perMillion": 1603,
+     "papers": 547540,
+     "perMillion": 1602,
      "perBillionRD": 518,
-     "per100Researchers": 32.5,
+     "per100Researchers": 32.4,
      "rdPct": 3.44,
      "top10": 20.7,
-     "oaRate": 71.8,
+     "oaRate": 71.9,
      "years": {
       "rd": 2023,
       "res": 2022
@@ -6100,13 +6100,13 @@
     {
      "key": "LT",
      "country": "LT",
-     "papers": 4234,
-     "perMillion": 1465,
-     "perBillionRD": 4223,
+     "papers": 4237,
+     "perMillion": 1467,
+     "perBillionRD": 4226,
      "per100Researchers": 39.6,
      "rdPct": 1.04,
-     "top10": 24.5,
-     "oaRate": 82.5,
+     "top10": 24.3,
+     "oaRate": 82.6,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -6117,10 +6117,10 @@
     {
      "key": "FR",
      "country": "FR",
-     "papers": 92194,
-     "perMillion": 1336,
-     "perBillionRD": 1254,
-     "per100Researchers": 24.9,
+     "papers": 91841,
+     "perMillion": 1331,
+     "perBillionRD": 1249,
+     "per100Researchers": 24.8,
      "rdPct": 2.18,
      "top10": 21.6,
      "oaRate": 82.4,
@@ -6134,12 +6134,12 @@
     {
      "key": "AE",
      "country": "AE",
-     "papers": 14460,
+     "papers": 14459,
      "perMillion": 1256,
      "perBillionRD": 1602,
      "per100Researchers": 48.2,
      "rdPct": 1.47,
-     "top10": 30.1,
+     "top10": 30,
      "oaRate": 70.3,
      "years": {
       "rd": 2021,
@@ -6151,9 +6151,9 @@
     {
      "key": "HU",
      "country": "HU",
-     "papers": 11866,
-     "perMillion": 1247,
-     "perBillionRD": 3479,
+     "papers": 11876,
+     "perMillion": 1248,
+     "perBillionRD": 3481,
      "per100Researchers": 27.3,
      "rdPct": 1.38,
      "top10": 22.3,
@@ -6168,12 +6168,12 @@
     {
      "key": "PL",
      "country": "PL",
-     "papers": 42990,
+     "papers": 43005,
      "perMillion": 1181,
-     "perBillionRD": 2655,
+     "perBillionRD": 2656,
      "per100Researchers": 32.1,
      "rdPct": 1.56,
-     "top10": 17.5,
+     "top10": 17.4,
      "oaRate": 83.7,
      "years": {
       "rd": 2023,
@@ -6185,8 +6185,8 @@
     {
      "key": "RS",
      "country": "RS",
-     "papers": 7543,
-     "perMillion": 1152,
+     "papers": 7542,
+     "perMillion": 1151,
      "perBillionRD": null,
      "per100Researchers": 42.2,
      "rdPct": 0.91,
@@ -6207,8 +6207,8 @@
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.82,
-     "top10": 20,
-     "oaRate": 85.1,
+     "top10": 19.8,
+     "oaRate": 85.2,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -6219,9 +6219,9 @@
     {
      "key": "SK",
      "country": "SK",
-     "papers": 5964,
-     "perMillion": 1102,
-     "perBillionRD": 3725,
+     "papers": 5962,
+     "perMillion": 1101,
+     "perBillionRD": 3724,
      "per100Researchers": 31.4,
      "rdPct": 1.04,
      "top10": 17.2,
@@ -6236,13 +6236,13 @@
     {
      "key": "LB",
      "country": "LB",
-     "papers": 6017,
+     "papers": 6018,
      "perMillion": 1029,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": null,
      "top10": 31.2,
-     "oaRate": 67.3,
+     "oaRate": 67.4,
      "years": {
       "rd": null,
       "res": null
@@ -6253,13 +6253,13 @@
     {
      "key": "JP",
      "country": "JP",
-     "papers": 111093,
+     "papers": 111128,
      "perMillion": 901,
      "perBillionRD": 758,
      "per100Researchers": 16.1,
      "rdPct": 3.31,
      "top10": 12.1,
-     "oaRate": 76,
+     "oaRate": 76.1,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -6270,13 +6270,13 @@
     {
      "key": "JO",
      "country": "JO",
-     "papers": 10131,
-     "perMillion": 879,
+     "papers": 10156,
+     "perMillion": 882,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.64,
-     "top10": 25.6,
-     "oaRate": 70.4,
+     "top10": 25.8,
+     "oaRate": 70.5,
      "years": {
       "rd": 2016,
       "res": 2017
@@ -6287,13 +6287,13 @@
     {
      "key": "MY",
      "country": "MY",
-     "papers": 30917,
-     "perMillion": 859,
-     "perBillionRD": 6465,
-     "per100Researchers": 70.5,
+     "papers": 31011,
+     "perMillion": 862,
+     "perBillionRD": 6485,
+     "per100Researchers": 70.7,
      "rdPct": 1.01,
      "top10": 22.7,
-     "oaRate": 70.8,
+     "oaRate": 70.9,
      "years": {
       "rd": 2022,
       "res": 2022
@@ -6304,8 +6304,8 @@
     {
      "key": "KW",
      "country": "KW",
-     "papers": 3749,
-     "perMillion": 771,
+     "papers": 3747,
+     "perMillion": 770,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.09,
@@ -6321,12 +6321,12 @@
     {
      "key": "CL",
      "country": "CL",
-     "papers": 15125,
+     "papers": 15136,
      "perMillion": 762,
-     "perBillionRD": 10791,
-     "per100Researchers": 107.7,
+     "perBillionRD": 10799,
+     "per100Researchers": 107.8,
      "rdPct": 0.39,
-     "top10": 20.5,
+     "top10": 20.4,
      "oaRate": 76.3,
      "years": {
       "rd": 2022,
@@ -6338,8 +6338,8 @@
     {
      "key": "OM",
      "country": "OM",
-     "papers": 4090,
-     "perMillion": 744,
+     "papers": 4093,
+     "perMillion": 745,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.39,
@@ -6355,13 +6355,13 @@
     {
      "key": "TR",
      "country": "TR",
-     "papers": 61329,
+     "papers": 61301,
      "perMillion": 714,
-     "perBillionRD": 2746,
+     "perBillionRD": 2744,
      "per100Researchers": 27,
      "rdPct": 1.39,
      "top10": 17.4,
-     "oaRate": 65.3,
+     "oaRate": 65.4,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -6372,13 +6372,13 @@
     {
      "key": "TN",
      "country": "TN",
-     "papers": 8539,
+     "papers": 8537,
      "perMillion": 691,
      "perBillionRD": null,
      "per100Researchers": 41.5,
      "rdPct": 0.75,
      "top10": 14.5,
-     "oaRate": 57.2,
+     "oaRate": 57.3,
      "years": {
       "rd": 2019,
       "res": 2024
@@ -6389,13 +6389,13 @@
     {
      "key": "BG",
      "country": "BG",
-     "papers": 4408,
+     "papers": 4409,
      "perMillion": 686,
-     "perBillionRD": 2161,
+     "perBillionRD": 2162,
      "per100Researchers": 28.6,
      "rdPct": 1.55,
-     "top10": 15.9,
-     "oaRate": 88.4,
+     "top10": 15.8,
+     "oaRate": 88.5,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -6411,7 +6411,7 @@
      "perBillionRD": 5666,
      "per100Researchers": 61.9,
      "rdPct": 0.52,
-     "top10": 21.4,
+     "top10": 21.2,
      "oaRate": 87.1,
      "years": {
       "rd": 2023,
@@ -6423,13 +6423,13 @@
     {
      "key": "CN",
      "country": "CN",
-     "papers": 901703,
-     "perMillion": 641,
-     "perBillionRD": 1794,
-     "per100Researchers": 30.4,
+     "papers": 902630,
+     "perMillion": 642,
+     "perBillionRD": 1796,
+     "per100Researchers": 30.5,
      "rdPct": 2.58,
      "top10": 19.3,
-     "oaRate": 51.8,
+     "oaRate": 51.9,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -6440,9 +6440,9 @@
     {
      "key": "IR",
      "country": "IR",
-     "papers": 53949,
+     "papers": 53974,
      "perMillion": 584,
-     "perBillionRD": 17795,
+     "perBillionRD": 17804,
      "per100Researchers": 26.1,
      "rdPct": 0.68,
      "top10": 15.3,
@@ -6462,7 +6462,7 @@
      "perBillionRD": 8931,
      "per100Researchers": 85.7,
      "rdPct": 0.61,
-     "top10": 24.7,
+     "top10": 24.8,
      "oaRate": 85.2,
      "years": {
       "rd": 2022,
@@ -6474,12 +6474,12 @@
     {
      "key": "BR",
      "country": "BR",
-     "papers": 72514,
+     "papers": 72505,
      "perMillion": 341,
      "perBillionRD": 2664,
      "per100Researchers": null,
      "rdPct": 1.19,
-     "top10": 14,
+     "top10": 13.9,
      "oaRate": 70.1,
      "years": {
       "rd": 2023,
@@ -6491,12 +6491,12 @@
     {
      "key": "MA",
      "country": "MA",
-     "papers": 13035,
+     "papers": 13041,
      "perMillion": 339,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.66,
-     "top10": 16.1,
+     "top10": 16,
      "oaRate": 65,
      "years": {
       "rd": 2010,
@@ -6508,13 +6508,13 @@
     {
      "key": "IQ",
      "country": "IQ",
-     "papers": 15263,
-     "perMillion": 325,
+     "papers": 15416,
+     "perMillion": 328,
      "perBillionRD": null,
-     "per100Researchers": 197.6,
+     "per100Researchers": 199.6,
      "rdPct": 0.04,
-     "top10": 16.1,
-     "oaRate": 70.5,
+     "top10": 15.9,
+     "oaRate": 70.7,
      "years": {
       "rd": 2021,
       "res": 2021
@@ -6525,13 +6525,13 @@
     {
      "key": "TH",
      "country": "TH",
-     "papers": 22290,
-     "perMillion": 311,
-     "perBillionRD": 4135,
-     "per100Researchers": 19.5,
+     "papers": 22325,
+     "perMillion": 312,
+     "perBillionRD": 4142,
+     "per100Researchers": 19.6,
      "rdPct": 0.93,
-     "top10": 18.3,
-     "oaRate": 73.1,
+     "top10": 18.2,
+     "oaRate": 73.2,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -6542,13 +6542,13 @@
     {
      "key": "EG",
      "country": "EG",
-     "papers": 35044,
+     "papers": 35093,
      "perMillion": 296,
-     "perBillionRD": 9429,
-     "per100Researchers": 26.4,
+     "perBillionRD": 9442,
+     "per100Researchers": 26.5,
      "rdPct": 1.02,
      "top10": 21.8,
-     "oaRate": 64.8,
+     "oaRate": 64.9,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -6559,13 +6559,13 @@
     {
      "key": "AZ",
      "country": "AZ",
-     "papers": 2996,
-     "perMillion": 292,
+     "papers": 3002,
+     "perMillion": 293,
      "perBillionRD": null,
      "per100Researchers": 17.6,
      "rdPct": 0.23,
-     "top10": 24.2,
-     "oaRate": 58.5,
+     "top10": 24,
+     "oaRate": 58.6,
      "years": {
       "rd": 2025,
       "res": 2025
@@ -6576,13 +6576,13 @@
     {
      "key": "RU",
      "country": "RU",
-     "papers": 38105,
-     "perMillion": 266,
-     "perBillionRD": 1597,
-     "per100Researchers": 10.1,
+     "papers": 38757,
+     "perMillion": 270,
+     "perBillionRD": 1624,
+     "per100Researchers": 10.2,
      "rdPct": 0.93,
      "top10": 8.8,
-     "oaRate": 50.1,
+     "oaRate": 50.9,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -6591,49 +6591,49 @@
      "_prev": 61
     },
     {
-     "key": "AR",
-     "country": "AR",
-     "papers": 12037,
-     "perMillion": 263,
-     "perBillionRD": 2938,
-     "per100Researchers": 20,
-     "rdPct": 0.6,
-     "top10": 15.6,
-     "oaRate": 78.7,
-     "years": {
-      "rd": 2023,
-      "res": 2023
-     },
-     "_rank": 62,
-     "_prev": 62
-    },
-    {
      "key": "EC",
      "country": "EC",
-     "papers": 4816,
-     "perMillion": 263,
+     "papers": 4841,
+     "perMillion": 265,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.44,
      "top10": 21.9,
-     "oaRate": 82.6,
+     "oaRate": 82.7,
      "years": {
       "rd": 2014,
       "res": 2014
      },
-     "_rank": 63,
+     "_rank": 62,
      "_prev": 63
+    },
+    {
+     "key": "AR",
+     "country": "AR",
+     "papers": 12043,
+     "perMillion": 263,
+     "perBillionRD": 2939,
+     "per100Researchers": 20,
+     "rdPct": 0.6,
+     "top10": 15.5,
+     "oaRate": 78.8,
+     "years": {
+      "rd": 2023,
+      "res": 2023
+     },
+     "_rank": 63,
+     "_prev": 62
     },
     {
      "key": "KZ",
      "country": "KZ",
-     "papers": 4927,
-     "perMillion": 236,
+     "papers": 4930,
+     "perMillion": 237,
      "perBillionRD": null,
      "per100Researchers": 31.2,
      "rdPct": 0.16,
      "top10": 18.9,
-     "oaRate": 78.3,
+     "oaRate": 78.4,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -6644,13 +6644,13 @@
     {
      "key": "CO",
      "country": "CO",
-     "papers": 12279,
+     "papers": 12293,
      "perMillion": 230,
-     "perBillionRD": 9282,
+     "perBillionRD": 9293,
      "per100Researchers": null,
      "rdPct": 0.29,
      "top10": 17.9,
-     "oaRate": 81.9,
+     "oaRate": 82,
      "years": {
       "rd": 2020,
       "res": 2017
@@ -6661,12 +6661,12 @@
     {
      "key": "UA",
      "country": "UA",
-     "papers": 8173,
+     "papers": 8196,
      "perMillion": 210,
      "perBillionRD": null,
-     "per100Researchers": 35.8,
+     "per100Researchers": 35.9,
      "rdPct": 0.37,
-     "top10": 16.2,
+     "top10": 16.3,
      "oaRate": 75.9,
      "years": {
       "rd": 2024,
@@ -6678,46 +6678,46 @@
     {
      "key": "DZ",
      "country": "DZ",
-     "papers": 9231,
+     "papers": 9249,
      "perMillion": 195,
-     "perBillionRD": 7401,
-     "per100Researchers": 11,
+     "perBillionRD": 7415,
+     "per100Researchers": 11.1,
      "rdPct": 0.43,
      "top10": 11.7,
-     "oaRate": 55.7,
+     "oaRate": 55.8,
      "years": {
       "rd": 2024,
       "res": 2024
      },
      "_rank": 67,
-     "_prev": 68
+     "_prev": 67
     },
     {
      "key": "GH",
      "country": "GH",
-     "papers": 6845,
+     "papers": 6844,
      "perMillion": 195,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.38,
-     "top10": 27.9,
+     "top10": 27.8,
      "oaRate": 77.5,
      "years": {
       "rd": 2010,
       "res": 2015
      },
      "_rank": 68,
-     "_prev": 67
+     "_prev": 68
     },
     {
      "key": "MX",
      "country": "MX",
-     "papers": 25353,
+     "papers": 25366,
      "perMillion": 192,
-     "perBillionRD": 5380,
-     "per100Researchers": 43.8,
+     "perBillionRD": 5383,
+     "per100Researchers": 43.9,
      "rdPct": 0.26,
-     "top10": 13,
+     "top10": 12.9,
      "oaRate": 73.4,
      "years": {
       "rd": 2024,
@@ -6729,13 +6729,13 @@
     {
      "key": "IN",
      "country": "IN",
-     "papers": 252813,
-     "perMillion": 173,
-     "perBillionRD": 7916,
-     "per100Researchers": 66.6,
+     "papers": 254465,
+     "perMillion": 174,
+     "perBillionRD": 7968,
+     "per100Researchers": 67,
      "rdPct": 0.82,
-     "top10": 11.3,
-     "oaRate": 60.2,
+     "top10": 11.2,
+     "oaRate": 60.5,
      "years": {
       "rd": 2022,
       "res": 2020
@@ -6746,13 +6746,13 @@
     {
      "key": "PE",
      "country": "PE",
-     "papers": 5618,
-     "perMillion": 162,
+     "papers": 5670,
+     "perMillion": 164,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.18,
-     "top10": 19.8,
-     "oaRate": 83.1,
+     "top10": 19.9,
+     "oaRate": 83.3,
      "years": {
       "rd": 2023,
       "res": null
@@ -6763,13 +6763,13 @@
     {
      "key": "VN",
      "country": "VN",
-     "papers": 15130,
+     "papers": 15142,
      "perMillion": 149,
-     "perBillionRD": 7090,
+     "perBillionRD": 7096,
      "per100Researchers": 17.8,
      "rdPct": 0.41,
      "top10": 19.1,
-     "oaRate": 63.4,
+     "oaRate": 63,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -6797,7 +6797,7 @@
     {
      "key": "PK",
      "country": "PK",
-     "papers": 34754,
+     "papers": 34735,
      "perMillion": 136,
      "perBillionRD": null,
      "per100Researchers": 21.4,
@@ -6814,8 +6814,8 @@
     {
      "key": "NP",
      "country": "NP",
-     "papers": 3893,
-     "perMillion": 131,
+     "papers": 3896,
+     "perMillion": 132,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.3,
@@ -6848,46 +6848,46 @@
     {
      "key": "ID",
      "country": "ID",
-     "papers": 30179,
+     "papers": 30362,
      "perMillion": 106,
-     "perBillionRD": 7438,
-     "per100Researchers": 26.7,
+     "perBillionRD": 7483,
+     "per100Researchers": 26.9,
      "rdPct": 0.28,
      "top10": 19.8,
-     "oaRate": 83.4,
+     "oaRate": 83.6,
      "years": {
       "rd": 2020,
       "res": 2020
      },
      "_rank": 77,
-     "_prev": 78
+     "_prev": 77
     },
     {
      "key": "KE",
      "country": "KE",
-     "papers": 6125,
+     "papers": 6127,
      "perMillion": 106,
-     "perBillionRD": 5375,
+     "perBillionRD": 5376,
      "per100Researchers": 27.7,
      "rdPct": 0.84,
-     "top10": 23.7,
-     "oaRate": 88.5,
+     "top10": 23.8,
+     "oaRate": 88.6,
      "years": {
       "rd": 2024,
       "res": 2024
      },
      "_rank": 78,
-     "_prev": 77
+     "_prev": 78
     },
     {
      "key": "ET",
      "country": "ET",
-     "papers": 11410,
+     "papers": 11408,
      "perMillion": 84,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.27,
-     "top10": 25.5,
+     "top10": 25.4,
      "oaRate": 86,
      "years": {
       "rd": 2017,
@@ -6899,12 +6899,12 @@
     {
      "key": "NG",
      "country": "NG",
-     "papers": 19534,
+     "papers": 19538,
      "perMillion": 82,
      "perBillionRD": null,
-     "per100Researchers": 371.8,
+     "per100Researchers": 371.9,
      "rdPct": 0.2,
-     "top10": 17.2,
+     "top10": 17.3,
      "oaRate": 81.8,
      "years": {
       "rd": 2019,
@@ -6916,13 +6916,13 @@
     {
      "key": "UZ",
      "country": "UZ",
-     "papers": 2920,
+     "papers": 2943,
      "perMillion": 79,
      "perBillionRD": null,
-     "per100Researchers": 12.3,
+     "per100Researchers": 12.4,
      "rdPct": 0.1,
      "top10": 20.5,
-     "oaRate": 64.2,
+     "oaRate": 64.5,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -6933,13 +6933,13 @@
     {
      "key": "BD",
      "country": "BD",
-     "papers": 13175,
+     "papers": 13195,
      "perMillion": 75,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": null,
-     "top10": 26.9,
-     "oaRate": 75.9,
+     "top10": 27,
+     "oaRate": 76,
      "years": {
       "rd": null,
       "res": null
@@ -6967,13 +6967,13 @@
     {
      "key": "PH",
      "country": "PH",
-     "papers": 7761,
-     "perMillion": 66,
+     "papers": 7808,
+     "perMillion": 67,
      "perBillionRD": null,
-     "per100Researchers": 25,
+     "per100Researchers": 25.2,
      "rdPct": 0.19,
-     "top10": 17.2,
-     "oaRate": 81,
+     "top10": 17.1,
+     "oaRate": 81.1,
      "years": {
       "rd": 2022,
       "res": 2022
@@ -6984,12 +6984,12 @@
     {
      "key": "TZ",
      "country": "TZ",
-     "papers": 3571,
+     "papers": 3569,
      "perMillion": 51,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.51,
-     "top10": 23.7,
+     "top10": 23.9,
      "oaRate": 82.7,
      "years": {
       "rd": 2013,
@@ -7124,13 +7124,13 @@
     {
      "key": "CN",
      "country": "CN",
-     "papers": 901703,
-     "perMillion": 641,
-     "perBillionRD": 1794,
-     "per100Researchers": 30.4,
+     "papers": 902630,
+     "perMillion": 642,
+     "perBillionRD": 1796,
+     "per100Researchers": 30.5,
      "rdPct": 2.58,
      "top10": 19.3,
-     "oaRate": 51.8,
+     "oaRate": 51.9,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -7141,13 +7141,13 @@
     {
      "key": "US",
      "country": "US",
-     "papers": 547776,
-     "perMillion": 1603,
+     "papers": 547540,
+     "perMillion": 1602,
      "perBillionRD": 518,
-     "per100Researchers": 32.5,
+     "per100Researchers": 32.4,
      "rdPct": 3.44,
      "top10": 20.7,
-     "oaRate": 71.8,
+     "oaRate": 71.9,
      "years": {
       "rd": 2023,
       "res": 2022
@@ -7158,13 +7158,13 @@
     {
      "key": "IN",
      "country": "IN",
-     "papers": 252813,
-     "perMillion": 173,
-     "perBillionRD": 7916,
-     "per100Researchers": 66.6,
+     "papers": 254465,
+     "perMillion": 174,
+     "perBillionRD": 7968,
+     "per100Researchers": 67,
      "rdPct": 0.82,
-     "top10": 11.3,
-     "oaRate": 60.2,
+     "top10": 11.2,
+     "oaRate": 60.5,
      "years": {
       "rd": 2022,
       "res": 2020
@@ -7175,9 +7175,9 @@
     {
      "key": "GB",
      "country": "GB",
-     "papers": 179107,
-     "perMillion": 2577,
-     "perBillionRD": 1695,
+     "papers": 179007,
+     "perMillion": 2576,
+     "perBillionRD": 1694,
      "per100Researchers": null,
      "rdPct": 2.64,
      "top10": 28.1,
@@ -7192,12 +7192,12 @@
     {
      "key": "DE",
      "country": "DE",
-     "papers": 143269,
+     "papers": 143260,
      "perMillion": 1715,
      "perBillionRD": 895,
      "per100Researchers": 28.9,
      "rdPct": 3.13,
-     "top10": 23.6,
+     "top10": 23.7,
      "oaRate": 85.2,
      "years": {
       "rd": 2023,
@@ -7209,13 +7209,13 @@
     {
      "key": "JP",
      "country": "JP",
-     "papers": 111093,
+     "papers": 111128,
      "perMillion": 901,
      "perBillionRD": 758,
      "per100Researchers": 16.1,
      "rdPct": 3.31,
      "top10": 12.1,
-     "oaRate": 76,
+     "oaRate": 76.1,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -7226,13 +7226,13 @@
     {
      "key": "IT",
      "country": "IT",
-     "papers": 106718,
-     "perMillion": 1811,
-     "perBillionRD": 3039,
+     "papers": 106623,
+     "perMillion": 1809,
+     "perBillionRD": 3036,
      "per100Researchers": 63.4,
      "rdPct": 1.37,
      "top10": 23.3,
-     "oaRate": 83.2,
+     "oaRate": 83.3,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -7243,13 +7243,13 @@
     {
      "key": "CA",
      "country": "CA",
-     "papers": 96888,
-     "perMillion": 2326,
-     "perBillionRD": 2361,
-     "per100Researchers": 41.4,
+     "papers": 96849,
+     "perMillion": 2325,
+     "perBillionRD": 2360,
+     "per100Researchers": 41.3,
      "rdPct": 1.77,
      "top10": 23.6,
-     "oaRate": 74.3,
+     "oaRate": 74.4,
      "years": {
       "rd": 2024,
       "res": 2022
@@ -7260,10 +7260,10 @@
     {
      "key": "FR",
      "country": "FR",
-     "papers": 92194,
-     "perMillion": 1336,
-     "perBillionRD": 1254,
-     "per100Researchers": 24.9,
+     "papers": 91841,
+     "perMillion": 1331,
+     "perBillionRD": 1249,
+     "per100Researchers": 24.8,
      "rdPct": 2.18,
      "top10": 21.6,
      "oaRate": 82.4,
@@ -7277,13 +7277,13 @@
     {
      "key": "ES",
      "country": "ES",
-     "papers": 90981,
+     "papers": 90971,
      "perMillion": 1843,
-     "perBillionRD": 3189,
+     "perBillionRD": 3188,
      "per100Researchers": 50.4,
      "rdPct": 1.49,
-     "top10": 23.5,
-     "oaRate": 85.2,
+     "top10": 23.6,
+     "oaRate": 85.3,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -7294,13 +7294,13 @@
     {
      "key": "AU",
      "country": "AU",
-     "papers": 90217,
-     "perMillion": 3267,
-     "perBillionRD": 2697,
+     "papers": 90170,
+     "perMillion": 3266,
+     "perBillionRD": 2696,
      "per100Researchers": null,
      "rdPct": 1.85,
-     "top10": 28.2,
-     "oaRate": 77.6,
+     "top10": 28.3,
+     "oaRate": 77.7,
      "years": {
       "rd": 2021,
       "res": 2010
@@ -7311,13 +7311,13 @@
     {
      "key": "KR",
      "country": "KR",
-     "papers": 85980,
+     "papers": 85987,
      "perMillion": 1664,
      "perBillionRD": 924,
      "per100Researchers": 17.6,
      "rdPct": 4.94,
      "top10": 17.7,
-     "oaRate": 63.6,
+     "oaRate": 63.7,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -7328,12 +7328,12 @@
     {
      "key": "BR",
      "country": "BR",
-     "papers": 72514,
+     "papers": 72505,
      "perMillion": 341,
      "perBillionRD": 2664,
      "per100Researchers": null,
      "rdPct": 1.19,
-     "top10": 14,
+     "top10": 13.9,
      "oaRate": 70.1,
      "years": {
       "rd": 2023,
@@ -7345,13 +7345,13 @@
     {
      "key": "SA",
      "country": "SA",
-     "papers": 63419,
-     "perMillion": 1715,
-     "perBillionRD": 7944,
-     "per100Researchers": 138.9,
+     "papers": 63723,
+     "perMillion": 1723,
+     "perBillionRD": 7983,
+     "per100Researchers": 139.6,
      "rdPct": 0.63,
-     "top10": 24.2,
-     "oaRate": 66.5,
+     "top10": 24.3,
+     "oaRate": 66.6,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -7362,13 +7362,13 @@
     {
      "key": "TR",
      "country": "TR",
-     "papers": 61329,
+     "papers": 61301,
      "perMillion": 714,
-     "perBillionRD": 2746,
+     "perBillionRD": 2744,
      "per100Researchers": 27,
      "rdPct": 1.39,
      "top10": 17.4,
-     "oaRate": 65.3,
+     "oaRate": 65.4,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -7379,13 +7379,13 @@
     {
      "key": "NL",
      "country": "NL",
-     "papers": 54879,
-     "perMillion": 3034,
-     "perBillionRD": 1800,
+     "papers": 54815,
+     "perMillion": 3031,
+     "perBillionRD": 1798,
      "per100Researchers": 46.2,
      "rdPct": 2.3,
      "top10": 31.2,
-     "oaRate": 94.7,
+     "oaRate": 94.8,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -7396,9 +7396,9 @@
     {
      "key": "IR",
      "country": "IR",
-     "papers": 53949,
+     "papers": 53974,
      "perMillion": 584,
-     "perBillionRD": 17795,
+     "perBillionRD": 17804,
      "per100Researchers": 26.1,
      "rdPct": 0.68,
      "top10": 15.3,
@@ -7413,12 +7413,12 @@
     {
      "key": "CH",
      "country": "CH",
-     "papers": 43997,
-     "perMillion": 4841,
+     "papers": 43980,
+     "perMillion": 4840,
      "perBillionRD": 1358,
-     "per100Researchers": 79.3,
+     "per100Researchers": 79.2,
      "rdPct": 3.1,
-     "top10": 30.2,
+     "top10": 30.3,
      "oaRate": 89.8,
      "years": {
       "rd": 2023,
@@ -7430,12 +7430,12 @@
     {
      "key": "PL",
      "country": "PL",
-     "papers": 42990,
+     "papers": 43005,
      "perMillion": 1181,
-     "perBillionRD": 2655,
+     "perBillionRD": 2656,
      "per100Researchers": 32.1,
      "rdPct": 1.56,
-     "top10": 17.5,
+     "top10": 17.4,
      "oaRate": 83.7,
      "years": {
       "rd": 2023,
@@ -7445,49 +7445,49 @@
      "_prev": 19
     },
     {
+     "key": "RU",
+     "country": "RU",
+     "papers": 38757,
+     "perMillion": 270,
+     "perBillionRD": 1624,
+     "per100Researchers": 10.2,
+     "rdPct": 0.93,
+     "top10": 8.8,
+     "oaRate": 50.9,
+     "years": {
+      "rd": 2024,
+      "res": 2024
+     },
+     "_rank": 20,
+     "_prev": 21
+    },
+    {
      "key": "SE",
      "country": "SE",
-     "papers": 38736,
-     "perMillion": 3656,
-     "perBillionRD": 1573,
+     "papers": 38715,
+     "perMillion": 3654,
+     "perBillionRD": 1572,
      "per100Researchers": 41,
      "rdPct": 3.64,
-     "top10": 29.8,
+     "top10": 29.9,
      "oaRate": 89.4,
      "years": {
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 20,
-     "_prev": 20
-    },
-    {
-     "key": "RU",
-     "country": "RU",
-     "papers": 38105,
-     "perMillion": 266,
-     "perBillionRD": 1597,
-     "per100Researchers": 10.1,
-     "rdPct": 0.93,
-     "top10": 8.8,
-     "oaRate": 50.1,
-     "years": {
-      "rd": 2024,
-      "res": 2024
-     },
      "_rank": 21,
-     "_prev": 21
+     "_prev": 20
     },
     {
      "key": "EG",
      "country": "EG",
-     "papers": 35044,
+     "papers": 35093,
      "perMillion": 296,
-     "perBillionRD": 9429,
-     "per100Researchers": 26.4,
+     "perBillionRD": 9442,
+     "per100Researchers": 26.5,
      "rdPct": 1.02,
      "top10": 21.8,
-     "oaRate": 64.8,
+     "oaRate": 64.9,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -7498,7 +7498,7 @@
     {
      "key": "PK",
      "country": "PK",
-     "papers": 34754,
+     "papers": 34735,
      "perMillion": 136,
      "perBillionRD": null,
      "per100Researchers": 21.4,
@@ -7515,13 +7515,13 @@
     {
      "key": "TW",
      "country": "TW",
-     "papers": 34106,
+     "papers": 34122,
      "perMillion": null,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": null,
      "top10": 18.2,
-     "oaRate": 60.7,
+     "oaRate": 60.8,
      "years": {
       "rd": null,
       "res": null
@@ -7532,13 +7532,13 @@
     {
      "key": "HK",
      "country": "HK",
-     "papers": 32164,
-     "perMillion": 4289,
-     "perBillionRD": 6710,
+     "papers": 32169,
+     "perMillion": 4290,
+     "perBillionRD": 6711,
      "per100Researchers": 73,
      "rdPct": 1.12,
-     "top10": 33.4,
-     "oaRate": 59.8,
+     "top10": 33.5,
+     "oaRate": 60.2,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -7549,9 +7549,9 @@
     {
      "key": "BE",
      "country": "BE",
-     "papers": 31662,
-     "perMillion": 2656,
-     "perBillionRD": 1346,
+     "papers": 31638,
+     "perMillion": 2654,
+     "perBillionRD": 1345,
      "per100Researchers": 44.3,
      "rdPct": 3.24,
      "top10": 27.6,
@@ -7566,13 +7566,13 @@
     {
      "key": "MY",
      "country": "MY",
-     "papers": 30917,
-     "perMillion": 859,
-     "perBillionRD": 6465,
-     "per100Researchers": 70.5,
+     "papers": 31011,
+     "perMillion": 862,
+     "perBillionRD": 6485,
+     "per100Researchers": 70.7,
      "rdPct": 1.01,
      "top10": 22.7,
-     "oaRate": 70.8,
+     "oaRate": 70.9,
      "years": {
       "rd": 2022,
       "res": 2022
@@ -7583,13 +7583,13 @@
     {
      "key": "ID",
      "country": "ID",
-     "papers": 30179,
+     "papers": 30362,
      "perMillion": 106,
-     "perBillionRD": 7438,
-     "per100Researchers": 26.7,
+     "perBillionRD": 7483,
+     "per100Researchers": 26.9,
      "rdPct": 0.28,
      "top10": 19.8,
-     "oaRate": 83.4,
+     "oaRate": 83.6,
      "years": {
       "rd": 2020,
       "res": 2020
@@ -7600,13 +7600,13 @@
     {
      "key": "DK",
      "country": "DK",
-     "papers": 27343,
-     "perMillion": 4550,
-     "perBillionRD": 1893,
-     "per100Researchers": 51.5,
+     "papers": 27320,
+     "perMillion": 4546,
+     "perBillionRD": 1892,
+     "per100Researchers": 51.4,
      "rdPct": 3.07,
-     "top10": 30.5,
-     "oaRate": 86.8,
+     "top10": 30.6,
+     "oaRate": 86.9,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -7617,9 +7617,9 @@
     {
      "key": "PT",
      "country": "PT",
-     "papers": 26323,
-     "perMillion": 2308,
-     "perBillionRD": 4495,
+     "papers": 26315,
+     "perMillion": 2307,
+     "perBillionRD": 4494,
      "per100Researchers": 38.6,
      "rdPct": 1.68,
      "top10": 22.2,
@@ -7634,12 +7634,12 @@
     {
      "key": "MX",
      "country": "MX",
-     "papers": 25353,
+     "papers": 25366,
      "perMillion": 192,
-     "perBillionRD": 5380,
-     "per100Researchers": 43.8,
+     "perBillionRD": 5383,
+     "per100Researchers": 43.9,
      "rdPct": 0.26,
-     "top10": 13,
+     "top10": 12.9,
      "oaRate": 73.4,
      "years": {
       "rd": 2024,
@@ -7651,12 +7651,12 @@
     {
      "key": "AT",
      "country": "AT",
-     "papers": 24970,
-     "perMillion": 2712,
-     "perBillionRD": 1323,
+     "papers": 24963,
+     "perMillion": 2711,
+     "perBillionRD": 1322,
      "per100Researchers": 40.9,
      "rdPct": 3.22,
-     "top10": 26,
+     "top10": 26.1,
      "oaRate": 87.2,
      "years": {
       "rd": 2023,
@@ -7673,7 +7673,7 @@
      "perBillionRD": 8931,
      "per100Researchers": 85.7,
      "rdPct": 0.61,
-     "top10": 24.7,
+     "top10": 24.8,
      "oaRate": 85.2,
      "years": {
       "rd": 2022,
@@ -7683,49 +7683,49 @@
      "_prev": 33
     },
     {
-     "key": "NO",
-     "country": "NO",
-     "papers": 22327,
-     "perMillion": 3979,
-     "perBillionRD": 2363,
-     "per100Researchers": 53.4,
-     "rdPct": 1.78,
-     "top10": 32.4,
-     "oaRate": 90.4,
+     "key": "TH",
+     "country": "TH",
+     "papers": 22325,
+     "perMillion": 312,
+     "perBillionRD": 4142,
+     "per100Researchers": 19.6,
+     "rdPct": 0.93,
+     "top10": 18.2,
+     "oaRate": 73.2,
      "years": {
       "rd": 2023,
       "res": 2023
      },
      "_rank": 34,
-     "_prev": 34
+     "_prev": 35
     },
     {
-     "key": "TH",
-     "country": "TH",
-     "papers": 22290,
-     "perMillion": 311,
-     "perBillionRD": 4135,
-     "per100Researchers": 19.5,
-     "rdPct": 0.93,
-     "top10": 18.3,
-     "oaRate": 73.1,
+     "key": "NO",
+     "country": "NO",
+     "papers": 22323,
+     "perMillion": 3979,
+     "perBillionRD": 2362,
+     "per100Researchers": 53.4,
+     "rdPct": 1.78,
+     "top10": 32.5,
+     "oaRate": 90.4,
      "years": {
       "rd": 2023,
       "res": 2023
      },
      "_rank": 35,
-     "_prev": 35
+     "_prev": 34
     },
     {
      "key": "SG",
      "country": "SG",
-     "papers": 22200,
-     "perMillion": 3633,
-     "perBillionRD": 2054,
-     "per100Researchers": 41.4,
+     "papers": 22189,
+     "perMillion": 3631,
+     "perBillionRD": 2053,
+     "per100Researchers": 41.3,
      "rdPct": 1.79,
-     "top10": 30.5,
-     "oaRate": 61.7,
+     "top10": 30.6,
+     "oaRate": 61.8,
      "years": {
       "rd": 2022,
       "res": 2022
@@ -7736,7 +7736,7 @@
     {
      "key": "IL",
      "country": "IL",
-     "papers": 19663,
+     "papers": 19660,
      "perMillion": 1942,
      "perBillionRD": 504,
      "per100Researchers": null,
@@ -7753,12 +7753,12 @@
     {
      "key": "FI",
      "country": "FI",
-     "papers": 19568,
+     "papers": 19567,
      "perMillion": 3467,
      "perBillionRD": 1988,
      "per100Researchers": 41.7,
      "rdPct": 3.09,
-     "top10": 31.5,
+     "top10": 31.6,
      "oaRate": 91.7,
      "years": {
       "rd": 2023,
@@ -7770,12 +7770,12 @@
     {
      "key": "NG",
      "country": "NG",
-     "papers": 19534,
+     "papers": 19538,
      "perMillion": 82,
      "perBillionRD": null,
-     "per100Researchers": 371.8,
+     "per100Researchers": 371.9,
      "rdPct": 0.2,
-     "top10": 17.2,
+     "top10": 17.3,
      "oaRate": 81.8,
      "years": {
       "rd": 2019,
@@ -7787,9 +7787,9 @@
     {
      "key": "GR",
      "country": "GR",
-     "papers": 18891,
+     "papers": 18888,
      "perMillion": 1822,
-     "perBillionRD": 4495,
+     "perBillionRD": 4494,
      "per100Researchers": 34.5,
      "rdPct": 1.5,
      "top10": 22.6,
@@ -7804,13 +7804,13 @@
     {
      "key": "CZ",
      "country": "CZ",
-     "papers": 18558,
+     "papers": 18560,
      "perMillion": 1701,
      "perBillionRD": 2602,
      "per100Researchers": 37.8,
      "rdPct": 1.82,
-     "top10": 20.8,
-     "oaRate": 80.1,
+     "top10": 20.7,
+     "oaRate": 80,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -7819,49 +7819,49 @@
      "_prev": 41
     },
     {
+     "key": "IQ",
+     "country": "IQ",
+     "papers": 15416,
+     "perMillion": 328,
+     "perBillionRD": null,
+     "per100Researchers": 199.6,
+     "rdPct": 0.04,
+     "top10": 15.9,
+     "oaRate": 70.7,
+     "years": {
+      "rd": 2021,
+      "res": 2021
+     },
+     "_rank": 42,
+     "_prev": 43
+    },
+    {
      "key": "IE",
      "country": "IE",
-     "papers": 15345,
-     "perMillion": 2803,
-     "perBillionRD": 1460,
+     "papers": 15336,
+     "perMillion": 2801,
+     "perBillionRD": 1459,
      "per100Researchers": 48.7,
      "rdPct": 1.54,
-     "top10": 27.9,
+     "top10": 28,
      "oaRate": 82.8,
      "years": {
       "rd": 2023,
       "res": 2023
      },
-     "_rank": 42,
-     "_prev": 42
-    },
-    {
-     "key": "IQ",
-     "country": "IQ",
-     "papers": 15263,
-     "perMillion": 325,
-     "perBillionRD": null,
-     "per100Researchers": 197.6,
-     "rdPct": 0.04,
-     "top10": 16.1,
-     "oaRate": 70.5,
-     "years": {
-      "rd": 2021,
-      "res": 2021
-     },
      "_rank": 43,
-     "_prev": 43
+     "_prev": 42
     },
     {
      "key": "VN",
      "country": "VN",
-     "papers": 15130,
+     "papers": 15142,
      "perMillion": 149,
-     "perBillionRD": 7090,
+     "perBillionRD": 7096,
      "per100Researchers": 17.8,
      "rdPct": 0.41,
      "top10": 19.1,
-     "oaRate": 63.4,
+     "oaRate": 63,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -7872,12 +7872,12 @@
     {
      "key": "CL",
      "country": "CL",
-     "papers": 15125,
+     "papers": 15136,
      "perMillion": 762,
-     "perBillionRD": 10791,
-     "per100Researchers": 107.7,
+     "perBillionRD": 10799,
+     "per100Researchers": 107.8,
      "rdPct": 0.39,
-     "top10": 20.5,
+     "top10": 20.4,
      "oaRate": 76.3,
      "years": {
       "rd": 2022,
@@ -7889,12 +7889,12 @@
     {
      "key": "AE",
      "country": "AE",
-     "papers": 14460,
+     "papers": 14459,
      "perMillion": 1256,
      "perBillionRD": 1602,
      "per100Researchers": 48.2,
      "rdPct": 1.47,
-     "top10": 30.1,
+     "top10": 30,
      "oaRate": 70.3,
      "years": {
       "rd": 2021,
@@ -7906,13 +7906,13 @@
     {
      "key": "BD",
      "country": "BD",
-     "papers": 13175,
+     "papers": 13195,
      "perMillion": 75,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": null,
-     "top10": 26.9,
-     "oaRate": 75.9,
+     "top10": 27,
+     "oaRate": 76,
      "years": {
       "rd": null,
       "res": null
@@ -7923,26 +7923,26 @@
     {
      "key": "MA",
      "country": "MA",
-     "papers": 13035,
+     "papers": 13041,
      "perMillion": 339,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.66,
-     "top10": 16.1,
+     "top10": 16,
      "oaRate": 65,
      "years": {
       "rd": 2010,
       "res": 2016
      },
      "_rank": 48,
-     "_prev": 49
+     "_prev": 48
     },
     {
      "key": "NZ",
      "country": "NZ",
-     "papers": 13015,
-     "perMillion": 2444,
-     "perBillionRD": 3198,
+     "papers": 13010,
+     "perMillion": 2443,
+     "perBillionRD": 3196,
      "per100Researchers": 45,
      "rdPct": 1.54,
      "top10": 26.5,
@@ -7952,7 +7952,7 @@
       "res": 2023
      },
      "_rank": 49,
-     "_prev": 48
+     "_prev": 49
     },
     {
      "key": "RO",
@@ -7962,7 +7962,7 @@
      "perBillionRD": 5666,
      "per100Researchers": 61.9,
      "rdPct": 0.52,
-     "top10": 21.4,
+     "top10": 21.2,
      "oaRate": 87.1,
      "years": {
       "rd": 2023,
@@ -7974,13 +7974,13 @@
     {
      "key": "CO",
      "country": "CO",
-     "papers": 12279,
+     "papers": 12293,
      "perMillion": 230,
-     "perBillionRD": 9282,
+     "perBillionRD": 9293,
      "per100Researchers": null,
      "rdPct": 0.29,
      "top10": 17.9,
-     "oaRate": 81.9,
+     "oaRate": 82,
      "years": {
       "rd": 2020,
       "res": 2017
@@ -7991,13 +7991,13 @@
     {
      "key": "AR",
      "country": "AR",
-     "papers": 12037,
+     "papers": 12043,
      "perMillion": 263,
-     "perBillionRD": 2938,
+     "perBillionRD": 2939,
      "per100Researchers": 20,
      "rdPct": 0.6,
-     "top10": 15.6,
-     "oaRate": 78.7,
+     "top10": 15.5,
+     "oaRate": 78.8,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -8008,9 +8008,9 @@
     {
      "key": "HU",
      "country": "HU",
-     "papers": 11866,
-     "perMillion": 1247,
-     "perBillionRD": 3479,
+     "papers": 11876,
+     "perMillion": 1248,
+     "perBillionRD": 3481,
      "per100Researchers": 27.3,
      "rdPct": 1.38,
      "top10": 22.3,
@@ -8025,12 +8025,12 @@
     {
      "key": "ET",
      "country": "ET",
-     "papers": 11410,
+     "papers": 11408,
      "perMillion": 84,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.27,
-     "top10": 25.5,
+     "top10": 25.4,
      "oaRate": 86,
      "years": {
       "rd": 2017,
@@ -8042,13 +8042,13 @@
     {
      "key": "JO",
      "country": "JO",
-     "papers": 10131,
-     "perMillion": 879,
+     "papers": 10156,
+     "perMillion": 882,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.64,
-     "top10": 25.6,
-     "oaRate": 70.4,
+     "top10": 25.8,
+     "oaRate": 70.5,
      "years": {
       "rd": 2016,
       "res": 2017
@@ -8059,13 +8059,13 @@
     {
      "key": "DZ",
      "country": "DZ",
-     "papers": 9231,
+     "papers": 9249,
      "perMillion": 195,
-     "perBillionRD": 7401,
-     "per100Researchers": 11,
+     "perBillionRD": 7415,
+     "per100Researchers": 11.1,
      "rdPct": 0.43,
      "top10": 11.7,
-     "oaRate": 55.7,
+     "oaRate": 55.8,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -8076,13 +8076,13 @@
     {
      "key": "TN",
      "country": "TN",
-     "papers": 8539,
+     "papers": 8537,
      "perMillion": 691,
      "perBillionRD": null,
      "per100Researchers": 41.5,
      "rdPct": 0.75,
      "top10": 14.5,
-     "oaRate": 57.2,
+     "oaRate": 57.3,
      "years": {
       "rd": 2019,
       "res": 2024
@@ -8093,12 +8093,12 @@
     {
      "key": "UA",
      "country": "UA",
-     "papers": 8173,
+     "papers": 8196,
      "perMillion": 210,
      "perBillionRD": null,
-     "per100Researchers": 35.8,
+     "per100Researchers": 35.9,
      "rdPct": 0.37,
-     "top10": 16.2,
+     "top10": 16.3,
      "oaRate": 75.9,
      "years": {
       "rd": 2024,
@@ -8110,13 +8110,13 @@
     {
      "key": "PH",
      "country": "PH",
-     "papers": 7761,
-     "perMillion": 66,
+     "papers": 7808,
+     "perMillion": 67,
      "perBillionRD": null,
-     "per100Researchers": 25,
+     "per100Researchers": 25.2,
      "rdPct": 0.19,
-     "top10": 17.2,
-     "oaRate": 81,
+     "top10": 17.1,
+     "oaRate": 81.1,
      "years": {
       "rd": 2022,
       "res": 2022
@@ -8127,8 +8127,8 @@
     {
      "key": "RS",
      "country": "RS",
-     "papers": 7543,
-     "perMillion": 1152,
+     "papers": 7542,
+     "perMillion": 1151,
      "perBillionRD": null,
      "per100Researchers": 42.2,
      "rdPct": 0.91,
@@ -8144,12 +8144,12 @@
     {
      "key": "GH",
      "country": "GH",
-     "papers": 6845,
+     "papers": 6844,
      "perMillion": 195,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.38,
-     "top10": 27.9,
+     "top10": 27.8,
      "oaRate": 77.5,
      "years": {
       "rd": 2010,
@@ -8161,8 +8161,8 @@
     {
      "key": "MO",
      "country": "MO",
-     "papers": 6766,
-     "perMillion": 9864,
+     "papers": 6767,
+     "perMillion": 9866,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.32,
@@ -8178,13 +8178,13 @@
     {
      "key": "HR",
      "country": "HR",
-     "papers": 6347,
+     "papers": 6346,
      "perMillion": 1638,
      "perBillionRD": 4372,
      "per100Researchers": 67.1,
      "rdPct": 1.37,
-     "top10": 19.2,
-     "oaRate": 82.6,
+     "top10": 19.1,
+     "oaRate": 82.9,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -8195,13 +8195,13 @@
     {
      "key": "KE",
      "country": "KE",
-     "papers": 6125,
+     "papers": 6127,
      "perMillion": 106,
-     "perBillionRD": 5375,
+     "perBillionRD": 5376,
      "per100Researchers": 27.7,
      "rdPct": 0.84,
-     "top10": 23.7,
-     "oaRate": 88.5,
+     "top10": 23.8,
+     "oaRate": 88.6,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -8212,13 +8212,13 @@
     {
      "key": "LB",
      "country": "LB",
-     "papers": 6017,
+     "papers": 6018,
      "perMillion": 1029,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": null,
      "top10": 31.2,
-     "oaRate": 67.3,
+     "oaRate": 67.4,
      "years": {
       "rd": null,
       "res": null
@@ -8229,9 +8229,9 @@
     {
      "key": "SK",
      "country": "SK",
-     "papers": 5964,
-     "perMillion": 1102,
-     "perBillionRD": 3725,
+     "papers": 5962,
+     "perMillion": 1101,
+     "perBillionRD": 3724,
      "per100Researchers": 31.4,
      "rdPct": 1.04,
      "top10": 17.2,
@@ -8246,12 +8246,12 @@
     {
      "key": "SI",
      "country": "SI",
-     "papers": 5862,
-     "perMillion": 2748,
-     "perBillionRD": 3421,
+     "papers": 5858,
+     "perMillion": 2746,
+     "perBillionRD": 3419,
      "per100Researchers": 48.9,
      "rdPct": 2.13,
-     "top10": 24.4,
+     "top10": 24.3,
      "oaRate": 89.6,
      "years": {
       "rd": 2023,
@@ -8263,13 +8263,13 @@
     {
      "key": "PE",
      "country": "PE",
-     "papers": 5618,
-     "perMillion": 162,
+     "papers": 5670,
+     "perMillion": 164,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.18,
-     "top10": 19.8,
-     "oaRate": 83.1,
+     "top10": 19.9,
+     "oaRate": 83.3,
      "years": {
       "rd": 2023,
       "res": null
@@ -8280,12 +8280,12 @@
     {
      "key": "CY",
      "country": "CY",
-     "papers": 5043,
-     "perMillion": 3679,
+     "papers": 5045,
+     "perMillion": 3680,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.66,
-     "top10": 31.9,
+     "top10": 31.8,
      "oaRate": 77.8,
      "years": {
       "rd": 2023,
@@ -8297,13 +8297,13 @@
     {
      "key": "QA",
      "country": "QA",
-     "papers": 4971,
-     "perMillion": 1730,
-     "perBillionRD": 3388,
+     "papers": 4978,
+     "perMillion": 1732,
+     "perBillionRD": 3393,
      "per100Researchers": null,
      "rdPct": 0.68,
      "top10": 29.3,
-     "oaRate": 78.1,
+     "oaRate": 78.2,
      "years": {
       "rd": 2021,
       "res": 2021
@@ -8314,13 +8314,13 @@
     {
      "key": "KZ",
      "country": "KZ",
-     "papers": 4927,
-     "perMillion": 236,
+     "papers": 4930,
+     "perMillion": 237,
      "perBillionRD": null,
      "per100Researchers": 31.2,
      "rdPct": 0.16,
      "top10": 18.9,
-     "oaRate": 78.3,
+     "oaRate": 78.4,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -8331,13 +8331,13 @@
     {
      "key": "EC",
      "country": "EC",
-     "papers": 4816,
-     "perMillion": 263,
+     "papers": 4841,
+     "perMillion": 265,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.44,
      "top10": 21.9,
-     "oaRate": 82.6,
+     "oaRate": 82.7,
      "years": {
       "rd": 2014,
       "res": 2014
@@ -8348,13 +8348,13 @@
     {
      "key": "BG",
      "country": "BG",
-     "papers": 4408,
+     "papers": 4409,
      "perMillion": 686,
-     "perBillionRD": 2161,
+     "perBillionRD": 2162,
      "per100Researchers": 28.6,
      "rdPct": 1.55,
-     "top10": 15.9,
-     "oaRate": 88.4,
+     "top10": 15.8,
+     "oaRate": 88.5,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -8365,13 +8365,13 @@
     {
      "key": "LT",
      "country": "LT",
-     "papers": 4234,
-     "perMillion": 1465,
-     "perBillionRD": 4223,
+     "papers": 4237,
+     "perMillion": 1467,
+     "perBillionRD": 4226,
      "per100Researchers": 39.6,
      "rdPct": 1.04,
-     "top10": 24.5,
-     "oaRate": 82.5,
+     "top10": 24.3,
+     "oaRate": 82.6,
      "years": {
       "rd": 2023,
       "res": 2023
@@ -8382,8 +8382,8 @@
     {
      "key": "OM",
      "country": "OM",
-     "papers": 4090,
-     "perMillion": 744,
+     "papers": 4093,
+     "perMillion": 745,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.39,
@@ -8399,8 +8399,8 @@
     {
      "key": "NP",
      "country": "NP",
-     "papers": 3893,
-     "perMillion": 131,
+     "papers": 3896,
+     "perMillion": 132,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.3,
@@ -8416,8 +8416,8 @@
     {
      "key": "KW",
      "country": "KW",
-     "papers": 3749,
-     "perMillion": 771,
+     "papers": 3747,
+     "perMillion": 770,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.09,
@@ -8467,12 +8467,12 @@
     {
      "key": "TZ",
      "country": "TZ",
-     "papers": 3571,
+     "papers": 3569,
      "perMillion": 51,
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.51,
-     "top10": 23.7,
+     "top10": 23.9,
      "oaRate": 82.7,
      "years": {
       "rd": 2013,
@@ -8484,10 +8484,10 @@
     {
      "key": "EE",
      "country": "EE",
-     "papers": 3017,
-     "perMillion": 2210,
+     "papers": 3019,
+     "perMillion": 2211,
      "perBillionRD": null,
-     "per100Researchers": 46,
+     "per100Researchers": 46.1,
      "rdPct": 1.83,
      "top10": 30.3,
      "oaRate": 81.2,
@@ -8497,6 +8497,23 @@
      },
      "_rank": 81,
      "_prev": 81
+    },
+    {
+     "key": "AZ",
+     "country": "AZ",
+     "papers": 3002,
+     "perMillion": 293,
+     "perBillionRD": null,
+     "per100Researchers": 17.6,
+     "rdPct": 0.23,
+     "top10": 24,
+     "oaRate": 58.6,
+     "years": {
+      "rd": 2025,
+      "res": 2025
+     },
+     "_rank": 82,
+     "_prev": 83
     },
     {
      "key": "LK",
@@ -8512,36 +8529,19 @@
       "rd": 2024,
       "res": 2024
      },
-     "_rank": 82,
-     "_prev": 82
-    },
-    {
-     "key": "AZ",
-     "country": "AZ",
-     "papers": 2996,
-     "perMillion": 292,
-     "perBillionRD": null,
-     "per100Researchers": 17.6,
-     "rdPct": 0.23,
-     "top10": 24.2,
-     "oaRate": 58.5,
-     "years": {
-      "rd": 2025,
-      "res": 2025
-     },
      "_rank": 83,
-     "_prev": 83
+     "_prev": 82
     },
     {
      "key": "UZ",
      "country": "UZ",
-     "papers": 2920,
+     "papers": 2943,
      "perMillion": 79,
      "perBillionRD": null,
-     "per100Researchers": 12.3,
+     "per100Researchers": 12.4,
      "rdPct": 0.1,
      "top10": 20.5,
-     "oaRate": 64.2,
+     "oaRate": 64.5,
      "years": {
       "rd": 2024,
       "res": 2024
@@ -8552,9 +8552,9 @@
     {
      "key": "LU",
      "country": "LU",
-     "papers": 2143,
-     "perMillion": 3122,
-     "perBillionRD": 2006,
+     "papers": 2141,
+     "perMillion": 3119,
+     "perBillionRD": 2005,
      "per100Researchers": null,
      "rdPct": 1.06,
      "top10": 27.8,
@@ -8574,8 +8574,8 @@
      "perBillionRD": null,
      "per100Researchers": null,
      "rdPct": 0.82,
-     "top10": 20,
-     "oaRate": 85.1,
+     "top10": 19.8,
+     "oaRate": 85.2,
      "years": {
       "rd": 2023,
       "res": 2023
