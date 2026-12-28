@@ -1,6 +1,6 @@
 {
  "collectedAt": "2026-12-28T05:34:54.559Z",
- "builtAt": "2026-12-28T05:37:03.467Z",
+ "builtAt": "2026-12-28T05:40:24.615Z",
  "period": {
   "ja": "病気の重さ 2023年 / 論文 2023〜2025年",
   "en": "Burden 2023 / papers 2023–2025",
@@ -13,37 +13,37 @@
   "Y1": 2023,
   "Y2": 2025,
   "countries": 183,
-  "causes": 128,
-  "ranked": 104,
+  "causes": 127,
+  "ranked": 103,
   "totalDalyM": 2880,
-  "coverage": 89.3,
-  "totalPapers": 1070809
+  "coverage": 88.2,
+  "totalPapers": 1070698
  },
  "headlines": {
   "ja": [
-   "重さに比べて最も研究が少ないのは「高血圧性心疾患」。世界の DALY の 1.2% を占めるのに、論文は 0.01%。",
-   "逆に「炎症性腸疾患」は重さの 24.58 倍の割合で論文が出ている。",
-   "日本で重さに比べて研究が少ないのは「腰痛・首の痛み」（日本の DALY の 7.6%、日本の論文の 0.42%）。"
+   "重さに比べて最も研究が少ないのは「新生児仮死・分娩外傷」。世界の DALY の 2.02% を占めるのに、論文は 0.08%。",
+   "逆に「炎症性腸疾患」は重さの 24.29 倍の割合で論文が出ている。",
+   "日本で重さに比べて研究が少ないのは「腰痛・首の痛み」（日本の DALY の 7.62%、日本の論文の 0.42%）。"
   ],
   "en": [
-   "Most under-researched for its burden: Hypertensive heart disease — 1.2% of world DALYs but 0.01% of papers.",
-   "At the other end, Inflammatory bowel disease gets 24.58× the paper share its burden would suggest.",
-   "In Japan, the most under-researched for its burden is Back and neck pain (7.6% of Japan's DALYs, 0.42% of Japanese papers)."
+   "Most under-researched for its burden: Birth asphyxia and birth trauma — 2.02% of world DALYs but 0.08% of papers.",
+   "At the other end, Inflammatory bowel disease gets 24.29× the paper share its burden would suggest.",
+   "In Japan, the most under-researched for its burden is Back and neck pain (7.62% of Japan's DALYs, 0.42% of Japanese papers)."
   ],
   "zh": [
-   "相对负担研究最少的是“高血压性心脏病”：占全球 DALY 的 1.2%，论文仅占 0.01%。",
-   "相反，“炎症性肠病”的论文占比是其负担占比的 24.58 倍。",
-   "在日本，相对负担研究最少的是“腰背和颈部疼痛”（占日本 DALY 的 7.6%，日本论文的 0.42%）。"
+   "相对负担研究最少的是“出生窒息和产伤”：占全球 DALY 的 2.02%，论文仅占 0.08%。",
+   "相反，“炎症性肠病”的论文占比是其负担占比的 24.29 倍。",
+   "在日本，相对负担研究最少的是“腰背和颈部疼痛”（占日本 DALY 的 7.62%，日本论文的 0.42%）。"
   ],
   "ko": [
-   "부담에 비해 연구가 가장 적은 병은 “고혈압성 심장병”. 세계 DALY의 1.2%인데 논문은 0.01%.",
-   "반대로 “염증성 장질환”의 논문 비율은 부담 비율의 24.58배.",
-   "일본에서 부담에 비해 연구가 가장 적은 병은 “요통·목 통증”(일본 DALY의 7.6%, 일본 논문의 0.42%)."
+   "부담에 비해 연구가 가장 적은 병은 “출생 질식·분만 손상”. 세계 DALY의 2.02%인데 논문은 0.08%.",
+   "반대로 “염증성 장질환”의 논문 비율은 부담 비율의 24.29배.",
+   "일본에서 부담에 비해 연구가 가장 적은 병은 “요통·목 통증”(일본 DALY의 7.62%, 일본 논문의 0.42%)."
   ],
   "es": [
-   "La más infrainvestigada para su carga: Cardiopatía hipertensiva, con el 1.2% de los AVAD mundiales y el 0.01% de los artículos.",
-   "En el otro extremo, Enfermedad inflamatoria intestinal recibe 24.58 veces la cuota de artículos que correspondería a su carga.",
-   "En Japón, la más infrainvestigada para su carga es Dolor de espalda y cuello (7.6% de los AVAD de Japón, 0.42% de los artículos japoneses)."
+   "La más infrainvestigada para su carga: Asfixia y trauma del nacimiento, con el 2.02% de los AVAD mundiales y el 0.08% de los artículos.",
+   "En el otro extremo, Enfermedad inflamatoria intestinal recibe 24.29 veces la cuota de artículos que correspondería a su carga.",
+   "En Japón, la más infrainvestigada para su carga es Dolor de espalda y cuello (7.62% de los AVAD de Japón, 0.42% de los artículos japoneses)."
   ]
  },
  "views": [
@@ -57,11 +57,11 @@
     "es": "Poco investigadas para su carga"
    },
    "desc": {
-    "ja": "世界の DALY に占める割合に比べて、論文に占める割合が小さい順。対象 128 の病気・けがで世界の DALY の 89.3% を占める。",
-    "en": "Ordered by how small their share of papers is relative to their share of world DALYs. The 128 conditions covered account for 89.3% of world DALYs.",
-    "zh": "按论文占比相对全球 DALY 占比从小到大排序。所含 128 种疾病/伤害占全球 DALY 的 89.3%。",
-    "ko": "세계 DALY 비율에 비해 논문 비율이 작은 순. 대상 128개 질병·손상이 세계 DALY의 89.3%를 차지.",
-    "es": "Ordenadas por lo pequeña que es su cuota de artículos frente a su cuota de AVAD mundiales. Las 128 enfermedades cubiertas suman el 89.3% de los AVAD mundiales."
+    "ja": "世界の DALY に占める割合に比べて、論文に占める割合が小さい順。対象 127 の病気・けがで世界の DALY の 88.2% を占める。",
+    "en": "Ordered by how small their share of papers is relative to their share of world DALYs. The 127 conditions covered account for 88.2% of world DALYs.",
+    "zh": "按论文占比相对全球 DALY 占比从小到大排序。所含 127 种疾病/伤害占全球 DALY 的 88.2%。",
+    "ko": "세계 DALY 비율에 비해 논문 비율이 작은 순. 대상 127개 질병·손상이 세계 DALY의 88.2%를 차지.",
+    "es": "Ordenadas por lo pequeña que es su cuota de artículos frente a su cuota de AVAD mundiales. Las 127 enfermedades cubiertas suman el 88.2% de los AVAD mundiales."
    },
    "columns": [
     {
@@ -139,26 +139,6 @@
    ],
    "rows": [
     {
-     "key": "1120",
-     "cause": {
-      "ja": "高血圧性心疾患",
-      "en": "Hypertensive heart disease",
-      "zh": "高血压性心脏病",
-      "ko": "고혈압성 심장병",
-      "es": "Cardiopatía hipertensiva"
-     },
-     "dalyM": 30.87,
-     "dalyK": 30866,
-     "dalyShare": 1.2,
-     "deathsK": 1592,
-     "papers": 111,
-     "paperShare": 0.01,
-     "ratio": 0.01,
-     "perM": 4,
-     "_rank": 1,
-     "_prev": null
-    },
-    {
      "key": "510",
      "cause": {
       "ja": "新生児仮死・分娩外傷",
@@ -169,13 +149,13 @@
      },
      "dalyM": 51.35,
      "dalyK": 51354,
-     "dalyShare": 2,
+     "dalyShare": 2.02,
      "deathsK": 506.9,
      "papers": 864,
      "paperShare": 0.08,
      "ratio": 0.04,
      "perM": 17,
-     "_rank": 2,
+     "_rank": 1,
      "_prev": null
     },
     {
@@ -189,13 +169,13 @@
      },
      "dalyM": 19.56,
      "dalyK": 19556,
-     "dalyShare": 0.76,
+     "dalyShare": 0.77,
      "deathsK": 323.1,
      "papers": 519,
      "paperShare": 0.05,
      "ratio": 0.06,
      "perM": 27,
-     "_rank": 3,
+     "_rank": 2,
      "_prev": null
     },
     {
@@ -209,13 +189,13 @@
      },
      "dalyM": 24.65,
      "dalyK": 24650,
-     "dalyShare": 0.96,
+     "dalyShare": 0.97,
      "deathsK": 237.7,
      "papers": 600,
      "paperShare": 0.06,
      "ratio": 0.06,
      "perM": 24,
-     "_rank": 4,
+     "_rank": 3,
      "_prev": null
     },
     {
@@ -229,13 +209,13 @@
      },
      "dalyM": 16.26,
      "dalyK": 16256,
-     "dalyShare": 0.63,
+     "dalyShare": 0.64,
      "deathsK": 411,
      "papers": 449,
      "paperShare": 0.04,
      "ratio": 0.07,
      "perM": 28,
-     "_rank": 5,
+     "_rank": 4,
      "_prev": null
     },
     {
@@ -249,13 +229,13 @@
      },
      "dalyM": 69.76,
      "dalyK": 69761,
-     "dalyShare": 2.71,
+     "dalyShare": 2.75,
      "deathsK": 1221.7,
      "papers": 1990,
      "paperShare": 0.19,
      "ratio": 0.07,
      "perM": 29,
-     "_rank": 6,
+     "_rank": 5,
      "_prev": null
     },
     {
@@ -275,7 +255,7 @@
      "paperShare": 0.01,
      "ratio": 0.08,
      "perM": 35,
-     "_rank": 7,
+     "_rank": 6,
      "_prev": null
     },
     {
@@ -289,13 +269,13 @@
      },
      "dalyM": 75.37,
      "dalyK": 75367,
-     "dalyShare": 2.93,
+     "dalyShare": 2.97,
      "deathsK": 837.6,
      "papers": 3187,
      "paperShare": 0.3,
      "ratio": 0.1,
      "perM": 42,
-     "_rank": 8,
+     "_rank": 7,
      "_prev": null
     },
     {
@@ -309,13 +289,13 @@
      },
      "dalyM": 39.73,
      "dalyK": 39727,
-     "dalyShare": 1.54,
+     "dalyShare": 1.56,
      "deathsK": 25.8,
      "papers": 1735,
      "paperShare": 0.16,
      "ratio": 0.1,
      "perM": 44,
-     "_rank": 9,
+     "_rank": 8,
      "_prev": null
     },
     {
@@ -335,7 +315,7 @@
      "paperShare": 0.07,
      "ratio": 0.12,
      "perM": 52,
-     "_rank": 10,
+     "_rank": 9,
      "_prev": null
     },
     {
@@ -349,13 +329,13 @@
      },
      "dalyM": 55.29,
      "dalyK": 55286,
-     "dalyShare": 2.15,
+     "dalyShare": 2.18,
      "deathsK": 0.2,
      "papers": 3165,
      "paperShare": 0.3,
      "ratio": 0.14,
      "perM": 57,
-     "_rank": 11,
+     "_rank": 10,
      "_prev": null
     },
     {
@@ -369,13 +349,13 @@
      },
      "dalyM": 91.3,
      "dalyK": 91302,
-     "dalyShare": 3.55,
+     "dalyShare": 3.59,
      "deathsK": 8.2,
      "papers": 5662,
      "paperShare": 0.53,
      "ratio": 0.15,
      "perM": 62,
-     "_rank": 12,
+     "_rank": 11,
      "_prev": null
     },
     {
@@ -389,13 +369,13 @@
      },
      "dalyM": 65.11,
      "dalyK": 65113,
-     "dalyShare": 2.53,
+     "dalyShare": 2.56,
      "deathsK": 1247.6,
      "papers": 4812,
      "paperShare": 0.45,
      "ratio": 0.18,
      "perM": 74,
-     "_rank": 13,
+     "_rank": 12,
      "_prev": null
     },
     {
@@ -415,6 +395,26 @@
      "paperShare": 0.04,
      "ratio": 0.22,
      "perM": 93,
+     "_rank": 13,
+     "_prev": null
+    },
+    {
+     "key": "1230",
+     "cause": {
+      "ja": "肝硬変",
+      "en": "Cirrhosis of the liver",
+      "zh": "肝硬化",
+      "ko": "간경변",
+      "es": "Cirrosis hepática"
+     },
+     "dalyM": 43.66,
+     "dalyK": 43658,
+     "dalyShare": 1.72,
+     "deathsK": 1199,
+     "papers": 4125,
+     "paperShare": 0.39,
+     "ratio": 0.22,
+     "perM": 94,
      "_rank": 14,
      "_prev": null
     },
@@ -429,33 +429,13 @@
      },
      "dalyM": 211.49,
      "dalyK": 211491,
-     "dalyShare": 8.22,
+     "dalyShare": 8.32,
      "deathsK": 9443.8,
      "papers": 20652,
      "paperShare": 1.93,
      "ratio": 0.23,
      "perM": 98,
      "_rank": 15,
-     "_prev": null
-    },
-    {
-     "key": "1230",
-     "cause": {
-      "ja": "肝硬変",
-      "en": "Cirrhosis of the liver",
-      "zh": "肝硬化",
-      "ko": "간경변",
-      "es": "Cirrosis hepática"
-     },
-     "dalyM": 43.66,
-     "dalyK": 43658,
-     "dalyShare": 1.7,
-     "deathsK": 1199,
-     "papers": 4125,
-     "paperShare": 0.39,
-     "ratio": 0.23,
-     "perM": 94,
-     "_rank": 16,
      "_prev": null
     },
     {
@@ -469,13 +449,13 @@
      },
      "dalyM": 40.96,
      "dalyK": 40961,
-     "dalyShare": 1.59,
+     "dalyShare": 1.61,
      "deathsK": 0,
      "papers": 3973,
      "paperShare": 0.37,
      "ratio": 0.23,
      "perM": 97,
-     "_rank": 17,
+     "_rank": 16,
      "_prev": null
     },
     {
@@ -489,13 +469,13 @@
      },
      "dalyM": 79.56,
      "dalyK": 79562,
-     "dalyShare": 3.09,
+     "dalyShare": 3.13,
      "deathsK": 3610.4,
      "papers": 8216,
      "paperShare": 0.77,
      "ratio": 0.25,
      "perM": 103,
-     "_rank": 18,
+     "_rank": 17,
      "_prev": null
     },
     {
@@ -509,13 +489,13 @@
      },
      "dalyM": 22.5,
      "dalyK": 22498,
-     "dalyShare": 0.87,
+     "dalyShare": 0.89,
      "deathsK": 307.9,
      "papers": 2337,
      "paperShare": 0.22,
      "ratio": 0.25,
      "perM": 104,
-     "_rank": 19,
+     "_rank": 18,
      "_prev": null
     },
     {
@@ -535,7 +515,7 @@
      "paperShare": 0.07,
      "ratio": 0.25,
      "perM": 104,
-     "_rank": 20,
+     "_rank": 19,
      "_prev": null
     },
     {
@@ -555,7 +535,7 @@
      "paperShare": 0.01,
      "ratio": 0.25,
      "perM": 106,
-     "_rank": 21,
+     "_rank": 20,
      "_prev": null
     },
     {
@@ -575,7 +555,7 @@
      "paperShare": 0.19,
      "ratio": 0.26,
      "perM": 109,
-     "_rank": 22,
+     "_rank": 21,
      "_prev": null
     },
     {
@@ -589,13 +569,13 @@
      },
      "dalyM": 52.63,
      "dalyK": 52627,
-     "dalyShare": 2.05,
+     "dalyShare": 2.07,
      "deathsK": 0,
      "papers": 6087,
      "paperShare": 0.57,
-     "ratio": 0.28,
+     "ratio": 0.27,
      "perM": 116,
-     "_rank": 23,
+     "_rank": 22,
      "_prev": null
     },
     {
@@ -609,13 +589,13 @@
      },
      "dalyM": 49.31,
      "dalyK": 49311,
-     "dalyShare": 1.92,
+     "dalyShare": 1.94,
      "deathsK": 600.6,
      "papers": 5925,
      "paperShare": 0.55,
      "ratio": 0.29,
      "perM": 120,
-     "_rank": 24,
+     "_rank": 23,
      "_prev": null
     },
     {
@@ -629,13 +609,13 @@
      },
      "dalyM": 95.81,
      "dalyK": 95807,
-     "dalyShare": 3.73,
+     "dalyShare": 3.77,
      "deathsK": 881.1,
      "papers": 12954,
      "paperShare": 1.21,
      "ratio": 0.32,
      "perM": 135,
-     "_rank": 25,
+     "_rank": 24,
      "_prev": null
     },
     {
@@ -649,13 +629,13 @@
      },
      "dalyM": 28.23,
      "dalyK": 28226,
-     "dalyShare": 1.1,
+     "dalyShare": 1.11,
      "deathsK": 383.2,
      "papers": 3899,
      "paperShare": 0.36,
      "ratio": 0.33,
      "perM": 138,
-     "_rank": 26,
+     "_rank": 25,
      "_prev": null
     },
     {
@@ -669,13 +649,13 @@
      },
      "dalyM": 49.25,
      "dalyK": 49249,
-     "dalyShare": 1.92,
+     "dalyShare": 1.94,
      "deathsK": 494.6,
      "papers": 7049,
      "paperShare": 0.66,
      "ratio": 0.34,
      "perM": 143,
-     "_rank": 27,
+     "_rank": 26,
      "_prev": null
     },
     {
@@ -695,7 +675,7 @@
      "paperShare": 0.11,
      "ratio": 0.35,
      "perM": 146,
-     "_rank": 28,
+     "_rank": 27,
      "_prev": null
     },
     {
@@ -715,7 +695,7 @@
      "paperShare": 0.17,
      "ratio": 0.37,
      "perM": 156,
-     "_rank": 29,
+     "_rank": 28,
      "_prev": null
     },
     {
@@ -733,9 +713,9 @@
      "deathsK": 32.3,
      "papers": 376,
      "paperShare": 0.04,
-     "ratio": 0.38,
+     "ratio": 0.37,
      "perM": 156,
-     "_rank": 30,
+     "_rank": 29,
      "_prev": null
     },
     {
@@ -749,13 +729,13 @@
      },
      "dalyM": 6.55,
      "dalyK": 6552,
-     "dalyShare": 0.25,
+     "dalyShare": 0.26,
      "deathsK": 231.7,
      "papers": 1070,
      "paperShare": 0.1,
      "ratio": 0.39,
      "perM": 163,
-     "_rank": 31,
+     "_rank": 30,
      "_prev": null
     },
     {
@@ -773,8 +753,28 @@
      "deathsK": 49,
      "papers": 631,
      "paperShare": 0.06,
-     "ratio": 0.46,
+     "ratio": 0.45,
      "perM": 190,
+     "_rank": 31,
+     "_prev": null
+    },
+    {
+     "key": "390",
+     "cause": {
+      "ja": "下気道感染症（肺炎など）",
+      "en": "Lower respiratory infections",
+      "zh": "下呼吸道感染（肺炎等）",
+      "ko": "하기도 감염(폐렴 등)",
+      "es": "Infecciones respiratorias bajas"
+     },
+     "dalyM": 112.08,
+     "dalyK": 112076,
+     "dalyShare": 4.41,
+     "deathsK": 2689.8,
+     "papers": 21405,
+     "paperShare": 2,
+     "ratio": 0.45,
+     "perM": 191,
      "_rank": 32,
      "_prev": null
     },
@@ -799,26 +799,6 @@
      "_prev": null
     },
     {
-     "key": "390",
-     "cause": {
-      "ja": "下気道感染症（肺炎など）",
-      "en": "Lower respiratory infections",
-      "zh": "下呼吸道感染（肺炎等）",
-      "ko": "하기도 감염(폐렴 등)",
-      "es": "Infecciones respiratorias bajas"
-     },
-     "dalyM": 112.08,
-     "dalyK": 112076,
-     "dalyShare": 4.36,
-     "deathsK": 2689.8,
-     "papers": 21405,
-     "paperShare": 2,
-     "ratio": 0.46,
-     "perM": 191,
-     "_rank": 34,
-     "_prev": null
-    },
-    {
      "key": "1140",
      "cause": {
       "ja": "脳卒中",
@@ -829,13 +809,13 @@
      },
      "dalyM": 161.58,
      "dalyK": 161585,
-     "dalyShare": 6.28,
+     "dalyShare": 6.36,
      "deathsK": 6822,
      "papers": 31691,
      "paperShare": 2.96,
      "ratio": 0.47,
      "perM": 196,
-     "_rank": 35,
+     "_rank": 34,
      "_prev": null
     },
     {
@@ -855,7 +835,7 @@
      "paperShare": 0.05,
      "ratio": 0.54,
      "perM": 226,
-     "_rank": 36,
+     "_rank": 35,
      "_prev": null
     },
     {
@@ -873,9 +853,9 @@
      "deathsK": 70.2,
      "papers": 1508,
      "paperShare": 0.14,
-     "ratio": 0.57,
+     "ratio": 0.56,
      "perM": 236,
-     "_rank": 37,
+     "_rank": 36,
      "_prev": null
     },
     {
@@ -895,7 +875,7 @@
      "paperShare": 0.18,
      "ratio": 0.64,
      "perM": 268,
-     "_rank": 38,
+     "_rank": 37,
      "_prev": null
     },
     {
@@ -913,9 +893,9 @@
      "deathsK": 287.5,
      "papers": 4679,
      "paperShare": 0.44,
-     "ratio": 0.66,
+     "ratio": 0.65,
      "perM": 273,
-     "_rank": 39,
+     "_rank": 38,
      "_prev": null
     },
     {
@@ -933,9 +913,9 @@
      "deathsK": 140.8,
      "papers": 2388,
      "paperShare": 0.22,
-     "ratio": 0.7,
+     "ratio": 0.69,
      "perM": 293,
-     "_rank": 40,
+     "_rank": 39,
      "_prev": null
     },
     {
@@ -949,13 +929,13 @@
      },
      "dalyM": 50.81,
      "dalyK": 50814,
-     "dalyShare": 1.98,
+     "dalyShare": 2,
      "deathsK": 1113,
      "papers": 14860,
      "paperShare": 1.39,
-     "ratio": 0.7,
+     "ratio": 0.69,
      "perM": 292,
-     "_rank": 41,
+     "_rank": 40,
      "_prev": null
     },
     {
@@ -973,9 +953,9 @@
      "deathsK": 98.6,
      "papers": 855,
      "paperShare": 0.08,
-     "ratio": 0.74,
+     "ratio": 0.73,
      "perM": 307,
-     "_rank": 42,
+     "_rank": 41,
      "_prev": null
     },
     {
@@ -989,13 +969,13 @@
      },
      "dalyM": 29.09,
      "dalyK": 29091,
-     "dalyShare": 1.13,
+     "dalyShare": 1.14,
      "deathsK": 12.1,
      "papers": 9047,
      "paperShare": 0.84,
-     "ratio": 0.75,
+     "ratio": 0.74,
      "perM": 311,
-     "_rank": 43,
+     "_rank": 42,
      "_prev": null
     },
     {
@@ -1013,9 +993,9 @@
      "deathsK": 45.4,
      "papers": 1014,
      "paperShare": 0.09,
-     "ratio": 0.81,
+     "ratio": 0.8,
      "perM": 336,
-     "_rank": 44,
+     "_rank": 43,
      "_prev": null
     },
     {
@@ -1029,13 +1009,13 @@
      },
      "dalyM": 19.35,
      "dalyK": 19353,
-     "dalyShare": 0.75,
+     "dalyShare": 0.76,
      "deathsK": 197.8,
      "papers": 6595,
      "paperShare": 0.62,
-     "ratio": 0.82,
+     "ratio": 0.81,
      "perM": 341,
-     "_rank": 45,
+     "_rank": 44,
      "_prev": null
     },
     {
@@ -1049,13 +1029,13 @@
      },
      "dalyM": 23.88,
      "dalyK": 23884,
-     "dalyShare": 0.93,
+     "dalyShare": 0.94,
      "deathsK": 1.8,
      "papers": 8417,
      "paperShare": 0.79,
-     "ratio": 0.85,
+     "ratio": 0.84,
      "perM": 352,
-     "_rank": 46,
+     "_rank": 45,
      "_prev": null
     },
     {
@@ -1069,13 +1049,13 @@
      },
      "dalyM": 35.59,
      "dalyK": 35587,
-     "dalyShare": 1.38,
+     "dalyShare": 1.4,
      "deathsK": 740.9,
      "papers": 12818,
      "paperShare": 1.2,
-     "ratio": 0.87,
+     "ratio": 0.85,
      "perM": 360,
-     "_rank": 47,
+     "_rank": 46,
      "_prev": null
     },
     {
@@ -1093,9 +1073,9 @@
      "deathsK": 208.7,
      "papers": 5079,
      "paperShare": 0.47,
-     "ratio": 0.87,
+     "ratio": 0.86,
      "perM": 360,
-     "_rank": 48,
+     "_rank": 47,
      "_prev": null
     },
     {
@@ -1109,13 +1089,13 @@
      },
      "dalyM": 26.82,
      "dalyK": 26819,
-     "dalyShare": 1.04,
+     "dalyShare": 1.06,
      "deathsK": 464.6,
      "papers": 9955,
      "paperShare": 0.93,
-     "ratio": 0.89,
+     "ratio": 0.88,
      "perM": 371,
-     "_rank": 49,
+     "_rank": 48,
      "_prev": null
     },
     {
@@ -1129,13 +1109,13 @@
      },
      "dalyM": 45.7,
      "dalyK": 45697,
-     "dalyShare": 1.78,
+     "dalyShare": 1.8,
      "deathsK": 1399.8,
      "papers": 17533,
      "paperShare": 1.64,
-     "ratio": 0.92,
+     "ratio": 0.91,
      "perM": 384,
-     "_rank": 50,
+     "_rank": 49,
      "_prev": null
     },
     {
@@ -1153,9 +1133,9 @@
      "deathsK": 1,
      "papers": 989,
      "paperShare": 0.09,
-     "ratio": 0.94,
+     "ratio": 0.93,
      "perM": 392,
-     "_rank": 51,
+     "_rank": 50,
      "_prev": null
     },
     {
@@ -1173,9 +1153,9 @@
      "deathsK": 1.3,
      "papers": 3147,
      "paperShare": 0.29,
-     "ratio": 0.98,
+     "ratio": 0.97,
      "perM": 408,
-     "_rank": 52,
+     "_rank": 51,
      "_prev": null
     },
     {
@@ -1189,13 +1169,13 @@
      },
      "dalyM": 17.28,
      "dalyK": 17280,
-     "dalyShare": 0.67,
+     "dalyShare": 0.68,
      "deathsK": 8.6,
      "papers": 8107,
      "paperShare": 0.76,
-     "ratio": 1.13,
+     "ratio": 1.11,
      "perM": 469,
-     "_rank": 53,
+     "_rank": 52,
      "_prev": null
     },
     {
@@ -1209,13 +1189,13 @@
      },
      "dalyM": 22.26,
      "dalyK": 22258,
-     "dalyShare": 0.87,
+     "dalyShare": 0.88,
      "deathsK": 5.1,
      "papers": 10630,
      "paperShare": 0.99,
-     "ratio": 1.15,
+     "ratio": 1.13,
      "perM": 478,
-     "_rank": 54,
+     "_rank": 53,
      "_prev": null
     },
     {
@@ -1229,12 +1209,32 @@
      },
      "dalyM": 7,
      "dalyK": 7002,
-     "dalyShare": 0.27,
+     "dalyShare": 0.28,
      "deathsK": 0,
      "papers": 3397,
      "paperShare": 0.32,
-     "ratio": 1.17,
+     "ratio": 1.15,
      "perM": 485,
+     "_rank": 54,
+     "_prev": null
+    },
+    {
+     "key": "1280",
+     "cause": {
+      "ja": "前立腺肥大症",
+      "en": "Benign prostatic hyperplasia",
+      "zh": "良性前列腺增生",
+      "ko": "전립선비대증",
+      "es": "Hiperplasia benigna de próstata"
+     },
+     "dalyM": 2.41,
+     "dalyK": 2408,
+     "dalyShare": 0.09,
+     "deathsK": 9.2,
+     "papers": 1239,
+     "paperShare": 0.12,
+     "ratio": 1.22,
+     "perM": 515,
      "_rank": 55,
      "_prev": null
     },
@@ -1253,29 +1253,9 @@
      "deathsK": 437.6,
      "papers": 5996,
      "paperShare": 0.56,
-     "ratio": 1.23,
+     "ratio": 1.22,
      "perM": 512,
      "_rank": 56,
-     "_prev": null
-    },
-    {
-     "key": "1280",
-     "cause": {
-      "ja": "前立腺肥大症",
-      "en": "Benign prostatic hyperplasia",
-      "zh": "良性前列腺增生",
-      "ko": "전립선비대증",
-      "es": "Hiperplasia benigna de próstata"
-     },
-     "dalyM": 2.41,
-     "dalyK": 2408,
-     "dalyShare": 0.09,
-     "deathsK": 9.2,
-     "papers": 1239,
-     "paperShare": 0.12,
-     "ratio": 1.24,
-     "perM": 515,
-     "_rank": 57,
      "_prev": null
     },
     {
@@ -1289,13 +1269,13 @@
      },
      "dalyM": 36.69,
      "dalyK": 36686,
-     "dalyShare": 1.43,
+     "dalyShare": 1.44,
      "deathsK": 158.1,
      "papers": 18965,
      "paperShare": 1.77,
-     "ratio": 1.24,
+     "ratio": 1.23,
      "perM": 517,
-     "_rank": 58,
+     "_rank": 57,
      "_prev": null
     },
     {
@@ -1313,9 +1293,9 @@
      "deathsK": 50.4,
      "papers": 3597,
      "paperShare": 0.34,
-     "ratio": 1.31,
+     "ratio": 1.29,
      "perM": 544,
-     "_rank": 59,
+     "_rank": 58,
      "_prev": null
     },
     {
@@ -1333,9 +1313,9 @@
      "deathsK": 13.5,
      "papers": 1901,
      "paperShare": 0.18,
-     "ratio": 1.45,
+     "ratio": 1.43,
      "perM": 602,
-     "_rank": 60,
+     "_rank": 59,
      "_prev": null
     },
     {
@@ -1349,13 +1329,13 @@
      },
      "dalyM": 38.96,
      "dalyK": 38962,
-     "dalyShare": 1.52,
+     "dalyShare": 1.53,
      "deathsK": 637.2,
      "papers": 23690,
      "paperShare": 2.21,
-     "ratio": 1.46,
+     "ratio": 1.44,
      "perM": 608,
-     "_rank": 61,
+     "_rank": 60,
      "_prev": null
     },
     {
@@ -1373,9 +1353,9 @@
      "deathsK": 0,
      "papers": 3507,
      "paperShare": 0.33,
-     "ratio": 1.64,
+     "ratio": 1.62,
      "perM": 683,
-     "_rank": 62,
+     "_rank": 61,
      "_prev": null
     },
     {
@@ -1389,13 +1369,13 @@
      },
      "dalyM": 12.2,
      "dalyK": 12199,
-     "dalyShare": 0.47,
+     "dalyShare": 0.48,
      "deathsK": 380.9,
      "papers": 8388,
      "paperShare": 0.78,
-     "ratio": 1.65,
+     "ratio": 1.63,
      "perM": 688,
-     "_rank": 63,
+     "_rank": 62,
      "_prev": null
     },
     {
@@ -1409,13 +1389,13 @@
      },
      "dalyM": 8.54,
      "dalyK": 8538,
-     "dalyShare": 0.33,
+     "dalyShare": 0.34,
      "deathsK": 0,
      "papers": 5858,
      "paperShare": 0.55,
-     "ratio": 1.65,
+     "ratio": 1.63,
      "perM": 686,
-     "_rank": 64,
+     "_rank": 63,
      "_prev": null
     },
     {
@@ -1433,9 +1413,9 @@
      "deathsK": 13.8,
      "papers": 1469,
      "paperShare": 0.14,
-     "ratio": 1.68,
+     "ratio": 1.66,
      "perM": 700,
-     "_rank": 65,
+     "_rank": 64,
      "_prev": null
     },
     {
@@ -1453,9 +1433,9 @@
      "deathsK": 171.7,
      "papers": 11469,
      "paperShare": 1.07,
-     "ratio": 1.68,
+     "ratio": 1.66,
      "perM": 702,
-     "_rank": 66,
+     "_rank": 65,
      "_prev": null
     },
     {
@@ -1469,13 +1449,13 @@
      },
      "dalyM": 16.05,
      "dalyK": 16052,
-     "dalyShare": 0.62,
+     "dalyShare": 0.63,
      "deathsK": 636.7,
      "papers": 11431,
      "paperShare": 1.07,
-     "ratio": 1.71,
+     "ratio": 1.69,
      "perM": 712,
-     "_rank": 67,
+     "_rank": 66,
      "_prev": null
     },
     {
@@ -1489,13 +1469,13 @@
      },
      "dalyM": 56.39,
      "dalyK": 56385,
-     "dalyShare": 2.19,
+     "dalyShare": 2.22,
      "deathsK": 0,
      "papers": 41387,
      "paperShare": 3.87,
-     "ratio": 1.76,
+     "ratio": 1.74,
      "perM": 734,
-     "_rank": 68,
+     "_rank": 67,
      "_prev": null
     },
     {
@@ -1509,13 +1489,13 @@
      },
      "dalyM": 4.74,
      "dalyK": 4739,
-     "dalyShare": 0.18,
+     "dalyShare": 0.19,
      "deathsK": 77.7,
      "papers": 3488,
      "paperShare": 0.33,
-     "ratio": 1.77,
+     "ratio": 1.75,
      "perM": 736,
-     "_rank": 69,
+     "_rank": 68,
      "_prev": null
     },
     {
@@ -1529,13 +1509,13 @@
      },
      "dalyM": 43.13,
      "dalyK": 43128,
-     "dalyShare": 1.68,
+     "dalyShare": 1.7,
      "deathsK": 1785.9,
      "papers": 31830,
      "paperShare": 2.97,
-     "ratio": 1.77,
+     "ratio": 1.75,
      "perM": 738,
-     "_rank": 70,
+     "_rank": 69,
      "_prev": null
     },
     {
@@ -1553,9 +1533,9 @@
      "deathsK": 314.6,
      "papers": 8424,
      "paperShare": 0.79,
-     "ratio": 1.79,
+     "ratio": 1.77,
      "perM": 747,
-     "_rank": 71,
+     "_rank": 70,
      "_prev": null
     },
     {
@@ -1573,9 +1553,9 @@
      "deathsK": 0.8,
      "papers": 1351,
      "paperShare": 0.13,
-     "ratio": 1.81,
+     "ratio": 1.79,
      "perM": 755,
-     "_rank": 72,
+     "_rank": 71,
      "_prev": null
     },
     {
@@ -1589,13 +1569,13 @@
      },
      "dalyM": 92.8,
      "dalyK": 92798,
-     "dalyShare": 3.61,
+     "dalyShare": 3.65,
      "deathsK": 2019.1,
      "papers": 77011,
      "paperShare": 7.19,
-     "ratio": 1.99,
+     "ratio": 1.97,
      "perM": 830,
-     "_rank": 73,
+     "_rank": 72,
      "_prev": null
     },
     {
@@ -1613,9 +1593,9 @@
      "deathsK": 2.2,
      "papers": 3104,
      "paperShare": 0.29,
-     "ratio": 2,
+     "ratio": 1.98,
      "perM": 832,
-     "_rank": 74,
+     "_rank": 73,
      "_prev": null
     },
     {
@@ -1629,13 +1609,13 @@
      },
      "dalyM": 15.21,
      "dalyK": 15207,
-     "dalyShare": 0.59,
+     "dalyShare": 0.6,
      "deathsK": 474.7,
      "papers": 13516,
      "paperShare": 1.26,
-     "ratio": 2.13,
+     "ratio": 2.11,
      "perM": 889,
-     "_rank": 75,
+     "_rank": 74,
      "_prev": null
     },
     {
@@ -1649,13 +1629,13 @@
      },
      "dalyM": 10.85,
      "dalyK": 10853,
-     "dalyShare": 0.42,
+     "dalyShare": 0.43,
      "deathsK": 468.5,
      "papers": 9803,
      "paperShare": 0.92,
-     "ratio": 2.17,
+     "ratio": 2.14,
      "perM": 903,
-     "_rank": 76,
+     "_rank": 75,
      "_prev": null
     },
     {
@@ -1669,13 +1649,13 @@
      },
      "dalyM": 20.24,
      "dalyK": 20241,
-     "dalyShare": 0.79,
+     "dalyShare": 0.8,
      "deathsK": 722.5,
      "papers": 18875,
      "paperShare": 1.76,
-     "ratio": 2.24,
+     "ratio": 2.21,
      "perM": 933,
-     "_rank": 77,
+     "_rank": 76,
      "_prev": null
     },
     {
@@ -1689,13 +1669,13 @@
      },
      "dalyM": 37.43,
      "dalyK": 37428,
-     "dalyShare": 1.46,
+     "dalyShare": 1.47,
      "deathsK": 2121,
      "papers": 34896,
      "paperShare": 3.26,
-     "ratio": 2.24,
+     "ratio": 2.21,
      "perM": 932,
-     "_rank": 78,
+     "_rank": 77,
      "_prev": null
     },
     {
@@ -1709,13 +1689,13 @@
      },
      "dalyM": 4.23,
      "dalyK": 4227,
-     "dalyShare": 0.16,
+     "dalyShare": 0.17,
      "deathsK": 79,
      "papers": 4168,
      "paperShare": 0.39,
-     "ratio": 2.37,
+     "ratio": 2.34,
      "perM": 986,
-     "_rank": 79,
+     "_rank": 78,
      "_prev": null
     },
     {
@@ -1733,9 +1713,9 @@
      "deathsK": 126.3,
      "papers": 5039,
      "paperShare": 0.47,
-     "ratio": 2.59,
+     "ratio": 2.56,
      "perM": 1080,
-     "_rank": 80,
+     "_rank": 79,
      "_prev": null
     },
     {
@@ -1753,9 +1733,9 @@
      "deathsK": 18.1,
      "papers": 1177,
      "paperShare": 0.11,
-     "ratio": 2.59,
+     "ratio": 2.56,
      "perM": 1080,
-     "_rank": 81,
+     "_rank": 80,
      "_prev": null
     },
     {
@@ -1773,9 +1753,9 @@
      "deathsK": 0.1,
      "papers": 4318,
      "paperShare": 0.4,
-     "ratio": 2.72,
+     "ratio": 2.68,
      "perM": 1131,
-     "_rank": 82,
+     "_rank": 81,
      "_prev": null
     },
     {
@@ -1789,13 +1769,13 @@
      },
      "dalyM": 22.14,
      "dalyK": 22139,
-     "dalyShare": 0.86,
+     "dalyShare": 0.87,
      "deathsK": 900.1,
      "papers": 27863,
      "paperShare": 2.6,
-     "ratio": 3.02,
+     "ratio": 2.99,
      "perM": 1259,
-     "_rank": 83,
+     "_rank": 82,
      "_prev": null
     },
     {
@@ -1813,9 +1793,9 @@
      "deathsK": 31.7,
      "papers": 2008,
      "paperShare": 0.19,
-     "ratio": 3.04,
+     "ratio": 3.01,
      "perM": 1268,
-     "_rank": 84,
+     "_rank": 83,
      "_prev": null
     },
     {
@@ -1833,9 +1813,9 @@
      "deathsK": 59.4,
      "papers": 4400,
      "paperShare": 0.41,
-     "ratio": 3.12,
+     "ratio": 3.09,
      "perM": 1301,
-     "_rank": 85,
+     "_rank": 84,
      "_prev": null
     },
     {
@@ -1853,9 +1833,9 @@
      "deathsK": 132.4,
      "papers": 4161,
      "paperShare": 0.39,
-     "ratio": 3.22,
+     "ratio": 3.18,
      "perM": 1342,
-     "_rank": 86,
+     "_rank": 85,
      "_prev": null
     },
     {
@@ -1873,9 +1853,9 @@
      "deathsK": 199.4,
      "papers": 8732,
      "paperShare": 0.82,
-     "ratio": 3.37,
+     "ratio": 3.33,
      "perM": 1404,
-     "_rank": 87,
+     "_rank": 86,
      "_prev": null
     },
     {
@@ -1893,9 +1873,9 @@
      "deathsK": 157,
      "papers": 5758,
      "paperShare": 0.54,
-     "ratio": 3.4,
+     "ratio": 3.36,
      "perM": 1417,
-     "_rank": 88,
+     "_rank": 87,
      "_prev": null
     },
     {
@@ -1913,9 +1893,9 @@
      "deathsK": 300.7,
      "papers": 15773,
      "paperShare": 1.47,
-     "ratio": 3.52,
+     "ratio": 3.48,
      "perM": 1465,
-     "_rank": 89,
+     "_rank": 88,
      "_prev": null
     },
     {
@@ -1929,13 +1909,13 @@
      },
      "dalyM": 9.89,
      "dalyK": 9893,
-     "dalyShare": 0.38,
+     "dalyShare": 0.39,
      "deathsK": 0,
      "papers": 15266,
      "paperShare": 1.43,
-     "ratio": 3.71,
+     "ratio": 3.66,
      "perM": 1543,
-     "_rank": 90,
+     "_rank": 89,
      "_prev": null
     },
     {
@@ -1953,9 +1933,9 @@
      "deathsK": 215.8,
      "papers": 7401,
      "paperShare": 0.69,
-     "ratio": 3.91,
+     "ratio": 3.86,
      "perM": 1627,
-     "_rank": 91,
+     "_rank": 90,
      "_prev": null
     },
     {
@@ -1973,9 +1953,9 @@
      "deathsK": 101.8,
      "papers": 4613,
      "paperShare": 0.43,
-     "ratio": 3.94,
+     "ratio": 3.89,
      "perM": 1639,
-     "_rank": 92,
+     "_rank": 91,
      "_prev": null
     },
     {
@@ -1993,9 +1973,9 @@
      "deathsK": 387.4,
      "papers": 19665,
      "paperShare": 1.84,
-     "ratio": 4.32,
+     "ratio": 4.27,
      "perM": 1797,
-     "_rank": 93,
+     "_rank": 92,
      "_prev": null
     },
     {
@@ -2013,9 +1993,9 @@
      "deathsK": 412,
      "papers": 16377,
      "paperShare": 1.53,
-     "ratio": 4.8,
+     "ratio": 4.75,
      "perM": 2000,
-     "_rank": 94,
+     "_rank": 93,
      "_prev": null
     },
     {
@@ -2029,12 +2009,32 @@
      },
      "dalyM": 23.14,
      "dalyK": 23139,
-     "dalyShare": 0.9,
+     "dalyShare": 0.91,
      "deathsK": 699.9,
      "papers": 47485,
      "paperShare": 4.43,
-     "ratio": 4.93,
+     "ratio": 4.87,
      "perM": 2052,
+     "_rank": 94,
+     "_prev": null
+    },
+    {
+     "key": "960",
+     "cause": {
+      "ja": "パーキンソン病",
+      "en": "Parkinson disease",
+      "zh": "帕金森病",
+      "ko": "파킨슨병",
+      "es": "Enfermedad de Parkinson"
+     },
+     "dalyM": 7.72,
+     "dalyK": 7716,
+     "dalyShare": 0.3,
+     "deathsK": 406.6,
+     "papers": 16008,
+     "paperShare": 1.5,
+     "ratio": 4.92,
+     "perM": 2075,
      "_rank": 95,
      "_prev": null
     },
@@ -2053,29 +2053,9 @@
      "deathsK": 253.9,
      "papers": 18963,
      "paperShare": 1.77,
-     "ratio": 4.98,
+     "ratio": 4.93,
      "perM": 2076,
      "_rank": 96,
-     "_prev": null
-    },
-    {
-     "key": "960",
-     "cause": {
-      "ja": "パーキンソン病",
-      "en": "Parkinson disease",
-      "zh": "帕金森病",
-      "ko": "파킨슨병",
-      "es": "Enfermedad de Parkinson"
-     },
-     "dalyM": 7.72,
-     "dalyK": 7716,
-     "dalyShare": 0.3,
-     "deathsK": 406.6,
-     "papers": 16008,
-     "paperShare": 1.49,
-     "ratio": 4.98,
-     "perM": 2075,
-     "_rank": 97,
      "_prev": null
     },
     {
@@ -2093,9 +2073,9 @@
      "deathsK": 5,
      "papers": 3007,
      "paperShare": 0.28,
-     "ratio": 5.94,
+     "ratio": 5.87,
      "perM": 2475,
-     "_rank": 98,
+     "_rank": 97,
      "_prev": null
     },
     {
@@ -2113,9 +2093,9 @@
      "deathsK": 48.2,
      "papers": 8398,
      "paperShare": 0.78,
-     "ratio": 5.95,
+     "ratio": 5.88,
      "perM": 2479,
-     "_rank": 99,
+     "_rank": 98,
      "_prev": null
     },
     {
@@ -2129,13 +2109,13 @@
      },
      "dalyM": 34.18,
      "dalyK": 34184,
-     "dalyShare": 1.33,
+     "dalyShare": 1.35,
      "deathsK": 919.7,
      "papers": 133624,
      "paperShare": 12.48,
-     "ratio": 9.39,
+     "ratio": 9.28,
      "perM": 3909,
-     "_rank": 100,
+     "_rank": 99,
      "_prev": null
     },
     {
@@ -2153,9 +2133,9 @@
      "deathsK": 48.2,
      "papers": 6382,
      "paperShare": 0.6,
-     "ratio": 10.68,
+     "ratio": 10.55,
      "perM": 4448,
-     "_rank": 101,
+     "_rank": 100,
      "_prev": null
     },
     {
@@ -2173,9 +2153,9 @@
      "deathsK": 129.3,
      "papers": 15426,
      "paperShare": 1.44,
-     "ratio": 11.91,
+     "ratio": 11.77,
      "perM": 4958,
-     "_rank": 102,
+     "_rank": 101,
      "_prev": null
     },
     {
@@ -2193,9 +2173,9 @@
      "deathsK": 19.8,
      "papers": 8831,
      "paperShare": 0.82,
-     "ratio": 19.35,
+     "ratio": 19.12,
      "perM": 8055,
-     "_rank": 103,
+     "_rank": 102,
      "_prev": null
     },
     {
@@ -2209,13 +2189,13 @@
      },
      "dalyM": 1.4,
      "dalyK": 1399,
-     "dalyShare": 0.05,
+     "dalyShare": 0.06,
      "deathsK": 29.5,
      "papers": 14315,
      "paperShare": 1.34,
-     "ratio": 24.58,
+     "ratio": 24.29,
      "perM": 10235,
-     "_rank": 104,
+     "_rank": 103,
      "_prev": null
     }
    ],
@@ -2327,11 +2307,11 @@
      },
      "dalyM": 1.4,
      "dalyK": 1399,
-     "dalyShare": 0.05,
+     "dalyShare": 0.06,
      "deathsK": 29.5,
      "papers": 14315,
      "paperShare": 1.34,
-     "ratio": 24.58,
+     "ratio": 24.29,
      "perM": 10235,
      "_rank": 1,
      "_prev": null
@@ -2351,7 +2331,7 @@
      "deathsK": 19.8,
      "papers": 8831,
      "paperShare": 0.82,
-     "ratio": 19.35,
+     "ratio": 19.12,
      "perM": 8055,
      "_rank": 2,
      "_prev": null
@@ -2371,7 +2351,7 @@
      "deathsK": 129.3,
      "papers": 15426,
      "paperShare": 1.44,
-     "ratio": 11.91,
+     "ratio": 11.77,
      "perM": 4958,
      "_rank": 3,
      "_prev": null
@@ -2391,7 +2371,7 @@
      "deathsK": 48.2,
      "papers": 6382,
      "paperShare": 0.6,
-     "ratio": 10.68,
+     "ratio": 10.55,
      "perM": 4448,
      "_rank": 4,
      "_prev": null
@@ -2407,11 +2387,11 @@
      },
      "dalyM": 34.18,
      "dalyK": 34184,
-     "dalyShare": 1.33,
+     "dalyShare": 1.35,
      "deathsK": 919.7,
      "papers": 133624,
      "paperShare": 12.48,
-     "ratio": 9.39,
+     "ratio": 9.28,
      "perM": 3909,
      "_rank": 5,
      "_prev": null
@@ -2431,7 +2411,7 @@
      "deathsK": 48.2,
      "papers": 8398,
      "paperShare": 0.78,
-     "ratio": 5.95,
+     "ratio": 5.88,
      "perM": 2479,
      "_rank": 6,
      "_prev": null
@@ -2451,7 +2431,7 @@
      "deathsK": 5,
      "papers": 3007,
      "paperShare": 0.28,
-     "ratio": 5.94,
+     "ratio": 5.87,
      "perM": 2475,
      "_rank": 7,
      "_prev": null
@@ -2471,7 +2451,7 @@
      "deathsK": 253.9,
      "papers": 18963,
      "paperShare": 1.77,
-     "ratio": 4.98,
+     "ratio": 4.93,
      "perM": 2076,
      "_rank": 8,
      "_prev": null
@@ -2490,8 +2470,8 @@
      "dalyShare": 0.3,
      "deathsK": 406.6,
      "papers": 16008,
-     "paperShare": 1.49,
-     "ratio": 4.98,
+     "paperShare": 1.5,
+     "ratio": 4.92,
      "perM": 2075,
      "_rank": 9,
      "_prev": null
@@ -2507,11 +2487,11 @@
      },
      "dalyM": 23.14,
      "dalyK": 23139,
-     "dalyShare": 0.9,
+     "dalyShare": 0.91,
      "deathsK": 699.9,
      "papers": 47485,
      "paperShare": 4.43,
-     "ratio": 4.93,
+     "ratio": 4.87,
      "perM": 2052,
      "_rank": 10,
      "_prev": null
@@ -2531,7 +2511,7 @@
      "deathsK": 412,
      "papers": 16377,
      "paperShare": 1.53,
-     "ratio": 4.8,
+     "ratio": 4.75,
      "perM": 2000,
      "_rank": 11,
      "_prev": null
@@ -2551,7 +2531,7 @@
      "deathsK": 387.4,
      "papers": 19665,
      "paperShare": 1.84,
-     "ratio": 4.32,
+     "ratio": 4.27,
      "perM": 1797,
      "_rank": 12,
      "_prev": null
@@ -2571,7 +2551,7 @@
      "deathsK": 101.8,
      "papers": 4613,
      "paperShare": 0.43,
-     "ratio": 3.94,
+     "ratio": 3.89,
      "perM": 1639,
      "_rank": 13,
      "_prev": null
@@ -2591,7 +2571,7 @@
      "deathsK": 215.8,
      "papers": 7401,
      "paperShare": 0.69,
-     "ratio": 3.91,
+     "ratio": 3.86,
      "perM": 1627,
      "_rank": 14,
      "_prev": null
@@ -2607,11 +2587,11 @@
      },
      "dalyM": 9.89,
      "dalyK": 9893,
-     "dalyShare": 0.38,
+     "dalyShare": 0.39,
      "deathsK": 0,
      "papers": 15266,
      "paperShare": 1.43,
-     "ratio": 3.71,
+     "ratio": 3.66,
      "perM": 1543,
      "_rank": 15,
      "_prev": null
@@ -2631,7 +2611,7 @@
      "deathsK": 300.7,
      "papers": 15773,
      "paperShare": 1.47,
-     "ratio": 3.52,
+     "ratio": 3.48,
      "perM": 1465,
      "_rank": 16,
      "_prev": null
@@ -2651,7 +2631,7 @@
      "deathsK": 157,
      "papers": 5758,
      "paperShare": 0.54,
-     "ratio": 3.4,
+     "ratio": 3.36,
      "perM": 1417,
      "_rank": 17,
      "_prev": null
@@ -2671,7 +2651,7 @@
      "deathsK": 199.4,
      "papers": 8732,
      "paperShare": 0.82,
-     "ratio": 3.37,
+     "ratio": 3.33,
      "perM": 1404,
      "_rank": 18,
      "_prev": null
@@ -2691,7 +2671,7 @@
      "deathsK": 132.4,
      "papers": 4161,
      "paperShare": 0.39,
-     "ratio": 3.22,
+     "ratio": 3.18,
      "perM": 1342,
      "_rank": 19,
      "_prev": null
@@ -2711,7 +2691,7 @@
      "deathsK": 59.4,
      "papers": 4400,
      "paperShare": 0.41,
-     "ratio": 3.12,
+     "ratio": 3.09,
      "perM": 1301,
      "_rank": 20,
      "_prev": null
@@ -2731,7 +2711,7 @@
      "deathsK": 31.7,
      "papers": 2008,
      "paperShare": 0.19,
-     "ratio": 3.04,
+     "ratio": 3.01,
      "perM": 1268,
      "_rank": 21,
      "_prev": null
@@ -2747,11 +2727,11 @@
      },
      "dalyM": 22.14,
      "dalyK": 22139,
-     "dalyShare": 0.86,
+     "dalyShare": 0.87,
      "deathsK": 900.1,
      "papers": 27863,
      "paperShare": 2.6,
-     "ratio": 3.02,
+     "ratio": 2.99,
      "perM": 1259,
      "_rank": 22,
      "_prev": null
@@ -2771,7 +2751,7 @@
      "deathsK": 0.1,
      "papers": 4318,
      "paperShare": 0.4,
-     "ratio": 2.72,
+     "ratio": 2.68,
      "perM": 1131,
      "_rank": 23,
      "_prev": null
@@ -2791,7 +2771,7 @@
      "deathsK": 126.3,
      "papers": 5039,
      "paperShare": 0.47,
-     "ratio": 2.59,
+     "ratio": 2.56,
      "perM": 1080,
      "_rank": 24,
      "_prev": null
@@ -2811,7 +2791,7 @@
      "deathsK": 18.1,
      "papers": 1177,
      "paperShare": 0.11,
-     "ratio": 2.59,
+     "ratio": 2.56,
      "perM": 1080,
      "_rank": 25,
      "_prev": null
@@ -2827,11 +2807,11 @@
      },
      "dalyM": 4.23,
      "dalyK": 4227,
-     "dalyShare": 0.16,
+     "dalyShare": 0.17,
      "deathsK": 79,
      "papers": 4168,
      "paperShare": 0.39,
-     "ratio": 2.37,
+     "ratio": 2.34,
      "perM": 986,
      "_rank": 26,
      "_prev": null
@@ -2847,11 +2827,11 @@
      },
      "dalyM": 20.24,
      "dalyK": 20241,
-     "dalyShare": 0.79,
+     "dalyShare": 0.8,
      "deathsK": 722.5,
      "papers": 18875,
      "paperShare": 1.76,
-     "ratio": 2.24,
+     "ratio": 2.21,
      "perM": 933,
      "_rank": 27,
      "_prev": null
@@ -2867,11 +2847,11 @@
      },
      "dalyM": 37.43,
      "dalyK": 37428,
-     "dalyShare": 1.46,
+     "dalyShare": 1.47,
      "deathsK": 2121,
      "papers": 34896,
      "paperShare": 3.26,
-     "ratio": 2.24,
+     "ratio": 2.21,
      "perM": 932,
      "_rank": 28,
      "_prev": null
@@ -2887,11 +2867,11 @@
      },
      "dalyM": 10.85,
      "dalyK": 10853,
-     "dalyShare": 0.42,
+     "dalyShare": 0.43,
      "deathsK": 468.5,
      "papers": 9803,
      "paperShare": 0.92,
-     "ratio": 2.17,
+     "ratio": 2.14,
      "perM": 903,
      "_rank": 29,
      "_prev": null
@@ -2907,11 +2887,11 @@
      },
      "dalyM": 15.21,
      "dalyK": 15207,
-     "dalyShare": 0.59,
+     "dalyShare": 0.6,
      "deathsK": 474.7,
      "papers": 13516,
      "paperShare": 1.26,
-     "ratio": 2.13,
+     "ratio": 2.11,
      "perM": 889,
      "_rank": 30,
      "_prev": null
@@ -2931,7 +2911,7 @@
      "deathsK": 2.2,
      "papers": 3104,
      "paperShare": 0.29,
-     "ratio": 2,
+     "ratio": 1.98,
      "perM": 832,
      "_rank": 31,
      "_prev": null
@@ -2947,11 +2927,11 @@
      },
      "dalyM": 92.8,
      "dalyK": 92798,
-     "dalyShare": 3.61,
+     "dalyShare": 3.65,
      "deathsK": 2019.1,
      "papers": 77011,
      "paperShare": 7.19,
-     "ratio": 1.99,
+     "ratio": 1.97,
      "perM": 830,
      "_rank": 32,
      "_prev": null
@@ -2971,7 +2951,7 @@
      "deathsK": 0.8,
      "papers": 1351,
      "paperShare": 0.13,
-     "ratio": 1.81,
+     "ratio": 1.79,
      "perM": 755,
      "_rank": 33,
      "_prev": null
@@ -2991,7 +2971,7 @@
      "deathsK": 314.6,
      "papers": 8424,
      "paperShare": 0.79,
-     "ratio": 1.79,
+     "ratio": 1.77,
      "perM": 747,
      "_rank": 34,
      "_prev": null
@@ -3007,11 +2987,11 @@
      },
      "dalyM": 4.74,
      "dalyK": 4739,
-     "dalyShare": 0.18,
+     "dalyShare": 0.19,
      "deathsK": 77.7,
      "papers": 3488,
      "paperShare": 0.33,
-     "ratio": 1.77,
+     "ratio": 1.75,
      "perM": 736,
      "_rank": 35,
      "_prev": null
@@ -3027,11 +3007,11 @@
      },
      "dalyM": 43.13,
      "dalyK": 43128,
-     "dalyShare": 1.68,
+     "dalyShare": 1.7,
      "deathsK": 1785.9,
      "papers": 31830,
      "paperShare": 2.97,
-     "ratio": 1.77,
+     "ratio": 1.75,
      "perM": 738,
      "_rank": 36,
      "_prev": null
@@ -3047,11 +3027,11 @@
      },
      "dalyM": 56.39,
      "dalyK": 56385,
-     "dalyShare": 2.19,
+     "dalyShare": 2.22,
      "deathsK": 0,
      "papers": 41387,
      "paperShare": 3.87,
-     "ratio": 1.76,
+     "ratio": 1.74,
      "perM": 734,
      "_rank": 37,
      "_prev": null
@@ -3067,11 +3047,11 @@
      },
      "dalyM": 16.05,
      "dalyK": 16052,
-     "dalyShare": 0.62,
+     "dalyShare": 0.63,
      "deathsK": 636.7,
      "papers": 11431,
      "paperShare": 1.07,
-     "ratio": 1.71,
+     "ratio": 1.69,
      "perM": 712,
      "_rank": 38,
      "_prev": null
@@ -3091,7 +3071,7 @@
      "deathsK": 13.8,
      "papers": 1469,
      "paperShare": 0.14,
-     "ratio": 1.68,
+     "ratio": 1.66,
      "perM": 700,
      "_rank": 39,
      "_prev": null
@@ -3111,7 +3091,7 @@
      "deathsK": 171.7,
      "papers": 11469,
      "paperShare": 1.07,
-     "ratio": 1.68,
+     "ratio": 1.66,
      "perM": 702,
      "_rank": 40,
      "_prev": null
@@ -3127,11 +3107,11 @@
      },
      "dalyM": 12.2,
      "dalyK": 12199,
-     "dalyShare": 0.47,
+     "dalyShare": 0.48,
      "deathsK": 380.9,
      "papers": 8388,
      "paperShare": 0.78,
-     "ratio": 1.65,
+     "ratio": 1.63,
      "perM": 688,
      "_rank": 41,
      "_prev": null
@@ -3147,11 +3127,11 @@
      },
      "dalyM": 8.54,
      "dalyK": 8538,
-     "dalyShare": 0.33,
+     "dalyShare": 0.34,
      "deathsK": 0,
      "papers": 5858,
      "paperShare": 0.55,
-     "ratio": 1.65,
+     "ratio": 1.63,
      "perM": 686,
      "_rank": 42,
      "_prev": null
@@ -3171,7 +3151,7 @@
      "deathsK": 0,
      "papers": 3507,
      "paperShare": 0.33,
-     "ratio": 1.64,
+     "ratio": 1.62,
      "perM": 683,
      "_rank": 43,
      "_prev": null
@@ -3187,11 +3167,11 @@
      },
      "dalyM": 38.96,
      "dalyK": 38962,
-     "dalyShare": 1.52,
+     "dalyShare": 1.53,
      "deathsK": 637.2,
      "papers": 23690,
      "paperShare": 2.21,
-     "ratio": 1.46,
+     "ratio": 1.44,
      "perM": 608,
      "_rank": 44,
      "_prev": null
@@ -3211,7 +3191,7 @@
      "deathsK": 13.5,
      "papers": 1901,
      "paperShare": 0.18,
-     "ratio": 1.45,
+     "ratio": 1.43,
      "perM": 602,
      "_rank": 45,
      "_prev": null
@@ -3231,9 +3211,29 @@
      "deathsK": 50.4,
      "papers": 3597,
      "paperShare": 0.34,
-     "ratio": 1.31,
+     "ratio": 1.29,
      "perM": 544,
      "_rank": 46,
+     "_prev": null
+    },
+    {
+     "key": "1330",
+     "cause": {
+      "ja": "皮膚の病気",
+      "en": "Skin diseases",
+      "zh": "皮肤病",
+      "ko": "피부 질환",
+      "es": "Enfermedades de la piel"
+     },
+     "dalyM": 36.69,
+     "dalyK": 36686,
+     "dalyShare": 1.44,
+     "deathsK": 158.1,
+     "papers": 18965,
+     "paperShare": 1.77,
+     "ratio": 1.23,
+     "perM": 517,
+     "_rank": 47,
      "_prev": null
     },
     {
@@ -3251,28 +3251,8 @@
      "deathsK": 9.2,
      "papers": 1239,
      "paperShare": 0.12,
-     "ratio": 1.24,
+     "ratio": 1.22,
      "perM": 515,
-     "_rank": 47,
-     "_prev": null
-    },
-    {
-     "key": "1330",
-     "cause": {
-      "ja": "皮膚の病気",
-      "en": "Skin diseases",
-      "zh": "皮肤病",
-      "ko": "피부 질환",
-      "es": "Enfermedades de la piel"
-     },
-     "dalyM": 36.69,
-     "dalyK": 36686,
-     "dalyShare": 1.43,
-     "deathsK": 158.1,
-     "papers": 18965,
-     "paperShare": 1.77,
-     "ratio": 1.24,
-     "perM": 517,
      "_rank": 48,
      "_prev": null
     },
@@ -3291,7 +3271,7 @@
      "deathsK": 437.6,
      "papers": 5996,
      "paperShare": 0.56,
-     "ratio": 1.23,
+     "ratio": 1.22,
      "perM": 512,
      "_rank": 49,
      "_prev": null
@@ -3307,11 +3287,11 @@
      },
      "dalyM": 7,
      "dalyK": 7002,
-     "dalyShare": 0.27,
+     "dalyShare": 0.28,
      "deathsK": 0,
      "papers": 3397,
      "paperShare": 0.32,
-     "ratio": 1.17,
+     "ratio": 1.15,
      "perM": 485,
      "_rank": 50,
      "_prev": null
@@ -3327,11 +3307,11 @@
      },
      "dalyM": 22.26,
      "dalyK": 22258,
-     "dalyShare": 0.87,
+     "dalyShare": 0.88,
      "deathsK": 5.1,
      "papers": 10630,
      "paperShare": 0.99,
-     "ratio": 1.15,
+     "ratio": 1.13,
      "perM": 478,
      "_rank": 51,
      "_prev": null
@@ -3347,11 +3327,11 @@
      },
      "dalyM": 17.28,
      "dalyK": 17280,
-     "dalyShare": 0.67,
+     "dalyShare": 0.68,
      "deathsK": 8.6,
      "papers": 8107,
      "paperShare": 0.76,
-     "ratio": 1.13,
+     "ratio": 1.11,
      "perM": 469,
      "_rank": 52,
      "_prev": null
@@ -3371,7 +3351,7 @@
      "deathsK": 1.3,
      "papers": 3147,
      "paperShare": 0.29,
-     "ratio": 0.98,
+     "ratio": 0.97,
      "perM": 408,
      "_rank": 53,
      "_prev": null
@@ -3391,7 +3371,7 @@
      "deathsK": 1,
      "papers": 989,
      "paperShare": 0.09,
-     "ratio": 0.94,
+     "ratio": 0.93,
      "perM": 392,
      "_rank": 54,
      "_prev": null
@@ -3407,11 +3387,11 @@
      },
      "dalyM": 45.7,
      "dalyK": 45697,
-     "dalyShare": 1.78,
+     "dalyShare": 1.8,
      "deathsK": 1399.8,
      "papers": 17533,
      "paperShare": 1.64,
-     "ratio": 0.92,
+     "ratio": 0.91,
      "perM": 384,
      "_rank": 55,
      "_prev": null
@@ -3427,33 +3407,13 @@
      },
      "dalyM": 26.82,
      "dalyK": 26819,
-     "dalyShare": 1.04,
+     "dalyShare": 1.06,
      "deathsK": 464.6,
      "papers": 9955,
      "paperShare": 0.93,
-     "ratio": 0.89,
+     "ratio": 0.88,
      "perM": 371,
      "_rank": 56,
-     "_prev": null
-    },
-    {
-     "key": "1610",
-     "cause": {
-      "ja": "自殺・自傷",
-      "en": "Self-harm",
-      "zh": "自杀和自伤",
-      "ko": "자살·자해",
-      "es": "Suicidio y autolesiones"
-     },
-     "dalyM": 35.59,
-     "dalyK": 35587,
-     "dalyShare": 1.38,
-     "deathsK": 740.9,
-     "papers": 12818,
-     "paperShare": 1.2,
-     "ratio": 0.87,
-     "perM": 360,
-     "_rank": 57,
      "_prev": null
     },
     {
@@ -3471,7 +3431,27 @@
      "deathsK": 208.7,
      "papers": 5079,
      "paperShare": 0.47,
-     "ratio": 0.87,
+     "ratio": 0.86,
+     "perM": 360,
+     "_rank": 57,
+     "_prev": null
+    },
+    {
+     "key": "1610",
+     "cause": {
+      "ja": "自殺・自傷",
+      "en": "Self-harm",
+      "zh": "自杀和自伤",
+      "ko": "자살·자해",
+      "es": "Suicidio y autolesiones"
+     },
+     "dalyM": 35.59,
+     "dalyK": 35587,
+     "dalyShare": 1.4,
+     "deathsK": 740.9,
+     "papers": 12818,
+     "paperShare": 1.2,
+     "ratio": 0.85,
      "perM": 360,
      "_rank": 58,
      "_prev": null
@@ -3487,11 +3467,11 @@
      },
      "dalyM": 23.88,
      "dalyK": 23884,
-     "dalyShare": 0.93,
+     "dalyShare": 0.94,
      "deathsK": 1.8,
      "papers": 8417,
      "paperShare": 0.79,
-     "ratio": 0.85,
+     "ratio": 0.84,
      "perM": 352,
      "_rank": 59,
      "_prev": null
@@ -3507,11 +3487,11 @@
      },
      "dalyM": 19.35,
      "dalyK": 19353,
-     "dalyShare": 0.75,
+     "dalyShare": 0.76,
      "deathsK": 197.8,
      "papers": 6595,
      "paperShare": 0.62,
-     "ratio": 0.82,
+     "ratio": 0.81,
      "perM": 341,
      "_rank": 60,
      "_prev": null
@@ -3531,7 +3511,7 @@
      "deathsK": 45.4,
      "papers": 1014,
      "paperShare": 0.09,
-     "ratio": 0.81,
+     "ratio": 0.8,
      "perM": 336,
      "_rank": 61,
      "_prev": null
@@ -3547,11 +3527,11 @@
      },
      "dalyM": 29.09,
      "dalyK": 29091,
-     "dalyShare": 1.13,
+     "dalyShare": 1.14,
      "deathsK": 12.1,
      "papers": 9047,
      "paperShare": 0.84,
-     "ratio": 0.75,
+     "ratio": 0.74,
      "perM": 311,
      "_rank": 62,
      "_prev": null
@@ -3571,7 +3551,7 @@
      "deathsK": 98.6,
      "papers": 855,
      "paperShare": 0.08,
-     "ratio": 0.74,
+     "ratio": 0.73,
      "perM": 307,
      "_rank": 63,
      "_prev": null
@@ -3591,7 +3571,7 @@
      "deathsK": 140.8,
      "papers": 2388,
      "paperShare": 0.22,
-     "ratio": 0.7,
+     "ratio": 0.69,
      "perM": 293,
      "_rank": 64,
      "_prev": null
@@ -3607,11 +3587,11 @@
      },
      "dalyM": 50.81,
      "dalyK": 50814,
-     "dalyShare": 1.98,
+     "dalyShare": 2,
      "deathsK": 1113,
      "papers": 14860,
      "paperShare": 1.39,
-     "ratio": 0.7,
+     "ratio": 0.69,
      "perM": 292,
      "_rank": 65,
      "_prev": null
@@ -3631,7 +3611,7 @@
      "deathsK": 287.5,
      "papers": 4679,
      "paperShare": 0.44,
-     "ratio": 0.66,
+     "ratio": 0.65,
      "perM": 273,
      "_rank": 66,
      "_prev": null
@@ -3671,7 +3651,7 @@
      "deathsK": 70.2,
      "papers": 1508,
      "paperShare": 0.14,
-     "ratio": 0.57,
+     "ratio": 0.56,
      "perM": 236,
      "_rank": 68,
      "_prev": null
@@ -3707,33 +3687,13 @@
      },
      "dalyM": 161.58,
      "dalyK": 161585,
-     "dalyShare": 6.28,
+     "dalyShare": 6.36,
      "deathsK": 6822,
      "papers": 31691,
      "paperShare": 2.96,
      "ratio": 0.47,
      "perM": 196,
      "_rank": 70,
-     "_prev": null
-    },
-    {
-     "key": "186",
-     "cause": {
-      "ja": "急性A型肝炎",
-      "en": "Acute hepatitis A",
-      "zh": "急性甲型肝炎",
-      "ko": "급성 A형 간염",
-      "es": "Hepatitis A aguda"
-     },
-     "dalyM": 3.33,
-     "dalyK": 3328,
-     "dalyShare": 0.13,
-     "deathsK": 49,
-     "papers": 631,
-     "paperShare": 0.06,
-     "ratio": 0.46,
-     "perM": 190,
-     "_rank": 71,
      "_prev": null
     },
     {
@@ -3753,6 +3713,26 @@
      "paperShare": 0.03,
      "ratio": 0.46,
      "perM": 193,
+     "_rank": 71,
+     "_prev": null
+    },
+    {
+     "key": "186",
+     "cause": {
+      "ja": "急性A型肝炎",
+      "en": "Acute hepatitis A",
+      "zh": "急性甲型肝炎",
+      "ko": "급성 A형 간염",
+      "es": "Hepatitis A aguda"
+     },
+     "dalyM": 3.33,
+     "dalyK": 3328,
+     "dalyShare": 0.13,
+     "deathsK": 49,
+     "papers": 631,
+     "paperShare": 0.06,
+     "ratio": 0.45,
+     "perM": 190,
      "_rank": 72,
      "_prev": null
     },
@@ -3767,11 +3747,11 @@
      },
      "dalyM": 112.08,
      "dalyK": 112076,
-     "dalyShare": 4.36,
+     "dalyShare": 4.41,
      "deathsK": 2689.8,
      "papers": 21405,
      "paperShare": 2,
-     "ratio": 0.46,
+     "ratio": 0.45,
      "perM": 191,
      "_rank": 73,
      "_prev": null
@@ -3787,33 +3767,13 @@
      },
      "dalyM": 6.55,
      "dalyK": 6552,
-     "dalyShare": 0.25,
+     "dalyShare": 0.26,
      "deathsK": 231.7,
      "papers": 1070,
      "paperShare": 0.1,
      "ratio": 0.39,
      "perM": 163,
      "_rank": 74,
-     "_prev": null
-    },
-    {
-     "key": "160",
-     "cause": {
-      "ja": "破傷風",
-      "en": "Tetanus",
-      "zh": "破伤风",
-      "ko": "파상풍",
-      "es": "Tétanos"
-     },
-     "dalyM": 2.41,
-     "dalyK": 2406,
-     "dalyShare": 0.09,
-     "deathsK": 32.3,
-     "papers": 376,
-     "paperShare": 0.04,
-     "ratio": 0.38,
-     "perM": 156,
-     "_rank": 75,
      "_prev": null
     },
     {
@@ -3831,6 +3791,26 @@
      "deathsK": 163.1,
      "papers": 1835,
      "paperShare": 0.17,
+     "ratio": 0.37,
+     "perM": 156,
+     "_rank": 75,
+     "_prev": null
+    },
+    {
+     "key": "160",
+     "cause": {
+      "ja": "破傷風",
+      "en": "Tetanus",
+      "zh": "破伤风",
+      "ko": "파상풍",
+      "es": "Tétanos"
+     },
+     "dalyM": 2.41,
+     "dalyK": 2406,
+     "dalyShare": 0.09,
+     "deathsK": 32.3,
+     "papers": 376,
+     "paperShare": 0.04,
      "ratio": 0.37,
      "perM": 156,
      "_rank": 76,
@@ -3867,7 +3847,7 @@
      },
      "dalyM": 49.25,
      "dalyK": 49249,
-     "dalyShare": 1.92,
+     "dalyShare": 1.94,
      "deathsK": 494.6,
      "papers": 7049,
      "paperShare": 0.66,
@@ -3887,7 +3867,7 @@
      },
      "dalyM": 28.23,
      "dalyK": 28226,
-     "dalyShare": 1.1,
+     "dalyShare": 1.11,
      "deathsK": 383.2,
      "papers": 3899,
      "paperShare": 0.36,
@@ -3907,7 +3887,7 @@
      },
      "dalyM": 95.81,
      "dalyK": 95807,
-     "dalyShare": 3.73,
+     "dalyShare": 3.77,
      "deathsK": 881.1,
      "papers": 12954,
      "paperShare": 1.21,
@@ -3927,7 +3907,7 @@
      },
      "dalyM": 49.31,
      "dalyK": 49311,
-     "dalyShare": 1.92,
+     "dalyShare": 1.94,
      "deathsK": 600.6,
      "papers": 5925,
      "paperShare": 0.55,
@@ -3947,11 +3927,11 @@
      },
      "dalyM": 52.63,
      "dalyK": 52627,
-     "dalyShare": 2.05,
+     "dalyShare": 2.07,
      "deathsK": 0,
      "papers": 6087,
      "paperShare": 0.57,
-     "ratio": 0.28,
+     "ratio": 0.27,
      "perM": 116,
      "_rank": 82,
      "_prev": null
@@ -3987,7 +3967,7 @@
      },
      "dalyM": 79.56,
      "dalyK": 79562,
-     "dalyShare": 3.09,
+     "dalyShare": 3.13,
      "deathsK": 3610.4,
      "papers": 8216,
      "paperShare": 0.77,
@@ -4007,7 +3987,7 @@
      },
      "dalyM": 22.5,
      "dalyK": 22498,
-     "dalyShare": 0.87,
+     "dalyShare": 0.89,
      "deathsK": 307.9,
      "papers": 2337,
      "paperShare": 0.22,
@@ -4067,33 +4047,13 @@
      },
      "dalyM": 211.49,
      "dalyK": 211491,
-     "dalyShare": 8.22,
+     "dalyShare": 8.32,
      "deathsK": 9443.8,
      "papers": 20652,
      "paperShare": 1.93,
      "ratio": 0.23,
      "perM": 98,
      "_rank": 88,
-     "_prev": null
-    },
-    {
-     "key": "1230",
-     "cause": {
-      "ja": "肝硬変",
-      "en": "Cirrhosis of the liver",
-      "zh": "肝硬化",
-      "ko": "간경변",
-      "es": "Cirrosis hepática"
-     },
-     "dalyM": 43.66,
-     "dalyK": 43658,
-     "dalyShare": 1.7,
-     "deathsK": 1199,
-     "papers": 4125,
-     "paperShare": 0.39,
-     "ratio": 0.23,
-     "perM": 94,
-     "_rank": 89,
      "_prev": null
     },
     {
@@ -4107,13 +4067,13 @@
      },
      "dalyM": 40.96,
      "dalyK": 40961,
-     "dalyShare": 1.59,
+     "dalyShare": 1.61,
      "deathsK": 0,
      "papers": 3973,
      "paperShare": 0.37,
      "ratio": 0.23,
      "perM": 97,
-     "_rank": 90,
+     "_rank": 89,
      "_prev": null
     },
     {
@@ -4133,6 +4093,26 @@
      "paperShare": 0.04,
      "ratio": 0.22,
      "perM": 93,
+     "_rank": 90,
+     "_prev": null
+    },
+    {
+     "key": "1230",
+     "cause": {
+      "ja": "肝硬変",
+      "en": "Cirrhosis of the liver",
+      "zh": "肝硬化",
+      "ko": "간경변",
+      "es": "Cirrosis hepática"
+     },
+     "dalyM": 43.66,
+     "dalyK": 43658,
+     "dalyShare": 1.72,
+     "deathsK": 1199,
+     "papers": 4125,
+     "paperShare": 0.39,
+     "ratio": 0.22,
+     "perM": 94,
      "_rank": 91,
      "_prev": null
     },
@@ -4147,7 +4127,7 @@
      },
      "dalyM": 65.11,
      "dalyK": 65113,
-     "dalyShare": 2.53,
+     "dalyShare": 2.56,
      "deathsK": 1247.6,
      "papers": 4812,
      "paperShare": 0.45,
@@ -4167,7 +4147,7 @@
      },
      "dalyM": 91.3,
      "dalyK": 91302,
-     "dalyShare": 3.55,
+     "dalyShare": 3.59,
      "deathsK": 8.2,
      "papers": 5662,
      "paperShare": 0.53,
@@ -4187,7 +4167,7 @@
      },
      "dalyM": 55.29,
      "dalyK": 55286,
-     "dalyShare": 2.15,
+     "dalyShare": 2.18,
      "deathsK": 0.2,
      "papers": 3165,
      "paperShare": 0.3,
@@ -4227,7 +4207,7 @@
      },
      "dalyM": 75.37,
      "dalyK": 75367,
-     "dalyShare": 2.93,
+     "dalyShare": 2.97,
      "deathsK": 837.6,
      "papers": 3187,
      "paperShare": 0.3,
@@ -4247,7 +4227,7 @@
      },
      "dalyM": 39.73,
      "dalyK": 39727,
-     "dalyShare": 1.54,
+     "dalyShare": 1.56,
      "deathsK": 25.8,
      "papers": 1735,
      "paperShare": 0.16,
@@ -4287,7 +4267,7 @@
      },
      "dalyM": 16.26,
      "dalyK": 16256,
-     "dalyShare": 0.63,
+     "dalyShare": 0.64,
      "deathsK": 411,
      "papers": 449,
      "paperShare": 0.04,
@@ -4307,7 +4287,7 @@
      },
      "dalyM": 69.76,
      "dalyK": 69761,
-     "dalyShare": 2.71,
+     "dalyShare": 2.75,
      "deathsK": 1221.7,
      "papers": 1990,
      "paperShare": 0.19,
@@ -4327,7 +4307,7 @@
      },
      "dalyM": 19.56,
      "dalyK": 19556,
-     "dalyShare": 0.76,
+     "dalyShare": 0.77,
      "deathsK": 323.1,
      "papers": 519,
      "paperShare": 0.05,
@@ -4347,7 +4327,7 @@
      },
      "dalyM": 24.65,
      "dalyK": 24650,
-     "dalyShare": 0.96,
+     "dalyShare": 0.97,
      "deathsK": 237.7,
      "papers": 600,
      "paperShare": 0.06,
@@ -4367,33 +4347,13 @@
      },
      "dalyM": 51.35,
      "dalyK": 51354,
-     "dalyShare": 2,
+     "dalyShare": 2.02,
      "deathsK": 506.9,
      "papers": 864,
      "paperShare": 0.08,
      "ratio": 0.04,
      "perM": 17,
      "_rank": 103,
-     "_prev": null
-    },
-    {
-     "key": "1120",
-     "cause": {
-      "ja": "高血圧性心疾患",
-      "en": "Hypertensive heart disease",
-      "zh": "高血压性心脏病",
-      "ko": "고혈압성 심장병",
-      "es": "Cardiopatía hipertensiva"
-     },
-     "dalyM": 30.87,
-     "dalyK": 30866,
-     "dalyShare": 1.2,
-     "deathsK": 1592,
-     "papers": 111,
-     "paperShare": 0.01,
-     "ratio": 0.01,
-     "perM": 4,
-     "_rank": 104,
      "_prev": null
     }
    ],
@@ -4505,7 +4465,7 @@
      },
      "dalyM": 211.49,
      "dalyK": 211491,
-     "dalyShare": 8.22,
+     "dalyShare": 8.32,
      "deathsK": 9443.8,
      "papers": 20652,
      "paperShare": 1.93,
@@ -4525,7 +4485,7 @@
      },
      "dalyM": 161.58,
      "dalyK": 161585,
-     "dalyShare": 6.28,
+     "dalyShare": 6.36,
      "deathsK": 6822,
      "papers": 31691,
      "paperShare": 2.96,
@@ -4545,11 +4505,11 @@
      },
      "dalyM": 112.08,
      "dalyK": 112076,
-     "dalyShare": 4.36,
+     "dalyShare": 4.41,
      "deathsK": 2689.8,
      "papers": 21405,
      "paperShare": 2,
-     "ratio": 0.46,
+     "ratio": 0.45,
      "perM": 191,
      "_rank": 3,
      "_prev": null
@@ -4565,7 +4525,7 @@
      },
      "dalyM": 95.81,
      "dalyK": 95807,
-     "dalyShare": 3.73,
+     "dalyShare": 3.77,
      "deathsK": 881.1,
      "papers": 12954,
      "paperShare": 1.21,
@@ -4585,11 +4545,11 @@
      },
      "dalyM": 92.8,
      "dalyK": 92798,
-     "dalyShare": 3.61,
+     "dalyShare": 3.65,
      "deathsK": 2019.1,
      "papers": 77011,
      "paperShare": 7.19,
-     "ratio": 1.99,
+     "ratio": 1.97,
      "perM": 830,
      "_rank": 5,
      "_prev": null
@@ -4605,7 +4565,7 @@
      },
      "dalyM": 91.3,
      "dalyK": 91302,
-     "dalyShare": 3.55,
+     "dalyShare": 3.59,
      "deathsK": 8.2,
      "papers": 5662,
      "paperShare": 0.53,
@@ -4625,7 +4585,7 @@
      },
      "dalyM": 79.56,
      "dalyK": 79562,
-     "dalyShare": 3.09,
+     "dalyShare": 3.13,
      "deathsK": 3610.4,
      "papers": 8216,
      "paperShare": 0.77,
@@ -4645,7 +4605,7 @@
      },
      "dalyM": 75.37,
      "dalyK": 75367,
-     "dalyShare": 2.93,
+     "dalyShare": 2.97,
      "deathsK": 837.6,
      "papers": 3187,
      "paperShare": 0.3,
@@ -4665,7 +4625,7 @@
      },
      "dalyM": 69.76,
      "dalyK": 69761,
-     "dalyShare": 2.71,
+     "dalyShare": 2.75,
      "deathsK": 1221.7,
      "papers": 1990,
      "paperShare": 0.19,
@@ -4685,7 +4645,7 @@
      },
      "dalyM": 65.11,
      "dalyK": 65113,
-     "dalyShare": 2.53,
+     "dalyShare": 2.56,
      "deathsK": 1247.6,
      "papers": 4812,
      "paperShare": 0.45,
@@ -4705,11 +4665,11 @@
      },
      "dalyM": 56.39,
      "dalyK": 56385,
-     "dalyShare": 2.19,
+     "dalyShare": 2.22,
      "deathsK": 0,
      "papers": 41387,
      "paperShare": 3.87,
-     "ratio": 1.76,
+     "ratio": 1.74,
      "perM": 734,
      "_rank": 11,
      "_prev": null
@@ -4725,7 +4685,7 @@
      },
      "dalyM": 55.29,
      "dalyK": 55286,
-     "dalyShare": 2.15,
+     "dalyShare": 2.18,
      "deathsK": 0.2,
      "papers": 3165,
      "paperShare": 0.3,
@@ -4745,11 +4705,11 @@
      },
      "dalyM": 52.63,
      "dalyK": 52627,
-     "dalyShare": 2.05,
+     "dalyShare": 2.07,
      "deathsK": 0,
      "papers": 6087,
      "paperShare": 0.57,
-     "ratio": 0.28,
+     "ratio": 0.27,
      "perM": 116,
      "_rank": 13,
      "_prev": null
@@ -4765,7 +4725,7 @@
      },
      "dalyM": 51.35,
      "dalyK": 51354,
-     "dalyShare": 2,
+     "dalyShare": 2.02,
      "deathsK": 506.9,
      "papers": 864,
      "paperShare": 0.08,
@@ -4785,11 +4745,11 @@
      },
      "dalyM": 50.81,
      "dalyK": 50814,
-     "dalyShare": 1.98,
+     "dalyShare": 2,
      "deathsK": 1113,
      "papers": 14860,
      "paperShare": 1.39,
-     "ratio": 0.7,
+     "ratio": 0.69,
      "perM": 292,
      "_rank": 15,
      "_prev": null
@@ -4805,7 +4765,7 @@
      },
      "dalyM": 49.31,
      "dalyK": 49311,
-     "dalyShare": 1.92,
+     "dalyShare": 1.94,
      "deathsK": 600.6,
      "papers": 5925,
      "paperShare": 0.55,
@@ -4825,7 +4785,7 @@
      },
      "dalyM": 49.25,
      "dalyK": 49249,
-     "dalyShare": 1.92,
+     "dalyShare": 1.94,
      "deathsK": 494.6,
      "papers": 7049,
      "paperShare": 0.66,
@@ -4845,11 +4805,11 @@
      },
      "dalyM": 45.7,
      "dalyK": 45697,
-     "dalyShare": 1.78,
+     "dalyShare": 1.8,
      "deathsK": 1399.8,
      "papers": 17533,
      "paperShare": 1.64,
-     "ratio": 0.92,
+     "ratio": 0.91,
      "perM": 384,
      "_rank": 18,
      "_prev": null
@@ -4865,11 +4825,11 @@
      },
      "dalyM": 43.66,
      "dalyK": 43658,
-     "dalyShare": 1.7,
+     "dalyShare": 1.72,
      "deathsK": 1199,
      "papers": 4125,
      "paperShare": 0.39,
-     "ratio": 0.23,
+     "ratio": 0.22,
      "perM": 94,
      "_rank": 19,
      "_prev": null
@@ -4885,11 +4845,11 @@
      },
      "dalyM": 43.13,
      "dalyK": 43128,
-     "dalyShare": 1.68,
+     "dalyShare": 1.7,
      "deathsK": 1785.9,
      "papers": 31830,
      "paperShare": 2.97,
-     "ratio": 1.77,
+     "ratio": 1.75,
      "perM": 738,
      "_rank": 20,
      "_prev": null
@@ -4905,7 +4865,7 @@
      },
      "dalyM": 40.96,
      "dalyK": 40961,
-     "dalyShare": 1.59,
+     "dalyShare": 1.61,
      "deathsK": 0,
      "papers": 3973,
      "paperShare": 0.37,
@@ -4925,7 +4885,7 @@
      },
      "dalyM": 39.73,
      "dalyK": 39727,
-     "dalyShare": 1.54,
+     "dalyShare": 1.56,
      "deathsK": 25.8,
      "papers": 1735,
      "paperShare": 0.16,
@@ -4945,11 +4905,11 @@
      },
      "dalyM": 38.96,
      "dalyK": 38962,
-     "dalyShare": 1.52,
+     "dalyShare": 1.53,
      "deathsK": 637.2,
      "papers": 23690,
      "paperShare": 2.21,
-     "ratio": 1.46,
+     "ratio": 1.44,
      "perM": 608,
      "_rank": 23,
      "_prev": null
@@ -4965,11 +4925,11 @@
      },
      "dalyM": 37.43,
      "dalyK": 37428,
-     "dalyShare": 1.46,
+     "dalyShare": 1.47,
      "deathsK": 2121,
      "papers": 34896,
      "paperShare": 3.26,
-     "ratio": 2.24,
+     "ratio": 2.21,
      "perM": 932,
      "_rank": 24,
      "_prev": null
@@ -4985,11 +4945,11 @@
      },
      "dalyM": 36.69,
      "dalyK": 36686,
-     "dalyShare": 1.43,
+     "dalyShare": 1.44,
      "deathsK": 158.1,
      "papers": 18965,
      "paperShare": 1.77,
-     "ratio": 1.24,
+     "ratio": 1.23,
      "perM": 517,
      "_rank": 25,
      "_prev": null
@@ -5005,11 +4965,11 @@
      },
      "dalyM": 35.59,
      "dalyK": 35587,
-     "dalyShare": 1.38,
+     "dalyShare": 1.4,
      "deathsK": 740.9,
      "papers": 12818,
      "paperShare": 1.2,
-     "ratio": 0.87,
+     "ratio": 0.85,
      "perM": 360,
      "_rank": 26,
      "_prev": null
@@ -5025,33 +4985,13 @@
      },
      "dalyM": 34.18,
      "dalyK": 34184,
-     "dalyShare": 1.33,
+     "dalyShare": 1.35,
      "deathsK": 919.7,
      "papers": 133624,
      "paperShare": 12.48,
-     "ratio": 9.39,
+     "ratio": 9.28,
      "perM": 3909,
      "_rank": 27,
-     "_prev": null
-    },
-    {
-     "key": "1120",
-     "cause": {
-      "ja": "高血圧性心疾患",
-      "en": "Hypertensive heart disease",
-      "zh": "高血压性心脏病",
-      "ko": "고혈압성 심장병",
-      "es": "Cardiopatía hipertensiva"
-     },
-     "dalyM": 30.87,
-     "dalyK": 30866,
-     "dalyShare": 1.2,
-     "deathsK": 1592,
-     "papers": 111,
-     "paperShare": 0.01,
-     "ratio": 0.01,
-     "perM": 4,
-     "_rank": 28,
      "_prev": null
     },
     {
@@ -5065,13 +5005,13 @@
      },
      "dalyM": 29.09,
      "dalyK": 29091,
-     "dalyShare": 1.13,
+     "dalyShare": 1.14,
      "deathsK": 12.1,
      "papers": 9047,
      "paperShare": 0.84,
-     "ratio": 0.75,
+     "ratio": 0.74,
      "perM": 311,
-     "_rank": 29,
+     "_rank": 28,
      "_prev": null
     },
     {
@@ -5085,13 +5025,13 @@
      },
      "dalyM": 28.23,
      "dalyK": 28226,
-     "dalyShare": 1.1,
+     "dalyShare": 1.11,
      "deathsK": 383.2,
      "papers": 3899,
      "paperShare": 0.36,
      "ratio": 0.33,
      "perM": 138,
-     "_rank": 30,
+     "_rank": 29,
      "_prev": null
     },
     {
@@ -5105,13 +5045,13 @@
      },
      "dalyM": 26.82,
      "dalyK": 26819,
-     "dalyShare": 1.04,
+     "dalyShare": 1.06,
      "deathsK": 464.6,
      "papers": 9955,
      "paperShare": 0.93,
-     "ratio": 0.89,
+     "ratio": 0.88,
      "perM": 371,
-     "_rank": 31,
+     "_rank": 30,
      "_prev": null
     },
     {
@@ -5125,13 +5065,13 @@
      },
      "dalyM": 24.65,
      "dalyK": 24650,
-     "dalyShare": 0.96,
+     "dalyShare": 0.97,
      "deathsK": 237.7,
      "papers": 600,
      "paperShare": 0.06,
      "ratio": 0.06,
      "perM": 24,
-     "_rank": 32,
+     "_rank": 31,
      "_prev": null
     },
     {
@@ -5145,13 +5085,13 @@
      },
      "dalyM": 23.88,
      "dalyK": 23884,
-     "dalyShare": 0.93,
+     "dalyShare": 0.94,
      "deathsK": 1.8,
      "papers": 8417,
      "paperShare": 0.79,
-     "ratio": 0.85,
+     "ratio": 0.84,
      "perM": 352,
-     "_rank": 33,
+     "_rank": 32,
      "_prev": null
     },
     {
@@ -5165,13 +5105,13 @@
      },
      "dalyM": 23.14,
      "dalyK": 23139,
-     "dalyShare": 0.9,
+     "dalyShare": 0.91,
      "deathsK": 699.9,
      "papers": 47485,
      "paperShare": 4.43,
-     "ratio": 4.93,
+     "ratio": 4.87,
      "perM": 2052,
-     "_rank": 34,
+     "_rank": 33,
      "_prev": null
     },
     {
@@ -5185,13 +5125,13 @@
      },
      "dalyM": 22.5,
      "dalyK": 22498,
-     "dalyShare": 0.87,
+     "dalyShare": 0.89,
      "deathsK": 307.9,
      "papers": 2337,
      "paperShare": 0.22,
      "ratio": 0.25,
      "perM": 104,
-     "_rank": 35,
+     "_rank": 34,
      "_prev": null
     },
     {
@@ -5205,13 +5145,13 @@
      },
      "dalyM": 22.26,
      "dalyK": 22258,
-     "dalyShare": 0.87,
+     "dalyShare": 0.88,
      "deathsK": 5.1,
      "papers": 10630,
      "paperShare": 0.99,
-     "ratio": 1.15,
+     "ratio": 1.13,
      "perM": 478,
-     "_rank": 36,
+     "_rank": 35,
      "_prev": null
     },
     {
@@ -5225,13 +5165,13 @@
      },
      "dalyM": 22.14,
      "dalyK": 22139,
-     "dalyShare": 0.86,
+     "dalyShare": 0.87,
      "deathsK": 900.1,
      "papers": 27863,
      "paperShare": 2.6,
-     "ratio": 3.02,
+     "ratio": 2.99,
      "perM": 1259,
-     "_rank": 37,
+     "_rank": 36,
      "_prev": null
     },
     {
@@ -5245,13 +5185,13 @@
      },
      "dalyM": 20.24,
      "dalyK": 20241,
-     "dalyShare": 0.79,
+     "dalyShare": 0.8,
      "deathsK": 722.5,
      "papers": 18875,
      "paperShare": 1.76,
-     "ratio": 2.24,
+     "ratio": 2.21,
      "perM": 933,
-     "_rank": 38,
+     "_rank": 37,
      "_prev": null
     },
     {
@@ -5265,13 +5205,13 @@
      },
      "dalyM": 19.56,
      "dalyK": 19556,
-     "dalyShare": 0.76,
+     "dalyShare": 0.77,
      "deathsK": 323.1,
      "papers": 519,
      "paperShare": 0.05,
      "ratio": 0.06,
      "perM": 27,
-     "_rank": 39,
+     "_rank": 38,
      "_prev": null
     },
     {
@@ -5285,13 +5225,13 @@
      },
      "dalyM": 19.35,
      "dalyK": 19353,
-     "dalyShare": 0.75,
+     "dalyShare": 0.76,
      "deathsK": 197.8,
      "papers": 6595,
      "paperShare": 0.62,
-     "ratio": 0.82,
+     "ratio": 0.81,
      "perM": 341,
-     "_rank": 40,
+     "_rank": 39,
      "_prev": null
     },
     {
@@ -5311,7 +5251,7 @@
      "paperShare": 0.19,
      "ratio": 0.26,
      "perM": 109,
-     "_rank": 41,
+     "_rank": 40,
      "_prev": null
     },
     {
@@ -5325,13 +5265,13 @@
      },
      "dalyM": 17.28,
      "dalyK": 17280,
-     "dalyShare": 0.67,
+     "dalyShare": 0.68,
      "deathsK": 8.6,
      "papers": 8107,
      "paperShare": 0.76,
-     "ratio": 1.13,
+     "ratio": 1.11,
      "perM": 469,
-     "_rank": 42,
+     "_rank": 41,
      "_prev": null
     },
     {
@@ -5349,9 +5289,9 @@
      "deathsK": 287.5,
      "papers": 4679,
      "paperShare": 0.44,
-     "ratio": 0.66,
+     "ratio": 0.65,
      "perM": 273,
-     "_rank": 43,
+     "_rank": 42,
      "_prev": null
     },
     {
@@ -5369,9 +5309,9 @@
      "deathsK": 171.7,
      "papers": 11469,
      "paperShare": 1.07,
-     "ratio": 1.68,
+     "ratio": 1.66,
      "perM": 702,
-     "_rank": 44,
+     "_rank": 43,
      "_prev": null
     },
     {
@@ -5385,13 +5325,13 @@
      },
      "dalyM": 16.26,
      "dalyK": 16256,
-     "dalyShare": 0.63,
+     "dalyShare": 0.64,
      "deathsK": 411,
      "papers": 449,
      "paperShare": 0.04,
      "ratio": 0.07,
      "perM": 28,
-     "_rank": 45,
+     "_rank": 44,
      "_prev": null
     },
     {
@@ -5405,13 +5345,13 @@
      },
      "dalyM": 16.05,
      "dalyK": 16052,
-     "dalyShare": 0.62,
+     "dalyShare": 0.63,
      "deathsK": 636.7,
      "papers": 11431,
      "paperShare": 1.07,
-     "ratio": 1.71,
+     "ratio": 1.69,
      "perM": 712,
-     "_rank": 46,
+     "_rank": 45,
      "_prev": null
     },
     {
@@ -5425,13 +5365,13 @@
      },
      "dalyM": 15.21,
      "dalyK": 15207,
-     "dalyShare": 0.59,
+     "dalyShare": 0.6,
      "deathsK": 474.7,
      "papers": 13516,
      "paperShare": 1.26,
-     "ratio": 2.13,
+     "ratio": 2.11,
      "perM": 889,
-     "_rank": 47,
+     "_rank": 46,
      "_prev": null
     },
     {
@@ -5449,9 +5389,9 @@
      "deathsK": 208.7,
      "papers": 5079,
      "paperShare": 0.47,
-     "ratio": 0.87,
+     "ratio": 0.86,
      "perM": 360,
-     "_rank": 48,
+     "_rank": 47,
      "_prev": null
     },
     {
@@ -5471,7 +5411,7 @@
      "paperShare": 0.07,
      "ratio": 0.12,
      "perM": 52,
-     "_rank": 49,
+     "_rank": 48,
      "_prev": null
     },
     {
@@ -5485,13 +5425,13 @@
      },
      "dalyM": 12.2,
      "dalyK": 12199,
-     "dalyShare": 0.47,
+     "dalyShare": 0.48,
      "deathsK": 380.9,
      "papers": 8388,
      "paperShare": 0.78,
-     "ratio": 1.65,
+     "ratio": 1.63,
      "perM": 688,
-     "_rank": 50,
+     "_rank": 49,
      "_prev": null
     },
     {
@@ -5511,7 +5451,7 @@
      "paperShare": 0.17,
      "ratio": 0.37,
      "perM": 156,
-     "_rank": 51,
+     "_rank": 50,
      "_prev": null
     },
     {
@@ -5529,9 +5469,9 @@
      "deathsK": 437.6,
      "papers": 5996,
      "paperShare": 0.56,
-     "ratio": 1.23,
+     "ratio": 1.22,
      "perM": 512,
-     "_rank": 52,
+     "_rank": 51,
      "_prev": null
     },
     {
@@ -5549,9 +5489,9 @@
      "deathsK": 314.6,
      "papers": 8424,
      "paperShare": 0.79,
-     "ratio": 1.79,
+     "ratio": 1.77,
      "perM": 747,
-     "_rank": 53,
+     "_rank": 52,
      "_prev": null
     },
     {
@@ -5569,9 +5509,9 @@
      "deathsK": 387.4,
      "papers": 19665,
      "paperShare": 1.84,
-     "ratio": 4.32,
+     "ratio": 4.27,
      "perM": 1797,
-     "_rank": 54,
+     "_rank": 53,
      "_prev": null
     },
     {
@@ -5585,13 +5525,13 @@
      },
      "dalyM": 10.85,
      "dalyK": 10853,
-     "dalyShare": 0.42,
+     "dalyShare": 0.43,
      "deathsK": 468.5,
      "papers": 9803,
      "paperShare": 0.92,
-     "ratio": 2.17,
+     "ratio": 2.14,
      "perM": 903,
-     "_rank": 55,
+     "_rank": 54,
      "_prev": null
     },
     {
@@ -5609,9 +5549,9 @@
      "deathsK": 300.7,
      "papers": 15773,
      "paperShare": 1.47,
-     "ratio": 3.52,
+     "ratio": 3.48,
      "perM": 1465,
-     "_rank": 56,
+     "_rank": 55,
      "_prev": null
     },
     {
@@ -5625,13 +5565,13 @@
      },
      "dalyM": 9.89,
      "dalyK": 9893,
-     "dalyShare": 0.38,
+     "dalyShare": 0.39,
      "deathsK": 0,
      "papers": 15266,
      "paperShare": 1.43,
-     "ratio": 3.71,
+     "ratio": 3.66,
      "perM": 1543,
-     "_rank": 57,
+     "_rank": 56,
      "_prev": null
     },
     {
@@ -5649,9 +5589,9 @@
      "deathsK": 253.9,
      "papers": 18963,
      "paperShare": 1.77,
-     "ratio": 4.98,
+     "ratio": 4.93,
      "perM": 2076,
-     "_rank": 58,
+     "_rank": 57,
      "_prev": null
     },
     {
@@ -5665,13 +5605,13 @@
      },
      "dalyM": 8.54,
      "dalyK": 8538,
-     "dalyShare": 0.33,
+     "dalyShare": 0.34,
      "deathsK": 0,
      "papers": 5858,
      "paperShare": 0.55,
-     "ratio": 1.65,
+     "ratio": 1.63,
      "perM": 686,
-     "_rank": 59,
+     "_rank": 58,
      "_prev": null
     },
     {
@@ -5689,9 +5629,9 @@
      "deathsK": 412,
      "papers": 16377,
      "paperShare": 1.53,
-     "ratio": 4.8,
+     "ratio": 4.75,
      "perM": 2000,
-     "_rank": 60,
+     "_rank": 59,
      "_prev": null
     },
     {
@@ -5709,9 +5649,9 @@
      "deathsK": 140.8,
      "papers": 2388,
      "paperShare": 0.22,
-     "ratio": 0.7,
+     "ratio": 0.69,
      "perM": 293,
-     "_rank": 61,
+     "_rank": 60,
      "_prev": null
     },
     {
@@ -5731,7 +5671,7 @@
      "paperShare": 0.11,
      "ratio": 0.35,
      "perM": 146,
-     "_rank": 62,
+     "_rank": 61,
      "_prev": null
     },
     {
@@ -5748,10 +5688,10 @@
      "dalyShare": 0.3,
      "deathsK": 406.6,
      "papers": 16008,
-     "paperShare": 1.49,
-     "ratio": 4.98,
+     "paperShare": 1.5,
+     "ratio": 4.92,
      "perM": 2075,
-     "_rank": 63,
+     "_rank": 62,
      "_prev": null
     },
     {
@@ -5769,9 +5709,9 @@
      "deathsK": 1.3,
      "papers": 3147,
      "paperShare": 0.29,
-     "ratio": 0.98,
+     "ratio": 0.97,
      "perM": 408,
-     "_rank": 64,
+     "_rank": 63,
      "_prev": null
     },
     {
@@ -5791,7 +5731,7 @@
      "paperShare": 0.18,
      "ratio": 0.64,
      "perM": 268,
-     "_rank": 65,
+     "_rank": 64,
      "_prev": null
     },
     {
@@ -5805,13 +5745,13 @@
      },
      "dalyM": 7,
      "dalyK": 7002,
-     "dalyShare": 0.27,
+     "dalyShare": 0.28,
      "deathsK": 0,
      "papers": 3397,
      "paperShare": 0.32,
-     "ratio": 1.17,
+     "ratio": 1.15,
      "perM": 485,
-     "_rank": 66,
+     "_rank": 65,
      "_prev": null
     },
     {
@@ -5831,7 +5771,7 @@
      "paperShare": 0.07,
      "ratio": 0.25,
      "perM": 104,
-     "_rank": 67,
+     "_rank": 66,
      "_prev": null
     },
     {
@@ -5849,9 +5789,9 @@
      "deathsK": 50.4,
      "papers": 3597,
      "paperShare": 0.34,
-     "ratio": 1.31,
+     "ratio": 1.29,
      "perM": 544,
-     "_rank": 68,
+     "_rank": 67,
      "_prev": null
     },
     {
@@ -5865,13 +5805,13 @@
      },
      "dalyM": 6.55,
      "dalyK": 6552,
-     "dalyShare": 0.25,
+     "dalyShare": 0.26,
      "deathsK": 231.7,
      "papers": 1070,
      "paperShare": 0.1,
      "ratio": 0.39,
      "perM": 163,
-     "_rank": 69,
+     "_rank": 68,
      "_prev": null
     },
     {
@@ -5889,9 +5829,9 @@
      "deathsK": 70.2,
      "papers": 1508,
      "paperShare": 0.14,
-     "ratio": 0.57,
+     "ratio": 0.56,
      "perM": 236,
-     "_rank": 70,
+     "_rank": 69,
      "_prev": null
     },
     {
@@ -5909,9 +5849,9 @@
      "deathsK": 199.4,
      "papers": 8732,
      "paperShare": 0.82,
-     "ratio": 3.37,
+     "ratio": 3.33,
      "perM": 1404,
-     "_rank": 71,
+     "_rank": 70,
      "_prev": null
     },
     {
@@ -5929,9 +5869,9 @@
      "deathsK": 0,
      "papers": 3507,
      "paperShare": 0.33,
-     "ratio": 1.64,
+     "ratio": 1.62,
      "perM": 683,
-     "_rank": 72,
+     "_rank": 71,
      "_prev": null
     },
     {
@@ -5945,13 +5885,13 @@
      },
      "dalyM": 4.74,
      "dalyK": 4739,
-     "dalyShare": 0.18,
+     "dalyShare": 0.19,
      "deathsK": 77.7,
      "papers": 3488,
      "paperShare": 0.33,
-     "ratio": 1.77,
+     "ratio": 1.75,
      "perM": 736,
-     "_rank": 73,
+     "_rank": 72,
      "_prev": null
     },
     {
@@ -5969,9 +5909,9 @@
      "deathsK": 126.3,
      "papers": 5039,
      "paperShare": 0.47,
-     "ratio": 2.59,
+     "ratio": 2.56,
      "perM": 1080,
-     "_rank": 74,
+     "_rank": 73,
      "_prev": null
     },
     {
@@ -5991,7 +5931,7 @@
      "paperShare": 0.04,
      "ratio": 0.22,
      "perM": 93,
-     "_rank": 75,
+     "_rank": 74,
      "_prev": null
     },
     {
@@ -6009,9 +5949,9 @@
      "deathsK": 215.8,
      "papers": 7401,
      "paperShare": 0.69,
-     "ratio": 3.91,
+     "ratio": 3.86,
      "perM": 1627,
-     "_rank": 76,
+     "_rank": 75,
      "_prev": null
     },
     {
@@ -6025,13 +5965,13 @@
      },
      "dalyM": 4.23,
      "dalyK": 4227,
-     "dalyShare": 0.16,
+     "dalyShare": 0.17,
      "deathsK": 79,
      "papers": 4168,
      "paperShare": 0.39,
-     "ratio": 2.37,
+     "ratio": 2.34,
      "perM": 986,
-     "_rank": 77,
+     "_rank": 76,
      "_prev": null
     },
     {
@@ -6049,9 +5989,9 @@
      "deathsK": 157,
      "papers": 5758,
      "paperShare": 0.54,
-     "ratio": 3.4,
+     "ratio": 3.36,
      "perM": 1417,
-     "_rank": 78,
+     "_rank": 77,
      "_prev": null
     },
     {
@@ -6069,9 +6009,9 @@
      "deathsK": 0.1,
      "papers": 4318,
      "paperShare": 0.4,
-     "ratio": 2.72,
+     "ratio": 2.68,
      "perM": 1131,
-     "_rank": 79,
+     "_rank": 78,
      "_prev": null
     },
     {
@@ -6089,9 +6029,9 @@
      "deathsK": 2.2,
      "papers": 3104,
      "paperShare": 0.29,
-     "ratio": 2,
+     "ratio": 1.98,
      "perM": 832,
-     "_rank": 80,
+     "_rank": 79,
      "_prev": null
     },
     {
@@ -6109,9 +6049,9 @@
      "deathsK": 48.2,
      "papers": 8398,
      "paperShare": 0.78,
-     "ratio": 5.95,
+     "ratio": 5.88,
      "perM": 2479,
-     "_rank": 81,
+     "_rank": 80,
      "_prev": null
     },
     {
@@ -6129,9 +6069,9 @@
      "deathsK": 59.4,
      "papers": 4400,
      "paperShare": 0.41,
-     "ratio": 3.12,
+     "ratio": 3.09,
      "perM": 1301,
-     "_rank": 82,
+     "_rank": 81,
      "_prev": null
     },
     {
@@ -6149,9 +6089,9 @@
      "deathsK": 49,
      "papers": 631,
      "paperShare": 0.06,
-     "ratio": 0.46,
+     "ratio": 0.45,
      "perM": 190,
-     "_rank": 83,
+     "_rank": 82,
      "_prev": null
     },
     {
@@ -6169,9 +6109,9 @@
      "deathsK": 13.5,
      "papers": 1901,
      "paperShare": 0.18,
-     "ratio": 1.45,
+     "ratio": 1.43,
      "perM": 602,
-     "_rank": 84,
+     "_rank": 83,
      "_prev": null
     },
     {
@@ -6189,9 +6129,9 @@
      "deathsK": 129.3,
      "papers": 15426,
      "paperShare": 1.44,
-     "ratio": 11.91,
+     "ratio": 11.77,
      "perM": 4958,
-     "_rank": 85,
+     "_rank": 84,
      "_prev": null
     },
     {
@@ -6209,9 +6149,9 @@
      "deathsK": 132.4,
      "papers": 4161,
      "paperShare": 0.39,
-     "ratio": 3.22,
+     "ratio": 3.18,
      "perM": 1342,
-     "_rank": 86,
+     "_rank": 85,
      "_prev": null
     },
     {
@@ -6229,9 +6169,9 @@
      "deathsK": 45.4,
      "papers": 1014,
      "paperShare": 0.09,
-     "ratio": 0.81,
+     "ratio": 0.8,
      "perM": 336,
-     "_rank": 87,
+     "_rank": 86,
      "_prev": null
     },
     {
@@ -6249,9 +6189,9 @@
      "deathsK": 101.8,
      "papers": 4613,
      "paperShare": 0.43,
-     "ratio": 3.94,
+     "ratio": 3.89,
      "perM": 1639,
-     "_rank": 88,
+     "_rank": 87,
      "_prev": null
     },
     {
@@ -6269,9 +6209,9 @@
      "deathsK": 98.6,
      "papers": 855,
      "paperShare": 0.08,
-     "ratio": 0.74,
+     "ratio": 0.73,
      "perM": 307,
-     "_rank": 89,
+     "_rank": 88,
      "_prev": null
     },
     {
@@ -6289,9 +6229,9 @@
      "deathsK": 1,
      "papers": 989,
      "paperShare": 0.09,
-     "ratio": 0.94,
+     "ratio": 0.93,
      "perM": 392,
-     "_rank": 90,
+     "_rank": 89,
      "_prev": null
     },
     {
@@ -6309,9 +6249,9 @@
      "deathsK": 9.2,
      "papers": 1239,
      "paperShare": 0.12,
-     "ratio": 1.24,
+     "ratio": 1.22,
      "perM": 515,
-     "_rank": 91,
+     "_rank": 90,
      "_prev": null
     },
     {
@@ -6329,9 +6269,9 @@
      "deathsK": 32.3,
      "papers": 376,
      "paperShare": 0.04,
-     "ratio": 0.38,
+     "ratio": 0.37,
      "perM": 156,
-     "_rank": 92,
+     "_rank": 91,
      "_prev": null
     },
     {
@@ -6351,7 +6291,7 @@
      "paperShare": 0.05,
      "ratio": 0.54,
      "perM": 226,
-     "_rank": 93,
+     "_rank": 92,
      "_prev": null
     },
     {
@@ -6371,7 +6311,7 @@
      "paperShare": 0.01,
      "ratio": 0.08,
      "perM": 35,
-     "_rank": 94,
+     "_rank": 93,
      "_prev": null
     },
     {
@@ -6389,9 +6329,9 @@
      "deathsK": 13.8,
      "papers": 1469,
      "paperShare": 0.14,
-     "ratio": 1.68,
+     "ratio": 1.66,
      "perM": 700,
-     "_rank": 95,
+     "_rank": 94,
      "_prev": null
     },
     {
@@ -6409,9 +6349,9 @@
      "deathsK": 0.8,
      "papers": 1351,
      "paperShare": 0.13,
-     "ratio": 1.81,
+     "ratio": 1.79,
      "perM": 755,
-     "_rank": 96,
+     "_rank": 95,
      "_prev": null
     },
     {
@@ -6429,9 +6369,9 @@
      "deathsK": 31.7,
      "papers": 2008,
      "paperShare": 0.19,
-     "ratio": 3.04,
+     "ratio": 3.01,
      "perM": 1268,
-     "_rank": 97,
+     "_rank": 96,
      "_prev": null
     },
     {
@@ -6451,7 +6391,7 @@
      "paperShare": 0.03,
      "ratio": 0.46,
      "perM": 193,
-     "_rank": 98,
+     "_rank": 97,
      "_prev": null
     },
     {
@@ -6469,9 +6409,9 @@
      "deathsK": 48.2,
      "papers": 6382,
      "paperShare": 0.6,
-     "ratio": 10.68,
+     "ratio": 10.55,
      "perM": 4448,
-     "_rank": 99,
+     "_rank": 98,
      "_prev": null
     },
     {
@@ -6485,13 +6425,13 @@
      },
      "dalyM": 1.4,
      "dalyK": 1399,
-     "dalyShare": 0.05,
+     "dalyShare": 0.06,
      "deathsK": 29.5,
      "papers": 14315,
      "paperShare": 1.34,
-     "ratio": 24.58,
+     "ratio": 24.29,
      "perM": 10235,
-     "_rank": 100,
+     "_rank": 99,
      "_prev": null
     },
     {
@@ -6509,9 +6449,9 @@
      "deathsK": 5,
      "papers": 3007,
      "paperShare": 0.28,
-     "ratio": 5.94,
+     "ratio": 5.87,
      "perM": 2475,
-     "_rank": 101,
+     "_rank": 100,
      "_prev": null
     },
     {
@@ -6529,9 +6469,9 @@
      "deathsK": 19.8,
      "papers": 8831,
      "paperShare": 0.82,
-     "ratio": 19.35,
+     "ratio": 19.12,
      "perM": 8055,
-     "_rank": 102,
+     "_rank": 101,
      "_prev": null
     },
     {
@@ -6549,9 +6489,9 @@
      "deathsK": 18.1,
      "papers": 1177,
      "paperShare": 0.11,
-     "ratio": 2.59,
+     "ratio": 2.56,
      "perM": 1080,
-     "_rank": 103,
+     "_rank": 102,
      "_prev": null
     },
     {
@@ -6571,7 +6511,7 @@
      "paperShare": 0.01,
      "ratio": 0.25,
      "perM": 106,
-     "_rank": 104,
+     "_rank": 103,
      "_prev": null
     },
     {
@@ -6591,7 +6531,7 @@
      "paperShare": 0.23,
      "ratio": null,
      "perM": 2548,
-     "_rank": 105,
+     "_rank": 104,
      "_prev": null
     },
     {
@@ -6611,7 +6551,7 @@
      "paperShare": 0.36,
      "ratio": null,
      "perM": 4097,
-     "_rank": 106,
+     "_rank": 105,
      "_prev": null
     },
     {
@@ -6631,7 +6571,7 @@
      "paperShare": 0.02,
      "ratio": null,
      "perM": 238,
-     "_rank": 107,
+     "_rank": 106,
      "_prev": null
     },
     {
@@ -6651,7 +6591,7 @@
      "paperShare": 0.02,
      "ratio": null,
      "perM": 213,
-     "_rank": 108,
+     "_rank": 107,
      "_prev": null
     },
     {
@@ -6671,7 +6611,7 @@
      "paperShare": 0.5,
      "ratio": null,
      "perM": 7937,
-     "_rank": 109,
+     "_rank": 108,
      "_prev": null
     },
     {
@@ -6691,7 +6631,7 @@
      "paperShare": 0.05,
      "ratio": null,
      "perM": 868,
-     "_rank": 110,
+     "_rank": 109,
      "_prev": null
     },
     {
@@ -6711,7 +6651,7 @@
      "paperShare": 0.05,
      "ratio": null,
      "perM": 972,
-     "_rank": 111,
+     "_rank": 110,
      "_prev": null
     },
     {
@@ -6731,7 +6671,7 @@
      "paperShare": 0.12,
      "ratio": null,
      "perM": 2426,
-     "_rank": 112,
+     "_rank": 111,
      "_prev": null
     },
     {
@@ -6751,7 +6691,7 @@
      "paperShare": 0.21,
      "ratio": null,
      "perM": 4369,
-     "_rank": 113,
+     "_rank": 112,
      "_prev": null
     },
     {
@@ -6771,7 +6711,7 @@
      "paperShare": 0.03,
      "ratio": null,
      "perM": 685,
-     "_rank": 114,
+     "_rank": 113,
      "_prev": null
     },
     {
@@ -6791,7 +6731,7 @@
      "paperShare": 0.03,
      "ratio": null,
      "perM": 766,
-     "_rank": 115,
+     "_rank": 114,
      "_prev": null
     },
     {
@@ -6811,7 +6751,7 @@
      "paperShare": 0.06,
      "ratio": null,
      "perM": 1611,
-     "_rank": 116,
+     "_rank": 115,
      "_prev": null
     },
     {
@@ -6831,7 +6771,7 @@
      "paperShare": 0.03,
      "ratio": null,
      "perM": 871,
-     "_rank": 117,
+     "_rank": 116,
      "_prev": null
     },
     {
@@ -6851,7 +6791,7 @@
      "paperShare": 0.06,
      "ratio": null,
      "perM": 1671,
-     "_rank": 118,
+     "_rank": 117,
      "_prev": null
     },
     {
@@ -6871,7 +6811,7 @@
      "paperShare": 0.01,
      "ratio": null,
      "perM": 272,
-     "_rank": 119,
+     "_rank": 118,
      "_prev": null
     },
     {
@@ -6891,7 +6831,7 @@
      "paperShare": 0.13,
      "ratio": null,
      "perM": 5603,
-     "_rank": 120,
+     "_rank": 119,
      "_prev": null
     },
     {
@@ -6911,7 +6851,7 @@
      "paperShare": 0.03,
      "ratio": null,
      "perM": 1139,
-     "_rank": 121,
+     "_rank": 120,
      "_prev": null
     },
     {
@@ -6931,7 +6871,7 @@
      "paperShare": 0.02,
      "ratio": null,
      "perM": 1019,
-     "_rank": 122,
+     "_rank": 121,
      "_prev": null
     },
     {
@@ -6951,7 +6891,7 @@
      "paperShare": 0.11,
      "ratio": null,
      "perM": 6622,
-     "_rank": 123,
+     "_rank": 122,
      "_prev": null
     },
     {
@@ -6971,7 +6911,7 @@
      "paperShare": 0.01,
      "ratio": null,
      "perM": 953,
-     "_rank": 124,
+     "_rank": 123,
      "_prev": null
     },
     {
@@ -6991,7 +6931,7 @@
      "paperShare": 0.03,
      "ratio": null,
      "perM": 3395,
-     "_rank": 125,
+     "_rank": 124,
      "_prev": null
     },
     {
@@ -7011,7 +6951,7 @@
      "paperShare": 0.04,
      "ratio": null,
      "perM": 5994,
-     "_rank": 126,
+     "_rank": 125,
      "_prev": null
     },
     {
@@ -7031,7 +6971,7 @@
      "paperShare": 0.18,
      "ratio": null,
      "perM": 30460,
-     "_rank": 127,
+     "_rank": 126,
      "_prev": null
     },
     {
@@ -7051,7 +6991,7 @@
      "paperShare": 0.1,
      "ratio": null,
      "perM": 43408,
-     "_rank": 128,
+     "_rank": 127,
      "_prev": null
     }
    ],
@@ -7162,7 +7102,7 @@
      },
      "dalyM": 2.61,
      "dalyK": 2607,
-     "dalyShare": 7.6,
+     "dalyShare": 7.62,
      "deathsK": 1.2,
      "papers": 200,
      "paperShare": 0.42,
@@ -7182,33 +7122,13 @@
      },
      "dalyM": 1.4,
      "dalyK": 1396,
-     "dalyShare": 4.07,
+     "dalyShare": 4.08,
      "deathsK": 0,
      "papers": 194,
      "paperShare": 0.41,
      "ratio": 0.1,
      "perM": 139,
      "_rank": 2,
-     "_prev": null
-    },
-    {
-     "key": "1550",
-     "cause": {
-      "ja": "転倒・転落",
-      "en": "Falls",
-      "zh": "跌倒",
-      "ko": "낙상",
-      "es": "Caídas"
-     },
-     "dalyM": 1.1,
-     "dalyK": 1101,
-     "dalyShare": 3.21,
-     "deathsK": 12.4,
-     "papers": 200,
-     "paperShare": 0.42,
-     "ratio": 0.13,
-     "perM": 182,
-     "_rank": 3,
      "_prev": null
     },
     {
@@ -7226,8 +7146,28 @@
      "deathsK": 1.5,
      "papers": 50,
      "paperShare": 0.11,
-     "ratio": 0.13,
+     "ratio": 0.12,
      "perM": 173,
+     "_rank": 3,
+     "_prev": null
+    },
+    {
+     "key": "1550",
+     "cause": {
+      "ja": "転倒・転落",
+      "en": "Falls",
+      "zh": "跌倒",
+      "ko": "낙상",
+      "es": "Caídas"
+     },
+     "dalyM": 1.1,
+     "dalyK": 1101,
+     "dalyShare": 3.22,
+     "deathsK": 12.4,
+     "papers": 200,
+     "paperShare": 0.42,
+     "ratio": 0.13,
+     "perM": 182,
      "_rank": 4,
      "_prev": null
     },
@@ -7242,7 +7182,7 @@
      },
      "dalyM": 0.48,
      "dalyK": 475,
-     "dalyShare": 1.38,
+     "dalyShare": 1.39,
      "deathsK": 0,
      "papers": 87,
      "paperShare": 0.18,
@@ -7302,7 +7242,7 @@
      },
      "dalyM": 0.96,
      "dalyK": 958,
-     "dalyShare": 2.79,
+     "dalyShare": 2.8,
      "deathsK": 53.9,
      "papers": 269,
      "paperShare": 0.57,
@@ -7322,7 +7262,7 @@
      },
      "dalyM": 3.01,
      "dalyK": 3014,
-     "dalyShare": 8.78,
+     "dalyShare": 8.81,
      "deathsK": 214.9,
      "papers": 1015,
      "paperShare": 2.14,
@@ -7342,7 +7282,7 @@
      },
      "dalyM": 0.83,
      "dalyK": 829,
-     "dalyShare": 2.41,
+     "dalyShare": 2.42,
      "deathsK": 20.5,
      "papers": 276,
      "paperShare": 0.58,
@@ -7402,7 +7342,7 @@
      },
      "dalyM": 0.43,
      "dalyK": 434,
-     "dalyShare": 1.26,
+     "dalyShare": 1.27,
      "deathsK": 17.7,
      "papers": 198,
      "paperShare": 0.42,
@@ -7462,7 +7402,7 @@
      },
      "dalyM": 0.95,
      "dalyK": 946,
-     "dalyShare": 2.76,
+     "dalyShare": 2.77,
      "deathsK": 0.1,
      "papers": 556,
      "paperShare": 1.17,
@@ -7502,11 +7442,11 @@
      },
      "dalyM": 2.42,
      "dalyK": 2424,
-     "dalyShare": 7.06,
+     "dalyShare": 7.09,
      "deathsK": 137.6,
      "papers": 1497,
      "paperShare": 3.15,
-     "ratio": 0.45,
+     "ratio": 0.44,
      "perM": 618,
      "_rank": 18,
      "_prev": null
@@ -7522,7 +7462,7 @@
      },
      "dalyM": 0.11,
      "dalyK": 108,
-     "dalyShare": 0.31,
+     "dalyShare": 0.32,
      "deathsK": 0.5,
      "papers": 67,
      "paperShare": 0.14,
@@ -7542,7 +7482,7 @@
      },
      "dalyM": 0.31,
      "dalyK": 310,
-     "dalyShare": 0.9,
+     "dalyShare": 0.91,
      "deathsK": 0,
      "papers": 252,
      "paperShare": 0.53,
@@ -7602,7 +7542,7 @@
      },
      "dalyM": 1.43,
      "dalyK": 1434,
-     "dalyShare": 4.18,
+     "dalyShare": 4.19,
      "deathsK": 74.5,
      "papers": 1337,
      "paperShare": 2.82,
@@ -7626,7 +7566,7 @@
      "deathsK": 3.2,
      "papers": 55,
      "paperShare": 0.12,
-     "ratio": 0.71,
+     "ratio": 0.7,
      "perM": 976,
      "_rank": 24,
      "_prev": null
@@ -7662,7 +7602,7 @@
      },
      "dalyM": 1.06,
      "dalyK": 1057,
-     "dalyShare": 3.08,
+     "dalyShare": 3.09,
      "deathsK": 58.3,
      "papers": 1059,
      "paperShare": 2.23,
@@ -7702,7 +7642,7 @@
      },
      "dalyM": 0.23,
      "dalyK": 231,
-     "dalyShare": 0.67,
+     "dalyShare": 0.68,
      "deathsK": 2.7,
      "papers": 273,
      "paperShare": 0.57,
@@ -7722,11 +7662,11 @@
      },
      "dalyM": 1.09,
      "dalyK": 1089,
-     "dalyShare": 3.17,
+     "dalyShare": 3.19,
      "deathsK": 101.2,
      "papers": 1307,
      "paperShare": 2.75,
-     "ratio": 0.87,
+     "ratio": 0.86,
      "perM": 1200,
      "_rank": 29,
      "_prev": null
@@ -7742,7 +7682,7 @@
      },
      "dalyM": 0.31,
      "dalyK": 313,
-     "dalyShare": 0.91,
+     "dalyShare": 0.92,
      "deathsK": 0,
      "papers": 407,
      "paperShare": 0.86,
@@ -7762,7 +7702,7 @@
      },
      "dalyM": 0.08,
      "dalyK": 77,
-     "dalyShare": 0.22,
+     "dalyShare": 0.23,
      "deathsK": 0,
      "papers": 106,
      "paperShare": 0.22,
@@ -7782,33 +7722,13 @@
      },
      "dalyM": 0.74,
      "dalyK": 737,
-     "dalyShare": 2.15,
+     "dalyShare": 2.16,
      "deathsK": 44.6,
      "papers": 1083,
      "paperShare": 2.28,
      "ratio": 1.06,
      "perM": 1469,
      "_rank": 32,
-     "_prev": null
-    },
-    {
-     "key": "830",
-     "cause": {
-      "ja": "うつ病",
-      "en": "Depressive disorders",
-      "zh": "抑郁障碍",
-      "ko": "우울장애",
-      "es": "Trastornos depresivos"
-     },
-     "dalyM": 0.74,
-     "dalyK": 743,
-     "dalyShare": 2.16,
-     "deathsK": 0,
-     "papers": 1161,
-     "paperShare": 2.44,
-     "ratio": 1.13,
-     "perM": 1563,
-     "_rank": 33,
      "_prev": null
     },
     {
@@ -7826,8 +7746,28 @@
      "deathsK": 1.4,
      "papers": 433,
      "paperShare": 0.91,
-     "ratio": 1.14,
+     "ratio": 1.13,
      "perM": 1575,
+     "_rank": 33,
+     "_prev": null
+    },
+    {
+     "key": "830",
+     "cause": {
+      "ja": "うつ病",
+      "en": "Depressive disorders",
+      "zh": "抑郁障碍",
+      "ko": "우울장애",
+      "es": "Trastornos depresivos"
+     },
+     "dalyM": 0.74,
+     "dalyK": 743,
+     "dalyShare": 2.17,
+     "deathsK": 0,
+     "papers": 1161,
+     "paperShare": 2.44,
+     "ratio": 1.13,
+     "perM": 1563,
      "_rank": 34,
      "_prev": null
     },
@@ -7862,7 +7802,7 @@
      },
      "dalyM": 1.11,
      "dalyK": 1106,
-     "dalyShare": 3.22,
+     "dalyShare": 3.23,
      "deathsK": 62.7,
      "papers": 1885,
      "paperShare": 3.97,
@@ -7882,7 +7822,7 @@
      },
      "dalyM": 0.71,
      "dalyK": 714,
-     "dalyShare": 2.08,
+     "dalyShare": 2.09,
      "deathsK": 45.4,
      "papers": 1308,
      "paperShare": 2.75,
@@ -7902,7 +7842,7 @@
      },
      "dalyM": 1.35,
      "dalyK": 1349,
-     "dalyShare": 3.93,
+     "dalyShare": 3.94,
      "deathsK": 84.3,
      "papers": 2545,
      "paperShare": 5.36,
@@ -7922,11 +7862,11 @@
      },
      "dalyM": 1.33,
      "dalyK": 1326,
-     "dalyShare": 3.86,
+     "dalyShare": 3.88,
      "deathsK": 9.1,
      "papers": 2549,
      "paperShare": 5.37,
-     "ratio": 1.39,
+     "ratio": 1.38,
      "perM": 1922,
      "_rank": 39,
      "_prev": null
@@ -7946,7 +7886,7 @@
      "deathsK": 9.9,
      "papers": 376,
      "paperShare": 0.79,
-     "ratio": 1.53,
+     "ratio": 1.52,
      "perM": 2113,
      "_rank": 40,
      "_prev": null
@@ -7962,11 +7902,11 @@
      },
      "dalyM": 0.28,
      "dalyK": 283,
-     "dalyShare": 0.82,
+     "dalyShare": 0.83,
      "deathsK": 20.7,
      "papers": 605,
      "paperShare": 1.27,
-     "ratio": 1.55,
+     "ratio": 1.54,
      "perM": 2139,
      "_rank": 41,
      "_prev": null
@@ -8026,7 +7966,7 @@
      "deathsK": 5.1,
      "papers": 1144,
      "paperShare": 2.41,
-     "ratio": 1.78,
+     "ratio": 1.77,
      "perM": 2458,
      "_rank": 44,
      "_prev": null
@@ -8046,7 +7986,7 @@
      "deathsK": 5.4,
      "papers": 337,
      "paperShare": 0.71,
-     "ratio": 1.89,
+     "ratio": 1.88,
      "perM": 2613,
      "_rank": 45,
      "_prev": null
@@ -8066,7 +8006,7 @@
      "deathsK": 3.9,
      "papers": 290,
      "paperShare": 0.61,
-     "ratio": 2.05,
+     "ratio": 2.04,
      "perM": 2837,
      "_rank": 46,
      "_prev": null
@@ -8086,7 +8026,7 @@
      "deathsK": 0,
      "papers": 127,
      "paperShare": 0.27,
-     "ratio": 2.14,
+     "ratio": 2.13,
      "perM": 2956,
      "_rank": 47,
      "_prev": null
@@ -8102,11 +8042,11 @@
      },
      "dalyM": 0.17,
      "dalyK": 170,
-     "dalyShare": 0.49,
+     "dalyShare": 0.5,
      "deathsK": 11.2,
      "papers": 526,
      "paperShare": 1.11,
-     "ratio": 2.24,
+     "ratio": 2.23,
      "perM": 3103,
      "_rank": 48,
      "_prev": null
@@ -8126,7 +8066,7 @@
      "deathsK": 0,
      "papers": 118,
      "paperShare": 0.25,
-     "ratio": 2.34,
+     "ratio": 2.33,
      "perM": 3241,
      "_rank": 49,
      "_prev": null
@@ -8146,7 +8086,7 @@
      "deathsK": 3.9,
      "papers": 282,
      "paperShare": 0.59,
-     "ratio": 2.36,
+     "ratio": 2.35,
      "perM": 3266,
      "_rank": 50,
      "_prev": null
@@ -8166,7 +8106,7 @@
      "deathsK": 25.9,
      "papers": 1304,
      "paperShare": 2.75,
-     "ratio": 2.37,
+     "ratio": 2.36,
      "perM": 3275,
      "_rank": 51,
      "_prev": null
@@ -8186,7 +8126,7 @@
      "deathsK": 2.4,
      "papers": 461,
      "paperShare": 0.97,
-     "ratio": 2.5,
+     "ratio": 2.49,
      "perM": 3461,
      "_rank": 52,
      "_prev": null
@@ -8202,11 +8142,11 @@
      },
      "dalyM": 0.43,
      "dalyK": 434,
-     "dalyShare": 1.26,
+     "dalyShare": 1.27,
      "deathsK": 17.5,
      "papers": 1548,
      "paperShare": 3.26,
-     "ratio": 2.58,
+     "ratio": 2.57,
      "perM": 3566,
      "_rank": 53,
      "_prev": null
@@ -8246,7 +8186,7 @@
      "deathsK": 0.2,
      "papers": 113,
      "paperShare": 0.24,
-     "ratio": 2.9,
+     "ratio": 2.89,
      "perM": 4012,
      "_rank": 55,
      "_prev": null
@@ -8262,11 +8202,11 @@
      },
      "dalyM": 0.16,
      "dalyK": 163,
-     "dalyShare": 0.47,
+     "dalyShare": 0.48,
      "deathsK": 11.7,
      "papers": 670,
      "paperShare": 1.41,
-     "ratio": 2.97,
+     "ratio": 2.96,
      "perM": 4113,
      "_rank": 56,
      "_prev": null
@@ -8282,11 +8222,11 @@
      },
      "dalyM": 0.22,
      "dalyK": 221,
-     "dalyShare": 0.64,
+     "dalyShare": 0.65,
      "deathsK": 12,
      "papers": 918,
      "paperShare": 1.93,
-     "ratio": 3,
+     "ratio": 2.99,
      "perM": 4151,
      "_rank": 57,
      "_prev": null
@@ -8306,7 +8246,7 @@
      "deathsK": 3,
      "papers": 199,
      "paperShare": 0.42,
-     "ratio": 3.13,
+     "ratio": 3.12,
      "perM": 4338,
      "_rank": 58,
      "_prev": null
@@ -8326,7 +8266,7 @@
      "deathsK": 0.2,
      "papers": 453,
      "paperShare": 0.95,
-     "ratio": 3.19,
+     "ratio": 3.18,
      "perM": 4420,
      "_rank": 59,
      "_prev": null
@@ -8342,11 +8282,11 @@
      },
      "dalyM": 0.21,
      "dalyK": 211,
-     "dalyShare": 0.61,
+     "dalyShare": 0.62,
      "deathsK": 11.2,
      "papers": 931,
      "paperShare": 1.96,
-     "ratio": 3.19,
+     "ratio": 3.18,
      "perM": 4413,
      "_rank": 60,
      "_prev": null
@@ -8366,7 +8306,7 @@
      "deathsK": 22.3,
      "papers": 1524,
      "paperShare": 3.21,
-     "ratio": 3.24,
+     "ratio": 3.23,
      "perM": 4484,
      "_rank": 61,
      "_prev": null
@@ -8386,7 +8326,7 @@
      "deathsK": 1.8,
      "papers": 141,
      "paperShare": 0.3,
-     "ratio": 3.4,
+     "ratio": 3.39,
      "perM": 4706,
      "_rank": 62,
      "_prev": null
@@ -8406,7 +8346,7 @@
      "deathsK": 9.4,
      "papers": 821,
      "paperShare": 1.73,
-     "ratio": 3.51,
+     "ratio": 3.5,
      "perM": 4858,
      "_rank": 63,
      "_prev": null
@@ -8426,7 +8366,7 @@
      "deathsK": 3.2,
      "papers": 651,
      "paperShare": 1.37,
-     "ratio": 3.72,
+     "ratio": 3.71,
      "perM": 5154,
      "_rank": 64,
      "_prev": null
@@ -8442,11 +8382,11 @@
      },
      "dalyM": 0.75,
      "dalyK": 754,
-     "dalyShare": 2.2,
+     "dalyShare": 2.21,
      "deathsK": 52.3,
      "papers": 4614,
      "paperShare": 9.72,
-     "ratio": 4.42,
+     "ratio": 4.4,
      "perM": 6116,
      "_rank": 65,
      "_prev": null
@@ -8462,33 +8402,13 @@
      },
      "dalyM": 0.04,
      "dalyK": 36,
-     "dalyShare": 0.1,
+     "dalyShare": 0.11,
      "deathsK": 2.3,
      "papers": 237,
      "paperShare": 0.5,
-     "ratio": 4.76,
+     "ratio": 4.74,
      "perM": 6582,
      "_rank": 66,
-     "_prev": null
-    },
-    {
-     "key": "1248",
-     "cause": {
-      "ja": "すい炎",
-      "en": "Pancreatitis",
-      "zh": "胰腺炎",
-      "ko": "췌장염",
-      "es": "Pancreatitis"
-     },
-     "dalyM": 0.04,
-     "dalyK": 41,
-     "dalyShare": 0.12,
-     "deathsK": 1.9,
-     "papers": 273,
-     "paperShare": 0.57,
-     "ratio": 4.77,
-     "perM": 6607,
-     "_rank": 67,
      "_prev": null
     },
     {
@@ -8506,8 +8426,28 @@
      "deathsK": 0.2,
      "papers": 161,
      "paperShare": 0.34,
-     "ratio": 4.77,
+     "ratio": 4.75,
      "perM": 6600,
+     "_rank": 67,
+     "_prev": null
+    },
+    {
+     "key": "1248",
+     "cause": {
+      "ja": "すい炎",
+      "en": "Pancreatitis",
+      "zh": "胰腺炎",
+      "ko": "췌장염",
+      "es": "Pancreatitis"
+     },
+     "dalyM": 0.04,
+     "dalyK": 41,
+     "dalyShare": 0.12,
+     "deathsK": 1.9,
+     "papers": 273,
+     "paperShare": 0.57,
+     "ratio": 4.76,
+     "perM": 6607,
      "_rank": 68,
      "_prev": null
     },
@@ -8526,7 +8466,7 @@
      "deathsK": 2.5,
      "papers": 224,
      "paperShare": 0.47,
-     "ratio": 5.02,
+     "ratio": 5.01,
      "perM": 6950,
      "_rank": 69,
      "_prev": null
@@ -8546,7 +8486,7 @@
      "deathsK": 3.4,
      "papers": 665,
      "paperShare": 1.4,
-     "ratio": 5.05,
+     "ratio": 5.04,
      "perM": 6993,
      "_rank": 70,
      "_prev": null
@@ -8566,7 +8506,7 @@
      "deathsK": 2.3,
      "papers": 528,
      "paperShare": 1.11,
-     "ratio": 10.78,
+     "ratio": 10.75,
      "perM": 14919,
      "_rank": 71,
      "_prev": null
