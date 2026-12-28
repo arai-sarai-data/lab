@@ -1,0 +1,8582 @@
+{
+ "collectedAt": "2026-12-28T05:34:54.559Z",
+ "builtAt": "2026-12-28T05:37:03.467Z",
+ "period": {
+  "ja": "病気の重さ 2023年 / 論文 2023〜2025年",
+  "en": "Burden 2023 / papers 2023–2025",
+  "zh": "疾病负担 2023年 / 论文 2023–2025年",
+  "ko": "질병 부담 2023년 / 논문 2023~2025년",
+  "es": "Carga 2023 / artículos 2023–2025"
+ },
+ "stats": {
+  "year": 2023,
+  "Y1": 2023,
+  "Y2": 2025,
+  "countries": 183,
+  "causes": 128,
+  "ranked": 104,
+  "totalDalyM": 2880,
+  "coverage": 89.3,
+  "totalPapers": 1070809
+ },
+ "headlines": {
+  "ja": [
+   "重さに比べて最も研究が少ないのは「高血圧性心疾患」。世界の DALY の 1.2% を占めるのに、論文は 0.01%。",
+   "逆に「炎症性腸疾患」は重さの 24.58 倍の割合で論文が出ている。",
+   "日本で重さに比べて研究が少ないのは「腰痛・首の痛み」（日本の DALY の 7.6%、日本の論文の 0.42%）。"
+  ],
+  "en": [
+   "Most under-researched for its burden: Hypertensive heart disease — 1.2% of world DALYs but 0.01% of papers.",
+   "At the other end, Inflammatory bowel disease gets 24.58× the paper share its burden would suggest.",
+   "In Japan, the most under-researched for its burden is Back and neck pain (7.6% of Japan's DALYs, 0.42% of Japanese papers)."
+  ],
+  "zh": [
+   "相对负担研究最少的是“高血压性心脏病”：占全球 DALY 的 1.2%，论文仅占 0.01%。",
+   "相反，“炎症性肠病”的论文占比是其负担占比的 24.58 倍。",
+   "在日本，相对负担研究最少的是“腰背和颈部疼痛”（占日本 DALY 的 7.6%，日本论文的 0.42%）。"
+  ],
+  "ko": [
+   "부담에 비해 연구가 가장 적은 병은 “고혈압성 심장병”. 세계 DALY의 1.2%인데 논문은 0.01%.",
+   "반대로 “염증성 장질환”의 논문 비율은 부담 비율의 24.58배.",
+   "일본에서 부담에 비해 연구가 가장 적은 병은 “요통·목 통증”(일본 DALY의 7.6%, 일본 논문의 0.42%)."
+  ],
+  "es": [
+   "La más infrainvestigada para su carga: Cardiopatía hipertensiva, con el 1.2% de los AVAD mundiales y el 0.01% de los artículos.",
+   "En el otro extremo, Enfermedad inflamatoria intestinal recibe 24.58 veces la cuota de artículos que correspondería a su carga.",
+   "En Japón, la más infrainvestigada para su carga es Dolor de espalda y cuello (7.6% de los AVAD de Japón, 0.42% de los artículos japoneses)."
+  ]
+ },
+ "views": [
+  {
+   "id": "under",
+   "title": {
+    "ja": "重さに比べて研究が少ない病気",
+    "en": "Under-researched for their burden",
+    "zh": "相对负担研究最少的疾病",
+    "ko": "부담에 비해 연구가 적은 병",
+    "es": "Poco investigadas para su carga"
+   },
+   "desc": {
+    "ja": "世界の DALY に占める割合に比べて、論文に占める割合が小さい順。対象 128 の病気・けがで世界の DALY の 89.3% を占める。",
+    "en": "Ordered by how small their share of papers is relative to their share of world DALYs. The 128 conditions covered account for 89.3% of world DALYs.",
+    "zh": "按论文占比相对全球 DALY 占比从小到大排序。所含 128 种疾病/伤害占全球 DALY 的 89.3%。",
+    "ko": "세계 DALY 비율에 비해 논문 비율이 작은 순. 대상 128개 질병·손상이 세계 DALY의 89.3%를 차지.",
+    "es": "Ordenadas por lo pequeña que es su cuota de artículos frente a su cuota de AVAD mundiales. Las 128 enfermedades cubiertas suman el 89.3% de los AVAD mundiales."
+   },
+   "columns": [
+    {
+     "key": "cause",
+     "type": "i18n",
+     "label": {
+      "ja": "病気・けが",
+      "en": "Condition",
+      "zh": "疾病/伤害",
+      "ko": "질병·손상",
+      "es": "Enfermedad o lesión"
+     }
+    },
+    {
+     "key": "ratio",
+     "type": "num",
+     "digits": 2,
+     "label": {
+      "ja": "研究の比率（1＝重さ相応）",
+      "en": "Research ratio (1 = in line)",
+      "zh": "研究比率（1＝相称）",
+      "ko": "연구 비율(1=부담 상응)",
+      "es": "Ratio de investigación (1 = acorde)"
+     }
+    },
+    {
+     "key": "dalyShare",
+     "type": "pct",
+     "digits": 2,
+     "label": {
+      "ja": "病気の重さの割合（DALY）",
+      "en": "Share of burden (DALYs)",
+      "zh": "负担占比（DALY）",
+      "ko": "부담 비율(DALY)",
+      "es": "Cuota de carga (AVAD)"
+     }
+    },
+    {
+     "key": "paperShare",
+     "type": "pct",
+     "digits": 2,
+     "label": {
+      "ja": "論文の割合",
+      "en": "Share of papers",
+      "zh": "论文占比",
+      "ko": "논문 비율",
+      "es": "Cuota de artículos"
+     }
+    },
+    {
+     "key": "dalyM",
+     "type": "num",
+     "digits": 1,
+     "noOutlier": true,
+     "label": {
+      "ja": "DALY（百万、2023年）",
+      "en": "DALYs (millions, 2023)",
+      "zh": "DALY（百万，2023年）",
+      "ko": "DALY(백만, 2023년)",
+      "es": "AVAD (millones, 2023)"
+     }
+    },
+    {
+     "key": "papers",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "論文数（2023〜2025年）",
+      "en": "Papers (2023–2025)",
+      "zh": "论文数（2023–2025年）",
+      "ko": "논문 수(2023~2025년)",
+      "es": "Artículos (2023–2025)"
+     }
+    }
+   ],
+   "rows": [
+    {
+     "key": "1120",
+     "cause": {
+      "ja": "高血圧性心疾患",
+      "en": "Hypertensive heart disease",
+      "zh": "高血压性心脏病",
+      "ko": "고혈압성 심장병",
+      "es": "Cardiopatía hipertensiva"
+     },
+     "dalyM": 30.87,
+     "dalyK": 30866,
+     "dalyShare": 1.2,
+     "deathsK": 1592,
+     "papers": 111,
+     "paperShare": 0.01,
+     "ratio": 0.01,
+     "perM": 4,
+     "_rank": 1,
+     "_prev": null
+    },
+    {
+     "key": "510",
+     "cause": {
+      "ja": "新生児仮死・分娩外傷",
+      "en": "Birth asphyxia and birth trauma",
+      "zh": "出生窒息和产伤",
+      "ko": "출생 질식·분만 손상",
+      "es": "Asfixia y trauma del nacimiento"
+     },
+     "dalyM": 51.35,
+     "dalyK": 51354,
+     "dalyShare": 2,
+     "deathsK": 506.9,
+     "papers": 864,
+     "paperShare": 0.08,
+     "ratio": 0.04,
+     "perM": 17,
+     "_rank": 2,
+     "_prev": null
+    },
+    {
+     "key": "1570",
+     "cause": {
+      "ja": "溺水",
+      "en": "Drowning",
+      "zh": "溺水",
+      "ko": "익수",
+      "es": "Ahogamiento"
+     },
+     "dalyM": 19.56,
+     "dalyK": 19556,
+     "dalyShare": 0.76,
+     "deathsK": 323.1,
+     "papers": 519,
+     "paperShare": 0.05,
+     "ratio": 0.06,
+     "perM": 27,
+     "_rank": 3,
+     "_prev": null
+    },
+    {
+     "key": "520",
+     "cause": {
+      "ja": "新生児の敗血症・感染症",
+      "en": "Neonatal sepsis and infections",
+      "zh": "新生儿败血症和感染",
+      "ko": "신생아 패혈증·감염",
+      "es": "Sepsis e infecciones neonatales"
+     },
+     "dalyM": 24.65,
+     "dalyK": 24650,
+     "dalyShare": 0.96,
+     "deathsK": 237.7,
+     "papers": 600,
+     "paperShare": 0.06,
+     "ratio": 0.06,
+     "perM": 24,
+     "_rank": 4,
+     "_prev": null
+    },
+    {
+     "key": "1110",
+     "cause": {
+      "ja": "リウマチ性心疾患",
+      "en": "Rheumatic heart disease",
+      "zh": "风湿性心脏病",
+      "ko": "류마티스 심장병",
+      "es": "Cardiopatía reumática"
+     },
+     "dalyM": 16.26,
+     "dalyK": 16256,
+     "dalyShare": 0.63,
+     "deathsK": 411,
+     "papers": 449,
+     "paperShare": 0.04,
+     "ratio": 0.07,
+     "perM": 28,
+     "_rank": 5,
+     "_prev": null
+    },
+    {
+     "key": "1530",
+     "cause": {
+      "ja": "交通事故による外傷",
+      "en": "Road injury",
+      "zh": "道路交通伤害",
+      "ko": "교통사고 손상",
+      "es": "Lesiones de tránsito"
+     },
+     "dalyM": 69.76,
+     "dalyK": 69761,
+     "dalyShare": 2.71,
+     "deathsK": 1221.7,
+     "papers": 1990,
+     "paperShare": 0.19,
+     "ratio": 0.07,
+     "perM": 29,
+     "_rank": 6,
+     "_prev": null
+    },
+    {
+     "key": "1505",
+     "cause": {
+      "ja": "乳幼児突然死症候群",
+      "en": "Sudden infant death syndrome",
+      "zh": "婴儿猝死综合征",
+      "ko": "영아돌연사증후군",
+      "es": "Síndrome de muerte súbita del lactante"
+     },
+     "dalyM": 2.21,
+     "dalyK": 2209,
+     "dalyShare": 0.09,
+     "deathsK": 24,
+     "papers": 78,
+     "paperShare": 0.01,
+     "ratio": 0.08,
+     "perM": 35,
+     "_rank": 7,
+     "_prev": null
+    },
+    {
+     "key": "1550",
+     "cause": {
+      "ja": "転倒・転落",
+      "en": "Falls",
+      "zh": "跌倒",
+      "ko": "낙상",
+      "es": "Caídas"
+     },
+     "dalyM": 75.37,
+     "dalyK": 75367,
+     "dalyShare": 2.93,
+     "deathsK": 837.6,
+     "papers": 3187,
+     "paperShare": 0.3,
+     "ratio": 0.1,
+     "perM": 42,
+     "_rank": 8,
+     "_prev": null
+    },
+    {
+     "key": "580",
+     "cause": {
+      "ja": "鉄欠乏性貧血",
+      "en": "Iron-deficiency anaemia",
+      "zh": "缺铁性贫血",
+      "ko": "철결핍성 빈혈",
+      "es": "Anemia ferropénica"
+     },
+     "dalyM": 39.73,
+     "dalyK": 39727,
+     "dalyShare": 1.54,
+     "deathsK": 25.8,
+     "papers": 1735,
+     "paperShare": 0.16,
+     "ratio": 0.1,
+     "perM": 44,
+     "_rank": 9,
+     "_prev": null
+    },
+    {
+     "key": "130",
+     "cause": {
+      "ja": "百日せき",
+      "en": "Whooping cough",
+      "zh": "百日咳",
+      "ko": "백일해",
+      "es": "Tos ferina"
+     },
+     "dalyM": 13.81,
+     "dalyK": 13808,
+     "dalyShare": 0.54,
+     "deathsK": 152.9,
+     "papers": 718,
+     "paperShare": 0.07,
+     "ratio": 0.12,
+     "perM": 52,
+     "_rank": 10,
+     "_prev": null
+    },
+    {
+     "key": "880",
+     "cause": {
+      "ja": "不安症",
+      "en": "Anxiety disorders",
+      "zh": "焦虑障碍",
+      "ko": "불안장애",
+      "es": "Trastornos de ansiedad"
+     },
+     "dalyM": 55.29,
+     "dalyK": 55286,
+     "dalyShare": 2.15,
+     "deathsK": 0.2,
+     "papers": 3165,
+     "paperShare": 0.3,
+     "ratio": 0.14,
+     "perM": 57,
+     "_rank": 11,
+     "_prev": null
+    },
+    {
+     "key": "1380",
+     "cause": {
+      "ja": "腰痛・首の痛み",
+      "en": "Back and neck pain",
+      "zh": "腰背和颈部疼痛",
+      "ko": "요통·목 통증",
+      "es": "Dolor de espalda y cuello"
+     },
+     "dalyM": 91.3,
+     "dalyK": 91302,
+     "dalyShare": 3.55,
+     "deathsK": 8.2,
+     "papers": 5662,
+     "paperShare": 0.53,
+     "ratio": 0.15,
+     "perM": 62,
+     "_rank": 12,
+     "_prev": null
+    },
+    {
+     "key": "110",
+     "cause": {
+      "ja": "下痢症",
+      "en": "Diarrhoeal diseases",
+      "zh": "腹泻病",
+      "ko": "설사 질환",
+      "es": "Enfermedades diarreicas"
+     },
+     "dalyM": 65.11,
+     "dalyK": 65113,
+     "dalyShare": 2.53,
+     "deathsK": 1247.6,
+     "papers": 4812,
+     "paperShare": 0.45,
+     "ratio": 0.18,
+     "perM": 74,
+     "_rank": 13,
+     "_prev": null
+    },
+    {
+     "key": "1000",
+     "cause": {
+      "ja": "片頭痛以外の頭痛",
+      "en": "Non-migraine headache",
+      "zh": "非偏头痛性头痛",
+      "ko": "편두통 외 두통",
+      "es": "Cefalea no migrañosa"
+     },
+     "dalyM": 4.64,
+     "dalyK": 4643,
+     "dalyShare": 0.18,
+     "deathsK": 0,
+     "papers": 434,
+     "paperShare": 0.04,
+     "ratio": 0.22,
+     "perM": 93,
+     "_rank": 14,
+     "_prev": null
+    },
+    {
+     "key": "1130",
+     "cause": {
+      "ja": "虚血性心疾患（心筋梗塞など）",
+      "en": "Ischaemic heart disease",
+      "zh": "缺血性心脏病",
+      "ko": "허혈성 심장질환",
+      "es": "Cardiopatía isquémica"
+     },
+     "dalyM": 211.49,
+     "dalyK": 211491,
+     "dalyShare": 8.22,
+     "deathsK": 9443.8,
+     "papers": 20652,
+     "paperShare": 1.93,
+     "ratio": 0.23,
+     "perM": 98,
+     "_rank": 15,
+     "_prev": null
+    },
+    {
+     "key": "1230",
+     "cause": {
+      "ja": "肝硬変",
+      "en": "Cirrhosis of the liver",
+      "zh": "肝硬化",
+      "ko": "간경변",
+      "es": "Cirrosis hepática"
+     },
+     "dalyM": 43.66,
+     "dalyK": 43658,
+     "dalyShare": 1.7,
+     "deathsK": 1199,
+     "papers": 4125,
+     "paperShare": 0.39,
+     "ratio": 0.23,
+     "perM": 94,
+     "_rank": 16,
+     "_prev": null
+    },
+    {
+     "key": "990",
+     "cause": {
+      "ja": "片頭痛",
+      "en": "Migraine",
+      "zh": "偏头痛",
+      "ko": "편두통",
+      "es": "Migraña"
+     },
+     "dalyM": 40.96,
+     "dalyK": 40961,
+     "dalyShare": 1.59,
+     "deathsK": 0,
+     "papers": 3973,
+     "paperShare": 0.37,
+     "ratio": 0.23,
+     "perM": 97,
+     "_rank": 17,
+     "_prev": null
+    },
+    {
+     "key": "1180",
+     "cause": {
+      "ja": "COPD（慢性閉塞性肺疾患）",
+      "en": "Chronic obstructive pulmonary disease",
+      "zh": "慢性阻塞性肺疾病",
+      "ko": "만성폐쇄성폐질환",
+      "es": "EPOC"
+     },
+     "dalyM": 79.56,
+     "dalyK": 79562,
+     "dalyShare": 3.09,
+     "deathsK": 3610.4,
+     "papers": 8216,
+     "paperShare": 0.77,
+     "ratio": 0.25,
+     "perM": 103,
+     "_rank": 18,
+     "_prev": null
+    },
+    {
+     "key": "170",
+     "cause": {
+      "ja": "髄膜炎",
+      "en": "Meningitis",
+      "zh": "脑膜炎",
+      "ko": "수막염",
+      "es": "Meningitis"
+     },
+     "dalyM": 22.5,
+     "dalyK": 22498,
+     "dalyShare": 0.87,
+     "deathsK": 307.9,
+     "papers": 2337,
+     "paperShare": 0.22,
+     "ratio": 0.25,
+     "perM": 104,
+     "_rank": 19,
+     "_prev": null
+    },
+    {
+     "key": "400",
+     "cause": {
+      "ja": "上気道感染症（かぜなど）",
+      "en": "Upper respiratory infections",
+      "zh": "上呼吸道感染（感冒等）",
+      "ko": "상기도 감염(감기 등)",
+      "es": "Infecciones respiratorias altas"
+     },
+     "dalyM": 6.97,
+     "dalyK": 6968,
+     "dalyShare": 0.27,
+     "deathsK": 35.5,
+     "papers": 728,
+     "paperShare": 0.07,
+     "ratio": 0.25,
+     "perM": 104,
+     "_rank": 20,
+     "_prev": null
+    },
+    {
+     "key": "570",
+     "cause": {
+      "ja": "ビタミンA欠乏症",
+      "en": "Vitamin A deficiency",
+      "zh": "维生素A缺乏",
+      "ko": "비타민 A 결핍",
+      "es": "Deficiencia de vitamina A"
+     },
+     "dalyM": 1.08,
+     "dalyK": 1084,
+     "dalyShare": 0.04,
+     "deathsK": 0,
+     "papers": 115,
+     "paperShare": 0.01,
+     "ratio": 0.25,
+     "perM": 106,
+     "_rank": 21,
+     "_prev": null
+    },
+    {
+     "key": "860",
+     "cause": {
+      "ja": "アルコール使用障害",
+      "en": "Alcohol use disorders",
+      "zh": "酒精使用障碍",
+      "ko": "알코올 사용 장애",
+      "es": "Trastornos por consumo de alcohol"
+     },
+     "dalyM": 18.67,
+     "dalyK": 18670,
+     "dalyShare": 0.73,
+     "deathsK": 173.2,
+     "papers": 2041,
+     "paperShare": 0.19,
+     "ratio": 0.26,
+     "perM": 109,
+     "_rank": 22,
+     "_prev": null
+    },
+    {
+     "key": "1080",
+     "cause": {
+      "ja": "難聴",
+      "en": "Hearing loss",
+      "zh": "听力损失",
+      "ko": "난청",
+      "es": "Pérdida de audición"
+     },
+     "dalyM": 52.63,
+     "dalyK": 52627,
+     "dalyShare": 2.05,
+     "deathsK": 0,
+     "papers": 6087,
+     "paperShare": 0.57,
+     "ratio": 0.28,
+     "perM": 116,
+     "_rank": 23,
+     "_prev": null
+    },
+    {
+     "key": "220",
+     "cause": {
+      "ja": "マラリア",
+      "en": "Malaria",
+      "zh": "疟疾",
+      "ko": "말라리아",
+      "es": "Malaria"
+     },
+     "dalyM": 49.31,
+     "dalyK": 49311,
+     "dalyShare": 1.92,
+     "deathsK": 600.6,
+     "papers": 5925,
+     "paperShare": 0.55,
+     "ratio": 0.29,
+     "perM": 120,
+     "_rank": 24,
+     "_prev": null
+    },
+    {
+     "key": "500",
+     "cause": {
+      "ja": "早産の合併症",
+      "en": "Preterm birth complications",
+      "zh": "早产并发症",
+      "ko": "조산 합병증",
+      "es": "Complicaciones del parto prematuro"
+     },
+     "dalyM": 95.81,
+     "dalyK": 95807,
+     "dalyShare": 3.73,
+     "deathsK": 881.1,
+     "papers": 12954,
+     "paperShare": 1.21,
+     "ratio": 0.32,
+     "perM": 135,
+     "_rank": 25,
+     "_prev": null
+    },
+    {
+     "key": "1620",
+     "cause": {
+      "ja": "他者からの暴力",
+      "en": "Interpersonal violence",
+      "zh": "人际暴力",
+      "ko": "대인 폭력",
+      "es": "Violencia interpersonal"
+     },
+     "dalyM": 28.23,
+     "dalyK": 28226,
+     "dalyShare": 1.1,
+     "deathsK": 383.2,
+     "papers": 3899,
+     "paperShare": 0.36,
+     "ratio": 0.33,
+     "perM": 138,
+     "_rank": 26,
+     "_prev": null
+    },
+    {
+     "key": "1400",
+     "cause": {
+      "ja": "先天異常",
+      "en": "Congenital anomalies",
+      "zh": "先天性异常",
+      "ko": "선천 이상",
+      "es": "Anomalías congénitas"
+     },
+     "dalyM": 49.25,
+     "dalyK": 49249,
+     "dalyShare": 1.92,
+     "deathsK": 494.6,
+     "papers": 7049,
+     "paperShare": 0.66,
+     "ratio": 0.34,
+     "perM": 143,
+     "_rank": 27,
+     "_prev": null
+    },
+    {
+     "key": "150",
+     "cause": {
+      "ja": "麻しん（はしか）",
+      "en": "Measles",
+      "zh": "麻疹",
+      "ko": "홍역",
+      "es": "Sarampión"
+     },
+     "dalyM": 8.14,
+     "dalyK": 8136,
+     "dalyShare": 0.32,
+     "deathsK": 93.2,
+     "papers": 1186,
+     "paperShare": 0.11,
+     "ratio": 0.35,
+     "perM": 146,
+     "_rank": 28,
+     "_prev": null
+    },
+    {
+     "key": "1560",
+     "cause": {
+      "ja": "やけど（火・熱）",
+      "en": "Fire, heat and hot substances",
+      "zh": "烧伤（火、热）",
+      "ko": "화상(불·열)",
+      "es": "Quemaduras (fuego y calor)"
+     },
+     "dalyM": 11.76,
+     "dalyK": 11756,
+     "dalyShare": 0.46,
+     "deathsK": 163.1,
+     "papers": 1835,
+     "paperShare": 0.17,
+     "ratio": 0.37,
+     "perM": 156,
+     "_rank": 29,
+     "_prev": null
+    },
+    {
+     "key": "160",
+     "cause": {
+      "ja": "破傷風",
+      "en": "Tetanus",
+      "zh": "破伤风",
+      "ko": "파상풍",
+      "es": "Tétanos"
+     },
+     "dalyM": 2.41,
+     "dalyK": 2406,
+     "dalyShare": 0.09,
+     "deathsK": 32.3,
+     "papers": 376,
+     "paperShare": 0.04,
+     "ratio": 0.38,
+     "perM": 156,
+     "_rank": 30,
+     "_prev": null
+    },
+    {
+     "key": "1220",
+     "cause": {
+      "ja": "消化性潰瘍",
+      "en": "Peptic ulcer disease",
+      "zh": "消化性溃疡",
+      "ko": "소화성 궤양",
+      "es": "Úlcera péptica"
+     },
+     "dalyM": 6.55,
+     "dalyK": 6552,
+     "dalyShare": 0.25,
+     "deathsK": 231.7,
+     "papers": 1070,
+     "paperShare": 0.1,
+     "ratio": 0.39,
+     "perM": 163,
+     "_rank": 31,
+     "_prev": null
+    },
+    {
+     "key": "186",
+     "cause": {
+      "ja": "急性A型肝炎",
+      "en": "Acute hepatitis A",
+      "zh": "急性甲型肝炎",
+      "ko": "급성 A형 간염",
+      "es": "Hepatitis A aguda"
+     },
+     "dalyM": 3.33,
+     "dalyK": 3328,
+     "dalyShare": 0.13,
+     "deathsK": 49,
+     "papers": 631,
+     "paperShare": 0.06,
+     "ratio": 0.46,
+     "perM": 190,
+     "_rank": 32,
+     "_prev": null
+    },
+    {
+     "key": "270",
+     "cause": {
+      "ja": "リンパ系フィラリア症",
+      "en": "Lymphatic filariasis",
+      "zh": "淋巴丝虫病",
+      "ko": "림프사상충증",
+      "es": "Filariasis linfática"
+     },
+     "dalyM": 1.5,
+     "dalyK": 1501,
+     "dalyShare": 0.06,
+     "deathsK": 0,
+     "papers": 290,
+     "paperShare": 0.03,
+     "ratio": 0.46,
+     "perM": 193,
+     "_rank": 33,
+     "_prev": null
+    },
+    {
+     "key": "390",
+     "cause": {
+      "ja": "下気道感染症（肺炎など）",
+      "en": "Lower respiratory infections",
+      "zh": "下呼吸道感染（肺炎等）",
+      "ko": "하기도 감염(폐렴 등)",
+      "es": "Infecciones respiratorias bajas"
+     },
+     "dalyM": 112.08,
+     "dalyK": 112076,
+     "dalyShare": 4.36,
+     "deathsK": 2689.8,
+     "papers": 21405,
+     "paperShare": 2,
+     "ratio": 0.46,
+     "perM": 191,
+     "_rank": 34,
+     "_prev": null
+    },
+    {
+     "key": "1140",
+     "cause": {
+      "ja": "脳卒中",
+      "en": "Stroke",
+      "zh": "脑卒中",
+      "ko": "뇌졸중",
+      "es": "Ictus"
+     },
+     "dalyM": 161.58,
+     "dalyK": 161585,
+     "dalyShare": 6.28,
+     "deathsK": 6822,
+     "papers": 31691,
+     "paperShare": 2.96,
+     "ratio": 0.47,
+     "perM": 196,
+     "_rank": 35,
+     "_prev": null
+    },
+    {
+     "key": "560",
+     "cause": {
+      "ja": "ヨウ素欠乏症",
+      "en": "Iodine deficiency",
+      "zh": "碘缺乏",
+      "ko": "요오드 결핍",
+      "es": "Deficiencia de yodo"
+     },
+     "dalyM": 2.29,
+     "dalyK": 2286,
+     "dalyShare": 0.09,
+     "deathsK": 0,
+     "papers": 517,
+     "paperShare": 0.05,
+     "ratio": 0.54,
+     "perM": 226,
+     "_rank": 36,
+     "_prev": null
+    },
+    {
+     "key": "50",
+     "cause": {
+      "ja": "梅毒",
+      "en": "Syphilis",
+      "zh": "梅毒",
+      "ko": "매독",
+      "es": "Sífilis"
+     },
+     "dalyM": 6.39,
+     "dalyK": 6388,
+     "dalyShare": 0.25,
+     "deathsK": 70.2,
+     "papers": 1508,
+     "paperShare": 0.14,
+     "ratio": 0.57,
+     "perM": 236,
+     "_rank": 37,
+     "_prev": null
+    },
+    {
+     "key": "1242",
+     "cause": {
+      "ja": "腸閉塞",
+      "en": "Paralytic ileus and intestinal obstruction",
+      "zh": "肠梗阻",
+      "ko": "장폐색",
+      "es": "Íleo y obstrucción intestinal"
+     },
+     "dalyM": 7.35,
+     "dalyK": 7347,
+     "dalyShare": 0.29,
+     "deathsK": 229.9,
+     "papers": 1972,
+     "paperShare": 0.18,
+     "ratio": 0.64,
+     "perM": 268,
+     "_rank": 38,
+     "_prev": null
+    },
+    {
+     "key": "550",
+     "cause": {
+      "ja": "たんぱく質・エネルギー栄養失調",
+      "en": "Protein-energy malnutrition",
+      "zh": "蛋白质-能量营养不良",
+      "ko": "단백질·열량 영양실조",
+      "es": "Desnutrición proteico-calórica"
+     },
+     "dalyM": 17.12,
+     "dalyK": 17123,
+     "dalyShare": 0.67,
+     "deathsK": 287.5,
+     "papers": 4679,
+     "paperShare": 0.44,
+     "ratio": 0.66,
+     "perM": 273,
+     "_rank": 39,
+     "_prev": null
+    },
+    {
+     "key": "1246",
+     "cause": {
+      "ja": "胆石・胆のう炎など",
+      "en": "Gallbladder and biliary diseases",
+      "zh": "胆囊和胆道疾病",
+      "ko": "담석·담낭염 등",
+      "es": "Enfermedades de la vesícula y vías biliares"
+     },
+     "dalyM": 8.16,
+     "dalyK": 8162,
+     "dalyShare": 0.32,
+     "deathsK": 140.8,
+     "papers": 2388,
+     "paperShare": 0.22,
+     "ratio": 0.7,
+     "perM": 293,
+     "_rank": 40,
+     "_prev": null
+    },
+    {
+     "key": "30",
+     "cause": {
+      "ja": "結核",
+      "en": "Tuberculosis",
+      "zh": "结核病",
+      "ko": "결핵",
+      "es": "Tuberculosis"
+     },
+     "dalyM": 50.81,
+     "dalyK": 50814,
+     "dalyShare": 1.98,
+     "deathsK": 1113,
+     "papers": 14860,
+     "paperShare": 1.39,
+     "ratio": 0.7,
+     "perM": 292,
+     "_rank": 41,
+     "_prev": null
+    },
+    {
+     "key": "753",
+     "cause": {
+      "ja": "喉頭がん",
+      "en": "Larynx cancer",
+      "zh": "喉癌",
+      "ko": "후두암",
+      "es": "Cáncer de laringe"
+     },
+     "dalyM": 2.79,
+     "dalyK": 2787,
+     "dalyShare": 0.11,
+     "deathsK": 98.6,
+     "papers": 855,
+     "paperShare": 0.08,
+     "ratio": 0.74,
+     "perM": 307,
+     "_rank": 42,
+     "_prev": null
+    },
+    {
+     "key": "1320",
+     "cause": {
+      "ja": "婦人科疾患（子宮内膜症など）",
+      "en": "Gynecological diseases",
+      "zh": "妇科疾病（子宫内膜异位症等）",
+      "ko": "부인과 질환(자궁내막증 등)",
+      "es": "Enfermedades ginecológicas"
+     },
+     "dalyM": 29.09,
+     "dalyK": 29091,
+     "dalyShare": 1.13,
+     "deathsK": 12.1,
+     "papers": 9047,
+     "paperShare": 0.84,
+     "ratio": 0.75,
+     "perM": 311,
+     "_rank": 43,
+     "_prev": null
+    },
+    {
+     "key": "1241",
+     "cause": {
+      "ja": "胃炎・十二指腸炎",
+      "en": "Gastritis and duodenitis",
+      "zh": "胃炎和十二指肠炎",
+      "ko": "위염·십이지장염",
+      "es": "Gastritis y duodenitis"
+     },
+     "dalyM": 3.02,
+     "dalyK": 3018,
+     "dalyShare": 0.12,
+     "deathsK": 45.4,
+     "papers": 1014,
+     "paperShare": 0.09,
+     "ratio": 0.81,
+     "perM": 336,
+     "_rank": 44,
+     "_prev": null
+    },
+    {
+     "key": "870",
+     "cause": {
+      "ja": "薬物使用障害",
+      "en": "Drug use disorders",
+      "zh": "药物使用障碍",
+      "ko": "약물 사용 장애",
+      "es": "Trastornos por consumo de drogas"
+     },
+     "dalyM": 19.35,
+     "dalyK": 19353,
+     "dalyShare": 0.75,
+     "deathsK": 197.8,
+     "papers": 6595,
+     "paperShare": 0.62,
+     "ratio": 0.82,
+     "perM": 341,
+     "_rank": 45,
+     "_prev": null
+    },
+    {
+     "key": "1470",
+     "cause": {
+      "ja": "歯と口の病気",
+      "en": "Oral conditions",
+      "zh": "口腔疾病",
+      "ko": "구강 질환",
+      "es": "Afecciones bucodentales"
+     },
+     "dalyM": 23.88,
+     "dalyK": 23884,
+     "dalyShare": 0.93,
+     "deathsK": 1.8,
+     "papers": 8417,
+     "paperShare": 0.79,
+     "ratio": 0.85,
+     "perM": 352,
+     "_rank": 46,
+     "_prev": null
+    },
+    {
+     "key": "1610",
+     "cause": {
+      "ja": "自殺・自傷",
+      "en": "Self-harm",
+      "zh": "自杀和自伤",
+      "ko": "자살·자해",
+      "es": "Suicidio y autolesiones"
+     },
+     "dalyM": 35.59,
+     "dalyK": 35587,
+     "dalyShare": 1.38,
+     "deathsK": 740.9,
+     "papers": 12818,
+     "paperShare": 1.2,
+     "ratio": 0.87,
+     "perM": 360,
+     "_rank": 47,
+     "_prev": null
+    },
+    {
+     "key": "420",
+     "cause": {
+      "ja": "妊娠・出産に伴う疾患",
+      "en": "Maternal conditions",
+      "zh": "孕产妇疾病",
+      "ko": "임신·출산 관련 질환",
+      "es": "Afecciones maternas"
+     },
+     "dalyM": 14.09,
+     "dalyK": 14090,
+     "dalyShare": 0.55,
+     "deathsK": 208.7,
+     "papers": 5079,
+     "paperShare": 0.47,
+     "ratio": 0.87,
+     "perM": 360,
+     "_rank": 48,
+     "_prev": null
+    },
+    {
+     "key": "1190",
+     "cause": {
+      "ja": "ぜんそく",
+      "en": "Asthma",
+      "zh": "哮喘",
+      "ko": "천식",
+      "es": "Asma"
+     },
+     "dalyM": 26.82,
+     "dalyK": 26819,
+     "dalyShare": 1.04,
+     "deathsK": 464.6,
+     "papers": 9955,
+     "paperShare": 0.93,
+     "ratio": 0.89,
+     "perM": 371,
+     "_rank": 49,
+     "_prev": null
+    },
+    {
+     "key": "1270",
+     "cause": {
+      "ja": "腎臓病",
+      "en": "Kidney diseases",
+      "zh": "肾脏疾病",
+      "ko": "신장 질환",
+      "es": "Enfermedades renales"
+     },
+     "dalyM": 45.7,
+     "dalyK": 45697,
+     "dalyShare": 1.78,
+     "deathsK": 1399.8,
+     "papers": 17533,
+     "paperShare": 1.64,
+     "ratio": 0.92,
+     "perM": 384,
+     "_rank": 50,
+     "_prev": null
+    },
+    {
+     "key": "410",
+     "cause": {
+      "ja": "中耳炎",
+      "en": "Otitis media",
+      "zh": "中耳炎",
+      "ko": "중이염",
+      "es": "Otitis media"
+     },
+     "dalyM": 2.52,
+     "dalyK": 2522,
+     "dalyShare": 0.1,
+     "deathsK": 1,
+     "papers": 989,
+     "paperShare": 0.09,
+     "ratio": 0.94,
+     "perM": 392,
+     "_rank": 51,
+     "_prev": null
+    },
+    {
+     "key": "840",
+     "cause": {
+      "ja": "双極性障害",
+      "en": "Bipolar disorder",
+      "zh": "双相障碍",
+      "ko": "양극성 장애",
+      "es": "Trastorno bipolar"
+     },
+     "dalyM": 7.71,
+     "dalyK": 7707,
+     "dalyShare": 0.3,
+     "deathsK": 1.3,
+     "papers": 3147,
+     "paperShare": 0.29,
+     "ratio": 0.98,
+     "perM": 408,
+     "_rank": 52,
+     "_prev": null
+    },
+    {
+     "key": "850",
+     "cause": {
+      "ja": "統合失調症",
+      "en": "Schizophrenia",
+      "zh": "精神分裂症",
+      "ko": "조현병",
+      "es": "Esquizofrenia"
+     },
+     "dalyM": 17.28,
+     "dalyK": 17280,
+     "dalyShare": 0.67,
+     "deathsK": 8.6,
+     "papers": 8107,
+     "paperShare": 0.76,
+     "ratio": 1.13,
+     "perM": 469,
+     "_rank": 53,
+     "_prev": null
+    },
+    {
+     "key": "1360",
+     "cause": {
+      "ja": "変形性関節症",
+      "en": "Osteoarthritis",
+      "zh": "骨关节炎",
+      "ko": "골관절염",
+      "es": "Artrosis"
+     },
+     "dalyM": 22.26,
+     "dalyK": 22258,
+     "dalyShare": 0.87,
+     "deathsK": 5.1,
+     "papers": 10630,
+     "paperShare": 0.99,
+     "ratio": 1.15,
+     "perM": 478,
+     "_rank": 54,
+     "_prev": null
+    },
+    {
+     "key": "1040",
+     "cause": {
+      "ja": "白内障",
+      "en": "Cataracts",
+      "zh": "白内障",
+      "ko": "백내장",
+      "es": "Cataratas"
+     },
+     "dalyM": 7,
+     "dalyK": 7002,
+     "dalyShare": 0.27,
+     "deathsK": 0,
+     "papers": 3397,
+     "paperShare": 0.32,
+     "ratio": 1.17,
+     "perM": 485,
+     "_rank": 55,
+     "_prev": null
+    },
+    {
+     "key": "630",
+     "cause": {
+      "ja": "食道がん",
+      "en": "Oesophagus cancer",
+      "zh": "食管癌",
+      "ko": "식도암",
+      "es": "Cáncer de esófago"
+     },
+     "dalyM": 11.71,
+     "dalyK": 11706,
+     "dalyShare": 0.46,
+     "deathsK": 437.6,
+     "papers": 5996,
+     "paperShare": 0.56,
+     "ratio": 1.23,
+     "perM": 512,
+     "_rank": 56,
+     "_prev": null
+    },
+    {
+     "key": "1280",
+     "cause": {
+      "ja": "前立腺肥大症",
+      "en": "Benign prostatic hyperplasia",
+      "zh": "良性前列腺增生",
+      "ko": "전립선비대증",
+      "es": "Hiperplasia benigna de próstata"
+     },
+     "dalyM": 2.41,
+     "dalyK": 2408,
+     "dalyShare": 0.09,
+     "deathsK": 9.2,
+     "papers": 1239,
+     "paperShare": 0.12,
+     "ratio": 1.24,
+     "perM": 515,
+     "_rank": 57,
+     "_prev": null
+    },
+    {
+     "key": "1330",
+     "cause": {
+      "ja": "皮膚の病気",
+      "en": "Skin diseases",
+      "zh": "皮肤病",
+      "ko": "피부 질환",
+      "es": "Enfermedades de la piel"
+     },
+     "dalyM": 36.69,
+     "dalyK": 36686,
+     "dalyShare": 1.43,
+     "deathsK": 158.1,
+     "papers": 18965,
+     "paperShare": 1.77,
+     "ratio": 1.24,
+     "perM": 517,
+     "_rank": 58,
+     "_prev": null
+    },
+    {
+     "key": "812",
+     "cause": {
+      "ja": "鎌状赤血球症",
+      "en": "Sickle cell disorders",
+      "zh": "镰状细胞病",
+      "ko": "겸상적혈구병",
+      "es": "Anemia de células falciformes"
+     },
+     "dalyM": 6.61,
+     "dalyK": 6606,
+     "dalyShare": 0.26,
+     "deathsK": 50.4,
+     "papers": 3597,
+     "paperShare": 0.34,
+     "ratio": 1.31,
+     "perM": 544,
+     "_rank": 59,
+     "_prev": null
+    },
+    {
+     "key": "811",
+     "cause": {
+      "ja": "サラセミア",
+      "en": "Thalassaemias",
+      "zh": "地中海贫血",
+      "ko": "지중해빈혈",
+      "es": "Talasemias"
+     },
+     "dalyM": 3.16,
+     "dalyK": 3157,
+     "dalyShare": 0.12,
+     "deathsK": 13.5,
+     "papers": 1901,
+     "paperShare": 0.18,
+     "ratio": 1.45,
+     "perM": 602,
+     "_rank": 60,
+     "_prev": null
+    },
+    {
+     "key": "100",
+     "cause": {
+      "ja": "HIV/エイズ",
+      "en": "HIV/AIDS",
+      "zh": "艾滋病毒/艾滋病",
+      "ko": "HIV/에이즈",
+      "es": "VIH/sida"
+     },
+     "dalyM": 38.96,
+     "dalyK": 38962,
+     "dalyShare": 1.52,
+     "deathsK": 637.2,
+     "papers": 23690,
+     "paperShare": 2.21,
+     "ratio": 1.46,
+     "perM": 608,
+     "_rank": 61,
+     "_prev": null
+    },
+    {
+     "key": "1050",
+     "cause": {
+      "ja": "矯正されていない屈折異常（近視など）",
+      "en": "Uncorrected refractive errors",
+      "zh": "未矫正屈光不正（近视等）",
+      "ko": "교정되지 않은 굴절이상(근시 등)",
+      "es": "Errores de refracción no corregidos"
+     },
+     "dalyM": 5.14,
+     "dalyK": 5137,
+     "dalyShare": 0.2,
+     "deathsK": 0,
+     "papers": 3507,
+     "paperShare": 0.33,
+     "ratio": 1.64,
+     "perM": 683,
+     "_rank": 62,
+     "_prev": null
+    },
+    {
+     "key": "620",
+     "cause": {
+      "ja": "口腔・咽頭がん",
+      "en": "Mouth and oropharynx cancers",
+      "zh": "口腔和咽部癌",
+      "ko": "구강·인두암",
+      "es": "Cáncer de boca y orofaringe"
+     },
+     "dalyM": 12.2,
+     "dalyK": 12199,
+     "dalyShare": 0.47,
+     "deathsK": 380.9,
+     "papers": 8388,
+     "paperShare": 0.78,
+     "ratio": 1.65,
+     "perM": 688,
+     "_rank": 63,
+     "_prev": null
+    },
+    {
+     "key": "910",
+     "cause": {
+      "ja": "子どもの行動障害（ADHDなど）",
+      "en": "Childhood behavioural disorders",
+      "zh": "儿童行为障碍（多动症等）",
+      "ko": "아동 행동장애(ADHD 등)",
+      "es": "Trastornos de conducta infantil (TDAH, etc.)"
+     },
+     "dalyM": 8.54,
+     "dalyK": 8538,
+     "dalyShare": 0.33,
+     "deathsK": 0,
+     "papers": 5858,
+     "paperShare": 0.55,
+     "ratio": 1.65,
+     "perM": 686,
+     "_rank": 64,
+     "_prev": null
+    },
+    {
+     "key": "250",
+     "cause": {
+      "ja": "住血吸虫症",
+      "en": "Schistosomiasis",
+      "zh": "血吸虫病",
+      "ko": "주혈흡충증",
+      "es": "Esquistosomiasis"
+     },
+     "dalyM": 2.1,
+     "dalyK": 2100,
+     "dalyShare": 0.08,
+     "deathsK": 13.8,
+     "papers": 1469,
+     "paperShare": 0.14,
+     "ratio": 1.68,
+     "perM": 700,
+     "_rank": 65,
+     "_prev": null
+    },
+    {
+     "key": "970",
+     "cause": {
+      "ja": "てんかん",
+      "en": "Epilepsy",
+      "zh": "癫痫",
+      "ko": "뇌전증",
+      "es": "Epilepsia"
+     },
+     "dalyM": 16.35,
+     "dalyK": 16348,
+     "dalyShare": 0.64,
+     "deathsK": 171.7,
+     "papers": 11469,
+     "paperShare": 1.07,
+     "ratio": 1.68,
+     "perM": 702,
+     "_rank": 66,
+     "_prev": null
+    },
+    {
+     "key": "640",
+     "cause": {
+      "ja": "胃がん",
+      "en": "Stomach cancer",
+      "zh": "胃癌",
+      "ko": "위암",
+      "es": "Cáncer de estómago"
+     },
+     "dalyM": 16.05,
+     "dalyK": 16052,
+     "dalyShare": 0.62,
+     "deathsK": 636.7,
+     "papers": 11431,
+     "paperShare": 1.07,
+     "ratio": 1.71,
+     "perM": 712,
+     "_rank": 67,
+     "_prev": null
+    },
+    {
+     "key": "830",
+     "cause": {
+      "ja": "うつ病",
+      "en": "Depressive disorders",
+      "zh": "抑郁障碍",
+      "ko": "우울장애",
+      "es": "Trastornos depresivos"
+     },
+     "dalyM": 56.39,
+     "dalyK": 56385,
+     "dalyShare": 2.19,
+     "deathsK": 0,
+     "papers": 41387,
+     "paperShare": 3.87,
+     "ratio": 1.76,
+     "perM": 734,
+     "_rank": 68,
+     "_prev": null
+    },
+    {
+     "key": "180",
+     "cause": {
+      "ja": "脳炎",
+      "en": "Encephalitis",
+      "zh": "脑炎",
+      "ko": "뇌염",
+      "es": "Encefalitis"
+     },
+     "dalyM": 4.74,
+     "dalyK": 4739,
+     "dalyShare": 0.18,
+     "deathsK": 77.7,
+     "papers": 3488,
+     "paperShare": 0.33,
+     "ratio": 1.77,
+     "perM": 736,
+     "_rank": 69,
+     "_prev": null
+    },
+    {
+     "key": "680",
+     "cause": {
+      "ja": "肺がん",
+      "en": "Trachea, bronchus, lung cancers",
+      "zh": "肺癌",
+      "ko": "폐암",
+      "es": "Cáncer de pulmón"
+     },
+     "dalyM": 43.13,
+     "dalyK": 43128,
+     "dalyShare": 1.68,
+     "deathsK": 1785.9,
+     "papers": 31830,
+     "paperShare": 2.97,
+     "ratio": 1.77,
+     "perM": 738,
+     "_rank": 70,
+     "_prev": null
+    },
+    {
+     "key": "710",
+     "cause": {
+      "ja": "子宮頸がん",
+      "en": "Cervix uteri cancer",
+      "zh": "宫颈癌",
+      "ko": "자궁경부암",
+      "es": "Cáncer de cuello uterino"
+     },
+     "dalyM": 11.28,
+     "dalyK": 11284,
+     "dalyShare": 0.44,
+     "deathsK": 314.6,
+     "papers": 8424,
+     "paperShare": 0.79,
+     "ratio": 1.79,
+     "perM": 747,
+     "_rank": 71,
+     "_prev": null
+    },
+    {
+     "key": "1370",
+     "cause": {
+      "ja": "痛風",
+      "en": "Gout",
+      "zh": "痛风",
+      "ko": "통풍",
+      "es": "Gota"
+     },
+     "dalyM": 1.79,
+     "dalyK": 1788,
+     "dalyShare": 0.07,
+     "deathsK": 0.8,
+     "papers": 1351,
+     "paperShare": 0.13,
+     "ratio": 1.81,
+     "perM": 755,
+     "_rank": 72,
+     "_prev": null
+    },
+    {
+     "key": "800",
+     "cause": {
+      "ja": "糖尿病",
+      "en": "Diabetes mellitus",
+      "zh": "糖尿病",
+      "ko": "당뇨병",
+      "es": "Diabetes"
+     },
+     "dalyM": 92.8,
+     "dalyK": 92798,
+     "dalyShare": 3.61,
+     "deathsK": 2019.1,
+     "papers": 77011,
+     "paperShare": 7.19,
+     "ratio": 1.99,
+     "perM": 830,
+     "_rank": 73,
+     "_prev": null
+    },
+    {
+     "key": "920",
+     "cause": {
+      "ja": "知的障害（原因不明）",
+      "en": "Idiopathic intellectual disability",
+      "zh": "特发性智力障碍",
+      "ko": "원인 불명 지적장애",
+      "es": "Discapacidad intelectual idiopática"
+     },
+     "dalyM": 3.73,
+     "dalyK": 3729,
+     "dalyShare": 0.15,
+     "deathsK": 2.2,
+     "papers": 3104,
+     "paperShare": 0.29,
+     "ratio": 2,
+     "perM": 832,
+     "_rank": 74,
+     "_prev": null
+    },
+    {
+     "key": "1150",
+     "cause": {
+      "ja": "心筋症・心筋炎・心内膜炎",
+      "en": "Cardiomyopathy, myocarditis, endocarditis",
+      "zh": "心肌病、心肌炎、心内膜炎",
+      "ko": "심근병증·심근염·심내막염",
+      "es": "Miocardiopatía, miocarditis, endocarditis"
+     },
+     "dalyM": 15.21,
+     "dalyK": 15207,
+     "dalyShare": 0.59,
+     "deathsK": 474.7,
+     "papers": 13516,
+     "paperShare": 1.26,
+     "ratio": 2.13,
+     "perM": 889,
+     "_rank": 75,
+     "_prev": null
+    },
+    {
+     "key": "670",
+     "cause": {
+      "ja": "すい臓がん",
+      "en": "Pancreas cancer",
+      "zh": "胰腺癌",
+      "ko": "췌장암",
+      "es": "Cáncer de páncreas"
+     },
+     "dalyM": 10.85,
+     "dalyK": 10853,
+     "dalyShare": 0.42,
+     "deathsK": 468.5,
+     "papers": 9803,
+     "paperShare": 0.92,
+     "ratio": 2.17,
+     "perM": 903,
+     "_rank": 76,
+     "_prev": null
+    },
+    {
+     "key": "660",
+     "cause": {
+      "ja": "肝がん",
+      "en": "Liver cancer",
+      "zh": "肝癌",
+      "ko": "간암",
+      "es": "Cáncer de hígado"
+     },
+     "dalyM": 20.24,
+     "dalyK": 20241,
+     "dalyShare": 0.79,
+     "deathsK": 722.5,
+     "papers": 18875,
+     "paperShare": 1.76,
+     "ratio": 2.24,
+     "perM": 933,
+     "_rank": 77,
+     "_prev": null
+    },
+    {
+     "key": "950",
+     "cause": {
+      "ja": "アルツハイマー病・認知症",
+      "en": "Alzheimer disease and other dementias",
+      "zh": "阿尔茨海默病和其他痴呆",
+      "ko": "알츠하이머병·치매",
+      "es": "Alzheimer y otras demencias"
+     },
+     "dalyM": 37.43,
+     "dalyK": 37428,
+     "dalyShare": 1.46,
+     "deathsK": 2121,
+     "papers": 34896,
+     "paperShare": 3.26,
+     "ratio": 2.24,
+     "perM": 932,
+     "_rank": 78,
+     "_prev": null
+    },
+    {
+     "key": "1540",
+     "cause": {
+      "ja": "中毒",
+      "en": "Poisonings",
+      "zh": "中毒",
+      "ko": "중독",
+      "es": "Intoxicaciones"
+     },
+     "dalyM": 4.23,
+     "dalyK": 4227,
+     "dalyShare": 0.16,
+     "deathsK": 79,
+     "papers": 4168,
+     "paperShare": 0.39,
+     "ratio": 2.37,
+     "perM": 986,
+     "_rank": 79,
+     "_prev": null
+    },
+    {
+     "key": "1248",
+     "cause": {
+      "ja": "すい炎",
+      "en": "Pancreatitis",
+      "zh": "胰腺炎",
+      "ko": "췌장염",
+      "es": "Pancreatitis"
+     },
+     "dalyM": 4.67,
+     "dalyK": 4668,
+     "dalyShare": 0.18,
+     "deathsK": 126.3,
+     "papers": 5039,
+     "paperShare": 0.47,
+     "ratio": 2.59,
+     "perM": 1080,
+     "_rank": 80,
+     "_prev": null
+    },
+    {
+     "key": "320",
+     "cause": {
+      "ja": "狂犬病",
+      "en": "Rabies",
+      "zh": "狂犬病",
+      "ko": "광견병",
+      "es": "Rabia"
+     },
+     "dalyM": 1.09,
+     "dalyK": 1090,
+     "dalyShare": 0.04,
+     "deathsK": 18.1,
+     "papers": 1177,
+     "paperShare": 0.11,
+     "ratio": 2.59,
+     "perM": 1080,
+     "_rank": 81,
+     "_prev": null
+    },
+    {
+     "key": "890",
+     "cause": {
+      "ja": "摂食障害",
+      "en": "Eating disorders",
+      "zh": "进食障碍",
+      "ko": "섭식장애",
+      "es": "Trastornos de la conducta alimentaria"
+     },
+     "dalyM": 3.82,
+     "dalyK": 3817,
+     "dalyShare": 0.15,
+     "deathsK": 0.1,
+     "papers": 4318,
+     "paperShare": 0.4,
+     "ratio": 2.72,
+     "perM": 1131,
+     "_rank": 82,
+     "_prev": null
+    },
+    {
+     "key": "650",
+     "cause": {
+      "ja": "大腸がん",
+      "en": "Colon and rectum cancers",
+      "zh": "结直肠癌",
+      "ko": "대장암",
+      "es": "Cáncer colorrectal"
+     },
+     "dalyM": 22.14,
+     "dalyK": 22139,
+     "dalyShare": 0.86,
+     "deathsK": 900.1,
+     "papers": 27863,
+     "paperShare": 2.6,
+     "ratio": 3.02,
+     "perM": 1259,
+     "_rank": 83,
+     "_prev": null
+    },
+    {
+     "key": "1240",
+     "cause": {
+      "ja": "虫垂炎",
+      "en": "Appendicitis",
+      "zh": "阑尾炎",
+      "ko": "충수염",
+      "es": "Apendicitis"
+     },
+     "dalyM": 1.58,
+     "dalyK": 1584,
+     "dalyShare": 0.06,
+     "deathsK": 31.7,
+     "papers": 2008,
+     "paperShare": 0.19,
+     "ratio": 3.04,
+     "perM": 1268,
+     "_rank": 84,
+     "_prev": null
+    },
+    {
+     "key": "300",
+     "cause": {
+      "ja": "デング熱",
+      "en": "Dengue",
+      "zh": "登革热",
+      "ko": "뎅기열",
+      "es": "Dengue"
+     },
+     "dalyM": 3.38,
+     "dalyK": 3383,
+     "dalyShare": 0.13,
+     "deathsK": 59.4,
+     "papers": 4400,
+     "paperShare": 0.41,
+     "ratio": 3.12,
+     "perM": 1301,
+     "_rank": 85,
+     "_prev": null
+    },
+    {
+     "key": "752",
+     "cause": {
+      "ja": "胆のう・胆道がん",
+      "en": "Gallbladder and biliary tract cancer",
+      "zh": "胆囊和胆道癌",
+      "ko": "담낭·담도암",
+      "es": "Cáncer de vesícula y vías biliares"
+     },
+     "dalyM": 3.1,
+     "dalyK": 3101,
+     "dalyShare": 0.12,
+     "deathsK": 132.4,
+     "papers": 4161,
+     "paperShare": 0.39,
+     "ratio": 3.22,
+     "perM": 1342,
+     "_rank": 86,
+     "_prev": null
+    },
+    {
+     "key": "730",
+     "cause": {
+      "ja": "卵巣がん",
+      "en": "Ovary cancer",
+      "zh": "卵巢癌",
+      "ko": "난소암",
+      "es": "Cáncer de ovario"
+     },
+     "dalyM": 6.22,
+     "dalyK": 6219,
+     "dalyShare": 0.24,
+     "deathsK": 199.4,
+     "papers": 8732,
+     "paperShare": 0.82,
+     "ratio": 3.37,
+     "perM": 1404,
+     "_rank": 87,
+     "_prev": null
+    },
+    {
+     "key": "745",
+     "cause": {
+      "ja": "腎臓がん",
+      "en": "Kidney cancer",
+      "zh": "肾癌",
+      "ko": "신장암",
+      "es": "Cáncer de riñón"
+     },
+     "dalyM": 4.06,
+     "dalyK": 4063,
+     "dalyShare": 0.16,
+     "deathsK": 157,
+     "papers": 5758,
+     "paperShare": 0.54,
+     "ratio": 3.4,
+     "perM": 1417,
+     "_rank": 88,
+     "_prev": null
+    },
+    {
+     "key": "770",
+     "cause": {
+      "ja": "白血病",
+      "en": "Leukaemia",
+      "zh": "白血病",
+      "ko": "백혈병",
+      "es": "Leucemia"
+     },
+     "dalyM": 10.77,
+     "dalyK": 10767,
+     "dalyShare": 0.42,
+     "deathsK": 300.7,
+     "papers": 15773,
+     "paperShare": 1.47,
+     "ratio": 3.52,
+     "perM": 1465,
+     "_rank": 89,
+     "_prev": null
+    },
+    {
+     "key": "900",
+     "cause": {
+      "ja": "自閉スペクトラム症",
+      "en": "Autism spectrum",
+      "zh": "孤独症谱系障碍",
+      "ko": "자폐스펙트럼장애",
+      "es": "Trastorno del espectro autista"
+     },
+     "dalyM": 9.89,
+     "dalyK": 9893,
+     "dalyShare": 0.38,
+     "deathsK": 0,
+     "papers": 15266,
+     "paperShare": 1.43,
+     "ratio": 3.71,
+     "perM": 1543,
+     "_rank": 90,
+     "_prev": null
+    },
+    {
+     "key": "750",
+     "cause": {
+      "ja": "ぼうこうがん",
+      "en": "Bladder cancer",
+      "zh": "膀胱癌",
+      "ko": "방광암",
+      "es": "Cáncer de vejiga"
+     },
+     "dalyM": 4.55,
+     "dalyK": 4550,
+     "dalyShare": 0.18,
+     "deathsK": 215.8,
+     "papers": 7401,
+     "paperShare": 0.69,
+     "ratio": 3.91,
+     "perM": 1627,
+     "_rank": 91,
+     "_prev": null
+    },
+    {
+     "key": "720",
+     "cause": {
+      "ja": "子宮体がん",
+      "en": "Corpus uteri cancer",
+      "zh": "子宫体癌",
+      "ko": "자궁체부암",
+      "es": "Cáncer de cuerpo uterino"
+     },
+     "dalyM": 2.81,
+     "dalyK": 2815,
+     "dalyShare": 0.11,
+     "deathsK": 101.8,
+     "papers": 4613,
+     "paperShare": 0.43,
+     "ratio": 3.94,
+     "perM": 1639,
+     "_rank": 92,
+     "_prev": null
+    },
+    {
+     "key": "760",
+     "cause": {
+      "ja": "悪性リンパ腫・多発性骨髄腫",
+      "en": "Lymphomas, multiple myeloma",
+      "zh": "淋巴瘤和多发性骨髓瘤",
+      "ko": "림프종·다발골수종",
+      "es": "Linfomas y mieloma múltiple"
+     },
+     "dalyM": 10.94,
+     "dalyK": 10940,
+     "dalyShare": 0.43,
+     "deathsK": 387.4,
+     "papers": 19665,
+     "paperShare": 1.84,
+     "ratio": 4.32,
+     "perM": 1797,
+     "_rank": 93,
+     "_prev": null
+    },
+    {
+     "key": "740",
+     "cause": {
+      "ja": "前立腺がん",
+      "en": "Prostate cancer",
+      "zh": "前列腺癌",
+      "ko": "전립선암",
+      "es": "Cáncer de próstata"
+     },
+     "dalyM": 8.19,
+     "dalyK": 8189,
+     "dalyShare": 0.32,
+     "deathsK": 412,
+     "papers": 16377,
+     "paperShare": 1.53,
+     "ratio": 4.8,
+     "perM": 2000,
+     "_rank": 94,
+     "_prev": null
+    },
+    {
+     "key": "700",
+     "cause": {
+      "ja": "乳がん",
+      "en": "Breast cancer",
+      "zh": "乳腺癌",
+      "ko": "유방암",
+      "es": "Cáncer de mama"
+     },
+     "dalyM": 23.14,
+     "dalyK": 23139,
+     "dalyShare": 0.9,
+     "deathsK": 699.9,
+     "papers": 47485,
+     "paperShare": 4.43,
+     "ratio": 4.93,
+     "perM": 2052,
+     "_rank": 95,
+     "_prev": null
+    },
+    {
+     "key": "751",
+     "cause": {
+      "ja": "脳・神経のがん",
+      "en": "Brain and nervous system cancers",
+      "zh": "脑和神经系统癌",
+      "ko": "뇌·신경계 암",
+      "es": "Cáncer de cerebro y sistema nervioso"
+     },
+     "dalyM": 9.14,
+     "dalyK": 9136,
+     "dalyShare": 0.36,
+     "deathsK": 253.9,
+     "papers": 18963,
+     "paperShare": 1.77,
+     "ratio": 4.98,
+     "perM": 2076,
+     "_rank": 96,
+     "_prev": null
+    },
+    {
+     "key": "960",
+     "cause": {
+      "ja": "パーキンソン病",
+      "en": "Parkinson disease",
+      "zh": "帕金森病",
+      "ko": "파킨슨병",
+      "es": "Enfermedad de Parkinson"
+     },
+     "dalyM": 7.72,
+     "dalyK": 7716,
+     "dalyShare": 0.3,
+     "deathsK": 406.6,
+     "papers": 16008,
+     "paperShare": 1.49,
+     "ratio": 4.98,
+     "perM": 2075,
+     "_rank": 97,
+     "_prev": null
+    },
+    {
+     "key": "260",
+     "cause": {
+      "ja": "リーシュマニア症",
+      "en": "Leishmaniasis",
+      "zh": "利什曼病",
+      "ko": "리슈만편모충증",
+      "es": "Leishmaniasis"
+     },
+     "dalyM": 1.22,
+     "dalyK": 1215,
+     "dalyShare": 0.05,
+     "deathsK": 5,
+     "papers": 3007,
+     "paperShare": 0.28,
+     "ratio": 5.94,
+     "perM": 2475,
+     "_rank": 98,
+     "_prev": null
+    },
+    {
+     "key": "1350",
+     "cause": {
+      "ja": "関節リウマチ",
+      "en": "Rheumatoid arthritis",
+      "zh": "类风湿关节炎",
+      "ko": "류마티스 관절염",
+      "es": "Artritis reumatoide"
+     },
+     "dalyM": 3.39,
+     "dalyK": 3387,
+     "dalyShare": 0.13,
+     "deathsK": 48.2,
+     "papers": 8398,
+     "paperShare": 0.78,
+     "ratio": 5.95,
+     "perM": 2479,
+     "_rank": 99,
+     "_prev": null
+    },
+    {
+     "key": "395",
+     "cause": {
+      "ja": "COVID-19",
+      "en": "COVID-19",
+      "zh": "COVID-19",
+      "ko": "COVID-19",
+      "es": "COVID-19"
+     },
+     "dalyM": 34.18,
+     "dalyK": 34184,
+     "dalyShare": 1.33,
+     "deathsK": 919.7,
+     "papers": 133624,
+     "paperShare": 12.48,
+     "ratio": 9.39,
+     "perM": 3909,
+     "_rank": 100,
+     "_prev": null
+    },
+    {
+     "key": "754",
+     "cause": {
+      "ja": "甲状腺がん",
+      "en": "Thyroid cancer",
+      "zh": "甲状腺癌",
+      "ko": "갑상선암",
+      "es": "Cáncer de tiroides"
+     },
+     "dalyM": 1.43,
+     "dalyK": 1435,
+     "dalyShare": 0.06,
+     "deathsK": 48.2,
+     "papers": 6382,
+     "paperShare": 0.6,
+     "ratio": 10.68,
+     "perM": 4448,
+     "_rank": 101,
+     "_prev": null
+    },
+    {
+     "key": "690",
+     "cause": {
+      "ja": "皮膚がん（メラノーマなど）",
+      "en": "Melanoma and other skin cancers",
+      "zh": "皮肤癌（黑色素瘤等）",
+      "ko": "피부암(흑색종 등)",
+      "es": "Cáncer de piel (melanoma y otros)"
+     },
+     "dalyM": 3.11,
+     "dalyK": 3111,
+     "dalyShare": 0.12,
+     "deathsK": 129.3,
+     "papers": 15426,
+     "paperShare": 1.44,
+     "ratio": 11.91,
+     "perM": 4958,
+     "_rank": 102,
+     "_prev": null
+    },
+    {
+     "key": "980",
+     "cause": {
+      "ja": "多発性硬化症",
+      "en": "Multiple sclerosis",
+      "zh": "多发性硬化",
+      "ko": "다발경화증",
+      "es": "Esclerosis múltiple"
+     },
+     "dalyM": 1.1,
+     "dalyK": 1096,
+     "dalyShare": 0.04,
+     "deathsK": 19.8,
+     "papers": 8831,
+     "paperShare": 0.82,
+     "ratio": 19.35,
+     "perM": 8055,
+     "_rank": 103,
+     "_prev": null
+    },
+    {
+     "key": "1244",
+     "cause": {
+      "ja": "炎症性腸疾患",
+      "en": "Inflammatory bowel disease",
+      "zh": "炎症性肠病",
+      "ko": "염증성 장질환",
+      "es": "Enfermedad inflamatoria intestinal"
+     },
+     "dalyM": 1.4,
+     "dalyK": 1399,
+     "dalyShare": 0.05,
+     "deathsK": 29.5,
+     "papers": 14315,
+     "paperShare": 1.34,
+     "ratio": 24.58,
+     "perM": 10235,
+     "_rank": 104,
+     "_prev": null
+    }
+   ],
+   "sort": {
+    "key": "ratio",
+    "dir": 1
+   },
+   "hasPrev": false
+  },
+  {
+   "id": "over",
+   "title": {
+    "ja": "重さに比べて研究が多い病気",
+    "en": "Most researched for their burden",
+    "zh": "相对负担研究最多的疾病",
+    "ko": "부담에 비해 연구가 많은 병",
+    "es": "Más investigadas para su carga"
+   },
+   "desc": {
+    "ja": "論文に占める割合が、世界の DALY に占める割合より大きい順。",
+    "en": "Ordered by how much their share of papers exceeds their share of world DALYs.",
+    "zh": "按论文占比超出全球 DALY 占比的程度从大到小排序。",
+    "ko": "논문 비율이 세계 DALY 비율보다 큰 순.",
+    "es": "Ordenadas por cuánto supera su cuota de artículos a su cuota de AVAD mundiales."
+   },
+   "columns": [
+    {
+     "key": "cause",
+     "type": "i18n",
+     "label": {
+      "ja": "病気・けが",
+      "en": "Condition",
+      "zh": "疾病/伤害",
+      "ko": "질병·손상",
+      "es": "Enfermedad o lesión"
+     }
+    },
+    {
+     "key": "ratio",
+     "type": "num",
+     "digits": 2,
+     "label": {
+      "ja": "研究の比率（1＝重さ相応）",
+      "en": "Research ratio (1 = in line)",
+      "zh": "研究比率（1＝相称）",
+      "ko": "연구 비율(1=부담 상응)",
+      "es": "Ratio de investigación (1 = acorde)"
+     }
+    },
+    {
+     "key": "dalyShare",
+     "type": "pct",
+     "digits": 2,
+     "label": {
+      "ja": "病気の重さの割合（DALY）",
+      "en": "Share of burden (DALYs)",
+      "zh": "负担占比（DALY）",
+      "ko": "부담 비율(DALY)",
+      "es": "Cuota de carga (AVAD)"
+     }
+    },
+    {
+     "key": "paperShare",
+     "type": "pct",
+     "digits": 2,
+     "label": {
+      "ja": "論文の割合",
+      "en": "Share of papers",
+      "zh": "论文占比",
+      "ko": "논문 비율",
+      "es": "Cuota de artículos"
+     }
+    },
+    {
+     "key": "dalyM",
+     "type": "num",
+     "digits": 1,
+     "noOutlier": true,
+     "label": {
+      "ja": "DALY（百万、2023年）",
+      "en": "DALYs (millions, 2023)",
+      "zh": "DALY（百万，2023年）",
+      "ko": "DALY(백만, 2023년)",
+      "es": "AVAD (millones, 2023)"
+     }
+    },
+    {
+     "key": "papers",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "論文数（2023〜2025年）",
+      "en": "Papers (2023–2025)",
+      "zh": "论文数（2023–2025年）",
+      "ko": "논문 수(2023~2025년)",
+      "es": "Artículos (2023–2025)"
+     }
+    }
+   ],
+   "rows": [
+    {
+     "key": "1244",
+     "cause": {
+      "ja": "炎症性腸疾患",
+      "en": "Inflammatory bowel disease",
+      "zh": "炎症性肠病",
+      "ko": "염증성 장질환",
+      "es": "Enfermedad inflamatoria intestinal"
+     },
+     "dalyM": 1.4,
+     "dalyK": 1399,
+     "dalyShare": 0.05,
+     "deathsK": 29.5,
+     "papers": 14315,
+     "paperShare": 1.34,
+     "ratio": 24.58,
+     "perM": 10235,
+     "_rank": 1,
+     "_prev": null
+    },
+    {
+     "key": "980",
+     "cause": {
+      "ja": "多発性硬化症",
+      "en": "Multiple sclerosis",
+      "zh": "多发性硬化",
+      "ko": "다발경화증",
+      "es": "Esclerosis múltiple"
+     },
+     "dalyM": 1.1,
+     "dalyK": 1096,
+     "dalyShare": 0.04,
+     "deathsK": 19.8,
+     "papers": 8831,
+     "paperShare": 0.82,
+     "ratio": 19.35,
+     "perM": 8055,
+     "_rank": 2,
+     "_prev": null
+    },
+    {
+     "key": "690",
+     "cause": {
+      "ja": "皮膚がん（メラノーマなど）",
+      "en": "Melanoma and other skin cancers",
+      "zh": "皮肤癌（黑色素瘤等）",
+      "ko": "피부암(흑색종 등)",
+      "es": "Cáncer de piel (melanoma y otros)"
+     },
+     "dalyM": 3.11,
+     "dalyK": 3111,
+     "dalyShare": 0.12,
+     "deathsK": 129.3,
+     "papers": 15426,
+     "paperShare": 1.44,
+     "ratio": 11.91,
+     "perM": 4958,
+     "_rank": 3,
+     "_prev": null
+    },
+    {
+     "key": "754",
+     "cause": {
+      "ja": "甲状腺がん",
+      "en": "Thyroid cancer",
+      "zh": "甲状腺癌",
+      "ko": "갑상선암",
+      "es": "Cáncer de tiroides"
+     },
+     "dalyM": 1.43,
+     "dalyK": 1435,
+     "dalyShare": 0.06,
+     "deathsK": 48.2,
+     "papers": 6382,
+     "paperShare": 0.6,
+     "ratio": 10.68,
+     "perM": 4448,
+     "_rank": 4,
+     "_prev": null
+    },
+    {
+     "key": "395",
+     "cause": {
+      "ja": "COVID-19",
+      "en": "COVID-19",
+      "zh": "COVID-19",
+      "ko": "COVID-19",
+      "es": "COVID-19"
+     },
+     "dalyM": 34.18,
+     "dalyK": 34184,
+     "dalyShare": 1.33,
+     "deathsK": 919.7,
+     "papers": 133624,
+     "paperShare": 12.48,
+     "ratio": 9.39,
+     "perM": 3909,
+     "_rank": 5,
+     "_prev": null
+    },
+    {
+     "key": "1350",
+     "cause": {
+      "ja": "関節リウマチ",
+      "en": "Rheumatoid arthritis",
+      "zh": "类风湿关节炎",
+      "ko": "류마티스 관절염",
+      "es": "Artritis reumatoide"
+     },
+     "dalyM": 3.39,
+     "dalyK": 3387,
+     "dalyShare": 0.13,
+     "deathsK": 48.2,
+     "papers": 8398,
+     "paperShare": 0.78,
+     "ratio": 5.95,
+     "perM": 2479,
+     "_rank": 6,
+     "_prev": null
+    },
+    {
+     "key": "260",
+     "cause": {
+      "ja": "リーシュマニア症",
+      "en": "Leishmaniasis",
+      "zh": "利什曼病",
+      "ko": "리슈만편모충증",
+      "es": "Leishmaniasis"
+     },
+     "dalyM": 1.22,
+     "dalyK": 1215,
+     "dalyShare": 0.05,
+     "deathsK": 5,
+     "papers": 3007,
+     "paperShare": 0.28,
+     "ratio": 5.94,
+     "perM": 2475,
+     "_rank": 7,
+     "_prev": null
+    },
+    {
+     "key": "751",
+     "cause": {
+      "ja": "脳・神経のがん",
+      "en": "Brain and nervous system cancers",
+      "zh": "脑和神经系统癌",
+      "ko": "뇌·신경계 암",
+      "es": "Cáncer de cerebro y sistema nervioso"
+     },
+     "dalyM": 9.14,
+     "dalyK": 9136,
+     "dalyShare": 0.36,
+     "deathsK": 253.9,
+     "papers": 18963,
+     "paperShare": 1.77,
+     "ratio": 4.98,
+     "perM": 2076,
+     "_rank": 8,
+     "_prev": null
+    },
+    {
+     "key": "960",
+     "cause": {
+      "ja": "パーキンソン病",
+      "en": "Parkinson disease",
+      "zh": "帕金森病",
+      "ko": "파킨슨병",
+      "es": "Enfermedad de Parkinson"
+     },
+     "dalyM": 7.72,
+     "dalyK": 7716,
+     "dalyShare": 0.3,
+     "deathsK": 406.6,
+     "papers": 16008,
+     "paperShare": 1.49,
+     "ratio": 4.98,
+     "perM": 2075,
+     "_rank": 9,
+     "_prev": null
+    },
+    {
+     "key": "700",
+     "cause": {
+      "ja": "乳がん",
+      "en": "Breast cancer",
+      "zh": "乳腺癌",
+      "ko": "유방암",
+      "es": "Cáncer de mama"
+     },
+     "dalyM": 23.14,
+     "dalyK": 23139,
+     "dalyShare": 0.9,
+     "deathsK": 699.9,
+     "papers": 47485,
+     "paperShare": 4.43,
+     "ratio": 4.93,
+     "perM": 2052,
+     "_rank": 10,
+     "_prev": null
+    },
+    {
+     "key": "740",
+     "cause": {
+      "ja": "前立腺がん",
+      "en": "Prostate cancer",
+      "zh": "前列腺癌",
+      "ko": "전립선암",
+      "es": "Cáncer de próstata"
+     },
+     "dalyM": 8.19,
+     "dalyK": 8189,
+     "dalyShare": 0.32,
+     "deathsK": 412,
+     "papers": 16377,
+     "paperShare": 1.53,
+     "ratio": 4.8,
+     "perM": 2000,
+     "_rank": 11,
+     "_prev": null
+    },
+    {
+     "key": "760",
+     "cause": {
+      "ja": "悪性リンパ腫・多発性骨髄腫",
+      "en": "Lymphomas, multiple myeloma",
+      "zh": "淋巴瘤和多发性骨髓瘤",
+      "ko": "림프종·다발골수종",
+      "es": "Linfomas y mieloma múltiple"
+     },
+     "dalyM": 10.94,
+     "dalyK": 10940,
+     "dalyShare": 0.43,
+     "deathsK": 387.4,
+     "papers": 19665,
+     "paperShare": 1.84,
+     "ratio": 4.32,
+     "perM": 1797,
+     "_rank": 12,
+     "_prev": null
+    },
+    {
+     "key": "720",
+     "cause": {
+      "ja": "子宮体がん",
+      "en": "Corpus uteri cancer",
+      "zh": "子宫体癌",
+      "ko": "자궁체부암",
+      "es": "Cáncer de cuerpo uterino"
+     },
+     "dalyM": 2.81,
+     "dalyK": 2815,
+     "dalyShare": 0.11,
+     "deathsK": 101.8,
+     "papers": 4613,
+     "paperShare": 0.43,
+     "ratio": 3.94,
+     "perM": 1639,
+     "_rank": 13,
+     "_prev": null
+    },
+    {
+     "key": "750",
+     "cause": {
+      "ja": "ぼうこうがん",
+      "en": "Bladder cancer",
+      "zh": "膀胱癌",
+      "ko": "방광암",
+      "es": "Cáncer de vejiga"
+     },
+     "dalyM": 4.55,
+     "dalyK": 4550,
+     "dalyShare": 0.18,
+     "deathsK": 215.8,
+     "papers": 7401,
+     "paperShare": 0.69,
+     "ratio": 3.91,
+     "perM": 1627,
+     "_rank": 14,
+     "_prev": null
+    },
+    {
+     "key": "900",
+     "cause": {
+      "ja": "自閉スペクトラム症",
+      "en": "Autism spectrum",
+      "zh": "孤独症谱系障碍",
+      "ko": "자폐스펙트럼장애",
+      "es": "Trastorno del espectro autista"
+     },
+     "dalyM": 9.89,
+     "dalyK": 9893,
+     "dalyShare": 0.38,
+     "deathsK": 0,
+     "papers": 15266,
+     "paperShare": 1.43,
+     "ratio": 3.71,
+     "perM": 1543,
+     "_rank": 15,
+     "_prev": null
+    },
+    {
+     "key": "770",
+     "cause": {
+      "ja": "白血病",
+      "en": "Leukaemia",
+      "zh": "白血病",
+      "ko": "백혈병",
+      "es": "Leucemia"
+     },
+     "dalyM": 10.77,
+     "dalyK": 10767,
+     "dalyShare": 0.42,
+     "deathsK": 300.7,
+     "papers": 15773,
+     "paperShare": 1.47,
+     "ratio": 3.52,
+     "perM": 1465,
+     "_rank": 16,
+     "_prev": null
+    },
+    {
+     "key": "745",
+     "cause": {
+      "ja": "腎臓がん",
+      "en": "Kidney cancer",
+      "zh": "肾癌",
+      "ko": "신장암",
+      "es": "Cáncer de riñón"
+     },
+     "dalyM": 4.06,
+     "dalyK": 4063,
+     "dalyShare": 0.16,
+     "deathsK": 157,
+     "papers": 5758,
+     "paperShare": 0.54,
+     "ratio": 3.4,
+     "perM": 1417,
+     "_rank": 17,
+     "_prev": null
+    },
+    {
+     "key": "730",
+     "cause": {
+      "ja": "卵巣がん",
+      "en": "Ovary cancer",
+      "zh": "卵巢癌",
+      "ko": "난소암",
+      "es": "Cáncer de ovario"
+     },
+     "dalyM": 6.22,
+     "dalyK": 6219,
+     "dalyShare": 0.24,
+     "deathsK": 199.4,
+     "papers": 8732,
+     "paperShare": 0.82,
+     "ratio": 3.37,
+     "perM": 1404,
+     "_rank": 18,
+     "_prev": null
+    },
+    {
+     "key": "752",
+     "cause": {
+      "ja": "胆のう・胆道がん",
+      "en": "Gallbladder and biliary tract cancer",
+      "zh": "胆囊和胆道癌",
+      "ko": "담낭·담도암",
+      "es": "Cáncer de vesícula y vías biliares"
+     },
+     "dalyM": 3.1,
+     "dalyK": 3101,
+     "dalyShare": 0.12,
+     "deathsK": 132.4,
+     "papers": 4161,
+     "paperShare": 0.39,
+     "ratio": 3.22,
+     "perM": 1342,
+     "_rank": 19,
+     "_prev": null
+    },
+    {
+     "key": "300",
+     "cause": {
+      "ja": "デング熱",
+      "en": "Dengue",
+      "zh": "登革热",
+      "ko": "뎅기열",
+      "es": "Dengue"
+     },
+     "dalyM": 3.38,
+     "dalyK": 3383,
+     "dalyShare": 0.13,
+     "deathsK": 59.4,
+     "papers": 4400,
+     "paperShare": 0.41,
+     "ratio": 3.12,
+     "perM": 1301,
+     "_rank": 20,
+     "_prev": null
+    },
+    {
+     "key": "1240",
+     "cause": {
+      "ja": "虫垂炎",
+      "en": "Appendicitis",
+      "zh": "阑尾炎",
+      "ko": "충수염",
+      "es": "Apendicitis"
+     },
+     "dalyM": 1.58,
+     "dalyK": 1584,
+     "dalyShare": 0.06,
+     "deathsK": 31.7,
+     "papers": 2008,
+     "paperShare": 0.19,
+     "ratio": 3.04,
+     "perM": 1268,
+     "_rank": 21,
+     "_prev": null
+    },
+    {
+     "key": "650",
+     "cause": {
+      "ja": "大腸がん",
+      "en": "Colon and rectum cancers",
+      "zh": "结直肠癌",
+      "ko": "대장암",
+      "es": "Cáncer colorrectal"
+     },
+     "dalyM": 22.14,
+     "dalyK": 22139,
+     "dalyShare": 0.86,
+     "deathsK": 900.1,
+     "papers": 27863,
+     "paperShare": 2.6,
+     "ratio": 3.02,
+     "perM": 1259,
+     "_rank": 22,
+     "_prev": null
+    },
+    {
+     "key": "890",
+     "cause": {
+      "ja": "摂食障害",
+      "en": "Eating disorders",
+      "zh": "进食障碍",
+      "ko": "섭식장애",
+      "es": "Trastornos de la conducta alimentaria"
+     },
+     "dalyM": 3.82,
+     "dalyK": 3817,
+     "dalyShare": 0.15,
+     "deathsK": 0.1,
+     "papers": 4318,
+     "paperShare": 0.4,
+     "ratio": 2.72,
+     "perM": 1131,
+     "_rank": 23,
+     "_prev": null
+    },
+    {
+     "key": "1248",
+     "cause": {
+      "ja": "すい炎",
+      "en": "Pancreatitis",
+      "zh": "胰腺炎",
+      "ko": "췌장염",
+      "es": "Pancreatitis"
+     },
+     "dalyM": 4.67,
+     "dalyK": 4668,
+     "dalyShare": 0.18,
+     "deathsK": 126.3,
+     "papers": 5039,
+     "paperShare": 0.47,
+     "ratio": 2.59,
+     "perM": 1080,
+     "_rank": 24,
+     "_prev": null
+    },
+    {
+     "key": "320",
+     "cause": {
+      "ja": "狂犬病",
+      "en": "Rabies",
+      "zh": "狂犬病",
+      "ko": "광견병",
+      "es": "Rabia"
+     },
+     "dalyM": 1.09,
+     "dalyK": 1090,
+     "dalyShare": 0.04,
+     "deathsK": 18.1,
+     "papers": 1177,
+     "paperShare": 0.11,
+     "ratio": 2.59,
+     "perM": 1080,
+     "_rank": 25,
+     "_prev": null
+    },
+    {
+     "key": "1540",
+     "cause": {
+      "ja": "中毒",
+      "en": "Poisonings",
+      "zh": "中毒",
+      "ko": "중독",
+      "es": "Intoxicaciones"
+     },
+     "dalyM": 4.23,
+     "dalyK": 4227,
+     "dalyShare": 0.16,
+     "deathsK": 79,
+     "papers": 4168,
+     "paperShare": 0.39,
+     "ratio": 2.37,
+     "perM": 986,
+     "_rank": 26,
+     "_prev": null
+    },
+    {
+     "key": "660",
+     "cause": {
+      "ja": "肝がん",
+      "en": "Liver cancer",
+      "zh": "肝癌",
+      "ko": "간암",
+      "es": "Cáncer de hígado"
+     },
+     "dalyM": 20.24,
+     "dalyK": 20241,
+     "dalyShare": 0.79,
+     "deathsK": 722.5,
+     "papers": 18875,
+     "paperShare": 1.76,
+     "ratio": 2.24,
+     "perM": 933,
+     "_rank": 27,
+     "_prev": null
+    },
+    {
+     "key": "950",
+     "cause": {
+      "ja": "アルツハイマー病・認知症",
+      "en": "Alzheimer disease and other dementias",
+      "zh": "阿尔茨海默病和其他痴呆",
+      "ko": "알츠하이머병·치매",
+      "es": "Alzheimer y otras demencias"
+     },
+     "dalyM": 37.43,
+     "dalyK": 37428,
+     "dalyShare": 1.46,
+     "deathsK": 2121,
+     "papers": 34896,
+     "paperShare": 3.26,
+     "ratio": 2.24,
+     "perM": 932,
+     "_rank": 28,
+     "_prev": null
+    },
+    {
+     "key": "670",
+     "cause": {
+      "ja": "すい臓がん",
+      "en": "Pancreas cancer",
+      "zh": "胰腺癌",
+      "ko": "췌장암",
+      "es": "Cáncer de páncreas"
+     },
+     "dalyM": 10.85,
+     "dalyK": 10853,
+     "dalyShare": 0.42,
+     "deathsK": 468.5,
+     "papers": 9803,
+     "paperShare": 0.92,
+     "ratio": 2.17,
+     "perM": 903,
+     "_rank": 29,
+     "_prev": null
+    },
+    {
+     "key": "1150",
+     "cause": {
+      "ja": "心筋症・心筋炎・心内膜炎",
+      "en": "Cardiomyopathy, myocarditis, endocarditis",
+      "zh": "心肌病、心肌炎、心内膜炎",
+      "ko": "심근병증·심근염·심내막염",
+      "es": "Miocardiopatía, miocarditis, endocarditis"
+     },
+     "dalyM": 15.21,
+     "dalyK": 15207,
+     "dalyShare": 0.59,
+     "deathsK": 474.7,
+     "papers": 13516,
+     "paperShare": 1.26,
+     "ratio": 2.13,
+     "perM": 889,
+     "_rank": 30,
+     "_prev": null
+    },
+    {
+     "key": "920",
+     "cause": {
+      "ja": "知的障害（原因不明）",
+      "en": "Idiopathic intellectual disability",
+      "zh": "特发性智力障碍",
+      "ko": "원인 불명 지적장애",
+      "es": "Discapacidad intelectual idiopática"
+     },
+     "dalyM": 3.73,
+     "dalyK": 3729,
+     "dalyShare": 0.15,
+     "deathsK": 2.2,
+     "papers": 3104,
+     "paperShare": 0.29,
+     "ratio": 2,
+     "perM": 832,
+     "_rank": 31,
+     "_prev": null
+    },
+    {
+     "key": "800",
+     "cause": {
+      "ja": "糖尿病",
+      "en": "Diabetes mellitus",
+      "zh": "糖尿病",
+      "ko": "당뇨병",
+      "es": "Diabetes"
+     },
+     "dalyM": 92.8,
+     "dalyK": 92798,
+     "dalyShare": 3.61,
+     "deathsK": 2019.1,
+     "papers": 77011,
+     "paperShare": 7.19,
+     "ratio": 1.99,
+     "perM": 830,
+     "_rank": 32,
+     "_prev": null
+    },
+    {
+     "key": "1370",
+     "cause": {
+      "ja": "痛風",
+      "en": "Gout",
+      "zh": "痛风",
+      "ko": "통풍",
+      "es": "Gota"
+     },
+     "dalyM": 1.79,
+     "dalyK": 1788,
+     "dalyShare": 0.07,
+     "deathsK": 0.8,
+     "papers": 1351,
+     "paperShare": 0.13,
+     "ratio": 1.81,
+     "perM": 755,
+     "_rank": 33,
+     "_prev": null
+    },
+    {
+     "key": "710",
+     "cause": {
+      "ja": "子宮頸がん",
+      "en": "Cervix uteri cancer",
+      "zh": "宫颈癌",
+      "ko": "자궁경부암",
+      "es": "Cáncer de cuello uterino"
+     },
+     "dalyM": 11.28,
+     "dalyK": 11284,
+     "dalyShare": 0.44,
+     "deathsK": 314.6,
+     "papers": 8424,
+     "paperShare": 0.79,
+     "ratio": 1.79,
+     "perM": 747,
+     "_rank": 34,
+     "_prev": null
+    },
+    {
+     "key": "180",
+     "cause": {
+      "ja": "脳炎",
+      "en": "Encephalitis",
+      "zh": "脑炎",
+      "ko": "뇌염",
+      "es": "Encefalitis"
+     },
+     "dalyM": 4.74,
+     "dalyK": 4739,
+     "dalyShare": 0.18,
+     "deathsK": 77.7,
+     "papers": 3488,
+     "paperShare": 0.33,
+     "ratio": 1.77,
+     "perM": 736,
+     "_rank": 35,
+     "_prev": null
+    },
+    {
+     "key": "680",
+     "cause": {
+      "ja": "肺がん",
+      "en": "Trachea, bronchus, lung cancers",
+      "zh": "肺癌",
+      "ko": "폐암",
+      "es": "Cáncer de pulmón"
+     },
+     "dalyM": 43.13,
+     "dalyK": 43128,
+     "dalyShare": 1.68,
+     "deathsK": 1785.9,
+     "papers": 31830,
+     "paperShare": 2.97,
+     "ratio": 1.77,
+     "perM": 738,
+     "_rank": 36,
+     "_prev": null
+    },
+    {
+     "key": "830",
+     "cause": {
+      "ja": "うつ病",
+      "en": "Depressive disorders",
+      "zh": "抑郁障碍",
+      "ko": "우울장애",
+      "es": "Trastornos depresivos"
+     },
+     "dalyM": 56.39,
+     "dalyK": 56385,
+     "dalyShare": 2.19,
+     "deathsK": 0,
+     "papers": 41387,
+     "paperShare": 3.87,
+     "ratio": 1.76,
+     "perM": 734,
+     "_rank": 37,
+     "_prev": null
+    },
+    {
+     "key": "640",
+     "cause": {
+      "ja": "胃がん",
+      "en": "Stomach cancer",
+      "zh": "胃癌",
+      "ko": "위암",
+      "es": "Cáncer de estómago"
+     },
+     "dalyM": 16.05,
+     "dalyK": 16052,
+     "dalyShare": 0.62,
+     "deathsK": 636.7,
+     "papers": 11431,
+     "paperShare": 1.07,
+     "ratio": 1.71,
+     "perM": 712,
+     "_rank": 38,
+     "_prev": null
+    },
+    {
+     "key": "250",
+     "cause": {
+      "ja": "住血吸虫症",
+      "en": "Schistosomiasis",
+      "zh": "血吸虫病",
+      "ko": "주혈흡충증",
+      "es": "Esquistosomiasis"
+     },
+     "dalyM": 2.1,
+     "dalyK": 2100,
+     "dalyShare": 0.08,
+     "deathsK": 13.8,
+     "papers": 1469,
+     "paperShare": 0.14,
+     "ratio": 1.68,
+     "perM": 700,
+     "_rank": 39,
+     "_prev": null
+    },
+    {
+     "key": "970",
+     "cause": {
+      "ja": "てんかん",
+      "en": "Epilepsy",
+      "zh": "癫痫",
+      "ko": "뇌전증",
+      "es": "Epilepsia"
+     },
+     "dalyM": 16.35,
+     "dalyK": 16348,
+     "dalyShare": 0.64,
+     "deathsK": 171.7,
+     "papers": 11469,
+     "paperShare": 1.07,
+     "ratio": 1.68,
+     "perM": 702,
+     "_rank": 40,
+     "_prev": null
+    },
+    {
+     "key": "620",
+     "cause": {
+      "ja": "口腔・咽頭がん",
+      "en": "Mouth and oropharynx cancers",
+      "zh": "口腔和咽部癌",
+      "ko": "구강·인두암",
+      "es": "Cáncer de boca y orofaringe"
+     },
+     "dalyM": 12.2,
+     "dalyK": 12199,
+     "dalyShare": 0.47,
+     "deathsK": 380.9,
+     "papers": 8388,
+     "paperShare": 0.78,
+     "ratio": 1.65,
+     "perM": 688,
+     "_rank": 41,
+     "_prev": null
+    },
+    {
+     "key": "910",
+     "cause": {
+      "ja": "子どもの行動障害（ADHDなど）",
+      "en": "Childhood behavioural disorders",
+      "zh": "儿童行为障碍（多动症等）",
+      "ko": "아동 행동장애(ADHD 등)",
+      "es": "Trastornos de conducta infantil (TDAH, etc.)"
+     },
+     "dalyM": 8.54,
+     "dalyK": 8538,
+     "dalyShare": 0.33,
+     "deathsK": 0,
+     "papers": 5858,
+     "paperShare": 0.55,
+     "ratio": 1.65,
+     "perM": 686,
+     "_rank": 42,
+     "_prev": null
+    },
+    {
+     "key": "1050",
+     "cause": {
+      "ja": "矯正されていない屈折異常（近視など）",
+      "en": "Uncorrected refractive errors",
+      "zh": "未矫正屈光不正（近视等）",
+      "ko": "교정되지 않은 굴절이상(근시 등)",
+      "es": "Errores de refracción no corregidos"
+     },
+     "dalyM": 5.14,
+     "dalyK": 5137,
+     "dalyShare": 0.2,
+     "deathsK": 0,
+     "papers": 3507,
+     "paperShare": 0.33,
+     "ratio": 1.64,
+     "perM": 683,
+     "_rank": 43,
+     "_prev": null
+    },
+    {
+     "key": "100",
+     "cause": {
+      "ja": "HIV/エイズ",
+      "en": "HIV/AIDS",
+      "zh": "艾滋病毒/艾滋病",
+      "ko": "HIV/에이즈",
+      "es": "VIH/sida"
+     },
+     "dalyM": 38.96,
+     "dalyK": 38962,
+     "dalyShare": 1.52,
+     "deathsK": 637.2,
+     "papers": 23690,
+     "paperShare": 2.21,
+     "ratio": 1.46,
+     "perM": 608,
+     "_rank": 44,
+     "_prev": null
+    },
+    {
+     "key": "811",
+     "cause": {
+      "ja": "サラセミア",
+      "en": "Thalassaemias",
+      "zh": "地中海贫血",
+      "ko": "지중해빈혈",
+      "es": "Talasemias"
+     },
+     "dalyM": 3.16,
+     "dalyK": 3157,
+     "dalyShare": 0.12,
+     "deathsK": 13.5,
+     "papers": 1901,
+     "paperShare": 0.18,
+     "ratio": 1.45,
+     "perM": 602,
+     "_rank": 45,
+     "_prev": null
+    },
+    {
+     "key": "812",
+     "cause": {
+      "ja": "鎌状赤血球症",
+      "en": "Sickle cell disorders",
+      "zh": "镰状细胞病",
+      "ko": "겸상적혈구병",
+      "es": "Anemia de células falciformes"
+     },
+     "dalyM": 6.61,
+     "dalyK": 6606,
+     "dalyShare": 0.26,
+     "deathsK": 50.4,
+     "papers": 3597,
+     "paperShare": 0.34,
+     "ratio": 1.31,
+     "perM": 544,
+     "_rank": 46,
+     "_prev": null
+    },
+    {
+     "key": "1280",
+     "cause": {
+      "ja": "前立腺肥大症",
+      "en": "Benign prostatic hyperplasia",
+      "zh": "良性前列腺增生",
+      "ko": "전립선비대증",
+      "es": "Hiperplasia benigna de próstata"
+     },
+     "dalyM": 2.41,
+     "dalyK": 2408,
+     "dalyShare": 0.09,
+     "deathsK": 9.2,
+     "papers": 1239,
+     "paperShare": 0.12,
+     "ratio": 1.24,
+     "perM": 515,
+     "_rank": 47,
+     "_prev": null
+    },
+    {
+     "key": "1330",
+     "cause": {
+      "ja": "皮膚の病気",
+      "en": "Skin diseases",
+      "zh": "皮肤病",
+      "ko": "피부 질환",
+      "es": "Enfermedades de la piel"
+     },
+     "dalyM": 36.69,
+     "dalyK": 36686,
+     "dalyShare": 1.43,
+     "deathsK": 158.1,
+     "papers": 18965,
+     "paperShare": 1.77,
+     "ratio": 1.24,
+     "perM": 517,
+     "_rank": 48,
+     "_prev": null
+    },
+    {
+     "key": "630",
+     "cause": {
+      "ja": "食道がん",
+      "en": "Oesophagus cancer",
+      "zh": "食管癌",
+      "ko": "식도암",
+      "es": "Cáncer de esófago"
+     },
+     "dalyM": 11.71,
+     "dalyK": 11706,
+     "dalyShare": 0.46,
+     "deathsK": 437.6,
+     "papers": 5996,
+     "paperShare": 0.56,
+     "ratio": 1.23,
+     "perM": 512,
+     "_rank": 49,
+     "_prev": null
+    },
+    {
+     "key": "1040",
+     "cause": {
+      "ja": "白内障",
+      "en": "Cataracts",
+      "zh": "白内障",
+      "ko": "백내장",
+      "es": "Cataratas"
+     },
+     "dalyM": 7,
+     "dalyK": 7002,
+     "dalyShare": 0.27,
+     "deathsK": 0,
+     "papers": 3397,
+     "paperShare": 0.32,
+     "ratio": 1.17,
+     "perM": 485,
+     "_rank": 50,
+     "_prev": null
+    },
+    {
+     "key": "1360",
+     "cause": {
+      "ja": "変形性関節症",
+      "en": "Osteoarthritis",
+      "zh": "骨关节炎",
+      "ko": "골관절염",
+      "es": "Artrosis"
+     },
+     "dalyM": 22.26,
+     "dalyK": 22258,
+     "dalyShare": 0.87,
+     "deathsK": 5.1,
+     "papers": 10630,
+     "paperShare": 0.99,
+     "ratio": 1.15,
+     "perM": 478,
+     "_rank": 51,
+     "_prev": null
+    },
+    {
+     "key": "850",
+     "cause": {
+      "ja": "統合失調症",
+      "en": "Schizophrenia",
+      "zh": "精神分裂症",
+      "ko": "조현병",
+      "es": "Esquizofrenia"
+     },
+     "dalyM": 17.28,
+     "dalyK": 17280,
+     "dalyShare": 0.67,
+     "deathsK": 8.6,
+     "papers": 8107,
+     "paperShare": 0.76,
+     "ratio": 1.13,
+     "perM": 469,
+     "_rank": 52,
+     "_prev": null
+    },
+    {
+     "key": "840",
+     "cause": {
+      "ja": "双極性障害",
+      "en": "Bipolar disorder",
+      "zh": "双相障碍",
+      "ko": "양극성 장애",
+      "es": "Trastorno bipolar"
+     },
+     "dalyM": 7.71,
+     "dalyK": 7707,
+     "dalyShare": 0.3,
+     "deathsK": 1.3,
+     "papers": 3147,
+     "paperShare": 0.29,
+     "ratio": 0.98,
+     "perM": 408,
+     "_rank": 53,
+     "_prev": null
+    },
+    {
+     "key": "410",
+     "cause": {
+      "ja": "中耳炎",
+      "en": "Otitis media",
+      "zh": "中耳炎",
+      "ko": "중이염",
+      "es": "Otitis media"
+     },
+     "dalyM": 2.52,
+     "dalyK": 2522,
+     "dalyShare": 0.1,
+     "deathsK": 1,
+     "papers": 989,
+     "paperShare": 0.09,
+     "ratio": 0.94,
+     "perM": 392,
+     "_rank": 54,
+     "_prev": null
+    },
+    {
+     "key": "1270",
+     "cause": {
+      "ja": "腎臓病",
+      "en": "Kidney diseases",
+      "zh": "肾脏疾病",
+      "ko": "신장 질환",
+      "es": "Enfermedades renales"
+     },
+     "dalyM": 45.7,
+     "dalyK": 45697,
+     "dalyShare": 1.78,
+     "deathsK": 1399.8,
+     "papers": 17533,
+     "paperShare": 1.64,
+     "ratio": 0.92,
+     "perM": 384,
+     "_rank": 55,
+     "_prev": null
+    },
+    {
+     "key": "1190",
+     "cause": {
+      "ja": "ぜんそく",
+      "en": "Asthma",
+      "zh": "哮喘",
+      "ko": "천식",
+      "es": "Asma"
+     },
+     "dalyM": 26.82,
+     "dalyK": 26819,
+     "dalyShare": 1.04,
+     "deathsK": 464.6,
+     "papers": 9955,
+     "paperShare": 0.93,
+     "ratio": 0.89,
+     "perM": 371,
+     "_rank": 56,
+     "_prev": null
+    },
+    {
+     "key": "1610",
+     "cause": {
+      "ja": "自殺・自傷",
+      "en": "Self-harm",
+      "zh": "自杀和自伤",
+      "ko": "자살·자해",
+      "es": "Suicidio y autolesiones"
+     },
+     "dalyM": 35.59,
+     "dalyK": 35587,
+     "dalyShare": 1.38,
+     "deathsK": 740.9,
+     "papers": 12818,
+     "paperShare": 1.2,
+     "ratio": 0.87,
+     "perM": 360,
+     "_rank": 57,
+     "_prev": null
+    },
+    {
+     "key": "420",
+     "cause": {
+      "ja": "妊娠・出産に伴う疾患",
+      "en": "Maternal conditions",
+      "zh": "孕产妇疾病",
+      "ko": "임신·출산 관련 질환",
+      "es": "Afecciones maternas"
+     },
+     "dalyM": 14.09,
+     "dalyK": 14090,
+     "dalyShare": 0.55,
+     "deathsK": 208.7,
+     "papers": 5079,
+     "paperShare": 0.47,
+     "ratio": 0.87,
+     "perM": 360,
+     "_rank": 58,
+     "_prev": null
+    },
+    {
+     "key": "1470",
+     "cause": {
+      "ja": "歯と口の病気",
+      "en": "Oral conditions",
+      "zh": "口腔疾病",
+      "ko": "구강 질환",
+      "es": "Afecciones bucodentales"
+     },
+     "dalyM": 23.88,
+     "dalyK": 23884,
+     "dalyShare": 0.93,
+     "deathsK": 1.8,
+     "papers": 8417,
+     "paperShare": 0.79,
+     "ratio": 0.85,
+     "perM": 352,
+     "_rank": 59,
+     "_prev": null
+    },
+    {
+     "key": "870",
+     "cause": {
+      "ja": "薬物使用障害",
+      "en": "Drug use disorders",
+      "zh": "药物使用障碍",
+      "ko": "약물 사용 장애",
+      "es": "Trastornos por consumo de drogas"
+     },
+     "dalyM": 19.35,
+     "dalyK": 19353,
+     "dalyShare": 0.75,
+     "deathsK": 197.8,
+     "papers": 6595,
+     "paperShare": 0.62,
+     "ratio": 0.82,
+     "perM": 341,
+     "_rank": 60,
+     "_prev": null
+    },
+    {
+     "key": "1241",
+     "cause": {
+      "ja": "胃炎・十二指腸炎",
+      "en": "Gastritis and duodenitis",
+      "zh": "胃炎和十二指肠炎",
+      "ko": "위염·십이지장염",
+      "es": "Gastritis y duodenitis"
+     },
+     "dalyM": 3.02,
+     "dalyK": 3018,
+     "dalyShare": 0.12,
+     "deathsK": 45.4,
+     "papers": 1014,
+     "paperShare": 0.09,
+     "ratio": 0.81,
+     "perM": 336,
+     "_rank": 61,
+     "_prev": null
+    },
+    {
+     "key": "1320",
+     "cause": {
+      "ja": "婦人科疾患（子宮内膜症など）",
+      "en": "Gynecological diseases",
+      "zh": "妇科疾病（子宫内膜异位症等）",
+      "ko": "부인과 질환(자궁내막증 등)",
+      "es": "Enfermedades ginecológicas"
+     },
+     "dalyM": 29.09,
+     "dalyK": 29091,
+     "dalyShare": 1.13,
+     "deathsK": 12.1,
+     "papers": 9047,
+     "paperShare": 0.84,
+     "ratio": 0.75,
+     "perM": 311,
+     "_rank": 62,
+     "_prev": null
+    },
+    {
+     "key": "753",
+     "cause": {
+      "ja": "喉頭がん",
+      "en": "Larynx cancer",
+      "zh": "喉癌",
+      "ko": "후두암",
+      "es": "Cáncer de laringe"
+     },
+     "dalyM": 2.79,
+     "dalyK": 2787,
+     "dalyShare": 0.11,
+     "deathsK": 98.6,
+     "papers": 855,
+     "paperShare": 0.08,
+     "ratio": 0.74,
+     "perM": 307,
+     "_rank": 63,
+     "_prev": null
+    },
+    {
+     "key": "1246",
+     "cause": {
+      "ja": "胆石・胆のう炎など",
+      "en": "Gallbladder and biliary diseases",
+      "zh": "胆囊和胆道疾病",
+      "ko": "담석·담낭염 등",
+      "es": "Enfermedades de la vesícula y vías biliares"
+     },
+     "dalyM": 8.16,
+     "dalyK": 8162,
+     "dalyShare": 0.32,
+     "deathsK": 140.8,
+     "papers": 2388,
+     "paperShare": 0.22,
+     "ratio": 0.7,
+     "perM": 293,
+     "_rank": 64,
+     "_prev": null
+    },
+    {
+     "key": "30",
+     "cause": {
+      "ja": "結核",
+      "en": "Tuberculosis",
+      "zh": "结核病",
+      "ko": "결핵",
+      "es": "Tuberculosis"
+     },
+     "dalyM": 50.81,
+     "dalyK": 50814,
+     "dalyShare": 1.98,
+     "deathsK": 1113,
+     "papers": 14860,
+     "paperShare": 1.39,
+     "ratio": 0.7,
+     "perM": 292,
+     "_rank": 65,
+     "_prev": null
+    },
+    {
+     "key": "550",
+     "cause": {
+      "ja": "たんぱく質・エネルギー栄養失調",
+      "en": "Protein-energy malnutrition",
+      "zh": "蛋白质-能量营养不良",
+      "ko": "단백질·열량 영양실조",
+      "es": "Desnutrición proteico-calórica"
+     },
+     "dalyM": 17.12,
+     "dalyK": 17123,
+     "dalyShare": 0.67,
+     "deathsK": 287.5,
+     "papers": 4679,
+     "paperShare": 0.44,
+     "ratio": 0.66,
+     "perM": 273,
+     "_rank": 66,
+     "_prev": null
+    },
+    {
+     "key": "1242",
+     "cause": {
+      "ja": "腸閉塞",
+      "en": "Paralytic ileus and intestinal obstruction",
+      "zh": "肠梗阻",
+      "ko": "장폐색",
+      "es": "Íleo y obstrucción intestinal"
+     },
+     "dalyM": 7.35,
+     "dalyK": 7347,
+     "dalyShare": 0.29,
+     "deathsK": 229.9,
+     "papers": 1972,
+     "paperShare": 0.18,
+     "ratio": 0.64,
+     "perM": 268,
+     "_rank": 67,
+     "_prev": null
+    },
+    {
+     "key": "50",
+     "cause": {
+      "ja": "梅毒",
+      "en": "Syphilis",
+      "zh": "梅毒",
+      "ko": "매독",
+      "es": "Sífilis"
+     },
+     "dalyM": 6.39,
+     "dalyK": 6388,
+     "dalyShare": 0.25,
+     "deathsK": 70.2,
+     "papers": 1508,
+     "paperShare": 0.14,
+     "ratio": 0.57,
+     "perM": 236,
+     "_rank": 68,
+     "_prev": null
+    },
+    {
+     "key": "560",
+     "cause": {
+      "ja": "ヨウ素欠乏症",
+      "en": "Iodine deficiency",
+      "zh": "碘缺乏",
+      "ko": "요오드 결핍",
+      "es": "Deficiencia de yodo"
+     },
+     "dalyM": 2.29,
+     "dalyK": 2286,
+     "dalyShare": 0.09,
+     "deathsK": 0,
+     "papers": 517,
+     "paperShare": 0.05,
+     "ratio": 0.54,
+     "perM": 226,
+     "_rank": 69,
+     "_prev": null
+    },
+    {
+     "key": "1140",
+     "cause": {
+      "ja": "脳卒中",
+      "en": "Stroke",
+      "zh": "脑卒中",
+      "ko": "뇌졸중",
+      "es": "Ictus"
+     },
+     "dalyM": 161.58,
+     "dalyK": 161585,
+     "dalyShare": 6.28,
+     "deathsK": 6822,
+     "papers": 31691,
+     "paperShare": 2.96,
+     "ratio": 0.47,
+     "perM": 196,
+     "_rank": 70,
+     "_prev": null
+    },
+    {
+     "key": "186",
+     "cause": {
+      "ja": "急性A型肝炎",
+      "en": "Acute hepatitis A",
+      "zh": "急性甲型肝炎",
+      "ko": "급성 A형 간염",
+      "es": "Hepatitis A aguda"
+     },
+     "dalyM": 3.33,
+     "dalyK": 3328,
+     "dalyShare": 0.13,
+     "deathsK": 49,
+     "papers": 631,
+     "paperShare": 0.06,
+     "ratio": 0.46,
+     "perM": 190,
+     "_rank": 71,
+     "_prev": null
+    },
+    {
+     "key": "270",
+     "cause": {
+      "ja": "リンパ系フィラリア症",
+      "en": "Lymphatic filariasis",
+      "zh": "淋巴丝虫病",
+      "ko": "림프사상충증",
+      "es": "Filariasis linfática"
+     },
+     "dalyM": 1.5,
+     "dalyK": 1501,
+     "dalyShare": 0.06,
+     "deathsK": 0,
+     "papers": 290,
+     "paperShare": 0.03,
+     "ratio": 0.46,
+     "perM": 193,
+     "_rank": 72,
+     "_prev": null
+    },
+    {
+     "key": "390",
+     "cause": {
+      "ja": "下気道感染症（肺炎など）",
+      "en": "Lower respiratory infections",
+      "zh": "下呼吸道感染（肺炎等）",
+      "ko": "하기도 감염(폐렴 등)",
+      "es": "Infecciones respiratorias bajas"
+     },
+     "dalyM": 112.08,
+     "dalyK": 112076,
+     "dalyShare": 4.36,
+     "deathsK": 2689.8,
+     "papers": 21405,
+     "paperShare": 2,
+     "ratio": 0.46,
+     "perM": 191,
+     "_rank": 73,
+     "_prev": null
+    },
+    {
+     "key": "1220",
+     "cause": {
+      "ja": "消化性潰瘍",
+      "en": "Peptic ulcer disease",
+      "zh": "消化性溃疡",
+      "ko": "소화성 궤양",
+      "es": "Úlcera péptica"
+     },
+     "dalyM": 6.55,
+     "dalyK": 6552,
+     "dalyShare": 0.25,
+     "deathsK": 231.7,
+     "papers": 1070,
+     "paperShare": 0.1,
+     "ratio": 0.39,
+     "perM": 163,
+     "_rank": 74,
+     "_prev": null
+    },
+    {
+     "key": "160",
+     "cause": {
+      "ja": "破傷風",
+      "en": "Tetanus",
+      "zh": "破伤风",
+      "ko": "파상풍",
+      "es": "Tétanos"
+     },
+     "dalyM": 2.41,
+     "dalyK": 2406,
+     "dalyShare": 0.09,
+     "deathsK": 32.3,
+     "papers": 376,
+     "paperShare": 0.04,
+     "ratio": 0.38,
+     "perM": 156,
+     "_rank": 75,
+     "_prev": null
+    },
+    {
+     "key": "1560",
+     "cause": {
+      "ja": "やけど（火・熱）",
+      "en": "Fire, heat and hot substances",
+      "zh": "烧伤（火、热）",
+      "ko": "화상(불·열)",
+      "es": "Quemaduras (fuego y calor)"
+     },
+     "dalyM": 11.76,
+     "dalyK": 11756,
+     "dalyShare": 0.46,
+     "deathsK": 163.1,
+     "papers": 1835,
+     "paperShare": 0.17,
+     "ratio": 0.37,
+     "perM": 156,
+     "_rank": 76,
+     "_prev": null
+    },
+    {
+     "key": "150",
+     "cause": {
+      "ja": "麻しん（はしか）",
+      "en": "Measles",
+      "zh": "麻疹",
+      "ko": "홍역",
+      "es": "Sarampión"
+     },
+     "dalyM": 8.14,
+     "dalyK": 8136,
+     "dalyShare": 0.32,
+     "deathsK": 93.2,
+     "papers": 1186,
+     "paperShare": 0.11,
+     "ratio": 0.35,
+     "perM": 146,
+     "_rank": 77,
+     "_prev": null
+    },
+    {
+     "key": "1400",
+     "cause": {
+      "ja": "先天異常",
+      "en": "Congenital anomalies",
+      "zh": "先天性异常",
+      "ko": "선천 이상",
+      "es": "Anomalías congénitas"
+     },
+     "dalyM": 49.25,
+     "dalyK": 49249,
+     "dalyShare": 1.92,
+     "deathsK": 494.6,
+     "papers": 7049,
+     "paperShare": 0.66,
+     "ratio": 0.34,
+     "perM": 143,
+     "_rank": 78,
+     "_prev": null
+    },
+    {
+     "key": "1620",
+     "cause": {
+      "ja": "他者からの暴力",
+      "en": "Interpersonal violence",
+      "zh": "人际暴力",
+      "ko": "대인 폭력",
+      "es": "Violencia interpersonal"
+     },
+     "dalyM": 28.23,
+     "dalyK": 28226,
+     "dalyShare": 1.1,
+     "deathsK": 383.2,
+     "papers": 3899,
+     "paperShare": 0.36,
+     "ratio": 0.33,
+     "perM": 138,
+     "_rank": 79,
+     "_prev": null
+    },
+    {
+     "key": "500",
+     "cause": {
+      "ja": "早産の合併症",
+      "en": "Preterm birth complications",
+      "zh": "早产并发症",
+      "ko": "조산 합병증",
+      "es": "Complicaciones del parto prematuro"
+     },
+     "dalyM": 95.81,
+     "dalyK": 95807,
+     "dalyShare": 3.73,
+     "deathsK": 881.1,
+     "papers": 12954,
+     "paperShare": 1.21,
+     "ratio": 0.32,
+     "perM": 135,
+     "_rank": 80,
+     "_prev": null
+    },
+    {
+     "key": "220",
+     "cause": {
+      "ja": "マラリア",
+      "en": "Malaria",
+      "zh": "疟疾",
+      "ko": "말라리아",
+      "es": "Malaria"
+     },
+     "dalyM": 49.31,
+     "dalyK": 49311,
+     "dalyShare": 1.92,
+     "deathsK": 600.6,
+     "papers": 5925,
+     "paperShare": 0.55,
+     "ratio": 0.29,
+     "perM": 120,
+     "_rank": 81,
+     "_prev": null
+    },
+    {
+     "key": "1080",
+     "cause": {
+      "ja": "難聴",
+      "en": "Hearing loss",
+      "zh": "听力损失",
+      "ko": "난청",
+      "es": "Pérdida de audición"
+     },
+     "dalyM": 52.63,
+     "dalyK": 52627,
+     "dalyShare": 2.05,
+     "deathsK": 0,
+     "papers": 6087,
+     "paperShare": 0.57,
+     "ratio": 0.28,
+     "perM": 116,
+     "_rank": 82,
+     "_prev": null
+    },
+    {
+     "key": "860",
+     "cause": {
+      "ja": "アルコール使用障害",
+      "en": "Alcohol use disorders",
+      "zh": "酒精使用障碍",
+      "ko": "알코올 사용 장애",
+      "es": "Trastornos por consumo de alcohol"
+     },
+     "dalyM": 18.67,
+     "dalyK": 18670,
+     "dalyShare": 0.73,
+     "deathsK": 173.2,
+     "papers": 2041,
+     "paperShare": 0.19,
+     "ratio": 0.26,
+     "perM": 109,
+     "_rank": 83,
+     "_prev": null
+    },
+    {
+     "key": "1180",
+     "cause": {
+      "ja": "COPD（慢性閉塞性肺疾患）",
+      "en": "Chronic obstructive pulmonary disease",
+      "zh": "慢性阻塞性肺疾病",
+      "ko": "만성폐쇄성폐질환",
+      "es": "EPOC"
+     },
+     "dalyM": 79.56,
+     "dalyK": 79562,
+     "dalyShare": 3.09,
+     "deathsK": 3610.4,
+     "papers": 8216,
+     "paperShare": 0.77,
+     "ratio": 0.25,
+     "perM": 103,
+     "_rank": 84,
+     "_prev": null
+    },
+    {
+     "key": "170",
+     "cause": {
+      "ja": "髄膜炎",
+      "en": "Meningitis",
+      "zh": "脑膜炎",
+      "ko": "수막염",
+      "es": "Meningitis"
+     },
+     "dalyM": 22.5,
+     "dalyK": 22498,
+     "dalyShare": 0.87,
+     "deathsK": 307.9,
+     "papers": 2337,
+     "paperShare": 0.22,
+     "ratio": 0.25,
+     "perM": 104,
+     "_rank": 85,
+     "_prev": null
+    },
+    {
+     "key": "400",
+     "cause": {
+      "ja": "上気道感染症（かぜなど）",
+      "en": "Upper respiratory infections",
+      "zh": "上呼吸道感染（感冒等）",
+      "ko": "상기도 감염(감기 등)",
+      "es": "Infecciones respiratorias altas"
+     },
+     "dalyM": 6.97,
+     "dalyK": 6968,
+     "dalyShare": 0.27,
+     "deathsK": 35.5,
+     "papers": 728,
+     "paperShare": 0.07,
+     "ratio": 0.25,
+     "perM": 104,
+     "_rank": 86,
+     "_prev": null
+    },
+    {
+     "key": "570",
+     "cause": {
+      "ja": "ビタミンA欠乏症",
+      "en": "Vitamin A deficiency",
+      "zh": "维生素A缺乏",
+      "ko": "비타민 A 결핍",
+      "es": "Deficiencia de vitamina A"
+     },
+     "dalyM": 1.08,
+     "dalyK": 1084,
+     "dalyShare": 0.04,
+     "deathsK": 0,
+     "papers": 115,
+     "paperShare": 0.01,
+     "ratio": 0.25,
+     "perM": 106,
+     "_rank": 87,
+     "_prev": null
+    },
+    {
+     "key": "1130",
+     "cause": {
+      "ja": "虚血性心疾患（心筋梗塞など）",
+      "en": "Ischaemic heart disease",
+      "zh": "缺血性心脏病",
+      "ko": "허혈성 심장질환",
+      "es": "Cardiopatía isquémica"
+     },
+     "dalyM": 211.49,
+     "dalyK": 211491,
+     "dalyShare": 8.22,
+     "deathsK": 9443.8,
+     "papers": 20652,
+     "paperShare": 1.93,
+     "ratio": 0.23,
+     "perM": 98,
+     "_rank": 88,
+     "_prev": null
+    },
+    {
+     "key": "1230",
+     "cause": {
+      "ja": "肝硬変",
+      "en": "Cirrhosis of the liver",
+      "zh": "肝硬化",
+      "ko": "간경변",
+      "es": "Cirrosis hepática"
+     },
+     "dalyM": 43.66,
+     "dalyK": 43658,
+     "dalyShare": 1.7,
+     "deathsK": 1199,
+     "papers": 4125,
+     "paperShare": 0.39,
+     "ratio": 0.23,
+     "perM": 94,
+     "_rank": 89,
+     "_prev": null
+    },
+    {
+     "key": "990",
+     "cause": {
+      "ja": "片頭痛",
+      "en": "Migraine",
+      "zh": "偏头痛",
+      "ko": "편두통",
+      "es": "Migraña"
+     },
+     "dalyM": 40.96,
+     "dalyK": 40961,
+     "dalyShare": 1.59,
+     "deathsK": 0,
+     "papers": 3973,
+     "paperShare": 0.37,
+     "ratio": 0.23,
+     "perM": 97,
+     "_rank": 90,
+     "_prev": null
+    },
+    {
+     "key": "1000",
+     "cause": {
+      "ja": "片頭痛以外の頭痛",
+      "en": "Non-migraine headache",
+      "zh": "非偏头痛性头痛",
+      "ko": "편두통 외 두통",
+      "es": "Cefalea no migrañosa"
+     },
+     "dalyM": 4.64,
+     "dalyK": 4643,
+     "dalyShare": 0.18,
+     "deathsK": 0,
+     "papers": 434,
+     "paperShare": 0.04,
+     "ratio": 0.22,
+     "perM": 93,
+     "_rank": 91,
+     "_prev": null
+    },
+    {
+     "key": "110",
+     "cause": {
+      "ja": "下痢症",
+      "en": "Diarrhoeal diseases",
+      "zh": "腹泻病",
+      "ko": "설사 질환",
+      "es": "Enfermedades diarreicas"
+     },
+     "dalyM": 65.11,
+     "dalyK": 65113,
+     "dalyShare": 2.53,
+     "deathsK": 1247.6,
+     "papers": 4812,
+     "paperShare": 0.45,
+     "ratio": 0.18,
+     "perM": 74,
+     "_rank": 92,
+     "_prev": null
+    },
+    {
+     "key": "1380",
+     "cause": {
+      "ja": "腰痛・首の痛み",
+      "en": "Back and neck pain",
+      "zh": "腰背和颈部疼痛",
+      "ko": "요통·목 통증",
+      "es": "Dolor de espalda y cuello"
+     },
+     "dalyM": 91.3,
+     "dalyK": 91302,
+     "dalyShare": 3.55,
+     "deathsK": 8.2,
+     "papers": 5662,
+     "paperShare": 0.53,
+     "ratio": 0.15,
+     "perM": 62,
+     "_rank": 93,
+     "_prev": null
+    },
+    {
+     "key": "880",
+     "cause": {
+      "ja": "不安症",
+      "en": "Anxiety disorders",
+      "zh": "焦虑障碍",
+      "ko": "불안장애",
+      "es": "Trastornos de ansiedad"
+     },
+     "dalyM": 55.29,
+     "dalyK": 55286,
+     "dalyShare": 2.15,
+     "deathsK": 0.2,
+     "papers": 3165,
+     "paperShare": 0.3,
+     "ratio": 0.14,
+     "perM": 57,
+     "_rank": 94,
+     "_prev": null
+    },
+    {
+     "key": "130",
+     "cause": {
+      "ja": "百日せき",
+      "en": "Whooping cough",
+      "zh": "百日咳",
+      "ko": "백일해",
+      "es": "Tos ferina"
+     },
+     "dalyM": 13.81,
+     "dalyK": 13808,
+     "dalyShare": 0.54,
+     "deathsK": 152.9,
+     "papers": 718,
+     "paperShare": 0.07,
+     "ratio": 0.12,
+     "perM": 52,
+     "_rank": 95,
+     "_prev": null
+    },
+    {
+     "key": "1550",
+     "cause": {
+      "ja": "転倒・転落",
+      "en": "Falls",
+      "zh": "跌倒",
+      "ko": "낙상",
+      "es": "Caídas"
+     },
+     "dalyM": 75.37,
+     "dalyK": 75367,
+     "dalyShare": 2.93,
+     "deathsK": 837.6,
+     "papers": 3187,
+     "paperShare": 0.3,
+     "ratio": 0.1,
+     "perM": 42,
+     "_rank": 96,
+     "_prev": null
+    },
+    {
+     "key": "580",
+     "cause": {
+      "ja": "鉄欠乏性貧血",
+      "en": "Iron-deficiency anaemia",
+      "zh": "缺铁性贫血",
+      "ko": "철결핍성 빈혈",
+      "es": "Anemia ferropénica"
+     },
+     "dalyM": 39.73,
+     "dalyK": 39727,
+     "dalyShare": 1.54,
+     "deathsK": 25.8,
+     "papers": 1735,
+     "paperShare": 0.16,
+     "ratio": 0.1,
+     "perM": 44,
+     "_rank": 97,
+     "_prev": null
+    },
+    {
+     "key": "1505",
+     "cause": {
+      "ja": "乳幼児突然死症候群",
+      "en": "Sudden infant death syndrome",
+      "zh": "婴儿猝死综合征",
+      "ko": "영아돌연사증후군",
+      "es": "Síndrome de muerte súbita del lactante"
+     },
+     "dalyM": 2.21,
+     "dalyK": 2209,
+     "dalyShare": 0.09,
+     "deathsK": 24,
+     "papers": 78,
+     "paperShare": 0.01,
+     "ratio": 0.08,
+     "perM": 35,
+     "_rank": 98,
+     "_prev": null
+    },
+    {
+     "key": "1110",
+     "cause": {
+      "ja": "リウマチ性心疾患",
+      "en": "Rheumatic heart disease",
+      "zh": "风湿性心脏病",
+      "ko": "류마티스 심장병",
+      "es": "Cardiopatía reumática"
+     },
+     "dalyM": 16.26,
+     "dalyK": 16256,
+     "dalyShare": 0.63,
+     "deathsK": 411,
+     "papers": 449,
+     "paperShare": 0.04,
+     "ratio": 0.07,
+     "perM": 28,
+     "_rank": 99,
+     "_prev": null
+    },
+    {
+     "key": "1530",
+     "cause": {
+      "ja": "交通事故による外傷",
+      "en": "Road injury",
+      "zh": "道路交通伤害",
+      "ko": "교통사고 손상",
+      "es": "Lesiones de tránsito"
+     },
+     "dalyM": 69.76,
+     "dalyK": 69761,
+     "dalyShare": 2.71,
+     "deathsK": 1221.7,
+     "papers": 1990,
+     "paperShare": 0.19,
+     "ratio": 0.07,
+     "perM": 29,
+     "_rank": 100,
+     "_prev": null
+    },
+    {
+     "key": "1570",
+     "cause": {
+      "ja": "溺水",
+      "en": "Drowning",
+      "zh": "溺水",
+      "ko": "익수",
+      "es": "Ahogamiento"
+     },
+     "dalyM": 19.56,
+     "dalyK": 19556,
+     "dalyShare": 0.76,
+     "deathsK": 323.1,
+     "papers": 519,
+     "paperShare": 0.05,
+     "ratio": 0.06,
+     "perM": 27,
+     "_rank": 101,
+     "_prev": null
+    },
+    {
+     "key": "520",
+     "cause": {
+      "ja": "新生児の敗血症・感染症",
+      "en": "Neonatal sepsis and infections",
+      "zh": "新生儿败血症和感染",
+      "ko": "신생아 패혈증·감염",
+      "es": "Sepsis e infecciones neonatales"
+     },
+     "dalyM": 24.65,
+     "dalyK": 24650,
+     "dalyShare": 0.96,
+     "deathsK": 237.7,
+     "papers": 600,
+     "paperShare": 0.06,
+     "ratio": 0.06,
+     "perM": 24,
+     "_rank": 102,
+     "_prev": null
+    },
+    {
+     "key": "510",
+     "cause": {
+      "ja": "新生児仮死・分娩外傷",
+      "en": "Birth asphyxia and birth trauma",
+      "zh": "出生窒息和产伤",
+      "ko": "출생 질식·분만 손상",
+      "es": "Asfixia y trauma del nacimiento"
+     },
+     "dalyM": 51.35,
+     "dalyK": 51354,
+     "dalyShare": 2,
+     "deathsK": 506.9,
+     "papers": 864,
+     "paperShare": 0.08,
+     "ratio": 0.04,
+     "perM": 17,
+     "_rank": 103,
+     "_prev": null
+    },
+    {
+     "key": "1120",
+     "cause": {
+      "ja": "高血圧性心疾患",
+      "en": "Hypertensive heart disease",
+      "zh": "高血压性心脏病",
+      "ko": "고혈압성 심장병",
+      "es": "Cardiopatía hipertensiva"
+     },
+     "dalyM": 30.87,
+     "dalyK": 30866,
+     "dalyShare": 1.2,
+     "deathsK": 1592,
+     "papers": 111,
+     "paperShare": 0.01,
+     "ratio": 0.01,
+     "perM": 4,
+     "_rank": 104,
+     "_prev": null
+    }
+   ],
+   "sort": {
+    "key": "ratio",
+    "dir": -1
+   },
+   "hasPrev": false
+  },
+  {
+   "id": "burden",
+   "title": {
+    "ja": "世界で重い病気の順（論文の数つき）",
+    "en": "Heaviest burden worldwide, with paper counts",
+    "zh": "全球负担最重的疾病（附论文数）",
+    "ko": "세계에서 부담이 큰 병 순(논문 수 포함)",
+    "es": "Mayor carga mundial, con número de artículos"
+   },
+   "desc": {
+    "ja": "WHO が推計した 183 か国の DALY の合計が大きい順。",
+    "en": "Ordered by total DALYs across the 183 countries WHO estimates.",
+    "zh": "按 WHO 估计的 183 个国家 DALY 合计从大到小排序。",
+    "ko": "WHO가 추정한 183개국 DALY 합계가 큰 순.",
+    "es": "Ordenadas por AVAD totales en los 183 países que estima la OMS."
+   },
+   "columns": [
+    {
+     "key": "cause",
+     "type": "i18n",
+     "label": {
+      "ja": "病気・けが",
+      "en": "Condition",
+      "zh": "疾病/伤害",
+      "ko": "질병·손상",
+      "es": "Enfermedad o lesión"
+     }
+    },
+    {
+     "key": "dalyM",
+     "type": "num",
+     "digits": 1,
+     "noOutlier": true,
+     "label": {
+      "ja": "DALY（百万、2023年）",
+      "en": "DALYs (millions, 2023)",
+      "zh": "DALY（百万，2023年）",
+      "ko": "DALY(백만, 2023년)",
+      "es": "AVAD (millones, 2023)"
+     }
+    },
+    {
+     "key": "dalyShare",
+     "type": "pct",
+     "digits": 2,
+     "label": {
+      "ja": "病気の重さの割合（DALY）",
+      "en": "Share of burden (DALYs)",
+      "zh": "负担占比（DALY）",
+      "ko": "부담 비율(DALY)",
+      "es": "Cuota de carga (AVAD)"
+     }
+    },
+    {
+     "key": "papers",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "論文数（2023〜2025年）",
+      "en": "Papers (2023–2025)",
+      "zh": "论文数（2023–2025年）",
+      "ko": "논문 수(2023~2025년)",
+      "es": "Artículos (2023–2025)"
+     }
+    },
+    {
+     "key": "paperShare",
+     "type": "pct",
+     "digits": 2,
+     "label": {
+      "ja": "論文の割合",
+      "en": "Share of papers",
+      "zh": "论文占比",
+      "ko": "논문 비율",
+      "es": "Cuota de artículos"
+     }
+    },
+    {
+     "key": "perM",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "DALY 100万あたりの論文数",
+      "en": "Papers per million DALYs",
+      "zh": "每百万DALY论文数",
+      "ko": "DALY 100만당 논문 수",
+      "es": "Artículos por millón de AVAD"
+     }
+    }
+   ],
+   "rows": [
+    {
+     "key": "1130",
+     "cause": {
+      "ja": "虚血性心疾患（心筋梗塞など）",
+      "en": "Ischaemic heart disease",
+      "zh": "缺血性心脏病",
+      "ko": "허혈성 심장질환",
+      "es": "Cardiopatía isquémica"
+     },
+     "dalyM": 211.49,
+     "dalyK": 211491,
+     "dalyShare": 8.22,
+     "deathsK": 9443.8,
+     "papers": 20652,
+     "paperShare": 1.93,
+     "ratio": 0.23,
+     "perM": 98,
+     "_rank": 1,
+     "_prev": null
+    },
+    {
+     "key": "1140",
+     "cause": {
+      "ja": "脳卒中",
+      "en": "Stroke",
+      "zh": "脑卒中",
+      "ko": "뇌졸중",
+      "es": "Ictus"
+     },
+     "dalyM": 161.58,
+     "dalyK": 161585,
+     "dalyShare": 6.28,
+     "deathsK": 6822,
+     "papers": 31691,
+     "paperShare": 2.96,
+     "ratio": 0.47,
+     "perM": 196,
+     "_rank": 2,
+     "_prev": null
+    },
+    {
+     "key": "390",
+     "cause": {
+      "ja": "下気道感染症（肺炎など）",
+      "en": "Lower respiratory infections",
+      "zh": "下呼吸道感染（肺炎等）",
+      "ko": "하기도 감염(폐렴 등)",
+      "es": "Infecciones respiratorias bajas"
+     },
+     "dalyM": 112.08,
+     "dalyK": 112076,
+     "dalyShare": 4.36,
+     "deathsK": 2689.8,
+     "papers": 21405,
+     "paperShare": 2,
+     "ratio": 0.46,
+     "perM": 191,
+     "_rank": 3,
+     "_prev": null
+    },
+    {
+     "key": "500",
+     "cause": {
+      "ja": "早産の合併症",
+      "en": "Preterm birth complications",
+      "zh": "早产并发症",
+      "ko": "조산 합병증",
+      "es": "Complicaciones del parto prematuro"
+     },
+     "dalyM": 95.81,
+     "dalyK": 95807,
+     "dalyShare": 3.73,
+     "deathsK": 881.1,
+     "papers": 12954,
+     "paperShare": 1.21,
+     "ratio": 0.32,
+     "perM": 135,
+     "_rank": 4,
+     "_prev": null
+    },
+    {
+     "key": "800",
+     "cause": {
+      "ja": "糖尿病",
+      "en": "Diabetes mellitus",
+      "zh": "糖尿病",
+      "ko": "당뇨병",
+      "es": "Diabetes"
+     },
+     "dalyM": 92.8,
+     "dalyK": 92798,
+     "dalyShare": 3.61,
+     "deathsK": 2019.1,
+     "papers": 77011,
+     "paperShare": 7.19,
+     "ratio": 1.99,
+     "perM": 830,
+     "_rank": 5,
+     "_prev": null
+    },
+    {
+     "key": "1380",
+     "cause": {
+      "ja": "腰痛・首の痛み",
+      "en": "Back and neck pain",
+      "zh": "腰背和颈部疼痛",
+      "ko": "요통·목 통증",
+      "es": "Dolor de espalda y cuello"
+     },
+     "dalyM": 91.3,
+     "dalyK": 91302,
+     "dalyShare": 3.55,
+     "deathsK": 8.2,
+     "papers": 5662,
+     "paperShare": 0.53,
+     "ratio": 0.15,
+     "perM": 62,
+     "_rank": 6,
+     "_prev": null
+    },
+    {
+     "key": "1180",
+     "cause": {
+      "ja": "COPD（慢性閉塞性肺疾患）",
+      "en": "Chronic obstructive pulmonary disease",
+      "zh": "慢性阻塞性肺疾病",
+      "ko": "만성폐쇄성폐질환",
+      "es": "EPOC"
+     },
+     "dalyM": 79.56,
+     "dalyK": 79562,
+     "dalyShare": 3.09,
+     "deathsK": 3610.4,
+     "papers": 8216,
+     "paperShare": 0.77,
+     "ratio": 0.25,
+     "perM": 103,
+     "_rank": 7,
+     "_prev": null
+    },
+    {
+     "key": "1550",
+     "cause": {
+      "ja": "転倒・転落",
+      "en": "Falls",
+      "zh": "跌倒",
+      "ko": "낙상",
+      "es": "Caídas"
+     },
+     "dalyM": 75.37,
+     "dalyK": 75367,
+     "dalyShare": 2.93,
+     "deathsK": 837.6,
+     "papers": 3187,
+     "paperShare": 0.3,
+     "ratio": 0.1,
+     "perM": 42,
+     "_rank": 8,
+     "_prev": null
+    },
+    {
+     "key": "1530",
+     "cause": {
+      "ja": "交通事故による外傷",
+      "en": "Road injury",
+      "zh": "道路交通伤害",
+      "ko": "교통사고 손상",
+      "es": "Lesiones de tránsito"
+     },
+     "dalyM": 69.76,
+     "dalyK": 69761,
+     "dalyShare": 2.71,
+     "deathsK": 1221.7,
+     "papers": 1990,
+     "paperShare": 0.19,
+     "ratio": 0.07,
+     "perM": 29,
+     "_rank": 9,
+     "_prev": null
+    },
+    {
+     "key": "110",
+     "cause": {
+      "ja": "下痢症",
+      "en": "Diarrhoeal diseases",
+      "zh": "腹泻病",
+      "ko": "설사 질환",
+      "es": "Enfermedades diarreicas"
+     },
+     "dalyM": 65.11,
+     "dalyK": 65113,
+     "dalyShare": 2.53,
+     "deathsK": 1247.6,
+     "papers": 4812,
+     "paperShare": 0.45,
+     "ratio": 0.18,
+     "perM": 74,
+     "_rank": 10,
+     "_prev": null
+    },
+    {
+     "key": "830",
+     "cause": {
+      "ja": "うつ病",
+      "en": "Depressive disorders",
+      "zh": "抑郁障碍",
+      "ko": "우울장애",
+      "es": "Trastornos depresivos"
+     },
+     "dalyM": 56.39,
+     "dalyK": 56385,
+     "dalyShare": 2.19,
+     "deathsK": 0,
+     "papers": 41387,
+     "paperShare": 3.87,
+     "ratio": 1.76,
+     "perM": 734,
+     "_rank": 11,
+     "_prev": null
+    },
+    {
+     "key": "880",
+     "cause": {
+      "ja": "不安症",
+      "en": "Anxiety disorders",
+      "zh": "焦虑障碍",
+      "ko": "불안장애",
+      "es": "Trastornos de ansiedad"
+     },
+     "dalyM": 55.29,
+     "dalyK": 55286,
+     "dalyShare": 2.15,
+     "deathsK": 0.2,
+     "papers": 3165,
+     "paperShare": 0.3,
+     "ratio": 0.14,
+     "perM": 57,
+     "_rank": 12,
+     "_prev": null
+    },
+    {
+     "key": "1080",
+     "cause": {
+      "ja": "難聴",
+      "en": "Hearing loss",
+      "zh": "听力损失",
+      "ko": "난청",
+      "es": "Pérdida de audición"
+     },
+     "dalyM": 52.63,
+     "dalyK": 52627,
+     "dalyShare": 2.05,
+     "deathsK": 0,
+     "papers": 6087,
+     "paperShare": 0.57,
+     "ratio": 0.28,
+     "perM": 116,
+     "_rank": 13,
+     "_prev": null
+    },
+    {
+     "key": "510",
+     "cause": {
+      "ja": "新生児仮死・分娩外傷",
+      "en": "Birth asphyxia and birth trauma",
+      "zh": "出生窒息和产伤",
+      "ko": "출생 질식·분만 손상",
+      "es": "Asfixia y trauma del nacimiento"
+     },
+     "dalyM": 51.35,
+     "dalyK": 51354,
+     "dalyShare": 2,
+     "deathsK": 506.9,
+     "papers": 864,
+     "paperShare": 0.08,
+     "ratio": 0.04,
+     "perM": 17,
+     "_rank": 14,
+     "_prev": null
+    },
+    {
+     "key": "30",
+     "cause": {
+      "ja": "結核",
+      "en": "Tuberculosis",
+      "zh": "结核病",
+      "ko": "결핵",
+      "es": "Tuberculosis"
+     },
+     "dalyM": 50.81,
+     "dalyK": 50814,
+     "dalyShare": 1.98,
+     "deathsK": 1113,
+     "papers": 14860,
+     "paperShare": 1.39,
+     "ratio": 0.7,
+     "perM": 292,
+     "_rank": 15,
+     "_prev": null
+    },
+    {
+     "key": "220",
+     "cause": {
+      "ja": "マラリア",
+      "en": "Malaria",
+      "zh": "疟疾",
+      "ko": "말라리아",
+      "es": "Malaria"
+     },
+     "dalyM": 49.31,
+     "dalyK": 49311,
+     "dalyShare": 1.92,
+     "deathsK": 600.6,
+     "papers": 5925,
+     "paperShare": 0.55,
+     "ratio": 0.29,
+     "perM": 120,
+     "_rank": 16,
+     "_prev": null
+    },
+    {
+     "key": "1400",
+     "cause": {
+      "ja": "先天異常",
+      "en": "Congenital anomalies",
+      "zh": "先天性异常",
+      "ko": "선천 이상",
+      "es": "Anomalías congénitas"
+     },
+     "dalyM": 49.25,
+     "dalyK": 49249,
+     "dalyShare": 1.92,
+     "deathsK": 494.6,
+     "papers": 7049,
+     "paperShare": 0.66,
+     "ratio": 0.34,
+     "perM": 143,
+     "_rank": 17,
+     "_prev": null
+    },
+    {
+     "key": "1270",
+     "cause": {
+      "ja": "腎臓病",
+      "en": "Kidney diseases",
+      "zh": "肾脏疾病",
+      "ko": "신장 질환",
+      "es": "Enfermedades renales"
+     },
+     "dalyM": 45.7,
+     "dalyK": 45697,
+     "dalyShare": 1.78,
+     "deathsK": 1399.8,
+     "papers": 17533,
+     "paperShare": 1.64,
+     "ratio": 0.92,
+     "perM": 384,
+     "_rank": 18,
+     "_prev": null
+    },
+    {
+     "key": "1230",
+     "cause": {
+      "ja": "肝硬変",
+      "en": "Cirrhosis of the liver",
+      "zh": "肝硬化",
+      "ko": "간경변",
+      "es": "Cirrosis hepática"
+     },
+     "dalyM": 43.66,
+     "dalyK": 43658,
+     "dalyShare": 1.7,
+     "deathsK": 1199,
+     "papers": 4125,
+     "paperShare": 0.39,
+     "ratio": 0.23,
+     "perM": 94,
+     "_rank": 19,
+     "_prev": null
+    },
+    {
+     "key": "680",
+     "cause": {
+      "ja": "肺がん",
+      "en": "Trachea, bronchus, lung cancers",
+      "zh": "肺癌",
+      "ko": "폐암",
+      "es": "Cáncer de pulmón"
+     },
+     "dalyM": 43.13,
+     "dalyK": 43128,
+     "dalyShare": 1.68,
+     "deathsK": 1785.9,
+     "papers": 31830,
+     "paperShare": 2.97,
+     "ratio": 1.77,
+     "perM": 738,
+     "_rank": 20,
+     "_prev": null
+    },
+    {
+     "key": "990",
+     "cause": {
+      "ja": "片頭痛",
+      "en": "Migraine",
+      "zh": "偏头痛",
+      "ko": "편두통",
+      "es": "Migraña"
+     },
+     "dalyM": 40.96,
+     "dalyK": 40961,
+     "dalyShare": 1.59,
+     "deathsK": 0,
+     "papers": 3973,
+     "paperShare": 0.37,
+     "ratio": 0.23,
+     "perM": 97,
+     "_rank": 21,
+     "_prev": null
+    },
+    {
+     "key": "580",
+     "cause": {
+      "ja": "鉄欠乏性貧血",
+      "en": "Iron-deficiency anaemia",
+      "zh": "缺铁性贫血",
+      "ko": "철결핍성 빈혈",
+      "es": "Anemia ferropénica"
+     },
+     "dalyM": 39.73,
+     "dalyK": 39727,
+     "dalyShare": 1.54,
+     "deathsK": 25.8,
+     "papers": 1735,
+     "paperShare": 0.16,
+     "ratio": 0.1,
+     "perM": 44,
+     "_rank": 22,
+     "_prev": null
+    },
+    {
+     "key": "100",
+     "cause": {
+      "ja": "HIV/エイズ",
+      "en": "HIV/AIDS",
+      "zh": "艾滋病毒/艾滋病",
+      "ko": "HIV/에이즈",
+      "es": "VIH/sida"
+     },
+     "dalyM": 38.96,
+     "dalyK": 38962,
+     "dalyShare": 1.52,
+     "deathsK": 637.2,
+     "papers": 23690,
+     "paperShare": 2.21,
+     "ratio": 1.46,
+     "perM": 608,
+     "_rank": 23,
+     "_prev": null
+    },
+    {
+     "key": "950",
+     "cause": {
+      "ja": "アルツハイマー病・認知症",
+      "en": "Alzheimer disease and other dementias",
+      "zh": "阿尔茨海默病和其他痴呆",
+      "ko": "알츠하이머병·치매",
+      "es": "Alzheimer y otras demencias"
+     },
+     "dalyM": 37.43,
+     "dalyK": 37428,
+     "dalyShare": 1.46,
+     "deathsK": 2121,
+     "papers": 34896,
+     "paperShare": 3.26,
+     "ratio": 2.24,
+     "perM": 932,
+     "_rank": 24,
+     "_prev": null
+    },
+    {
+     "key": "1330",
+     "cause": {
+      "ja": "皮膚の病気",
+      "en": "Skin diseases",
+      "zh": "皮肤病",
+      "ko": "피부 질환",
+      "es": "Enfermedades de la piel"
+     },
+     "dalyM": 36.69,
+     "dalyK": 36686,
+     "dalyShare": 1.43,
+     "deathsK": 158.1,
+     "papers": 18965,
+     "paperShare": 1.77,
+     "ratio": 1.24,
+     "perM": 517,
+     "_rank": 25,
+     "_prev": null
+    },
+    {
+     "key": "1610",
+     "cause": {
+      "ja": "自殺・自傷",
+      "en": "Self-harm",
+      "zh": "自杀和自伤",
+      "ko": "자살·자해",
+      "es": "Suicidio y autolesiones"
+     },
+     "dalyM": 35.59,
+     "dalyK": 35587,
+     "dalyShare": 1.38,
+     "deathsK": 740.9,
+     "papers": 12818,
+     "paperShare": 1.2,
+     "ratio": 0.87,
+     "perM": 360,
+     "_rank": 26,
+     "_prev": null
+    },
+    {
+     "key": "395",
+     "cause": {
+      "ja": "COVID-19",
+      "en": "COVID-19",
+      "zh": "COVID-19",
+      "ko": "COVID-19",
+      "es": "COVID-19"
+     },
+     "dalyM": 34.18,
+     "dalyK": 34184,
+     "dalyShare": 1.33,
+     "deathsK": 919.7,
+     "papers": 133624,
+     "paperShare": 12.48,
+     "ratio": 9.39,
+     "perM": 3909,
+     "_rank": 27,
+     "_prev": null
+    },
+    {
+     "key": "1120",
+     "cause": {
+      "ja": "高血圧性心疾患",
+      "en": "Hypertensive heart disease",
+      "zh": "高血压性心脏病",
+      "ko": "고혈압성 심장병",
+      "es": "Cardiopatía hipertensiva"
+     },
+     "dalyM": 30.87,
+     "dalyK": 30866,
+     "dalyShare": 1.2,
+     "deathsK": 1592,
+     "papers": 111,
+     "paperShare": 0.01,
+     "ratio": 0.01,
+     "perM": 4,
+     "_rank": 28,
+     "_prev": null
+    },
+    {
+     "key": "1320",
+     "cause": {
+      "ja": "婦人科疾患（子宮内膜症など）",
+      "en": "Gynecological diseases",
+      "zh": "妇科疾病（子宫内膜异位症等）",
+      "ko": "부인과 질환(자궁내막증 등)",
+      "es": "Enfermedades ginecológicas"
+     },
+     "dalyM": 29.09,
+     "dalyK": 29091,
+     "dalyShare": 1.13,
+     "deathsK": 12.1,
+     "papers": 9047,
+     "paperShare": 0.84,
+     "ratio": 0.75,
+     "perM": 311,
+     "_rank": 29,
+     "_prev": null
+    },
+    {
+     "key": "1620",
+     "cause": {
+      "ja": "他者からの暴力",
+      "en": "Interpersonal violence",
+      "zh": "人际暴力",
+      "ko": "대인 폭력",
+      "es": "Violencia interpersonal"
+     },
+     "dalyM": 28.23,
+     "dalyK": 28226,
+     "dalyShare": 1.1,
+     "deathsK": 383.2,
+     "papers": 3899,
+     "paperShare": 0.36,
+     "ratio": 0.33,
+     "perM": 138,
+     "_rank": 30,
+     "_prev": null
+    },
+    {
+     "key": "1190",
+     "cause": {
+      "ja": "ぜんそく",
+      "en": "Asthma",
+      "zh": "哮喘",
+      "ko": "천식",
+      "es": "Asma"
+     },
+     "dalyM": 26.82,
+     "dalyK": 26819,
+     "dalyShare": 1.04,
+     "deathsK": 464.6,
+     "papers": 9955,
+     "paperShare": 0.93,
+     "ratio": 0.89,
+     "perM": 371,
+     "_rank": 31,
+     "_prev": null
+    },
+    {
+     "key": "520",
+     "cause": {
+      "ja": "新生児の敗血症・感染症",
+      "en": "Neonatal sepsis and infections",
+      "zh": "新生儿败血症和感染",
+      "ko": "신생아 패혈증·감염",
+      "es": "Sepsis e infecciones neonatales"
+     },
+     "dalyM": 24.65,
+     "dalyK": 24650,
+     "dalyShare": 0.96,
+     "deathsK": 237.7,
+     "papers": 600,
+     "paperShare": 0.06,
+     "ratio": 0.06,
+     "perM": 24,
+     "_rank": 32,
+     "_prev": null
+    },
+    {
+     "key": "1470",
+     "cause": {
+      "ja": "歯と口の病気",
+      "en": "Oral conditions",
+      "zh": "口腔疾病",
+      "ko": "구강 질환",
+      "es": "Afecciones bucodentales"
+     },
+     "dalyM": 23.88,
+     "dalyK": 23884,
+     "dalyShare": 0.93,
+     "deathsK": 1.8,
+     "papers": 8417,
+     "paperShare": 0.79,
+     "ratio": 0.85,
+     "perM": 352,
+     "_rank": 33,
+     "_prev": null
+    },
+    {
+     "key": "700",
+     "cause": {
+      "ja": "乳がん",
+      "en": "Breast cancer",
+      "zh": "乳腺癌",
+      "ko": "유방암",
+      "es": "Cáncer de mama"
+     },
+     "dalyM": 23.14,
+     "dalyK": 23139,
+     "dalyShare": 0.9,
+     "deathsK": 699.9,
+     "papers": 47485,
+     "paperShare": 4.43,
+     "ratio": 4.93,
+     "perM": 2052,
+     "_rank": 34,
+     "_prev": null
+    },
+    {
+     "key": "170",
+     "cause": {
+      "ja": "髄膜炎",
+      "en": "Meningitis",
+      "zh": "脑膜炎",
+      "ko": "수막염",
+      "es": "Meningitis"
+     },
+     "dalyM": 22.5,
+     "dalyK": 22498,
+     "dalyShare": 0.87,
+     "deathsK": 307.9,
+     "papers": 2337,
+     "paperShare": 0.22,
+     "ratio": 0.25,
+     "perM": 104,
+     "_rank": 35,
+     "_prev": null
+    },
+    {
+     "key": "1360",
+     "cause": {
+      "ja": "変形性関節症",
+      "en": "Osteoarthritis",
+      "zh": "骨关节炎",
+      "ko": "골관절염",
+      "es": "Artrosis"
+     },
+     "dalyM": 22.26,
+     "dalyK": 22258,
+     "dalyShare": 0.87,
+     "deathsK": 5.1,
+     "papers": 10630,
+     "paperShare": 0.99,
+     "ratio": 1.15,
+     "perM": 478,
+     "_rank": 36,
+     "_prev": null
+    },
+    {
+     "key": "650",
+     "cause": {
+      "ja": "大腸がん",
+      "en": "Colon and rectum cancers",
+      "zh": "结直肠癌",
+      "ko": "대장암",
+      "es": "Cáncer colorrectal"
+     },
+     "dalyM": 22.14,
+     "dalyK": 22139,
+     "dalyShare": 0.86,
+     "deathsK": 900.1,
+     "papers": 27863,
+     "paperShare": 2.6,
+     "ratio": 3.02,
+     "perM": 1259,
+     "_rank": 37,
+     "_prev": null
+    },
+    {
+     "key": "660",
+     "cause": {
+      "ja": "肝がん",
+      "en": "Liver cancer",
+      "zh": "肝癌",
+      "ko": "간암",
+      "es": "Cáncer de hígado"
+     },
+     "dalyM": 20.24,
+     "dalyK": 20241,
+     "dalyShare": 0.79,
+     "deathsK": 722.5,
+     "papers": 18875,
+     "paperShare": 1.76,
+     "ratio": 2.24,
+     "perM": 933,
+     "_rank": 38,
+     "_prev": null
+    },
+    {
+     "key": "1570",
+     "cause": {
+      "ja": "溺水",
+      "en": "Drowning",
+      "zh": "溺水",
+      "ko": "익수",
+      "es": "Ahogamiento"
+     },
+     "dalyM": 19.56,
+     "dalyK": 19556,
+     "dalyShare": 0.76,
+     "deathsK": 323.1,
+     "papers": 519,
+     "paperShare": 0.05,
+     "ratio": 0.06,
+     "perM": 27,
+     "_rank": 39,
+     "_prev": null
+    },
+    {
+     "key": "870",
+     "cause": {
+      "ja": "薬物使用障害",
+      "en": "Drug use disorders",
+      "zh": "药物使用障碍",
+      "ko": "약물 사용 장애",
+      "es": "Trastornos por consumo de drogas"
+     },
+     "dalyM": 19.35,
+     "dalyK": 19353,
+     "dalyShare": 0.75,
+     "deathsK": 197.8,
+     "papers": 6595,
+     "paperShare": 0.62,
+     "ratio": 0.82,
+     "perM": 341,
+     "_rank": 40,
+     "_prev": null
+    },
+    {
+     "key": "860",
+     "cause": {
+      "ja": "アルコール使用障害",
+      "en": "Alcohol use disorders",
+      "zh": "酒精使用障碍",
+      "ko": "알코올 사용 장애",
+      "es": "Trastornos por consumo de alcohol"
+     },
+     "dalyM": 18.67,
+     "dalyK": 18670,
+     "dalyShare": 0.73,
+     "deathsK": 173.2,
+     "papers": 2041,
+     "paperShare": 0.19,
+     "ratio": 0.26,
+     "perM": 109,
+     "_rank": 41,
+     "_prev": null
+    },
+    {
+     "key": "850",
+     "cause": {
+      "ja": "統合失調症",
+      "en": "Schizophrenia",
+      "zh": "精神分裂症",
+      "ko": "조현병",
+      "es": "Esquizofrenia"
+     },
+     "dalyM": 17.28,
+     "dalyK": 17280,
+     "dalyShare": 0.67,
+     "deathsK": 8.6,
+     "papers": 8107,
+     "paperShare": 0.76,
+     "ratio": 1.13,
+     "perM": 469,
+     "_rank": 42,
+     "_prev": null
+    },
+    {
+     "key": "550",
+     "cause": {
+      "ja": "たんぱく質・エネルギー栄養失調",
+      "en": "Protein-energy malnutrition",
+      "zh": "蛋白质-能量营养不良",
+      "ko": "단백질·열량 영양실조",
+      "es": "Desnutrición proteico-calórica"
+     },
+     "dalyM": 17.12,
+     "dalyK": 17123,
+     "dalyShare": 0.67,
+     "deathsK": 287.5,
+     "papers": 4679,
+     "paperShare": 0.44,
+     "ratio": 0.66,
+     "perM": 273,
+     "_rank": 43,
+     "_prev": null
+    },
+    {
+     "key": "970",
+     "cause": {
+      "ja": "てんかん",
+      "en": "Epilepsy",
+      "zh": "癫痫",
+      "ko": "뇌전증",
+      "es": "Epilepsia"
+     },
+     "dalyM": 16.35,
+     "dalyK": 16348,
+     "dalyShare": 0.64,
+     "deathsK": 171.7,
+     "papers": 11469,
+     "paperShare": 1.07,
+     "ratio": 1.68,
+     "perM": 702,
+     "_rank": 44,
+     "_prev": null
+    },
+    {
+     "key": "1110",
+     "cause": {
+      "ja": "リウマチ性心疾患",
+      "en": "Rheumatic heart disease",
+      "zh": "风湿性心脏病",
+      "ko": "류마티스 심장병",
+      "es": "Cardiopatía reumática"
+     },
+     "dalyM": 16.26,
+     "dalyK": 16256,
+     "dalyShare": 0.63,
+     "deathsK": 411,
+     "papers": 449,
+     "paperShare": 0.04,
+     "ratio": 0.07,
+     "perM": 28,
+     "_rank": 45,
+     "_prev": null
+    },
+    {
+     "key": "640",
+     "cause": {
+      "ja": "胃がん",
+      "en": "Stomach cancer",
+      "zh": "胃癌",
+      "ko": "위암",
+      "es": "Cáncer de estómago"
+     },
+     "dalyM": 16.05,
+     "dalyK": 16052,
+     "dalyShare": 0.62,
+     "deathsK": 636.7,
+     "papers": 11431,
+     "paperShare": 1.07,
+     "ratio": 1.71,
+     "perM": 712,
+     "_rank": 46,
+     "_prev": null
+    },
+    {
+     "key": "1150",
+     "cause": {
+      "ja": "心筋症・心筋炎・心内膜炎",
+      "en": "Cardiomyopathy, myocarditis, endocarditis",
+      "zh": "心肌病、心肌炎、心内膜炎",
+      "ko": "심근병증·심근염·심내막염",
+      "es": "Miocardiopatía, miocarditis, endocarditis"
+     },
+     "dalyM": 15.21,
+     "dalyK": 15207,
+     "dalyShare": 0.59,
+     "deathsK": 474.7,
+     "papers": 13516,
+     "paperShare": 1.26,
+     "ratio": 2.13,
+     "perM": 889,
+     "_rank": 47,
+     "_prev": null
+    },
+    {
+     "key": "420",
+     "cause": {
+      "ja": "妊娠・出産に伴う疾患",
+      "en": "Maternal conditions",
+      "zh": "孕产妇疾病",
+      "ko": "임신·출산 관련 질환",
+      "es": "Afecciones maternas"
+     },
+     "dalyM": 14.09,
+     "dalyK": 14090,
+     "dalyShare": 0.55,
+     "deathsK": 208.7,
+     "papers": 5079,
+     "paperShare": 0.47,
+     "ratio": 0.87,
+     "perM": 360,
+     "_rank": 48,
+     "_prev": null
+    },
+    {
+     "key": "130",
+     "cause": {
+      "ja": "百日せき",
+      "en": "Whooping cough",
+      "zh": "百日咳",
+      "ko": "백일해",
+      "es": "Tos ferina"
+     },
+     "dalyM": 13.81,
+     "dalyK": 13808,
+     "dalyShare": 0.54,
+     "deathsK": 152.9,
+     "papers": 718,
+     "paperShare": 0.07,
+     "ratio": 0.12,
+     "perM": 52,
+     "_rank": 49,
+     "_prev": null
+    },
+    {
+     "key": "620",
+     "cause": {
+      "ja": "口腔・咽頭がん",
+      "en": "Mouth and oropharynx cancers",
+      "zh": "口腔和咽部癌",
+      "ko": "구강·인두암",
+      "es": "Cáncer de boca y orofaringe"
+     },
+     "dalyM": 12.2,
+     "dalyK": 12199,
+     "dalyShare": 0.47,
+     "deathsK": 380.9,
+     "papers": 8388,
+     "paperShare": 0.78,
+     "ratio": 1.65,
+     "perM": 688,
+     "_rank": 50,
+     "_prev": null
+    },
+    {
+     "key": "1560",
+     "cause": {
+      "ja": "やけど（火・熱）",
+      "en": "Fire, heat and hot substances",
+      "zh": "烧伤（火、热）",
+      "ko": "화상(불·열)",
+      "es": "Quemaduras (fuego y calor)"
+     },
+     "dalyM": 11.76,
+     "dalyK": 11756,
+     "dalyShare": 0.46,
+     "deathsK": 163.1,
+     "papers": 1835,
+     "paperShare": 0.17,
+     "ratio": 0.37,
+     "perM": 156,
+     "_rank": 51,
+     "_prev": null
+    },
+    {
+     "key": "630",
+     "cause": {
+      "ja": "食道がん",
+      "en": "Oesophagus cancer",
+      "zh": "食管癌",
+      "ko": "식도암",
+      "es": "Cáncer de esófago"
+     },
+     "dalyM": 11.71,
+     "dalyK": 11706,
+     "dalyShare": 0.46,
+     "deathsK": 437.6,
+     "papers": 5996,
+     "paperShare": 0.56,
+     "ratio": 1.23,
+     "perM": 512,
+     "_rank": 52,
+     "_prev": null
+    },
+    {
+     "key": "710",
+     "cause": {
+      "ja": "子宮頸がん",
+      "en": "Cervix uteri cancer",
+      "zh": "宫颈癌",
+      "ko": "자궁경부암",
+      "es": "Cáncer de cuello uterino"
+     },
+     "dalyM": 11.28,
+     "dalyK": 11284,
+     "dalyShare": 0.44,
+     "deathsK": 314.6,
+     "papers": 8424,
+     "paperShare": 0.79,
+     "ratio": 1.79,
+     "perM": 747,
+     "_rank": 53,
+     "_prev": null
+    },
+    {
+     "key": "760",
+     "cause": {
+      "ja": "悪性リンパ腫・多発性骨髄腫",
+      "en": "Lymphomas, multiple myeloma",
+      "zh": "淋巴瘤和多发性骨髓瘤",
+      "ko": "림프종·다발골수종",
+      "es": "Linfomas y mieloma múltiple"
+     },
+     "dalyM": 10.94,
+     "dalyK": 10940,
+     "dalyShare": 0.43,
+     "deathsK": 387.4,
+     "papers": 19665,
+     "paperShare": 1.84,
+     "ratio": 4.32,
+     "perM": 1797,
+     "_rank": 54,
+     "_prev": null
+    },
+    {
+     "key": "670",
+     "cause": {
+      "ja": "すい臓がん",
+      "en": "Pancreas cancer",
+      "zh": "胰腺癌",
+      "ko": "췌장암",
+      "es": "Cáncer de páncreas"
+     },
+     "dalyM": 10.85,
+     "dalyK": 10853,
+     "dalyShare": 0.42,
+     "deathsK": 468.5,
+     "papers": 9803,
+     "paperShare": 0.92,
+     "ratio": 2.17,
+     "perM": 903,
+     "_rank": 55,
+     "_prev": null
+    },
+    {
+     "key": "770",
+     "cause": {
+      "ja": "白血病",
+      "en": "Leukaemia",
+      "zh": "白血病",
+      "ko": "백혈병",
+      "es": "Leucemia"
+     },
+     "dalyM": 10.77,
+     "dalyK": 10767,
+     "dalyShare": 0.42,
+     "deathsK": 300.7,
+     "papers": 15773,
+     "paperShare": 1.47,
+     "ratio": 3.52,
+     "perM": 1465,
+     "_rank": 56,
+     "_prev": null
+    },
+    {
+     "key": "900",
+     "cause": {
+      "ja": "自閉スペクトラム症",
+      "en": "Autism spectrum",
+      "zh": "孤独症谱系障碍",
+      "ko": "자폐스펙트럼장애",
+      "es": "Trastorno del espectro autista"
+     },
+     "dalyM": 9.89,
+     "dalyK": 9893,
+     "dalyShare": 0.38,
+     "deathsK": 0,
+     "papers": 15266,
+     "paperShare": 1.43,
+     "ratio": 3.71,
+     "perM": 1543,
+     "_rank": 57,
+     "_prev": null
+    },
+    {
+     "key": "751",
+     "cause": {
+      "ja": "脳・神経のがん",
+      "en": "Brain and nervous system cancers",
+      "zh": "脑和神经系统癌",
+      "ko": "뇌·신경계 암",
+      "es": "Cáncer de cerebro y sistema nervioso"
+     },
+     "dalyM": 9.14,
+     "dalyK": 9136,
+     "dalyShare": 0.36,
+     "deathsK": 253.9,
+     "papers": 18963,
+     "paperShare": 1.77,
+     "ratio": 4.98,
+     "perM": 2076,
+     "_rank": 58,
+     "_prev": null
+    },
+    {
+     "key": "910",
+     "cause": {
+      "ja": "子どもの行動障害（ADHDなど）",
+      "en": "Childhood behavioural disorders",
+      "zh": "儿童行为障碍（多动症等）",
+      "ko": "아동 행동장애(ADHD 등)",
+      "es": "Trastornos de conducta infantil (TDAH, etc.)"
+     },
+     "dalyM": 8.54,
+     "dalyK": 8538,
+     "dalyShare": 0.33,
+     "deathsK": 0,
+     "papers": 5858,
+     "paperShare": 0.55,
+     "ratio": 1.65,
+     "perM": 686,
+     "_rank": 59,
+     "_prev": null
+    },
+    {
+     "key": "740",
+     "cause": {
+      "ja": "前立腺がん",
+      "en": "Prostate cancer",
+      "zh": "前列腺癌",
+      "ko": "전립선암",
+      "es": "Cáncer de próstata"
+     },
+     "dalyM": 8.19,
+     "dalyK": 8189,
+     "dalyShare": 0.32,
+     "deathsK": 412,
+     "papers": 16377,
+     "paperShare": 1.53,
+     "ratio": 4.8,
+     "perM": 2000,
+     "_rank": 60,
+     "_prev": null
+    },
+    {
+     "key": "1246",
+     "cause": {
+      "ja": "胆石・胆のう炎など",
+      "en": "Gallbladder and biliary diseases",
+      "zh": "胆囊和胆道疾病",
+      "ko": "담석·담낭염 등",
+      "es": "Enfermedades de la vesícula y vías biliares"
+     },
+     "dalyM": 8.16,
+     "dalyK": 8162,
+     "dalyShare": 0.32,
+     "deathsK": 140.8,
+     "papers": 2388,
+     "paperShare": 0.22,
+     "ratio": 0.7,
+     "perM": 293,
+     "_rank": 61,
+     "_prev": null
+    },
+    {
+     "key": "150",
+     "cause": {
+      "ja": "麻しん（はしか）",
+      "en": "Measles",
+      "zh": "麻疹",
+      "ko": "홍역",
+      "es": "Sarampión"
+     },
+     "dalyM": 8.14,
+     "dalyK": 8136,
+     "dalyShare": 0.32,
+     "deathsK": 93.2,
+     "papers": 1186,
+     "paperShare": 0.11,
+     "ratio": 0.35,
+     "perM": 146,
+     "_rank": 62,
+     "_prev": null
+    },
+    {
+     "key": "960",
+     "cause": {
+      "ja": "パーキンソン病",
+      "en": "Parkinson disease",
+      "zh": "帕金森病",
+      "ko": "파킨슨병",
+      "es": "Enfermedad de Parkinson"
+     },
+     "dalyM": 7.72,
+     "dalyK": 7716,
+     "dalyShare": 0.3,
+     "deathsK": 406.6,
+     "papers": 16008,
+     "paperShare": 1.49,
+     "ratio": 4.98,
+     "perM": 2075,
+     "_rank": 63,
+     "_prev": null
+    },
+    {
+     "key": "840",
+     "cause": {
+      "ja": "双極性障害",
+      "en": "Bipolar disorder",
+      "zh": "双相障碍",
+      "ko": "양극성 장애",
+      "es": "Trastorno bipolar"
+     },
+     "dalyM": 7.71,
+     "dalyK": 7707,
+     "dalyShare": 0.3,
+     "deathsK": 1.3,
+     "papers": 3147,
+     "paperShare": 0.29,
+     "ratio": 0.98,
+     "perM": 408,
+     "_rank": 64,
+     "_prev": null
+    },
+    {
+     "key": "1242",
+     "cause": {
+      "ja": "腸閉塞",
+      "en": "Paralytic ileus and intestinal obstruction",
+      "zh": "肠梗阻",
+      "ko": "장폐색",
+      "es": "Íleo y obstrucción intestinal"
+     },
+     "dalyM": 7.35,
+     "dalyK": 7347,
+     "dalyShare": 0.29,
+     "deathsK": 229.9,
+     "papers": 1972,
+     "paperShare": 0.18,
+     "ratio": 0.64,
+     "perM": 268,
+     "_rank": 65,
+     "_prev": null
+    },
+    {
+     "key": "1040",
+     "cause": {
+      "ja": "白内障",
+      "en": "Cataracts",
+      "zh": "白内障",
+      "ko": "백내장",
+      "es": "Cataratas"
+     },
+     "dalyM": 7,
+     "dalyK": 7002,
+     "dalyShare": 0.27,
+     "deathsK": 0,
+     "papers": 3397,
+     "paperShare": 0.32,
+     "ratio": 1.17,
+     "perM": 485,
+     "_rank": 66,
+     "_prev": null
+    },
+    {
+     "key": "400",
+     "cause": {
+      "ja": "上気道感染症（かぜなど）",
+      "en": "Upper respiratory infections",
+      "zh": "上呼吸道感染（感冒等）",
+      "ko": "상기도 감염(감기 등)",
+      "es": "Infecciones respiratorias altas"
+     },
+     "dalyM": 6.97,
+     "dalyK": 6968,
+     "dalyShare": 0.27,
+     "deathsK": 35.5,
+     "papers": 728,
+     "paperShare": 0.07,
+     "ratio": 0.25,
+     "perM": 104,
+     "_rank": 67,
+     "_prev": null
+    },
+    {
+     "key": "812",
+     "cause": {
+      "ja": "鎌状赤血球症",
+      "en": "Sickle cell disorders",
+      "zh": "镰状细胞病",
+      "ko": "겸상적혈구병",
+      "es": "Anemia de células falciformes"
+     },
+     "dalyM": 6.61,
+     "dalyK": 6606,
+     "dalyShare": 0.26,
+     "deathsK": 50.4,
+     "papers": 3597,
+     "paperShare": 0.34,
+     "ratio": 1.31,
+     "perM": 544,
+     "_rank": 68,
+     "_prev": null
+    },
+    {
+     "key": "1220",
+     "cause": {
+      "ja": "消化性潰瘍",
+      "en": "Peptic ulcer disease",
+      "zh": "消化性溃疡",
+      "ko": "소화성 궤양",
+      "es": "Úlcera péptica"
+     },
+     "dalyM": 6.55,
+     "dalyK": 6552,
+     "dalyShare": 0.25,
+     "deathsK": 231.7,
+     "papers": 1070,
+     "paperShare": 0.1,
+     "ratio": 0.39,
+     "perM": 163,
+     "_rank": 69,
+     "_prev": null
+    },
+    {
+     "key": "50",
+     "cause": {
+      "ja": "梅毒",
+      "en": "Syphilis",
+      "zh": "梅毒",
+      "ko": "매독",
+      "es": "Sífilis"
+     },
+     "dalyM": 6.39,
+     "dalyK": 6388,
+     "dalyShare": 0.25,
+     "deathsK": 70.2,
+     "papers": 1508,
+     "paperShare": 0.14,
+     "ratio": 0.57,
+     "perM": 236,
+     "_rank": 70,
+     "_prev": null
+    },
+    {
+     "key": "730",
+     "cause": {
+      "ja": "卵巣がん",
+      "en": "Ovary cancer",
+      "zh": "卵巢癌",
+      "ko": "난소암",
+      "es": "Cáncer de ovario"
+     },
+     "dalyM": 6.22,
+     "dalyK": 6219,
+     "dalyShare": 0.24,
+     "deathsK": 199.4,
+     "papers": 8732,
+     "paperShare": 0.82,
+     "ratio": 3.37,
+     "perM": 1404,
+     "_rank": 71,
+     "_prev": null
+    },
+    {
+     "key": "1050",
+     "cause": {
+      "ja": "矯正されていない屈折異常（近視など）",
+      "en": "Uncorrected refractive errors",
+      "zh": "未矫正屈光不正（近视等）",
+      "ko": "교정되지 않은 굴절이상(근시 등)",
+      "es": "Errores de refracción no corregidos"
+     },
+     "dalyM": 5.14,
+     "dalyK": 5137,
+     "dalyShare": 0.2,
+     "deathsK": 0,
+     "papers": 3507,
+     "paperShare": 0.33,
+     "ratio": 1.64,
+     "perM": 683,
+     "_rank": 72,
+     "_prev": null
+    },
+    {
+     "key": "180",
+     "cause": {
+      "ja": "脳炎",
+      "en": "Encephalitis",
+      "zh": "脑炎",
+      "ko": "뇌염",
+      "es": "Encefalitis"
+     },
+     "dalyM": 4.74,
+     "dalyK": 4739,
+     "dalyShare": 0.18,
+     "deathsK": 77.7,
+     "papers": 3488,
+     "paperShare": 0.33,
+     "ratio": 1.77,
+     "perM": 736,
+     "_rank": 73,
+     "_prev": null
+    },
+    {
+     "key": "1248",
+     "cause": {
+      "ja": "すい炎",
+      "en": "Pancreatitis",
+      "zh": "胰腺炎",
+      "ko": "췌장염",
+      "es": "Pancreatitis"
+     },
+     "dalyM": 4.67,
+     "dalyK": 4668,
+     "dalyShare": 0.18,
+     "deathsK": 126.3,
+     "papers": 5039,
+     "paperShare": 0.47,
+     "ratio": 2.59,
+     "perM": 1080,
+     "_rank": 74,
+     "_prev": null
+    },
+    {
+     "key": "1000",
+     "cause": {
+      "ja": "片頭痛以外の頭痛",
+      "en": "Non-migraine headache",
+      "zh": "非偏头痛性头痛",
+      "ko": "편두통 외 두통",
+      "es": "Cefalea no migrañosa"
+     },
+     "dalyM": 4.64,
+     "dalyK": 4643,
+     "dalyShare": 0.18,
+     "deathsK": 0,
+     "papers": 434,
+     "paperShare": 0.04,
+     "ratio": 0.22,
+     "perM": 93,
+     "_rank": 75,
+     "_prev": null
+    },
+    {
+     "key": "750",
+     "cause": {
+      "ja": "ぼうこうがん",
+      "en": "Bladder cancer",
+      "zh": "膀胱癌",
+      "ko": "방광암",
+      "es": "Cáncer de vejiga"
+     },
+     "dalyM": 4.55,
+     "dalyK": 4550,
+     "dalyShare": 0.18,
+     "deathsK": 215.8,
+     "papers": 7401,
+     "paperShare": 0.69,
+     "ratio": 3.91,
+     "perM": 1627,
+     "_rank": 76,
+     "_prev": null
+    },
+    {
+     "key": "1540",
+     "cause": {
+      "ja": "中毒",
+      "en": "Poisonings",
+      "zh": "中毒",
+      "ko": "중독",
+      "es": "Intoxicaciones"
+     },
+     "dalyM": 4.23,
+     "dalyK": 4227,
+     "dalyShare": 0.16,
+     "deathsK": 79,
+     "papers": 4168,
+     "paperShare": 0.39,
+     "ratio": 2.37,
+     "perM": 986,
+     "_rank": 77,
+     "_prev": null
+    },
+    {
+     "key": "745",
+     "cause": {
+      "ja": "腎臓がん",
+      "en": "Kidney cancer",
+      "zh": "肾癌",
+      "ko": "신장암",
+      "es": "Cáncer de riñón"
+     },
+     "dalyM": 4.06,
+     "dalyK": 4063,
+     "dalyShare": 0.16,
+     "deathsK": 157,
+     "papers": 5758,
+     "paperShare": 0.54,
+     "ratio": 3.4,
+     "perM": 1417,
+     "_rank": 78,
+     "_prev": null
+    },
+    {
+     "key": "890",
+     "cause": {
+      "ja": "摂食障害",
+      "en": "Eating disorders",
+      "zh": "进食障碍",
+      "ko": "섭식장애",
+      "es": "Trastornos de la conducta alimentaria"
+     },
+     "dalyM": 3.82,
+     "dalyK": 3817,
+     "dalyShare": 0.15,
+     "deathsK": 0.1,
+     "papers": 4318,
+     "paperShare": 0.4,
+     "ratio": 2.72,
+     "perM": 1131,
+     "_rank": 79,
+     "_prev": null
+    },
+    {
+     "key": "920",
+     "cause": {
+      "ja": "知的障害（原因不明）",
+      "en": "Idiopathic intellectual disability",
+      "zh": "特发性智力障碍",
+      "ko": "원인 불명 지적장애",
+      "es": "Discapacidad intelectual idiopática"
+     },
+     "dalyM": 3.73,
+     "dalyK": 3729,
+     "dalyShare": 0.15,
+     "deathsK": 2.2,
+     "papers": 3104,
+     "paperShare": 0.29,
+     "ratio": 2,
+     "perM": 832,
+     "_rank": 80,
+     "_prev": null
+    },
+    {
+     "key": "1350",
+     "cause": {
+      "ja": "関節リウマチ",
+      "en": "Rheumatoid arthritis",
+      "zh": "类风湿关节炎",
+      "ko": "류마티스 관절염",
+      "es": "Artritis reumatoide"
+     },
+     "dalyM": 3.39,
+     "dalyK": 3387,
+     "dalyShare": 0.13,
+     "deathsK": 48.2,
+     "papers": 8398,
+     "paperShare": 0.78,
+     "ratio": 5.95,
+     "perM": 2479,
+     "_rank": 81,
+     "_prev": null
+    },
+    {
+     "key": "300",
+     "cause": {
+      "ja": "デング熱",
+      "en": "Dengue",
+      "zh": "登革热",
+      "ko": "뎅기열",
+      "es": "Dengue"
+     },
+     "dalyM": 3.38,
+     "dalyK": 3383,
+     "dalyShare": 0.13,
+     "deathsK": 59.4,
+     "papers": 4400,
+     "paperShare": 0.41,
+     "ratio": 3.12,
+     "perM": 1301,
+     "_rank": 82,
+     "_prev": null
+    },
+    {
+     "key": "186",
+     "cause": {
+      "ja": "急性A型肝炎",
+      "en": "Acute hepatitis A",
+      "zh": "急性甲型肝炎",
+      "ko": "급성 A형 간염",
+      "es": "Hepatitis A aguda"
+     },
+     "dalyM": 3.33,
+     "dalyK": 3328,
+     "dalyShare": 0.13,
+     "deathsK": 49,
+     "papers": 631,
+     "paperShare": 0.06,
+     "ratio": 0.46,
+     "perM": 190,
+     "_rank": 83,
+     "_prev": null
+    },
+    {
+     "key": "811",
+     "cause": {
+      "ja": "サラセミア",
+      "en": "Thalassaemias",
+      "zh": "地中海贫血",
+      "ko": "지중해빈혈",
+      "es": "Talasemias"
+     },
+     "dalyM": 3.16,
+     "dalyK": 3157,
+     "dalyShare": 0.12,
+     "deathsK": 13.5,
+     "papers": 1901,
+     "paperShare": 0.18,
+     "ratio": 1.45,
+     "perM": 602,
+     "_rank": 84,
+     "_prev": null
+    },
+    {
+     "key": "690",
+     "cause": {
+      "ja": "皮膚がん（メラノーマなど）",
+      "en": "Melanoma and other skin cancers",
+      "zh": "皮肤癌（黑色素瘤等）",
+      "ko": "피부암(흑색종 등)",
+      "es": "Cáncer de piel (melanoma y otros)"
+     },
+     "dalyM": 3.11,
+     "dalyK": 3111,
+     "dalyShare": 0.12,
+     "deathsK": 129.3,
+     "papers": 15426,
+     "paperShare": 1.44,
+     "ratio": 11.91,
+     "perM": 4958,
+     "_rank": 85,
+     "_prev": null
+    },
+    {
+     "key": "752",
+     "cause": {
+      "ja": "胆のう・胆道がん",
+      "en": "Gallbladder and biliary tract cancer",
+      "zh": "胆囊和胆道癌",
+      "ko": "담낭·담도암",
+      "es": "Cáncer de vesícula y vías biliares"
+     },
+     "dalyM": 3.1,
+     "dalyK": 3101,
+     "dalyShare": 0.12,
+     "deathsK": 132.4,
+     "papers": 4161,
+     "paperShare": 0.39,
+     "ratio": 3.22,
+     "perM": 1342,
+     "_rank": 86,
+     "_prev": null
+    },
+    {
+     "key": "1241",
+     "cause": {
+      "ja": "胃炎・十二指腸炎",
+      "en": "Gastritis and duodenitis",
+      "zh": "胃炎和十二指肠炎",
+      "ko": "위염·십이지장염",
+      "es": "Gastritis y duodenitis"
+     },
+     "dalyM": 3.02,
+     "dalyK": 3018,
+     "dalyShare": 0.12,
+     "deathsK": 45.4,
+     "papers": 1014,
+     "paperShare": 0.09,
+     "ratio": 0.81,
+     "perM": 336,
+     "_rank": 87,
+     "_prev": null
+    },
+    {
+     "key": "720",
+     "cause": {
+      "ja": "子宮体がん",
+      "en": "Corpus uteri cancer",
+      "zh": "子宫体癌",
+      "ko": "자궁체부암",
+      "es": "Cáncer de cuerpo uterino"
+     },
+     "dalyM": 2.81,
+     "dalyK": 2815,
+     "dalyShare": 0.11,
+     "deathsK": 101.8,
+     "papers": 4613,
+     "paperShare": 0.43,
+     "ratio": 3.94,
+     "perM": 1639,
+     "_rank": 88,
+     "_prev": null
+    },
+    {
+     "key": "753",
+     "cause": {
+      "ja": "喉頭がん",
+      "en": "Larynx cancer",
+      "zh": "喉癌",
+      "ko": "후두암",
+      "es": "Cáncer de laringe"
+     },
+     "dalyM": 2.79,
+     "dalyK": 2787,
+     "dalyShare": 0.11,
+     "deathsK": 98.6,
+     "papers": 855,
+     "paperShare": 0.08,
+     "ratio": 0.74,
+     "perM": 307,
+     "_rank": 89,
+     "_prev": null
+    },
+    {
+     "key": "410",
+     "cause": {
+      "ja": "中耳炎",
+      "en": "Otitis media",
+      "zh": "中耳炎",
+      "ko": "중이염",
+      "es": "Otitis media"
+     },
+     "dalyM": 2.52,
+     "dalyK": 2522,
+     "dalyShare": 0.1,
+     "deathsK": 1,
+     "papers": 989,
+     "paperShare": 0.09,
+     "ratio": 0.94,
+     "perM": 392,
+     "_rank": 90,
+     "_prev": null
+    },
+    {
+     "key": "1280",
+     "cause": {
+      "ja": "前立腺肥大症",
+      "en": "Benign prostatic hyperplasia",
+      "zh": "良性前列腺增生",
+      "ko": "전립선비대증",
+      "es": "Hiperplasia benigna de próstata"
+     },
+     "dalyM": 2.41,
+     "dalyK": 2408,
+     "dalyShare": 0.09,
+     "deathsK": 9.2,
+     "papers": 1239,
+     "paperShare": 0.12,
+     "ratio": 1.24,
+     "perM": 515,
+     "_rank": 91,
+     "_prev": null
+    },
+    {
+     "key": "160",
+     "cause": {
+      "ja": "破傷風",
+      "en": "Tetanus",
+      "zh": "破伤风",
+      "ko": "파상풍",
+      "es": "Tétanos"
+     },
+     "dalyM": 2.41,
+     "dalyK": 2406,
+     "dalyShare": 0.09,
+     "deathsK": 32.3,
+     "papers": 376,
+     "paperShare": 0.04,
+     "ratio": 0.38,
+     "perM": 156,
+     "_rank": 92,
+     "_prev": null
+    },
+    {
+     "key": "560",
+     "cause": {
+      "ja": "ヨウ素欠乏症",
+      "en": "Iodine deficiency",
+      "zh": "碘缺乏",
+      "ko": "요오드 결핍",
+      "es": "Deficiencia de yodo"
+     },
+     "dalyM": 2.29,
+     "dalyK": 2286,
+     "dalyShare": 0.09,
+     "deathsK": 0,
+     "papers": 517,
+     "paperShare": 0.05,
+     "ratio": 0.54,
+     "perM": 226,
+     "_rank": 93,
+     "_prev": null
+    },
+    {
+     "key": "1505",
+     "cause": {
+      "ja": "乳幼児突然死症候群",
+      "en": "Sudden infant death syndrome",
+      "zh": "婴儿猝死综合征",
+      "ko": "영아돌연사증후군",
+      "es": "Síndrome de muerte súbita del lactante"
+     },
+     "dalyM": 2.21,
+     "dalyK": 2209,
+     "dalyShare": 0.09,
+     "deathsK": 24,
+     "papers": 78,
+     "paperShare": 0.01,
+     "ratio": 0.08,
+     "perM": 35,
+     "_rank": 94,
+     "_prev": null
+    },
+    {
+     "key": "250",
+     "cause": {
+      "ja": "住血吸虫症",
+      "en": "Schistosomiasis",
+      "zh": "血吸虫病",
+      "ko": "주혈흡충증",
+      "es": "Esquistosomiasis"
+     },
+     "dalyM": 2.1,
+     "dalyK": 2100,
+     "dalyShare": 0.08,
+     "deathsK": 13.8,
+     "papers": 1469,
+     "paperShare": 0.14,
+     "ratio": 1.68,
+     "perM": 700,
+     "_rank": 95,
+     "_prev": null
+    },
+    {
+     "key": "1370",
+     "cause": {
+      "ja": "痛風",
+      "en": "Gout",
+      "zh": "痛风",
+      "ko": "통풍",
+      "es": "Gota"
+     },
+     "dalyM": 1.79,
+     "dalyK": 1788,
+     "dalyShare": 0.07,
+     "deathsK": 0.8,
+     "papers": 1351,
+     "paperShare": 0.13,
+     "ratio": 1.81,
+     "perM": 755,
+     "_rank": 96,
+     "_prev": null
+    },
+    {
+     "key": "1240",
+     "cause": {
+      "ja": "虫垂炎",
+      "en": "Appendicitis",
+      "zh": "阑尾炎",
+      "ko": "충수염",
+      "es": "Apendicitis"
+     },
+     "dalyM": 1.58,
+     "dalyK": 1584,
+     "dalyShare": 0.06,
+     "deathsK": 31.7,
+     "papers": 2008,
+     "paperShare": 0.19,
+     "ratio": 3.04,
+     "perM": 1268,
+     "_rank": 97,
+     "_prev": null
+    },
+    {
+     "key": "270",
+     "cause": {
+      "ja": "リンパ系フィラリア症",
+      "en": "Lymphatic filariasis",
+      "zh": "淋巴丝虫病",
+      "ko": "림프사상충증",
+      "es": "Filariasis linfática"
+     },
+     "dalyM": 1.5,
+     "dalyK": 1501,
+     "dalyShare": 0.06,
+     "deathsK": 0,
+     "papers": 290,
+     "paperShare": 0.03,
+     "ratio": 0.46,
+     "perM": 193,
+     "_rank": 98,
+     "_prev": null
+    },
+    {
+     "key": "754",
+     "cause": {
+      "ja": "甲状腺がん",
+      "en": "Thyroid cancer",
+      "zh": "甲状腺癌",
+      "ko": "갑상선암",
+      "es": "Cáncer de tiroides"
+     },
+     "dalyM": 1.43,
+     "dalyK": 1435,
+     "dalyShare": 0.06,
+     "deathsK": 48.2,
+     "papers": 6382,
+     "paperShare": 0.6,
+     "ratio": 10.68,
+     "perM": 4448,
+     "_rank": 99,
+     "_prev": null
+    },
+    {
+     "key": "1244",
+     "cause": {
+      "ja": "炎症性腸疾患",
+      "en": "Inflammatory bowel disease",
+      "zh": "炎症性肠病",
+      "ko": "염증성 장질환",
+      "es": "Enfermedad inflamatoria intestinal"
+     },
+     "dalyM": 1.4,
+     "dalyK": 1399,
+     "dalyShare": 0.05,
+     "deathsK": 29.5,
+     "papers": 14315,
+     "paperShare": 1.34,
+     "ratio": 24.58,
+     "perM": 10235,
+     "_rank": 100,
+     "_prev": null
+    },
+    {
+     "key": "260",
+     "cause": {
+      "ja": "リーシュマニア症",
+      "en": "Leishmaniasis",
+      "zh": "利什曼病",
+      "ko": "리슈만편모충증",
+      "es": "Leishmaniasis"
+     },
+     "dalyM": 1.22,
+     "dalyK": 1215,
+     "dalyShare": 0.05,
+     "deathsK": 5,
+     "papers": 3007,
+     "paperShare": 0.28,
+     "ratio": 5.94,
+     "perM": 2475,
+     "_rank": 101,
+     "_prev": null
+    },
+    {
+     "key": "980",
+     "cause": {
+      "ja": "多発性硬化症",
+      "en": "Multiple sclerosis",
+      "zh": "多发性硬化",
+      "ko": "다발경화증",
+      "es": "Esclerosis múltiple"
+     },
+     "dalyM": 1.1,
+     "dalyK": 1096,
+     "dalyShare": 0.04,
+     "deathsK": 19.8,
+     "papers": 8831,
+     "paperShare": 0.82,
+     "ratio": 19.35,
+     "perM": 8055,
+     "_rank": 102,
+     "_prev": null
+    },
+    {
+     "key": "320",
+     "cause": {
+      "ja": "狂犬病",
+      "en": "Rabies",
+      "zh": "狂犬病",
+      "ko": "광견병",
+      "es": "Rabia"
+     },
+     "dalyM": 1.09,
+     "dalyK": 1090,
+     "dalyShare": 0.04,
+     "deathsK": 18.1,
+     "papers": 1177,
+     "paperShare": 0.11,
+     "ratio": 2.59,
+     "perM": 1080,
+     "_rank": 103,
+     "_prev": null
+    },
+    {
+     "key": "570",
+     "cause": {
+      "ja": "ビタミンA欠乏症",
+      "en": "Vitamin A deficiency",
+      "zh": "维生素A缺乏",
+      "ko": "비타민 A 결핍",
+      "es": "Deficiencia de vitamina A"
+     },
+     "dalyM": 1.08,
+     "dalyK": 1084,
+     "dalyShare": 0.04,
+     "deathsK": 0,
+     "papers": 115,
+     "paperShare": 0.01,
+     "ratio": 0.25,
+     "perM": 106,
+     "_rank": 104,
+     "_prev": null
+    },
+    {
+     "key": "1290",
+     "cause": {
+      "ja": "尿路結石",
+      "en": "Urolithiasis",
+      "zh": "尿路结石",
+      "ko": "요로결석",
+      "es": "Urolitiasis"
+     },
+     "dalyM": 0.98,
+     "dalyK": 978,
+     "dalyShare": 0.04,
+     "deathsK": 19.3,
+     "papers": 2492,
+     "paperShare": 0.23,
+     "ratio": null,
+     "perM": 2548,
+     "_rank": 105,
+     "_prev": null
+    },
+    {
+     "key": "1310",
+     "cause": {
+      "ja": "不妊",
+      "en": "Infertility",
+      "zh": "不孕不育",
+      "ko": "난임",
+      "es": "Infertilidad"
+     },
+     "dalyM": 0.95,
+     "dalyK": 954,
+     "dalyShare": 0.04,
+     "deathsK": 0,
+     "papers": 3907,
+     "paperShare": 0.36,
+     "ratio": null,
+     "perM": 4097,
+     "_rank": 106,
+     "_prev": null
+    },
+    {
+     "key": "340",
+     "cause": {
+      "ja": "回虫症",
+      "en": "Ascariasis",
+      "zh": "蛔虫病",
+      "ko": "회충증",
+      "es": "Ascariasis"
+     },
+     "dalyM": 0.95,
+     "dalyK": 952,
+     "dalyShare": 0.04,
+     "deathsK": 6.5,
+     "papers": 227,
+     "paperShare": 0.02,
+     "ratio": null,
+     "perM": 238,
+     "_rank": 107,
+     "_prev": null
+    },
+    {
+     "key": "280",
+     "cause": {
+      "ja": "オンコセルカ症（河川盲目症）",
+      "en": "Onchocerciasis",
+      "zh": "盘尾丝虫病",
+      "ko": "회선사상충증",
+      "es": "Oncocercosis"
+     },
+     "dalyM": 0.91,
+     "dalyK": 908,
+     "dalyShare": 0.04,
+     "deathsK": 0,
+     "papers": 193,
+     "paperShare": 0.02,
+     "ratio": null,
+     "perM": 213,
+     "_rank": 108,
+     "_prev": null
+    },
+    {
+     "key": "1030",
+     "cause": {
+      "ja": "緑内障",
+      "en": "Glaucoma",
+      "zh": "青光眼",
+      "ko": "녹내장",
+      "es": "Glaucoma"
+     },
+     "dalyM": 0.67,
+     "dalyK": 671,
+     "dalyShare": 0.03,
+     "deathsK": 0.1,
+     "papers": 5323,
+     "paperShare": 0.5,
+     "ratio": null,
+     "perM": 7937,
+     "_rank": 109,
+     "_prev": null
+    },
+    {
+     "key": "285",
+     "cause": {
+      "ja": "嚢虫症",
+      "en": "Cysticercosis",
+      "zh": "囊尾蚴病",
+      "ko": "낭미충증",
+      "es": "Cisticercosis"
+     },
+     "dalyM": 0.59,
+     "dalyK": 592,
+     "dalyShare": 0.02,
+     "deathsK": 12.5,
+     "papers": 514,
+     "paperShare": 0.05,
+     "ratio": null,
+     "perM": 868,
+     "_rank": 110,
+     "_prev": null
+    },
+    {
+     "key": "742",
+     "cause": {
+      "ja": "精巣がん",
+      "en": "Testicular cancer",
+      "zh": "睾丸癌",
+      "ko": "고환암",
+      "es": "Cáncer de testículo"
+     },
+     "dalyM": 0.53,
+     "dalyK": 535,
+     "dalyShare": 0.02,
+     "deathsK": 10,
+     "papers": 520,
+     "paperShare": 0.05,
+     "ratio": null,
+     "perM": 972,
+     "_rank": 111,
+     "_prev": null
+    },
+    {
+     "key": "755",
+     "cause": {
+      "ja": "中皮腫",
+      "en": "Mesothelioma",
+      "zh": "间皮瘤",
+      "ko": "중피종",
+      "es": "Mesotelioma"
+     },
+     "dalyM": 0.51,
+     "dalyK": 514,
+     "dalyShare": 0.02,
+     "deathsK": 23.6,
+     "papers": 1246,
+     "paperShare": 0.12,
+     "ratio": null,
+     "perM": 2426,
+     "_rank": 112,
+     "_prev": null
+    },
+    {
+     "key": "1060",
+     "cause": {
+      "ja": "加齢黄斑変性",
+      "en": "Macular degeneration",
+      "zh": "黄斑变性",
+      "ko": "황반변성",
+      "es": "Degeneración macular"
+     },
+     "dalyM": 0.5,
+     "dalyK": 504,
+     "dalyShare": 0.02,
+     "deathsK": 0,
+     "papers": 2203,
+     "paperShare": 0.21,
+     "ratio": null,
+     "perM": 4369,
+     "_rank": 113,
+     "_prev": null
+    },
+    {
+     "key": "140",
+     "cause": {
+      "ja": "ジフテリア",
+      "en": "Diphtheria",
+      "zh": "白喉",
+      "ko": "디프테리아",
+      "es": "Difteria"
+     },
+     "dalyM": 0.45,
+     "dalyK": 450,
+     "dalyShare": 0.02,
+     "deathsK": 5.2,
+     "papers": 308,
+     "paperShare": 0.03,
+     "ratio": null,
+     "perM": 685,
+     "_rank": 114,
+     "_prev": null
+    },
+    {
+     "key": "360",
+     "cause": {
+      "ja": "鉤虫症",
+      "en": "Hookworm disease",
+      "zh": "钩虫病",
+      "ko": "구충증",
+      "es": "Anquilostomiasis"
+     },
+     "dalyM": 0.45,
+     "dalyK": 452,
+     "dalyShare": 0.02,
+     "deathsK": 0,
+     "papers": 346,
+     "paperShare": 0.03,
+     "ratio": null,
+     "perM": 766,
+     "_rank": 115,
+     "_prev": null
+    },
+    {
+     "key": "205",
+     "cause": {
+      "ja": "急性E型肝炎",
+      "en": "Acute hepatitis E",
+      "zh": "急性戊型肝炎",
+      "ko": "급성 E형 간염",
+      "es": "Hepatitis E aguda"
+     },
+     "dalyM": 0.43,
+     "dalyK": 431,
+     "dalyShare": 0.02,
+     "deathsK": 5.7,
+     "papers": 694,
+     "paperShare": 0.06,
+     "ratio": null,
+     "perM": 1611,
+     "_rank": 116,
+     "_prev": null
+    },
+    {
+     "key": "315",
+     "cause": {
+      "ja": "黄熱",
+      "en": "Yellow fever",
+      "zh": "黄热病",
+      "ko": "황열",
+      "es": "Fiebre amarilla"
+     },
+     "dalyM": 0.42,
+     "dalyK": 417,
+     "dalyShare": 0.02,
+     "deathsK": 5.9,
+     "papers": 363,
+     "paperShare": 0.03,
+     "ratio": null,
+     "perM": 871,
+     "_rank": 117,
+     "_prev": null
+    },
+    {
+     "key": "362",
+     "cause": {
+      "ja": "食物由来の吸虫症",
+      "en": "Food-borne trematodes",
+      "zh": "食源性吸虫病",
+      "ko": "식품 매개 흡충증",
+      "es": "Trematodiasis de transmisión alimentaria"
+     },
+     "dalyM": 0.41,
+     "dalyK": 410,
+     "dalyShare": 0.02,
+     "deathsK": 12.5,
+     "papers": 685,
+     "paperShare": 0.06,
+     "ratio": null,
+     "perM": 1671,
+     "_rank": 118,
+     "_prev": null
+    },
+    {
+     "key": "350",
+     "cause": {
+      "ja": "鞭虫症",
+      "en": "Trichuriasis",
+      "zh": "鞭虫病",
+      "ko": "편충증",
+      "es": "Tricuriasis"
+     },
+     "dalyM": 0.28,
+     "dalyK": 279,
+     "dalyShare": 0.01,
+     "deathsK": 0,
+     "papers": 76,
+     "paperShare": 0.01,
+     "ratio": null,
+     "perM": 272,
+     "_rank": 119,
+     "_prev": null
+    },
+    {
+     "key": "240",
+     "cause": {
+      "ja": "シャーガス病",
+      "en": "Chagas disease",
+      "zh": "恰加斯病",
+      "ko": "샤가스병",
+      "es": "Enfermedad de Chagas"
+     },
+     "dalyM": 0.24,
+     "dalyK": 242,
+     "dalyShare": 0.01,
+     "deathsK": 6.6,
+     "papers": 1357,
+     "paperShare": 0.13,
+     "ratio": null,
+     "perM": 5603,
+     "_rank": 120,
+     "_prev": null
+    },
+    {
+     "key": "80",
+     "cause": {
+      "ja": "トリコモナス症",
+      "en": "Trichomoniasis",
+      "zh": "滴虫病",
+      "ko": "트리코모나스증",
+      "es": "Tricomoniasis"
+     },
+     "dalyM": 0.24,
+     "dalyK": 236,
+     "dalyShare": 0.01,
+     "deathsK": 0,
+     "papers": 269,
+     "paperShare": 0.03,
+     "ratio": null,
+     "perM": 1139,
+     "_rank": 121,
+     "_prev": null
+    },
+    {
+     "key": "85",
+     "cause": {
+      "ja": "性器ヘルペス",
+      "en": "Genital herpes",
+      "zh": "生殖器疱疹",
+      "ko": "생식기 헤르페스",
+      "es": "Herpes genital"
+     },
+     "dalyM": 0.22,
+     "dalyK": 218,
+     "dalyShare": 0.01,
+     "deathsK": 0,
+     "papers": 222,
+     "paperShare": 0.02,
+     "ratio": null,
+     "perM": 1019,
+     "_rank": 122,
+     "_prev": null
+    },
+    {
+     "key": "60",
+     "cause": {
+      "ja": "クラミジア感染症",
+      "en": "Chlamydia",
+      "zh": "衣原体感染",
+      "ko": "클라미디아 감염",
+      "es": "Clamidia"
+     },
+     "dalyM": 0.17,
+     "dalyK": 173,
+     "dalyShare": 0.01,
+     "deathsK": 1.2,
+     "papers": 1143,
+     "paperShare": 0.11,
+     "ratio": null,
+     "perM": 6622,
+     "_rank": 123,
+     "_prev": null
+    },
+    {
+     "key": "310",
+     "cause": {
+      "ja": "トラコーマ",
+      "en": "Trachoma",
+      "zh": "沙眼",
+      "ko": "트라코마",
+      "es": "Tracoma"
+     },
+     "dalyM": 0.16,
+     "dalyK": 155,
+     "dalyShare": 0.01,
+     "deathsK": 0,
+     "papers": 148,
+     "paperShare": 0.01,
+     "ratio": null,
+     "perM": 953,
+     "_rank": 124,
+     "_prev": null
+    },
+    {
+     "key": "230",
+     "cause": {
+      "ja": "アフリカ睡眠病",
+      "en": "African trypanosomiasis",
+      "zh": "非洲锥虫病",
+      "ko": "아프리카 수면병",
+      "es": "Tripanosomiasis africana"
+     },
+     "dalyM": 0.09,
+     "dalyK": 90,
+     "dalyShare": 0,
+     "deathsK": 1.4,
+     "papers": 305,
+     "paperShare": 0.03,
+     "ratio": null,
+     "perM": 3395,
+     "_rank": 125,
+     "_prev": null
+    },
+    {
+     "key": "70",
+     "cause": {
+      "ja": "淋病",
+      "en": "Gonorrhoea",
+      "zh": "淋病",
+      "ko": "임질",
+      "es": "Gonorrea"
+     },
+     "dalyM": 0.07,
+     "dalyK": 75,
+     "dalyShare": 0,
+     "deathsK": 0.5,
+     "papers": 449,
+     "paperShare": 0.04,
+     "ratio": null,
+     "perM": 5994,
+     "_rank": 126,
+     "_prev": null
+    },
+    {
+     "key": "295",
+     "cause": {
+      "ja": "エキノコックス症",
+      "en": "Echinococcosis",
+      "zh": "棘球蚴病",
+      "ko": "포충증",
+      "es": "Equinococosis"
+     },
+     "dalyM": 0.06,
+     "dalyK": 64,
+     "dalyShare": 0,
+     "deathsK": 1.8,
+     "papers": 1960,
+     "paperShare": 0.18,
+     "ratio": null,
+     "perM": 30460,
+     "_rank": 127,
+     "_prev": null
+    },
+    {
+     "key": "365",
+     "cause": {
+      "ja": "ハンセン病",
+      "en": "Leprosy",
+      "zh": "麻风病",
+      "ko": "한센병",
+      "es": "Lepra"
+     },
+     "dalyM": 0.03,
+     "dalyK": 25,
+     "dalyShare": 0,
+     "deathsK": 0.2,
+     "papers": 1090,
+     "paperShare": 0.1,
+     "ratio": null,
+     "perM": 43408,
+     "_rank": 128,
+     "_prev": null
+    }
+   ],
+   "sort": {
+    "key": "dalyM",
+    "dir": -1
+   },
+   "hasPrev": false
+  },
+  {
+   "id": "japan",
+   "title": {
+    "ja": "日本：病気の重さと日本の研究",
+    "en": "Japan: burden vs. Japanese research",
+    "zh": "日本：疾病负担与日本的研究",
+    "ko": "일본: 질병 부담과 일본의 연구",
+    "es": "Japón: carga frente a investigación japonesa"
+   },
+   "desc": {
+    "ja": "日本の DALY に占める割合に比べて、日本の機関の著者がいる論文に占める割合が小さい順。",
+    "en": "Ordered by how small the share of papers with a Japan-based author is relative to the share of Japan's DALYs.",
+    "zh": "按日本机构作者论文占比相对日本 DALY 占比从小到大排序。",
+    "ko": "일본 DALY 비율에 비해 일본 기관 저자 논문 비율이 작은 순.",
+    "es": "Ordenadas por lo pequeña que es la cuota de artículos con autor en Japón frente a la cuota de AVAD de Japón."
+   },
+   "columns": [
+    {
+     "key": "cause",
+     "type": "i18n",
+     "label": {
+      "ja": "病気・けが",
+      "en": "Condition",
+      "zh": "疾病/伤害",
+      "ko": "질병·손상",
+      "es": "Enfermedad o lesión"
+     }
+    },
+    {
+     "key": "ratio",
+     "type": "num",
+     "digits": 2,
+     "label": {
+      "ja": "研究の比率（1＝重さ相応）",
+      "en": "Research ratio (1 = in line)",
+      "zh": "研究比率（1＝相称）",
+      "ko": "연구 비율(1=부담 상응)",
+      "es": "Ratio de investigación (1 = acorde)"
+     }
+    },
+    {
+     "key": "dalyShare",
+     "type": "pct",
+     "digits": 2,
+     "label": {
+      "ja": "病気の重さの割合（DALY）",
+      "en": "Share of burden (DALYs)",
+      "zh": "负担占比（DALY）",
+      "ko": "부담 비율(DALY)",
+      "es": "Cuota de carga (AVAD)"
+     }
+    },
+    {
+     "key": "paperShare",
+     "type": "pct",
+     "digits": 2,
+     "label": {
+      "ja": "論文の割合",
+      "en": "Share of papers",
+      "zh": "论文占比",
+      "ko": "논문 비율",
+      "es": "Cuota de artículos"
+     }
+    },
+    {
+     "key": "dalyK",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "DALY（千、2023年）",
+      "en": "DALYs (thousands, 2023)",
+      "zh": "DALY（千，2023年）",
+      "ko": "DALY(천, 2023년)",
+      "es": "AVAD (miles, 2023)"
+     }
+    },
+    {
+     "key": "papers",
+     "type": "num",
+     "noOutlier": true,
+     "label": {
+      "ja": "論文数（2023〜2025年）",
+      "en": "Papers (2023–2025)",
+      "zh": "论文数（2023–2025年）",
+      "ko": "논문 수(2023~2025년)",
+      "es": "Artículos (2023–2025)"
+     }
+    }
+   ],
+   "rows": [
+    {
+     "key": "1380",
+     "cause": {
+      "ja": "腰痛・首の痛み",
+      "en": "Back and neck pain",
+      "zh": "腰背和颈部疼痛",
+      "ko": "요통·목 통증",
+      "es": "Dolor de espalda y cuello"
+     },
+     "dalyM": 2.61,
+     "dalyK": 2607,
+     "dalyShare": 7.6,
+     "deathsK": 1.2,
+     "papers": 200,
+     "paperShare": 0.42,
+     "ratio": 0.06,
+     "perM": 77,
+     "_rank": 1,
+     "_prev": null
+    },
+    {
+     "key": "1080",
+     "cause": {
+      "ja": "難聴",
+      "en": "Hearing loss",
+      "zh": "听力损失",
+      "ko": "난청",
+      "es": "Pérdida de audición"
+     },
+     "dalyM": 1.4,
+     "dalyK": 1396,
+     "dalyShare": 4.07,
+     "deathsK": 0,
+     "papers": 194,
+     "paperShare": 0.41,
+     "ratio": 0.1,
+     "perM": 139,
+     "_rank": 2,
+     "_prev": null
+    },
+    {
+     "key": "1550",
+     "cause": {
+      "ja": "転倒・転落",
+      "en": "Falls",
+      "zh": "跌倒",
+      "ko": "낙상",
+      "es": "Caídas"
+     },
+     "dalyM": 1.1,
+     "dalyK": 1101,
+     "dalyShare": 3.21,
+     "deathsK": 12.4,
+     "papers": 200,
+     "paperShare": 0.42,
+     "ratio": 0.13,
+     "perM": 182,
+     "_rank": 3,
+     "_prev": null
+    },
+    {
+     "key": "580",
+     "cause": {
+      "ja": "鉄欠乏性貧血",
+      "en": "Iron-deficiency anaemia",
+      "zh": "缺铁性贫血",
+      "ko": "철결핍성 빈혈",
+      "es": "Anemia ferropénica"
+     },
+     "dalyM": 0.29,
+     "dalyK": 289,
+     "dalyShare": 0.84,
+     "deathsK": 1.5,
+     "papers": 50,
+     "paperShare": 0.11,
+     "ratio": 0.13,
+     "perM": 173,
+     "_rank": 4,
+     "_prev": null
+    },
+    {
+     "key": "880",
+     "cause": {
+      "ja": "不安症",
+      "en": "Anxiety disorders",
+      "zh": "焦虑障碍",
+      "ko": "불안장애",
+      "es": "Trastornos de ansiedad"
+     },
+     "dalyM": 0.48,
+     "dalyK": 475,
+     "dalyShare": 1.38,
+     "deathsK": 0,
+     "papers": 87,
+     "paperShare": 0.18,
+     "ratio": 0.13,
+     "perM": 183,
+     "_rank": 5,
+     "_prev": null
+    },
+    {
+     "key": "1570",
+     "cause": {
+      "ja": "溺水",
+      "en": "Drowning",
+      "zh": "溺水",
+      "ko": "익수",
+      "es": "Ahogamiento"
+     },
+     "dalyM": 0.16,
+     "dalyK": 164,
+     "dalyShare": 0.48,
+     "deathsK": 9.7,
+     "papers": 34,
+     "paperShare": 0.07,
+     "ratio": 0.15,
+     "perM": 207,
+     "_rank": 6,
+     "_prev": null
+    },
+    {
+     "key": "1530",
+     "cause": {
+      "ja": "交通事故による外傷",
+      "en": "Road injury",
+      "zh": "道路交通伤害",
+      "ko": "교통사고 손상",
+      "es": "Lesiones de tránsito"
+     },
+     "dalyM": 0.22,
+     "dalyK": 222,
+     "dalyShare": 0.65,
+     "deathsK": 3.4,
+     "papers": 56,
+     "paperShare": 0.12,
+     "ratio": 0.18,
+     "perM": 253,
+     "_rank": 7,
+     "_prev": null
+    },
+    {
+     "key": "1180",
+     "cause": {
+      "ja": "COPD（慢性閉塞性肺疾患）",
+      "en": "Chronic obstructive pulmonary disease",
+      "zh": "慢性阻塞性肺疾病",
+      "ko": "만성폐쇄성폐질환",
+      "es": "EPOC"
+     },
+     "dalyM": 0.96,
+     "dalyK": 958,
+     "dalyShare": 2.79,
+     "deathsK": 53.9,
+     "papers": 269,
+     "paperShare": 0.57,
+     "ratio": 0.2,
+     "perM": 281,
+     "_rank": 8,
+     "_prev": null
+    },
+    {
+     "key": "1130",
+     "cause": {
+      "ja": "虚血性心疾患（心筋梗塞など）",
+      "en": "Ischaemic heart disease",
+      "zh": "缺血性心脏病",
+      "ko": "허혈성 심장질환",
+      "es": "Cardiopatía isquémica"
+     },
+     "dalyM": 3.01,
+     "dalyK": 3014,
+     "dalyShare": 8.78,
+     "deathsK": 214.9,
+     "papers": 1015,
+     "paperShare": 2.14,
+     "ratio": 0.24,
+     "perM": 337,
+     "_rank": 9,
+     "_prev": null
+    },
+    {
+     "key": "1610",
+     "cause": {
+      "ja": "自殺・自傷",
+      "en": "Self-harm",
+      "zh": "自杀和自伤",
+      "ko": "자살·자해",
+      "es": "Suicidio y autolesiones"
+     },
+     "dalyM": 0.83,
+     "dalyK": 829,
+     "dalyShare": 2.41,
+     "deathsK": 20.5,
+     "papers": 276,
+     "paperShare": 0.58,
+     "ratio": 0.24,
+     "perM": 333,
+     "_rank": 10,
+     "_prev": null
+    },
+    {
+     "key": "990",
+     "cause": {
+      "ja": "片頭痛",
+      "en": "Migraine",
+      "zh": "偏头痛",
+      "ko": "편두통",
+      "es": "Migraña"
+     },
+     "dalyM": 0.49,
+     "dalyK": 487,
+     "dalyShare": 1.42,
+     "deathsK": 0,
+     "papers": 166,
+     "paperShare": 0.35,
+     "ratio": 0.25,
+     "perM": 341,
+     "_rank": 11,
+     "_prev": null
+    },
+    {
+     "key": "400",
+     "cause": {
+      "ja": "上気道感染症（かぜなど）",
+      "en": "Upper respiratory infections",
+      "zh": "上呼吸道感染（感冒等）",
+      "ko": "상기도 감염(감기 등)",
+      "es": "Infecciones respiratorias altas"
+     },
+     "dalyM": 0.09,
+     "dalyK": 89,
+     "dalyShare": 0.26,
+     "deathsK": 0.1,
+     "papers": 35,
+     "paperShare": 0.07,
+     "ratio": 0.28,
+     "perM": 392,
+     "_rank": 12,
+     "_prev": null
+    },
+    {
+     "key": "1230",
+     "cause": {
+      "ja": "肝硬変",
+      "en": "Cirrhosis of the liver",
+      "zh": "肝硬化",
+      "ko": "간경변",
+      "es": "Cirrosis hepática"
+     },
+     "dalyM": 0.43,
+     "dalyK": 434,
+     "dalyShare": 1.26,
+     "deathsK": 17.7,
+     "papers": 198,
+     "paperShare": 0.42,
+     "ratio": 0.33,
+     "perM": 456,
+     "_rank": 13,
+     "_prev": null
+    },
+    {
+     "key": "1246",
+     "cause": {
+      "ja": "胆石・胆のう炎など",
+      "en": "Gallbladder and biliary diseases",
+      "zh": "胆囊和胆道疾病",
+      "ko": "담석·담낭염 등",
+      "es": "Enfermedades de la vesícula y vías biliares"
+     },
+     "dalyM": 0.31,
+     "dalyK": 311,
+     "dalyShare": 0.91,
+     "deathsK": 10.6,
+     "papers": 154,
+     "paperShare": 0.32,
+     "ratio": 0.36,
+     "perM": 495,
+     "_rank": 14,
+     "_prev": null
+    },
+    {
+     "key": "860",
+     "cause": {
+      "ja": "アルコール使用障害",
+      "en": "Alcohol use disorders",
+      "zh": "酒精使用障碍",
+      "ko": "알코올 사용 장애",
+      "es": "Trastornos por consumo de alcohol"
+     },
+     "dalyM": 0.1,
+     "dalyK": 97,
+     "dalyShare": 0.28,
+     "deathsK": 0.8,
+     "papers": 50,
+     "paperShare": 0.11,
+     "ratio": 0.37,
+     "perM": 515,
+     "_rank": 15,
+     "_prev": null
+    },
+    {
+     "key": "1360",
+     "cause": {
+      "ja": "変形性関節症",
+      "en": "Osteoarthritis",
+      "zh": "骨关节炎",
+      "ko": "골관절염",
+      "es": "Artrosis"
+     },
+     "dalyM": 0.95,
+     "dalyK": 946,
+     "dalyShare": 2.76,
+     "deathsK": 0.1,
+     "papers": 556,
+     "paperShare": 1.17,
+     "ratio": 0.42,
+     "perM": 588,
+     "_rank": 16,
+     "_prev": null
+    },
+    {
+     "key": "1470",
+     "cause": {
+      "ja": "歯と口の病気",
+      "en": "Oral conditions",
+      "zh": "口腔疾病",
+      "ko": "구강 질환",
+      "es": "Afecciones bucodentales"
+     },
+     "dalyM": 0.49,
+     "dalyK": 494,
+     "dalyShare": 1.44,
+     "deathsK": 0.2,
+     "papers": 287,
+     "paperShare": 0.6,
+     "ratio": 0.42,
+     "perM": 581,
+     "_rank": 17,
+     "_prev": null
+    },
+    {
+     "key": "1140",
+     "cause": {
+      "ja": "脳卒中",
+      "en": "Stroke",
+      "zh": "脑卒中",
+      "ko": "뇌졸중",
+      "es": "Ictus"
+     },
+     "dalyM": 2.42,
+     "dalyK": 2424,
+     "dalyShare": 7.06,
+     "deathsK": 137.6,
+     "papers": 1497,
+     "paperShare": 3.15,
+     "ratio": 0.45,
+     "perM": 618,
+     "_rank": 18,
+     "_prev": null
+    },
+    {
+     "key": "870",
+     "cause": {
+      "ja": "薬物使用障害",
+      "en": "Drug use disorders",
+      "zh": "药物使用障碍",
+      "ko": "약물 사용 장애",
+      "es": "Trastornos por consumo de drogas"
+     },
+     "dalyM": 0.11,
+     "dalyK": 108,
+     "dalyShare": 0.31,
+     "deathsK": 0.5,
+     "papers": 67,
+     "paperShare": 0.14,
+     "ratio": 0.45,
+     "perM": 621,
+     "_rank": 19,
+     "_prev": null
+    },
+    {
+     "key": "1320",
+     "cause": {
+      "ja": "婦人科疾患（子宮内膜症など）",
+      "en": "Gynecological diseases",
+      "zh": "妇科疾病（子宫内膜异位症等）",
+      "ko": "부인과 질환(자궁내막증 등)",
+      "es": "Enfermedades ginecológicas"
+     },
+     "dalyM": 0.31,
+     "dalyK": 310,
+     "dalyShare": 0.9,
+     "deathsK": 0,
+     "papers": 252,
+     "paperShare": 0.53,
+     "ratio": 0.59,
+     "perM": 813,
+     "_rank": 20,
+     "_prev": null
+    },
+    {
+     "key": "840",
+     "cause": {
+      "ja": "双極性障害",
+      "en": "Bipolar disorder",
+      "zh": "双相障碍",
+      "ko": "양극성 장애",
+      "es": "Trastorno bipolar"
+     },
+     "dalyM": 0.13,
+     "dalyK": 128,
+     "dalyShare": 0.37,
+     "deathsK": 0.2,
+     "papers": 110,
+     "paperShare": 0.23,
+     "ratio": 0.62,
+     "perM": 858,
+     "_rank": 21,
+     "_prev": null
+    },
+    {
+     "key": "1242",
+     "cause": {
+      "ja": "腸閉塞",
+      "en": "Paralytic ileus and intestinal obstruction",
+      "zh": "肠梗阻",
+      "ko": "장폐색",
+      "es": "Íleo y obstrucción intestinal"
+     },
+     "dalyM": 0.12,
+     "dalyK": 124,
+     "dalyShare": 0.36,
+     "deathsK": 9.7,
+     "papers": 115,
+     "paperShare": 0.24,
+     "ratio": 0.67,
+     "perM": 928,
+     "_rank": 22,
+     "_prev": null
+    },
+    {
+     "key": "950",
+     "cause": {
+      "ja": "アルツハイマー病・認知症",
+      "en": "Alzheimer disease and other dementias",
+      "zh": "阿尔茨海默病和其他痴呆",
+      "ko": "알츠하이머병·치매",
+      "es": "Alzheimer y otras demencias"
+     },
+     "dalyM": 1.43,
+     "dalyK": 1434,
+     "dalyShare": 4.18,
+     "deathsK": 74.5,
+     "papers": 1337,
+     "paperShare": 2.82,
+     "ratio": 0.67,
+     "perM": 933,
+     "_rank": 23,
+     "_prev": null
+    },
+    {
+     "key": "1220",
+     "cause": {
+      "ja": "消化性潰瘍",
+      "en": "Peptic ulcer disease",
+      "zh": "消化性溃疡",
+      "ko": "소화성 궤양",
+      "es": "Úlcera péptica"
+     },
+     "dalyM": 0.06,
+     "dalyK": 56,
+     "dalyShare": 0.16,
+     "deathsK": 3.2,
+     "papers": 55,
+     "paperShare": 0.12,
+     "ratio": 0.71,
+     "perM": 976,
+     "_rank": 24,
+     "_prev": null
+    },
+    {
+     "key": "1280",
+     "cause": {
+      "ja": "前立腺肥大症",
+      "en": "Benign prostatic hyperplasia",
+      "zh": "良性前列腺增生",
+      "ko": "전립선비대증",
+      "es": "Hiperplasia benigna de próstata"
+     },
+     "dalyM": 0.04,
+     "dalyK": 41,
+     "dalyShare": 0.12,
+     "deathsK": 0.3,
+     "papers": 41,
+     "paperShare": 0.09,
+     "ratio": 0.71,
+     "perM": 989,
+     "_rank": 25,
+     "_prev": null
+    },
+    {
+     "key": "1270",
+     "cause": {
+      "ja": "腎臓病",
+      "en": "Kidney diseases",
+      "zh": "肾脏疾病",
+      "ko": "신장 질환",
+      "es": "Enfermedades renales"
+     },
+     "dalyM": 1.06,
+     "dalyK": 1057,
+     "dalyShare": 3.08,
+     "deathsK": 58.3,
+     "papers": 1059,
+     "paperShare": 2.23,
+     "ratio": 0.72,
+     "perM": 1002,
+     "_rank": 26,
+     "_prev": null
+    },
+    {
+     "key": "850",
+     "cause": {
+      "ja": "統合失調症",
+      "en": "Schizophrenia",
+      "zh": "精神分裂症",
+      "ko": "조현병",
+      "es": "Esquizofrenia"
+     },
+     "dalyM": 0.44,
+     "dalyK": 443,
+     "dalyShare": 1.29,
+     "deathsK": 1.6,
+     "papers": 471,
+     "paperShare": 0.99,
+     "ratio": 0.77,
+     "perM": 1064,
+     "_rank": 27,
+     "_prev": null
+    },
+    {
+     "key": "1400",
+     "cause": {
+      "ja": "先天異常",
+      "en": "Congenital anomalies",
+      "zh": "先天性异常",
+      "ko": "선천 이상",
+      "es": "Anomalías congénitas"
+     },
+     "dalyM": 0.23,
+     "dalyK": 231,
+     "dalyShare": 0.67,
+     "deathsK": 2.7,
+     "papers": 273,
+     "paperShare": 0.57,
+     "ratio": 0.85,
+     "perM": 1180,
+     "_rank": 28,
+     "_prev": null
+    },
+    {
+     "key": "390",
+     "cause": {
+      "ja": "下気道感染症（肺炎など）",
+      "en": "Lower respiratory infections",
+      "zh": "下呼吸道感染（肺炎等）",
+      "ko": "하기도 감염(폐렴 등)",
+      "es": "Infecciones respiratorias bajas"
+     },
+     "dalyM": 1.09,
+     "dalyK": 1089,
+     "dalyShare": 3.17,
+     "deathsK": 101.2,
+     "papers": 1307,
+     "paperShare": 2.75,
+     "ratio": 0.87,
+     "perM": 1200,
+     "_rank": 29,
+     "_prev": null
+    },
+    {
+     "key": "900",
+     "cause": {
+      "ja": "自閉スペクトラム症",
+      "en": "Autism spectrum",
+      "zh": "孤独症谱系障碍",
+      "ko": "자폐스펙트럼장애",
+      "es": "Trastorno del espectro autista"
+     },
+     "dalyM": 0.31,
+     "dalyK": 313,
+     "dalyShare": 0.91,
+     "deathsK": 0,
+     "papers": 407,
+     "paperShare": 0.86,
+     "ratio": 0.94,
+     "perM": 1300,
+     "_rank": 30,
+     "_prev": null
+    },
+    {
+     "key": "890",
+     "cause": {
+      "ja": "摂食障害",
+      "en": "Eating disorders",
+      "zh": "进食障碍",
+      "ko": "섭식장애",
+      "es": "Trastornos de la conducta alimentaria"
+     },
+     "dalyM": 0.08,
+     "dalyK": 77,
+     "dalyShare": 0.22,
+     "deathsK": 0,
+     "papers": 106,
+     "paperShare": 0.22,
+     "ratio": 0.99,
+     "perM": 1377,
+     "_rank": 31,
+     "_prev": null
+    },
+    {
+     "key": "670",
+     "cause": {
+      "ja": "すい臓がん",
+      "en": "Pancreas cancer",
+      "zh": "胰腺癌",
+      "ko": "췌장암",
+      "es": "Cáncer de páncreas"
+     },
+     "dalyM": 0.74,
+     "dalyK": 737,
+     "dalyShare": 2.15,
+     "deathsK": 44.6,
+     "papers": 1083,
+     "paperShare": 2.28,
+     "ratio": 1.06,
+     "perM": 1469,
+     "_rank": 32,
+     "_prev": null
+    },
+    {
+     "key": "830",
+     "cause": {
+      "ja": "うつ病",
+      "en": "Depressive disorders",
+      "zh": "抑郁障碍",
+      "ko": "우울장애",
+      "es": "Trastornos depresivos"
+     },
+     "dalyM": 0.74,
+     "dalyK": 743,
+     "dalyShare": 2.16,
+     "deathsK": 0,
+     "papers": 1161,
+     "paperShare": 2.44,
+     "ratio": 1.13,
+     "perM": 1563,
+     "_rank": 33,
+     "_prev": null
+    },
+    {
+     "key": "1190",
+     "cause": {
+      "ja": "ぜんそく",
+      "en": "Asthma",
+      "zh": "哮喘",
+      "ko": "천식",
+      "es": "Asma"
+     },
+     "dalyM": 0.27,
+     "dalyK": 275,
+     "dalyShare": 0.8,
+     "deathsK": 1.4,
+     "papers": 433,
+     "paperShare": 0.91,
+     "ratio": 1.14,
+     "perM": 1575,
+     "_rank": 34,
+     "_prev": null
+    },
+    {
+     "key": "910",
+     "cause": {
+      "ja": "子どもの行動障害（ADHDなど）",
+      "en": "Childhood behavioural disorders",
+      "zh": "儿童行为障碍（多动症等）",
+      "ko": "아동 행동장애(ADHD 등)",
+      "es": "Trastornos de conducta infantil (TDAH, etc.)"
+     },
+     "dalyM": 0.11,
+     "dalyK": 109,
+     "dalyShare": 0.32,
+     "deathsK": 0,
+     "papers": 183,
+     "paperShare": 0.39,
+     "ratio": 1.21,
+     "perM": 1680,
+     "_rank": 35,
+     "_prev": null
+    },
+    {
+     "key": "650",
+     "cause": {
+      "ja": "大腸がん",
+      "en": "Colon and rectum cancers",
+      "zh": "结直肠癌",
+      "ko": "대장암",
+      "es": "Cáncer colorrectal"
+     },
+     "dalyM": 1.11,
+     "dalyK": 1106,
+     "dalyShare": 3.22,
+     "deathsK": 62.7,
+     "papers": 1885,
+     "paperShare": 3.97,
+     "ratio": 1.23,
+     "perM": 1705,
+     "_rank": 36,
+     "_prev": null
+    },
+    {
+     "key": "640",
+     "cause": {
+      "ja": "胃がん",
+      "en": "Stomach cancer",
+      "zh": "胃癌",
+      "ko": "위암",
+      "es": "Cáncer de estómago"
+     },
+     "dalyM": 0.71,
+     "dalyK": 714,
+     "dalyShare": 2.08,
+     "deathsK": 45.4,
+     "papers": 1308,
+     "paperShare": 2.75,
+     "ratio": 1.32,
+     "perM": 1831,
+     "_rank": 37,
+     "_prev": null
+    },
+    {
+     "key": "680",
+     "cause": {
+      "ja": "肺がん",
+      "en": "Trachea, bronchus, lung cancers",
+      "zh": "肺癌",
+      "ko": "폐암",
+      "es": "Cáncer de pulmón"
+     },
+     "dalyM": 1.35,
+     "dalyK": 1349,
+     "dalyShare": 3.93,
+     "deathsK": 84.3,
+     "papers": 2545,
+     "paperShare": 5.36,
+     "ratio": 1.36,
+     "perM": 1887,
+     "_rank": 38,
+     "_prev": null
+    },
+    {
+     "key": "800",
+     "cause": {
+      "ja": "糖尿病",
+      "en": "Diabetes mellitus",
+      "zh": "糖尿病",
+      "ko": "당뇨병",
+      "es": "Diabetes"
+     },
+     "dalyM": 1.33,
+     "dalyK": 1326,
+     "dalyShare": 3.86,
+     "deathsK": 9.1,
+     "papers": 2549,
+     "paperShare": 5.37,
+     "ratio": 1.39,
+     "perM": 1922,
+     "_rank": 39,
+     "_prev": null
+    },
+    {
+     "key": "620",
+     "cause": {
+      "ja": "口腔・咽頭がん",
+      "en": "Mouth and oropharynx cancers",
+      "zh": "口腔和咽部癌",
+      "ko": "구강·인두암",
+      "es": "Cáncer de boca y orofaringe"
+     },
+     "dalyM": 0.18,
+     "dalyK": 178,
+     "dalyShare": 0.52,
+     "deathsK": 9.9,
+     "papers": 376,
+     "paperShare": 0.79,
+     "ratio": 1.53,
+     "perM": 2113,
+     "_rank": 40,
+     "_prev": null
+    },
+    {
+     "key": "752",
+     "cause": {
+      "ja": "胆のう・胆道がん",
+      "en": "Gallbladder and biliary tract cancer",
+      "zh": "胆囊和胆道癌",
+      "ko": "담낭·담도암",
+      "es": "Cáncer de vesícula y vías biliares"
+     },
+     "dalyM": 0.28,
+     "dalyK": 283,
+     "dalyShare": 0.82,
+     "deathsK": 20.7,
+     "papers": 605,
+     "paperShare": 1.27,
+     "ratio": 1.55,
+     "perM": 2139,
+     "_rank": 41,
+     "_prev": null
+    },
+    {
+     "key": "110",
+     "cause": {
+      "ja": "下痢症",
+      "en": "Diarrhoeal diseases",
+      "zh": "腹泻病",
+      "ko": "설사 질환",
+      "es": "Enfermedades diarreicas"
+     },
+     "dalyM": 0.08,
+     "dalyK": 80,
+     "dalyShare": 0.23,
+     "deathsK": 2.8,
+     "papers": 179,
+     "paperShare": 0.38,
+     "ratio": 1.61,
+     "perM": 2233,
+     "_rank": 42,
+     "_prev": null
+    },
+    {
+     "key": "960",
+     "cause": {
+      "ja": "パーキンソン病",
+      "en": "Parkinson disease",
+      "zh": "帕金森病",
+      "ko": "파킨슨병",
+      "es": "Enfermedad de Parkinson"
+     },
+     "dalyM": 0.27,
+     "dalyK": 268,
+     "dalyShare": 0.78,
+     "deathsK": 17.7,
+     "papers": 605,
+     "paperShare": 1.27,
+     "ratio": 1.63,
+     "perM": 2261,
+     "_rank": 43,
+     "_prev": null
+    },
+    {
+     "key": "1330",
+     "cause": {
+      "ja": "皮膚の病気",
+      "en": "Skin diseases",
+      "zh": "皮肤病",
+      "ko": "피부 질환",
+      "es": "Enfermedades de la piel"
+     },
+     "dalyM": 0.47,
+     "dalyK": 465,
+     "dalyShare": 1.36,
+     "deathsK": 5.1,
+     "papers": 1144,
+     "paperShare": 2.41,
+     "ratio": 1.78,
+     "perM": 2458,
+     "_rank": 44,
+     "_prev": null
+    },
+    {
+     "key": "730",
+     "cause": {
+      "ja": "卵巣がん",
+      "en": "Ovary cancer",
+      "zh": "卵巢癌",
+      "ko": "난소암",
+      "es": "Cáncer de ovario"
+     },
+     "dalyM": 0.13,
+     "dalyK": 129,
+     "dalyShare": 0.38,
+     "deathsK": 5.4,
+     "papers": 337,
+     "paperShare": 0.71,
+     "ratio": 1.89,
+     "perM": 2613,
+     "_rank": 45,
+     "_prev": null
+    },
+    {
+     "key": "710",
+     "cause": {
+      "ja": "子宮頸がん",
+      "en": "Cervix uteri cancer",
+      "zh": "宫颈癌",
+      "ko": "자궁경부암",
+      "es": "Cáncer de cuello uterino"
+     },
+     "dalyM": 0.1,
+     "dalyK": 102,
+     "dalyShare": 0.3,
+     "deathsK": 3.9,
+     "papers": 290,
+     "paperShare": 0.61,
+     "ratio": 2.05,
+     "perM": 2837,
+     "_rank": 46,
+     "_prev": null
+    },
+    {
+     "key": "1050",
+     "cause": {
+      "ja": "矯正されていない屈折異常（近視など）",
+      "en": "Uncorrected refractive errors",
+      "zh": "未矫正屈光不正（近视等）",
+      "ko": "교정되지 않은 굴절이상(근시 등)",
+      "es": "Errores de refracción no corregidos"
+     },
+     "dalyM": 0.04,
+     "dalyK": 43,
+     "dalyShare": 0.13,
+     "deathsK": 0,
+     "papers": 127,
+     "paperShare": 0.27,
+     "ratio": 2.14,
+     "perM": 2956,
+     "_rank": 47,
+     "_prev": null
+    },
+    {
+     "key": "745",
+     "cause": {
+      "ja": "腎臓がん",
+      "en": "Kidney cancer",
+      "zh": "肾癌",
+      "ko": "신장암",
+      "es": "Cáncer de riñón"
+     },
+     "dalyM": 0.17,
+     "dalyK": 170,
+     "dalyShare": 0.49,
+     "deathsK": 11.2,
+     "papers": 526,
+     "paperShare": 1.11,
+     "ratio": 2.24,
+     "perM": 3103,
+     "_rank": 48,
+     "_prev": null
+    },
+    {
+     "key": "1040",
+     "cause": {
+      "ja": "白内障",
+      "en": "Cataracts",
+      "zh": "白内障",
+      "ko": "백내장",
+      "es": "Cataratas"
+     },
+     "dalyM": 0.04,
+     "dalyK": 36,
+     "dalyShare": 0.11,
+     "deathsK": 0,
+     "papers": 118,
+     "paperShare": 0.25,
+     "ratio": 2.34,
+     "perM": 3241,
+     "_rank": 49,
+     "_prev": null
+    },
+    {
+     "key": "720",
+     "cause": {
+      "ja": "子宮体がん",
+      "en": "Corpus uteri cancer",
+      "zh": "子宫体癌",
+      "ko": "자궁체부암",
+      "es": "Cáncer de cuerpo uterino"
+     },
+     "dalyM": 0.09,
+     "dalyK": 86,
+     "dalyShare": 0.25,
+     "deathsK": 3.9,
+     "papers": 282,
+     "paperShare": 0.59,
+     "ratio": 2.36,
+     "perM": 3266,
+     "_rank": 50,
+     "_prev": null
+    },
+    {
+     "key": "660",
+     "cause": {
+      "ja": "肝がん",
+      "en": "Liver cancer",
+      "zh": "肝癌",
+      "ko": "간암",
+      "es": "Cáncer de hígado"
+     },
+     "dalyM": 0.4,
+     "dalyK": 398,
+     "dalyShare": 1.16,
+     "deathsK": 25.9,
+     "papers": 1304,
+     "paperShare": 2.75,
+     "ratio": 2.37,
+     "perM": 3275,
+     "_rank": 51,
+     "_prev": null
+    },
+    {
+     "key": "970",
+     "cause": {
+      "ja": "てんかん",
+      "en": "Epilepsy",
+      "zh": "癫痫",
+      "ko": "뇌전증",
+      "es": "Epilepsia"
+     },
+     "dalyM": 0.13,
+     "dalyK": 133,
+     "dalyShare": 0.39,
+     "deathsK": 2.4,
+     "papers": 461,
+     "paperShare": 0.97,
+     "ratio": 2.5,
+     "perM": 3461,
+     "_rank": 52,
+     "_prev": null
+    },
+    {
+     "key": "700",
+     "cause": {
+      "ja": "乳がん",
+      "en": "Breast cancer",
+      "zh": "乳腺癌",
+      "ko": "유방암",
+      "es": "Cáncer de mama"
+     },
+     "dalyM": 0.43,
+     "dalyK": 434,
+     "dalyShare": 1.26,
+     "deathsK": 17.5,
+     "papers": 1548,
+     "paperShare": 3.26,
+     "ratio": 2.58,
+     "perM": 3566,
+     "_rank": 53,
+     "_prev": null
+    },
+    {
+     "key": "740",
+     "cause": {
+      "ja": "前立腺がん",
+      "en": "Prostate cancer",
+      "zh": "前列腺癌",
+      "ko": "전립선암",
+      "es": "Cáncer de próstata"
+     },
+     "dalyM": 0.24,
+     "dalyK": 241,
+     "dalyShare": 0.7,
+     "deathsK": 16,
+     "papers": 901,
+     "paperShare": 1.9,
+     "ratio": 2.7,
+     "perM": 3743,
+     "_rank": 54,
+     "_prev": null
+    },
+    {
+     "key": "920",
+     "cause": {
+      "ja": "知的障害（原因不明）",
+      "en": "Idiopathic intellectual disability",
+      "zh": "特发性智力障碍",
+      "ko": "원인 불명 지적장애",
+      "es": "Discapacidad intelectual idiopática"
+     },
+     "dalyM": 0.03,
+     "dalyK": 28,
+     "dalyShare": 0.08,
+     "deathsK": 0.2,
+     "papers": 113,
+     "paperShare": 0.24,
+     "ratio": 2.9,
+     "perM": 4012,
+     "_rank": 55,
+     "_prev": null
+    },
+    {
+     "key": "750",
+     "cause": {
+      "ja": "ぼうこうがん",
+      "en": "Bladder cancer",
+      "zh": "膀胱癌",
+      "ko": "방광암",
+      "es": "Cáncer de vejiga"
+     },
+     "dalyM": 0.16,
+     "dalyK": 163,
+     "dalyShare": 0.47,
+     "deathsK": 11.7,
+     "papers": 670,
+     "paperShare": 1.41,
+     "ratio": 2.97,
+     "perM": 4113,
+     "_rank": 56,
+     "_prev": null
+    },
+    {
+     "key": "630",
+     "cause": {
+      "ja": "食道がん",
+      "en": "Oesophagus cancer",
+      "zh": "食管癌",
+      "ko": "식도암",
+      "es": "Cáncer de esófago"
+     },
+     "dalyM": 0.22,
+     "dalyK": 221,
+     "dalyShare": 0.64,
+     "deathsK": 12,
+     "papers": 918,
+     "paperShare": 1.93,
+     "ratio": 3,
+     "perM": 4151,
+     "_rank": 57,
+     "_prev": null
+    },
+    {
+     "key": "550",
+     "cause": {
+      "ja": "たんぱく質・エネルギー栄養失調",
+      "en": "Protein-energy malnutrition",
+      "zh": "蛋白质-能量营养不良",
+      "ko": "단백질·열량 영양실조",
+      "es": "Desnutrición proteico-calórica"
+     },
+     "dalyM": 0.05,
+     "dalyK": 46,
+     "dalyShare": 0.13,
+     "deathsK": 3,
+     "papers": 199,
+     "paperShare": 0.42,
+     "ratio": 3.13,
+     "perM": 4338,
+     "_rank": 58,
+     "_prev": null
+    },
+    {
+     "key": "500",
+     "cause": {
+      "ja": "早産の合併症",
+      "en": "Preterm birth complications",
+      "zh": "早产并发症",
+      "ko": "조산 합병증",
+      "es": "Complicaciones del parto prematuro"
+     },
+     "dalyM": 0.1,
+     "dalyK": 102,
+     "dalyShare": 0.3,
+     "deathsK": 0.2,
+     "papers": 453,
+     "paperShare": 0.95,
+     "ratio": 3.19,
+     "perM": 4420,
+     "_rank": 59,
+     "_prev": null
+    },
+    {
+     "key": "770",
+     "cause": {
+      "ja": "白血病",
+      "en": "Leukaemia",
+      "zh": "白血病",
+      "ko": "백혈병",
+      "es": "Leucemia"
+     },
+     "dalyM": 0.21,
+     "dalyK": 211,
+     "dalyShare": 0.61,
+     "deathsK": 11.2,
+     "papers": 931,
+     "paperShare": 1.96,
+     "ratio": 3.19,
+     "perM": 4413,
+     "_rank": 60,
+     "_prev": null
+    },
+    {
+     "key": "760",
+     "cause": {
+      "ja": "悪性リンパ腫・多発性骨髄腫",
+      "en": "Lymphomas, multiple myeloma",
+      "zh": "淋巴瘤和多发性骨髓瘤",
+      "ko": "림프종·다발골수종",
+      "es": "Linfomas y mieloma múltiple"
+     },
+     "dalyM": 0.34,
+     "dalyK": 340,
+     "dalyShare": 0.99,
+     "deathsK": 22.3,
+     "papers": 1524,
+     "paperShare": 3.21,
+     "ratio": 3.24,
+     "perM": 4484,
+     "_rank": 61,
+     "_prev": null
+    },
+    {
+     "key": "755",
+     "cause": {
+      "ja": "中皮腫",
+      "en": "Mesothelioma",
+      "zh": "间皮瘤",
+      "ko": "중피종",
+      "es": "Mesotelioma"
+     },
+     "dalyM": 0.03,
+     "dalyK": 30,
+     "dalyShare": 0.09,
+     "deathsK": 1.8,
+     "papers": 141,
+     "paperShare": 0.3,
+     "ratio": 3.4,
+     "perM": 4706,
+     "_rank": 62,
+     "_prev": null
+    },
+    {
+     "key": "1150",
+     "cause": {
+      "ja": "心筋症・心筋炎・心内膜炎",
+      "en": "Cardiomyopathy, myocarditis, endocarditis",
+      "zh": "心肌病、心肌炎、心内膜炎",
+      "ko": "심근병증·심근염·심내막염",
+      "es": "Miocardiopatía, miocarditis, endocarditis"
+     },
+     "dalyM": 0.17,
+     "dalyK": 169,
+     "dalyShare": 0.49,
+     "deathsK": 9.4,
+     "papers": 821,
+     "paperShare": 1.73,
+     "ratio": 3.51,
+     "perM": 4858,
+     "_rank": 63,
+     "_prev": null
+    },
+    {
+     "key": "1350",
+     "cause": {
+      "ja": "関節リウマチ",
+      "en": "Rheumatoid arthritis",
+      "zh": "类风湿关节炎",
+      "ko": "류마티스 관절염",
+      "es": "Artritis reumatoide"
+     },
+     "dalyM": 0.13,
+     "dalyK": 126,
+     "dalyShare": 0.37,
+     "deathsK": 3.2,
+     "papers": 651,
+     "paperShare": 1.37,
+     "ratio": 3.72,
+     "perM": 5154,
+     "_rank": 64,
+     "_prev": null
+    },
+    {
+     "key": "395",
+     "cause": {
+      "ja": "COVID-19",
+      "en": "COVID-19",
+      "zh": "COVID-19",
+      "ko": "COVID-19",
+      "es": "COVID-19"
+     },
+     "dalyM": 0.75,
+     "dalyK": 754,
+     "dalyShare": 2.2,
+     "deathsK": 52.3,
+     "papers": 4614,
+     "paperShare": 9.72,
+     "ratio": 4.42,
+     "perM": 6116,
+     "_rank": 65,
+     "_prev": null
+    },
+    {
+     "key": "754",
+     "cause": {
+      "ja": "甲状腺がん",
+      "en": "Thyroid cancer",
+      "zh": "甲状腺癌",
+      "ko": "갑상선암",
+      "es": "Cáncer de tiroides"
+     },
+     "dalyM": 0.04,
+     "dalyK": 36,
+     "dalyShare": 0.1,
+     "deathsK": 2.3,
+     "papers": 237,
+     "paperShare": 0.5,
+     "ratio": 4.76,
+     "perM": 6582,
+     "_rank": 66,
+     "_prev": null
+    },
+    {
+     "key": "1248",
+     "cause": {
+      "ja": "すい炎",
+      "en": "Pancreatitis",
+      "zh": "胰腺炎",
+      "ko": "췌장염",
+      "es": "Pancreatitis"
+     },
+     "dalyM": 0.04,
+     "dalyK": 41,
+     "dalyShare": 0.12,
+     "deathsK": 1.9,
+     "papers": 273,
+     "paperShare": 0.57,
+     "ratio": 4.77,
+     "perM": 6607,
+     "_rank": 67,
+     "_prev": null
+    },
+    {
+     "key": "1540",
+     "cause": {
+      "ja": "中毒",
+      "en": "Poisonings",
+      "zh": "中毒",
+      "ko": "중독",
+      "es": "Intoxicaciones"
+     },
+     "dalyM": 0.02,
+     "dalyK": 24,
+     "dalyShare": 0.07,
+     "deathsK": 0.2,
+     "papers": 161,
+     "paperShare": 0.34,
+     "ratio": 4.77,
+     "perM": 6600,
+     "_rank": 68,
+     "_prev": null
+    },
+    {
+     "key": "30",
+     "cause": {
+      "ja": "結核",
+      "en": "Tuberculosis",
+      "zh": "结核病",
+      "ko": "결핵",
+      "es": "Tuberculosis"
+     },
+     "dalyM": 0.03,
+     "dalyK": 32,
+     "dalyShare": 0.09,
+     "deathsK": 2.5,
+     "papers": 224,
+     "paperShare": 0.47,
+     "ratio": 5.02,
+     "perM": 6950,
+     "_rank": 69,
+     "_prev": null
+    },
+    {
+     "key": "751",
+     "cause": {
+      "ja": "脳・神経のがん",
+      "en": "Brain and nervous system cancers",
+      "zh": "脑和神经系统癌",
+      "ko": "뇌·신경계 암",
+      "es": "Cáncer de cerebro y sistema nervioso"
+     },
+     "dalyM": 0.1,
+     "dalyK": 95,
+     "dalyShare": 0.28,
+     "deathsK": 3.4,
+     "papers": 665,
+     "paperShare": 1.4,
+     "ratio": 5.05,
+     "perM": 6993,
+     "_rank": 70,
+     "_prev": null
+    },
+    {
+     "key": "690",
+     "cause": {
+      "ja": "皮膚がん（メラノーマなど）",
+      "en": "Melanoma and other skin cancers",
+      "zh": "皮肤癌（黑色素瘤等）",
+      "ko": "피부암(흑색종 등)",
+      "es": "Cáncer de piel (melanoma y otros)"
+     },
+     "dalyM": 0.04,
+     "dalyK": 35,
+     "dalyShare": 0.1,
+     "deathsK": 2.3,
+     "papers": 528,
+     "paperShare": 1.11,
+     "ratio": 10.78,
+     "perM": 14919,
+     "_rank": 71,
+     "_prev": null
+    }
+   ],
+   "sort": {
+    "key": "ratio",
+    "dir": 1
+   },
+   "hasPrev": false
+  }
+ ]
+}
